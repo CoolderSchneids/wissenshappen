@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "t": "fact",
+  "cat": "Materialwissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Graphen",
+  "title": "Einzigartige Elektronenbewegung",
+  "text": "In Graphen sind die π‑Elektronen über die gesamte zweidimensionale Wabenstruktur delokalisiert und können sich frei bewegen."
+ },
+ {
+  "t": "tf",
+  "cat": "Materialwissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Graphen",
+  "q": "Graphen enthält Wasserstoffatome in seiner Mitte.",
+  "c": false,
+  "why": "Im Inneren der Graphenfläche gibt es keine gebundenen Wasserstoffatome, nur an den Rändern."
+ },
+ {
+  "t": "fact",
+  "cat": "Immunologie",
+  "url": "https://de.wikipedia.org/wiki/RNA-Impfstoff",
+  "title": "Proteinproduktion im Körper",
+  "text": "mRNA‑Impfstoffe nutzen die körpereigene Translation, um das Antigen‑Protein direkt im Körper zu produzieren."
+ },
+ {
+  "t": "tf",
+  "cat": "Immunologie",
+  "url": "https://de.wikipedia.org/wiki/RNA-Impfstoff",
+  "q": "mRNA‑Impfstoffe können nur gegen Viren eingesetzt werden.",
+  "c": false,
+  "why": "Sie können gegen jedes proteinbasierte Antigen, z. B. Bakterien, Tumoren oder Gifte, entwickelt werden."
+ },
+ {
+  "t": "fact",
+  "cat": "Zellbiologie",
+  "url": "https://de.wikipedia.org/wiki/G-Protein-gekoppelte_Rezeptoren",
+  "title": "Metabotrope Rezeptoren",
+  "text": "G‑Protein‑gekoppelte Rezeptoren werden in der Neurobiologie häufig als metabotrope Rezeptoren bezeichnet."
+ },
+ {
+  "t": "tf",
+  "cat": "Zellbiologie",
+  "url": "https://de.wikipedia.org/wiki/G-Protein-gekoppelte_Rezeptoren",
+  "q": "Alle metabotropen Rezeptoren sind G‑Protein‑gekoppelt.",
+  "c": false,
+  "why": "Auch enzym‑gekoppelte Rezeptoren zählen zu den metabotropen Rezeptoren."
+ },
+ {
+  "t": "fact",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Dichlordiphenyltrichlorethan",
+  "title": "Langlebigkeit von DDT",
+  "text": "DDT ist chemisch sehr stabil und reichert sich deshalb an der Nahrungskette an."
+ },
+ {
+  "t": "tf",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Dichlordiphenyltrichlorethan",
+  "q": "DDT ist für Säugetiere hochgiftig.",
+  "c": false,
+  "why": "Im Vergleich zu Insekten ist die Toxizität für Säugetiere gering."
+ },
+ {
+  "t": "fact",
+  "cat": "Ornithologie",
+  "url": "https://de.wikipedia.org/wiki/Uhu",
+  "title": "Auffällige Merkmale des Uhus",
+  "text": "Uhus besitzen markante, federbedeckte Ohrbüschel und orangegelbe Augen."
+ },
+ {
+  "t": "tf",
+  "cat": "Ornithologie",
+  "url": "https://de.wikipedia.org/wiki/Uhu",
+  "q": "Uhus haben ein komplett weißes Gefieder.",
+  "c": false,
+  "why": "Ihr Gefieder ist dunkel mit helleren Brust‑ und Bauchbereichen, nicht komplett weiß."
+ }
+]

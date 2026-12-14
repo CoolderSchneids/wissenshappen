@@ -1,1 +1,193 @@
-{"updated":null,"ai":false,"sections":[],"stocks":null}
+{
+ "updated": "2026-12-14T20:33:42.164Z",
+ "ai": true,
+ "sections": [
+  {
+   "id": "deutschland",
+   "title": "Deutschland",
+   "items": [
+    {
+     "title": "Mietrechtskommission liefert Empfehlungen",
+     "text": "Die Expertengruppe hat rund 30 Vorschläge für das Mietrecht präsentiert, darunter einfachere Bußgelder bei überhöhten Mieten. Ziel ist, Mietwucher zu bekämpfen und die Mietpreisbremse zu stärken.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "SPD-Vorsitzkampf um Heil",
+     "text": "Ex‑Arbeitsminister Olaf Heil bewirbt sich für den SPD-Vorsitz und erhält nun Unterstützung einflussreicher Parteiflügel. Der Kandidat hofft, die Partei nach den Wahlergebnissen neu auszurichten.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Kommission übergibt Mietrechtsvorschläge",
+     "text": "Eine Expertengruppe hat der Bundesregierung konkrete Änderungen im Mietrecht vorgelegt, um Mietwucher zu verhindern und die Mietpreisbremse zu verschärfen. Die Vorschläge sollen bald in die Gesetzgebung einfließen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-100.html",
+     "source": "tagesschau"
+    }
+   ]
+  },
+  {
+   "id": "europa",
+   "title": "Europa",
+   "items": [
+    {
+     "title": "Putin kündigt Feuerpausen im Ukraine‑Krieg an",
+     "text": "Präsident Putin hat mehrere temporäre Feuerpausen im laufenden Krieg gegen die Ukraine angekündigt, darunter eine über die Weihnachtszeit. Die Pausen sollen laut Kreml humanitäre Hilfe ermöglichen, ohne die Kampfhandlungen grundlegend zu verändern.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "EU plant neues Sanktionspaket gegen Russland",
+     "text": "Die EU‑Außenminister treffen sich, um ein weiteres Wirtschaftssanktionen‑Paket gegen Moskau zu beschließen. Die Maßnahmen sollen den Druck auf Russland langfristig aufrechterhalten und könnten auch sportliche Großereignisse betreffen.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "source": "tagesschau"
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "title": "USA",
+   "items": [
+    {
+     "title": "Tod von Raoni Metuktire, Hüter des Amazonas",
+     "text": "Der bekannte indigene Führer Raoni Metuktire, der sich weltweit für den Schutz des Amazonas einsetzte, ist im hohen Alter verstorben. Sein Verlust wird als großer Rückschlag für den Umweltschutz angesehen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "G20‑Gipfel in Miami mit opulentem Auftakt",
+     "text": "Der G20‑Treff in Miami startet mit einer prunkvollen Inszenierung, bei der US‑Präsident Trump und weitere Staatsoberhäupte im Fokus stehen. Wirtschaftliche Themen und der strategische Wettbewerb mit China dominieren die Agenda, während der Ukraine‑Krieg nur am Rande behandelt wird.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+     "source": "tagesschau"
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "title": "China & Asien",
+   "items": [
+    {
+     "title": "Erdbeben im Nordwesten Chinas mit über 60 Toten",
+     "text": "Ein starkes Erdbeben erschütterte den Nordwesten Chinas und forderte mehr als 60 Todesopfer. Rettungsarbeiten werden durch Schnee und Erdrutsche zusätzlich erschwert.",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "UN fordern erweiterte Winterhilfe für den Gazastreifen",
+     "text": "Die Vereinten Nationen drängen auf eine Ausweitung humanitärer Hilfe im Gazastreifen, da die winterlichen Bedingungen die Lage weiter verschärfen. Sie fordern schnelle Maßnahmen und Gespräche mit der neuen israelischen Regierung.",
+     "url": "https://www.tagesschau.de/ausland/asien/un-gaza-winterhilfe-100.html",
+     "source": "tagesschau"
+    }
+   ]
+  },
+  {
+   "id": "welt",
+   "title": "Welt",
+   "items": [
+    {
+     "title": "Ungarns Geheimdienst überwachte Kritiker unter Orban",
+     "text": "Ein Bericht zeigt, dass der ungarische Inlandsgeheimdienst systematisch Oppositionelle, darunter Peter Magyar, ohne Rechtsgrundlage ausspionierte. Die Vorwürfe werfen ein schweres Licht auf die Rechtsstaatlichkeit im Land.",
+     "url": "https://www.dw.com/de/ungarn-wie-der-geheimdienst-unter-viktor-orban-kritiker-überwachte/a-80217875?maca=de-rss-de-all-1119-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "Ecuador erklärt Notstand wegen starkem El Niño",
+     "text": "Aufgrund eines außergewöhnlich intensiven El Niño‑Phänomens hat Ecuador den nationalen Notstand ausgerufen. Die extremen Wetterbedingungen verursachen bereits erhebliche Schäden und erfordern umfassende Gegenmaßnahmen.",
+     "url": "https://www.dw.com/de/ecuador-ruft-wegen-el-niño-den-nationalen-notstand-aus/a-80220552?maca=de-rss-de-all-1119-xml-mrss",
+     "source": "DW"
+    }
+   ]
+  },
+  {
+   "id": "wirtschaft",
+   "title": "Wirtschaft",
+   "items": [
+    {
+     "title": "Euro-Banknoten mit Vögeln",
+     "text": "Die EZB hat die neue Motivserie für Euro‑Scheine vorgestellt, die künftig Vögel zeigen. Der Entwurf des deutschen Ateliers Goppel‑Toperngpong wurde gewählt.",
+     "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "DAX‑Entwicklung",
+     "text": "Der DAX startete leicht erholt in die neue Woche, bleibt jedoch wegen Unsicherheiten rund um den KI‑Boom volatil. Eine stabile Weichenstellung ist noch nicht erkennbar.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "ifo‑Wachstumsprognose gesenkt",
+     "text": "Das ifo‑Institut hat seine Wachstumsprognosen für Deutschland aufgrund hoher Energiepreise und schwachen Konsums nach unten korrigiert. Die wirtschaftliche Erholung verläuft nur schleppend.",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-konjunkturprognose-winter-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Cyberattacke auf Woolworths Australien",
+     "text": "Ein Hackerangriff legte den Online‑Shop des größten australischen Handelskonzerns lahm und verursachte Schäden von rund 109 Millionen Euro. Es ist die bislang schwerste Cyberattacke auf die Wirtschaft des Landes.",
+     "url": "https://www.dw.com/de/cyberattacke-kostet-woolworths-in-australien-109-millionen-euro/a-80215904?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
+    },
+    {
+     "title": "G20‑Gipfel und globale Zusammenarbeit",
+     "text": "Trotz wachsender Handelskonflikte und geopolitischer Spannungen sehen Experten den G20‑Gipfel als entscheidend für internationale Kooperation. Der Gipfel könnte wichtige Impulse für die globale Wirtschaft setzen.",
+     "url": "https://www.dw.com/de/g20-wie-viel-kann-der-gipfel-bewirken/a-80200878?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
+    }
+   ]
+  },
+  {
+   "id": "informatik",
+   "title": "Informatik & Technik",
+   "items": [
+    {
+     "title": "US Supreme Court lehnt Einspruch von Apple ab",
+     "text": "Der Oberste Gerichtshof der USA wird den Patentstreit um die Blutsauerstoffmessfunktion der Apple Watch nicht verhandeln, sodass Apples Umgehungslösung weiter genutzt wird.",
+     "url": "https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Rhysida-Hack: Kritik am Crowdstrike-Einsatz",
+     "text": "Monate nach dem Angriff von Rhysida auf die Berliner Verwaltungs-IT wird weiterhin über das Ausmaß des Schadens und das Krisenmanagement, insbesondere den Einsatz von Crowdstrike, gestritten.",
+     "url": "https://www.heise.de/news/Rhysida-Angriff-Berlin-streitet-vier-Monate-danach-weiter-11560535.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Nvidia plant Mietmodell für KI-Chips",
+     "text": "Nvidia will künftig KI-Chips teilweise nur vermieten, was kleineren Cloud-Anbietern Chancen bietet, während große Anbieter mit höheren laufenden Kosten rechnen müssen.",
+     "url": "https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Fehlerhafte Firmware bei Micron-SSDs",
+     "text": "Ein Firmware-Fehler in älteren Micron-SSDs führt nach 65.535 Betriebsstunden zu einem Leistungseinbruch, wodurch betroffene Geräte ohne Update ausfallen.",
+     "url": "https://www.heise.de/news/Fehlerhafte-Firmware-Aeltere-Micron-SSDs-quittieren-ohne-Update-den-Dienst-11560356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    }
+   ]
+  },
+  {
+   "id": "wissenschaft",
+   "title": "Wissenschaft",
+   "items": [
+    {
+     "title": "Weltraumteleskop Roman erreicht L2",
+     "text": "Das Weltraumteleskop Roman ist am Lagrange‑Punkt L2 angekommen; dank Treibstoffeinsparungen könnte seine Mission um mehr als zwei Jahrzehnte verlängert werden.",
+     "url": "https://www.spektrum.de/news/endlich-angekommen-roman-erreicht-den-lagrange-punkt-l2/2358893",
+     "source": "Spektrum"
+    },
+    {
+     "title": "Dunkle Energie als mögliches Trugbild",
+     "text": "Die dunkle Energie, die die beschleunigte Expansion des Universums antreibt, wird zunehmend kritisiert, da neue Messungen das etablierte Standardmodell infrage stellen.",
+     "url": "https://www.spektrum.de/news/ist-die-dunkle-energie-ein-trugbild/2282619",
+     "source": "Spektrum"
+    },
+    {
+     "title": "Verborgene Schwarze Löcher in unserer Galaxis",
+     "text": "Obwohl Schätzungen von mindestens 100 Millionen stellaren Schwarzen Löchern in der Milchstraße ausgehen, sind bislang nur wenige hundert nachgewiesen, weil sie extrem schwer zu entdecken sind.",
+     "url": "https://www.spektrum.de/news/die-dunkle-seite-der-galaxis-wo-sind-all-die-schwarzen-loecher-hin/2356516",
+     "source": "Spektrum"
+    }
+   ]
+  }
+ ],
+ "stocks": null
+}
