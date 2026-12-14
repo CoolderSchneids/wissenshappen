@@ -73,5 +73,90 @@
   "q": "Uhus haben ein komplett weißes Gefieder.",
   "c": false,
   "why": "Ihr Gefieder ist dunkel mit helleren Brust‑ und Bauchbereichen, nicht komplett weiß."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Mondlandung",
+  "title": "Erste Mondlandung",
+  "text": "Am 20. Juli 1969 setzte Apollo 11 als erstes bemanntes Raumschiff Menschen auf den Mond."
+ },
+ {
+  "t": "tf",
+  "cat": "Weltraum",
+  "url": "https://de.wikipedia.org/wiki/Mondlandung",
+  "q": "Die Mondlandung 1969 war die erste erfolgreiche Landung eines von Menschen gebauten Fahrzeugs auf dem Mond.",
+  "c": true,
+  "why": "Bis heute bleibt sie das erste Mal, dass ein von Menschen gebautes Fahrzeug den Mond berührte."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Kraken",
+  "title": "Kraken‑Verwandtschaft",
+  "text": "Kraken gehören zur Gruppe der achtarmigen Tintenfische und sind eng verwandt mit cirrentragenden Kraken und Vampirtintenfischen."
+ },
+ {
+  "t": "tf",
+  "cat": "Meereskunde",
+  "url": "https://de.wikipedia.org/wiki/Kraken",
+  "q": "Alle Kraken besitzen exakt acht Arme.",
+  "c": false,
+  "why": "Einige Arten haben zusätzlich bis zu zwei Saugnäpfe, die als zusätzliche Gliedmaßen gelten."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball_in_Burkina_Faso",
+  "title": "Burkina Fasos Fußball‑Erfolg",
+  "text": "Der zweite Platz bei der Afrikameisterschaft 2013 ist bislang der größte Erfolg der burkinischen Nationalmannschaft."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball_in_Burkina_Faso",
+  "q": "Welches Ergebnis erreichte Burkina Fasos Fußball‑Nationalteam 2013?",
+  "a": [
+   "Zweiter Platz bei der Afrikameisterschaft",
+   "Erster Platz bei der Weltmeisterschaft",
+   "Vierter Platz bei der Olympiade",
+   "Kein Turnierteilnahme"
+  ],
+  "why": "Im Jahr 2013 belegte das Team den zweiten Platz beim Afrika‑Cup, ihr bisher größter Erfolg."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Antinoos",
+  "title": "Antinoos‑Verehrung",
+  "text": "Nach seinem Tod wurde Antinoos von Kaiser Hadrian zum Gott erklärt und in der Kunst über Jahrhunderte hinweg verewigt."
+ },
+ {
+  "t": "tf",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Antinoos",
+  "q": "Antinoos war ein römischer Kaiser.",
+  "c": false,
+  "why": "Er war ein Günstling und möglicher Geliebter von Kaiser Hadrian, aber nie selbst Kaiser."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Binomische_Formeln",
+  "title": "Binomische Formel 1",
+  "text": "Die erste binomische Formel lautet (a + b)² = a² + 2ab + b² und wird häufig in der Grundschule gelehrt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Binomische_Formeln",
+  "q": "Wie lautet die zweite binomische Formel?",
+  "a": [
+   "(a‑b)² = a² ‑ 2ab + b²",
+   "(a + b)² = a² + 2ab + b²",
+   "(a + b)(a‑b) = a² ‑ b²",
+   "(a + b)³ = a³ + 3a²b + 3ab² + b³"
+  ],
+  "why": "Die zweite Formel beschreibt das Quadrat einer Differenz: (a‑b)² = a² ‑ 2ab + b²."
  }
 ]
