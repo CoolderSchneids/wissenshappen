@@ -76,12 +76,19 @@ export function parseFeed(xml) {
     return {
       title: tag('title'),
       url: decode(href ?? tag('link')),
-      desc: (tag('description') || tag('summary') || tag('content')).slice(0, 220),
+      desc: (tag('description') || tag('summary') || tag('content')).slice(0, 320),
       date: Date.parse(tag('pubDate') || tag('updated') || tag('published') || tag('dc:date')) || 0,
       source: tag('source')
     };
   }).filter(i => i.title && /^https?:\/\//.test(i.url));
 }
+// Die KI ergänzt manchmal falsche Vornamen. Steht ein Vorname nicht in der Meldung, wird er gestrichen.
+const FIRST = 'Alexander Andrea Andreas Angela Annalena Anna Armin Bärbel Bernd Bettina Björn Boris Carsten Christian Christine Christoph Claudia Daniel Dirk Dorothee Elon Emmanuel Florian Frank Friedrich Giorgia Hans Heidi Heiko Hendrik Hubertus Jan Jens Joe Johann Jörg Julia Jürgen Karin Karl Katharina Katherina Kevin Klaus Lars Manuela Marco Markus Martin Matthias Michael Nancy Olaf Peter Petra Reem Robert Rolf Sahra Saskia Sebastian Stefan Stefanie Steffi Susanne Svenja Thomas Thorsten Tim Tino Ursula Verena Volker Wladimir Wolfgang Donald Vance Marco Xi Narendra Wolodymyr'.split(' ');
+export function dropInventedNames(text, source) {
+  return String(text).replace(/(?<![\p{L}-])(\p{Lu}\p{Ll}+)\s+(?=\p{Lu}\p{Ll}+)/gu,
+    (match, name) => FIRST.includes(name) && !source.includes(name) ? '' : match);
+}
+
 const sourceName = url => {
   const h = new URL(url).hostname.replace(/^www\./, '');
   return { 'tagesschau.de': 'tagesschau', 'dw.com': 'DW', 'spektrum.de': 'Spektrum', 'heise.de': 'heise', 'golem.de': 'Golem' }[h] ?? h;
@@ -127,7 +134,10 @@ Format: {"abschnitte":{"<id>":[{"i":<Nummer>,"titel":"<kurze Überschrift>","tex
   const sections = SECTIONS.map(s => {
     let items = (Array.isArray(out[s.id]) ? out[s.id] : [])
       .filter(x => s.items[x?.i] && x.titel && x.text).slice(0, s.n)
-      .map(x => ({ title: String(x.titel), text: String(x.text), url: s.items[x.i].url, source: sourceName(s.items[x.i].url) }));
+      .map(x => {
+        const item = s.items[x.i], src = item.title + ' ' + item.desc;
+        return { title: dropInventedNames(x.titel, src), text: dropInventedNames(x.text, src), url: item.url, source: sourceName(item.url) };
+      });
     if (items.length) ai = true;
     else items = s.items.slice(0, s.n).map(i => ({ title: i.title, text: '', url: i.url, source: sourceName(i.url) }));
     return { id: s.id, title: s.title, items };
@@ -196,7 +206,7 @@ async function buildStocks() {
     m.news = (await feed(`https://news.google.com/rss/search?q=${q}&hl=de&gl=DE&ceid=DE:de`, 96)).slice(0, 6);
   }
   const input = movers.map((m, n) => `## ${n}: ${m.name}, ${m.change.toFixed(1)} % am ${m.date.slice(0, 10)}\n` + m.news.map((i, k) => `[${k}] ${new Date(i.date).toISOString().slice(0, 10)} ${i.title}`).join('\n')).join('\n\n');
-  const res = await ask(RULES, `Erkläre für jede Aktie in ein bis zwei Sätzen, warum sie sich laut den Schlagzeilen so bewegt hat. Nur Gründe, die in einer Schlagzeile stehen und zu Richtung und Datum passen. Steht kein klarer Grund darin, setze "grund" auf "".
+  const res = await ask(RULES, `Erkläre für jede Aktie in ein bis zwei Sätzen, warum sie sich laut den Schlagzeilen so bewegt hat. Nur Gründe, die in einer Schlagzeile stehen und zu Richtung und Datum passen. Formuliere einen ganzen, verständlichen Satz. Eine reine Kursbeschreibung wie "Verluste am Abend" oder "Erholung" ist kein Grund. Steht kein klarer Grund darin, setze "grund" auf "".
 Format: {"aktien":[{"n":<Nummer>,"grund":"...","i":<Nummer der belegenden Schlagzeile>}]}\n\n${input}`);
   return {
     indices,
