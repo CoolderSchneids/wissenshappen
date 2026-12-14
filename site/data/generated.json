@@ -158,5 +158,80 @@
    "(a + b)³ = a³ + 3a²b + 3ab² + b³"
   ],
   "why": "Die zweite Formel beschreibt das Quadrat einer Differenz: (a‑b)² = a² ‑ 2ab + b²."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Doppelspaltexperiment",
+  "title": "Interferenz ohne Teilchen",
+  "text": "Im Doppelspaltexperiment bilden Lichtwellen ein Muster aus hellen und dunklen Streifen, obwohl einzelne Teilchen nacheinander durch die Spalte fliegen."
+ },
+ {
+  "t": "tf",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Doppelspaltexperiment",
+  "q": "Der Abstand zum Schirm ist viel größer als der Abstand der beiden Spalte.",
+  "c": true,
+  "why": "Damit lässt sich das Interferenzmuster klar erkennen."
+ },
+ {
+  "t": "fact",
+  "cat": "Internet",
+  "url": "https://de.wikipedia.org/wiki/World_Wide_Web",
+  "title": "Hypertext vernetzt alles",
+  "text": "Webseiten sind durch Hyperlinks verbunden, sodass ein einziger Klick zu völlig unterschiedlichen Themen führen kann."
+ },
+ {
+  "t": "tf",
+  "cat": "Internet",
+  "url": "https://de.wikipedia.org/wiki/World_Wide_Web",
+  "q": "Webseiten werden ausschließlich über das Protokoll FTP übertragen.",
+  "c": false,
+  "why": "Sie nutzen HTTP oder HTTPS, nicht FTP."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Indochinakrieg",
+  "title": "Kolonialmacht durch Japan geschwächt",
+  "text": "Der Erste Indochinakrieg begann, weil Japan im Zweiten Weltkrieg die französische Kolonialherrschaft in Indochina kurzzeitig übernahm."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Indochinakrieg",
+  "q": "Der Krieg endete 1945 mit einem Friedensvertrag zwischen Frankreich und den Viet Minh.",
+  "c": false,
+  "why": "Der Konflikt dauerte bis 1954."
+ },
+ {
+  "t": "fact",
+  "cat": "Essen",
+  "url": "https://de.wikipedia.org/wiki/Schokolade",
+  "title": "Schokolade ist mehr als Kakao",
+  "text": "Milchschokolade enthält neben Kakao auch Milchbestandteile, was ihr eine cremigere Textur und süßeren Geschmack verleiht."
+ },
+ {
+  "t": "tf",
+  "cat": "Essen",
+  "url": "https://de.wikipedia.org/wiki/Schokolade",
+  "q": "Schokolade besteht ausschließlich aus Kakaobohnen und Wasser.",
+  "c": false,
+  "why": "Zucker, Milch und andere Zutaten werden hinzugefügt."
+ },
+ {
+  "t": "fact",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Kolleg_St._Blasien",
+  "title": "Jesuitisches Internat im Schwarzwald",
+  "text": "Das Kolleg St. Blasien ist ein von Jesuiten geführtes Gymnasium mit Internat, das rund 250 Schüler beherbergt."
+ },
+ {
+  "t": "tf",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Kolleg_St._Blasien",
+  "q": "Im Schuljahr 2021/22 wurden am Kolleg St. Blasien über 1.000 Schüler unterrichtet.",
+  "c": false,
+  "why": "Tatsächlich waren es etwa 880 Schüler."
  }
 ]
