@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#0b0d12">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Happen">
+<title>Wissenshappen</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main>
+  <section id="news" class="view active"></section>
+  <section id="feed" class="view"></section>
+  <section id="games" class="view"></section>
+</main>
+<nav>
+  <button data-view="news" class="active"><span>🗞️</span>News</button>
+  <button data-view="feed"><span>✨</span>Feed</button>
+  <button data-view="games"><span>🎮</span>Spiele</button>
+</nav>
+<div id="overlay" hidden>
+  <header><h2 id="ov-title"></h2><button id="ov-close" aria-label="Schließen">✕</button></header>
+  <div id="ov-body"></div>
+</div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

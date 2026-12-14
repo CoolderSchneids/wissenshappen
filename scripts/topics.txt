@@ -1,0 +1,111 @@
+Turingmaschine
+Halteproblem
+Enigma (Maschine)
+Alan Turing
+Ada Lovelace
+Grace Hopper
+Konrad Zuse
+Zuse Z3
+ENIAC
+Arpanet
+World Wide Web
+Internetprotokoll
+Domain Name System
+RSA-Kryptosystem
+Quantencomputer
+Transistor
+Mikroprozessor
+Mooresches Gesetz
+Linux
+Git
+Unix
+Compiler
+Künstliche Intelligenz
+Künstliches neuronales Netz
+Deep Blue
+AlphaGo
+AlphaFold
+Public-Key-Verschlüsselung
+Blockchain
+Hashfunktion
+Quicksort
+Dijkstra-Algorithmus
+Von-Neumann-Architektur
+Stuxnet
+Morris (Computerwurm)
+Jahr-2000-Problem
+Ariane V88
+Therac-25
+Unicode
+QR-Code
+Bluetooth
+Global Positioning System
+CRISPR/Cas-Methode
+Higgs-Boson
+Gravitationswelle
+Schwarzes Loch
+James-Webb-Weltraumteleskop
+Voyager 1
+Internationale Raumstation
+Exoplanet
+Dunkle Materie
+Kernfusion
+ITER
+Supraleiter
+Graphen
+MRNA-Impfstoff
+Penicillin
+Desoxyribonukleinsäure
+Photosynthese
+Plattentektonik
+Relativitätstheorie
+Doppelspaltexperiment
+Schrödingers Katze
+Fermi-Paradoxon
+Ziegenproblem
+Gefangenendilemma
+Primzahl
+Fibonacci-Folge
+Goldener Schnitt
+Riemannsche Vermutung
+Vier-Farben-Satz
+Inflation
+Aktie
+Börsencrash
+Schwarzer Donnerstag
+Dotcom-Blase
+Finanzkrise 2007–2008
+Europäische Zentralbank
+Zinseszins
+Indexfonds
+Halbleiterindustrie
+Europäische Union
+Vereinte Nationen
+NATO
+Bundestag
+Bundesrat (Deutschland)
+Electoral College
+Kongress der Vereinigten Staaten
+Volksrepublik China
+Neue Seidenstraße
+Römisches Reich
+Hanse
+Industrielle Revolution
+Kalter Krieg
+Mondlandung
+Gutenberg-Bibel
+Rosetta-Stein
+Machu Picchu
+Pompeji
+Bernsteinzimmer
+Tiefseegraben
+Polarlicht
+Kugelblitz
+Bärtierchen
+Axolotl
+Kraken
+Honigbiene
+Ameisen
+Plazebo
+Kognitive Verzerrung
+Dunning-Kruger-Effekt
