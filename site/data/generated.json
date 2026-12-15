@@ -233,5 +233,90 @@
   "q": "Im Schuljahr 2021/22 wurden am Kolleg St. Blasien über 1.000 Schüler unterrichtet.",
   "c": false,
   "why": "Tatsächlich waren es etwa 880 Schüler."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)",
+  "title": "Bundesrat‑Stimmengewicht",
+  "text": "Die Stimmenzahl jedes Bundeslandes im Bundesrat richtet sich nach seiner Einwohnerzahl – von drei bis sechs Stimmen."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)",
+  "q": "Der Bundesrat ist eine zweite Kammer des Parlaments, die gleichberechtigt Gesetze beschließt.",
+  "c": false,
+  "why": "Er ist ein Verfassungsorgan, aber keine gleichberechtigte zweite Kammer wie in den USA."
+ },
+ {
+  "t": "fact",
+  "cat": "Naturphänomene",
+  "url": "https://de.wikipedia.org/wiki/Kugelblitz",
+  "title": "Kugelblitz‑Beobachtung",
+  "text": "Kugelblitze wurden sogar in geschlossenen Räumen während Gewittern gesichtet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Naturphänomene",
+  "url": "https://de.wikipedia.org/wiki/Kugelblitz",
+  "q": "Wo wurden Kugelblitze bislang nicht vollständig nachgeahmt?",
+  "a": [
+   "in Laboren",
+   "in der freien Natur",
+   "in Museen",
+   "in Filmen"
+  ],
+  "why": "Physikalische Experimente konnten das Phänomen bislang nicht komplett reproduzieren."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Englisch-Spanischer_Krieg_(1727%E2%80%931729)",
+  "title": "Kriegsbeginn‑Datum",
+  "text": "Der offizielle Kriegsausbruch zwischen Großbritannien und Spanien wird auf den 11. Februar 1727 datiert."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Englisch-Spanischer_Krieg_(1727%E2%80%931729)",
+  "q": "Im Englischen‑Spanischen Krieg kam es zu großen Seeschlachten in der Karibik.",
+  "c": false,
+  "why": "Die Kämpfe beschränkten sich auf kleinere maritime Einsätze ohne große Seeschlachten."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Harlander_Coats",
+  "title": "Eisengarn‑Hersteller",
+  "text": "Harlander Coats war im 19. Jahrhundert besonders für die Produktion von Eisengarn bekannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Harlander_Coats",
+  "q": "Wie viele Beschäftigte hatte Harlander Coats kurz vor der Schließung?",
+  "a": [
+   "1.400",
+   "500",
+   "2.000",
+   "3.200"
+  ],
+  "why": "Vor 1991 waren etwa 1.400 Personen im Unternehmen beschäftigt."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/W._Spindler",
+  "title": "Größter Wäschereibetrieb",
+  "text": "W. Spindler war zur Zeit seiner Blüte der größte Wäschereibetrieb Deutschlands."
+ },
+ {
+  "t": "tf",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/W._Spindler",
+  "q": "W. Spindler wurde in den 1920er Jahren von der Schering AG übernommen.",
+  "c": true,
+  "why": "Die Übernahme erfolgte Anfang der 1920er Jahre und führte später zum VEB Rewatex."
  }
 ]
