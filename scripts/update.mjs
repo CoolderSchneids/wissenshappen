@@ -206,16 +206,20 @@ async function buildStocks() {
     m.news = (await feed(`https://news.google.com/rss/search?q=${q}&hl=de&gl=DE&ceid=DE:de`, 96)).slice(0, 6);
   }
   const input = movers.map((m, n) => `## ${n}: ${m.name}, ${m.change.toFixed(1)} % am ${m.date.slice(0, 10)}\n` + m.news.map((i, k) => `[${k}] ${new Date(i.date).toISOString().slice(0, 10)} ${i.title}`).join('\n')).join('\n\n');
-  const res = await ask(RULES, `Erkläre für jede Aktie in ein bis zwei Sätzen, warum sie sich laut den Schlagzeilen so bewegt hat. Nur Gründe, die in einer Schlagzeile stehen und zu Richtung und Datum passen. Formuliere einen ganzen, verständlichen Satz. Eine reine Kursbeschreibung wie "Verluste am Abend" oder "Erholung" ist kein Grund. Steht kein klarer Grund darin, setze "grund" auf "".
-Format: {"aktien":[{"n":<Nummer>,"grund":"...","i":<Nummer der belegenden Schlagzeile>}]}\n\n${input}`);
+  const res = await ask(RULES, `Prüfe für jede Aktie, ob eine der Schlagzeilen die Kursbewegung erklärt, und formuliere dann den Grund in einem Satz.
+Strenge Regeln: Die Schlagzeile muss das Unternehmen selbst betreffen und einen Anlass nennen, der zur Richtung passt (Kurs gestiegen: positiver Anlass, Kurs gefallen: negativer Anlass). Aufträge über wenige Fahrzeuge, Hürden bei steigendem Kurs, Diskussionen, reine Kursbeschreibungen ("Verluste am Abend", "Erholung") und Meldungen zu anderen Firmen sind KEIN Grund. Gilt für die Aktie ein ganzer Sektor, darf das als Grund gelten, wenn es so in der Schlagzeile steht.
+Setze "sicher" nur dann auf true, wenn die Schlagzeile den Grund unmittelbar nennt. Sonst "sicher": false und "grund": "".
+Format: {"aktien":[{"n":<Nummer>,"sicher":true,"grund":"...","i":<Nummer der belegenden Schlagzeile>}]}\n\n${input}`, 0.1);
   return {
     indices,
     movers: movers.map((m, n) => {
       const a = res?.aktien?.find(x => x.n === n);
-      const src = m.news[a?.i] ?? m.news[0];
+      const good = a?.sicher === true && typeof a.grund === 'string' && a.grund.trim().length > 12 && m.news[a.i];
+      const src = good ? m.news[a.i] : m.news[0];
       return {
         name: m.name, change: m.change, date: m.date,
-        reason: a ? String(a.grund ?? '') : (src ? 'Aktuelle Schlagzeile: ' + src.title : ''),
+        reason: good ? a.grund.trim() : '',
+        headline: good || !src ? '' : src.title,
         url: src?.url ?? null, source: src?.source || (src ? 'Meldung' : null)
       };
     })

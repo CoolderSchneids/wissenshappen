@@ -41,7 +41,7 @@ async function renderNews() {
       el('div', { class: 'indices' }, (st.indices ?? []).map(i => el('div', { class: 'idx' }, i.name, el('b', { class: i.change >= 0 ? 'up' : 'down', text: pct(i.change) })))),
       st.movers.map(m => el('div', { class: 'item' },
         el('div', { class: 'mover' }, el('b', { text: m.name }), el('em', { class: m.change >= 0 ? 'up' : 'down', text: pct(m.change) })),
-        el('p', { text: m.reason || 'Kein klarer Grund in den Meldungen gefunden.' }),
+        m.reason ? el('p', { text: m.reason }) : el('p', { text: 'Kein sicherer Grund gefunden.' + (m.headline ? ' Neueste Schlagzeile: „' + m.headline + '“' : '') }),
         el('p', { class: 'hint', text: 'Kurs vom ' + new Date(m.date).toLocaleDateString('de-DE') }),
         link(m.url, (m.source || 'Meldung') + ' ↗'))),
       el('p', { class: 'hint', text: 'Keine Anlageberatung. Gründe laut Schlagzeilen, sie können unvollständig sein.' })));
