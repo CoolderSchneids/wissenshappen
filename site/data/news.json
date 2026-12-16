@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:03:17.815Z",
+ "updated": "2026-12-16T00:28:11.526Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Mietrecht: Empfehlungen der Mietrechtskommission",
-     "text": "Die Mietrechtskommission hat ihre Empfehlungen für Änderungen im Mietrecht vorgestellt, die sowohl Vermieter als auch Mieter betreffen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
+     "title": "Kritik an Siegmunds Regierungserklärung",
+     "text": "Ministerpräsident Siegmund erhielt breite Kritik für seine Regierungserklärung, insbesondere zu den Migrationsplänen und der Medienpolitik.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "BSW stimmt Medienstaatsverträge-Antrag der AfD zu",
-     "text": "Das BSW hat beschlossen, dem Antrag der AfD in Sachsen-Anhalt zuzustimmen, die dort die Medienstaatsverträge kündigen will.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
+     "title": "AfD möglicherweise rechtsextremistisch",
+     "text": "Der Verfassungsschutz legte dem Kölner Gericht neue Belege zur Hochstufung der AfD vor, was weitreichende Folgen haben könnte.",
+     "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
      "source": "tagesschau"
     },
     {
-     "title": "SPD-Vorsitz: Heil als Co-Parteichef",
-     "text": "Ex‑Arbeitsminister Heil strebt den SPD-Vorsitz an und erhält nun einflussreiche Unterstützer.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+     "title": "Bundesgerichtshof im Maskenstreit",
+     "text": "Der BGH entschied in vier Fällen zugunsten des Bundes im Streit um die Bezahlung von Corona-Maskenlieferungen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Putin kündigt Feuerpausen im Ukraine‑Krieg an",
-     "text": "Präsident Putin hat mehrere Feuerpausen im Krieg gegen die Ukraine angekündigt, darunter eine über das westliche Weihnachten, sofern die Ukraine mitmacht.",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
+     "title": "Raketenangriff auf Kiew",
+     "text": "Russische Raketen trafen Kiew, mindestens sieben Menschen starben und kritische Infrastruktur wurde beschädigt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
      "source": "tagesschau"
     },
     {
-     "title": "EU‑Parlament zu mehr Zeit für den Verbrenner‑Ausstieg",
-     "text": "Das EU‑Parlament entscheidet über eine Position, die mehr Zeit für den Abschied vom Verbrenner‑Ausstoß ermöglichen soll.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+     "title": "Lockerung des Verbrenner-Aus",
+     "text": "Das Europaparlament stimmte für eine Lockerung des Verbrenner-Verbots, wodurch Autohersteller nach 2035 weiterhin Verbrennungs‑ und Hybridfahrzeuge verkaufen könnten.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "USA drohen Kuba und bieten Exil in der Türkei an",
-     "text": "Die USA haben laut Bericht mit einer Intervention in Kuba gedroht und drängen die kubanische Führung ins Exil, wobei die Türkei als möglicher Aufenthaltsort genannt wird.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+     "title": "G20-Gipfel: KI und Energie im Fokus",
+     "text": "Beim G20‑Gipfel in Miami dominierten sichere Energiequellen und der Umgang mit Künstlicher Intelligenz die Abschlussdiskussionen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Merz attackiert Lawrow beim G20‑Gipfel in Florida",
-     "text": "Kanzler Merz hat den russischen Außenminister Lawrow beim G20‑Gipfel in Florida scharf kritisiert, während US‑Präsident Trump das Thema Ukraine kaum ansprach.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "title": "USA drohen Kuba erneut",
+     "text": "Die USA sollen mit einer möglichen Intervention in Kuba drohen und gleichzeitig die kubanische Führung ins Exil in der Türkei drängen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,14 +67,8 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Erdbeben im Nordwesten Chinas mit über 60 Toten",
-     "text": "Ein starkes Erdbeben im Nordwesten Chinas forderte mehr als 60 Todesopfer und erschwerte die Rettungsarbeiten durch Schnee und Erdrutsche.",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Untersuchungskommission zu Hamas‑Überfall in Israel",
-     "text": "Israels neuer Premier Eisenkot hat eine Untersuchungskommission eingesetzt, um aus den Fehlern des Hamas‑Überfalls und des Gaza‑Kriegs zu lernen.",
+     "title": "Untersuchungskommission zu Hamas‑Überfall",
+     "text": "Premier Eisenkot kündigte eine Untersuchungskommission zum Hamas‑Überfall und Gaza‑Krieg an, um aus Fehlern zu lernen.",
      "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
      "source": "tagesschau"
     }
@@ -85,15 +79,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Terror‑Gruppe HAYI und Irans Schattennetzwerk",
-     "text": "Die Terror‑Gruppe HAYI wird mit einer Anschlagsserie in Europa in Verbindung gebracht, wobei neue Ermittlungen Fragen nach einer möglichen Rolle Irans aufwerfen.",
-     "url": "https://www.dw.com/de/terror-gruppe-hayi-die-spur-führt-zu-irans-schattennetzwerk/a-80200278?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Ukraine verstärkt Mobilmachung",
+     "text": "Die ukrainische Regierung verschärft die Kriterien für Aufschubanträge zur Mobilmachung, was Zehntausende von wehrpflichtigen Arbeitnehmern betreffen dürfte.",
+     "url": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Internationaler Strafgerichtshof erhält Sacharow‑Preis",
-     "text": "Das EU‑Parlament hat den Internationalen Strafgerichtshof mit dem Sacharow‑Preis für Menschenrechte ausgezeichnet, obwohl US‑Sanktionen die Arbeitsfähigkeit des Gerichts bedrohen.",
-     "url": "https://www.dw.com/de/der-internationale-strafgerichtshof-bekommt-den-sacharow-preis/a-80218028?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Krieg im Sudan verschärft humanitäre Krise",
+     "text": "Der anhaltende Krieg im Sudan verschlimmert die humanitäre Lage, während ausländische Akteure wie die Emirate, Äthiopien, Libyen und Russland eigene Interessen verfolgen.",
+     "url": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanitäre-tragödie/a-80230531?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +97,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Hidden Champions an der Börse",
-     "text": "Deutsche mittelständische Weltmarktführer, die als Rückgrat der Wirtschaft gelten, sind teilweise an der Börse gelistet.",
+     "title": "DAX fällt trotz Jahreszeit",
+     "text": "Der Leitindex DAX verliert deutlich an Wert, getrieben von Konjunktur- und Zinssorgen.",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "USA schließen Handelsabkommen",
-     "text": "Die USA haben neue milliardenschwere Freihandelsabkommen mit Indien und Vietnam abgeschlossen, angekündigt am Rande des G20-Gipfels.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+     "title": "Mainova ersetzt Kohle durch Gas",
+     "text": "Mainova eröffnet ein Gaskraftwerk in Frankfurt und beendet die Kohleverstromung, was den CO2-Ausstoß senkt, jedoch zu Kontroversen führt.",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "EZB führt Vogel-Design ein",
-     "text": "Die Europäische Zentralbank hat das neue Euro‑Banknoten-Design mit Vögeln vorgestellt, das nach einer Volksabstimmung umgesetzt wird.",
-     "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+     "title": "Gas‑ und Rohölpreise sinken",
+     "text": "Der europäische Gaspreis liegt erstmals seit über zwei Monaten unter 70 Euro, gleichzeitig fallen die Rohölpreise, was die Heizkosten der Verbraucher beeinflussen könnte.",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Cyberattacke auf Woolworths Australien",
-     "text": "Ein Hackerangriff legte den Online‑Shop des größten australischen Handelskonzerns lahm und verursachte Schäden von 109 Millionen Euro.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
+     "title": "EU genehmigt Teslas Fahrassistenten",
+     "text": "Die EU-Staaten stimmen für die Zulassung von Teslas teilautonomem Fahrassistenten, wobei Sicherheitsfragen weiterhin bestehen.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "G20‑Gipfel und globale Zusammenarbeit",
-     "text": "Trotz wachsender Handels- und geopolitischer Spannungen sehen Experten den G20‑Gipfel als entscheidend für die internationale Kooperation.",
-     "url": "https://www.tagesschau.de/video/video-1701184.html",
+     "title": "Saturn schließt Filialen",
+     "text": "Die Elektronikhandelskette Saturn reduziert ihr Filialnetz auf eine einzige Filiale, während weitere Veränderungen nach der Übernahme durch einen chinesischen Investor erwartet werden.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,28 +133,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Trade Republic wird Rentenversicherer",
-     "text": "Der Neobroker bietet künftig eigene Altersvorsorgedepots mit einer 80‑Prozent‑Garantie oder lebenslanger Rente an.",
-     "url": "https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html",
-     "source": "Golem"
-    },
-    {
-     "title": "Arc-Browser wird eingestellt",
-     "text": "Der alternative Browser Arc, bekannt für vertikale Tabs und Arbeitsbereiche, wird abgeschaltet; Nutzer sollen auf andere Browser umsteigen.",
-     "url": "https://www.heise.de/ratgeber/Das-Ende-von-Arc-Alternative-Browser-fuer-Ihre-Tabs-und-Spaces-11502781.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+     "title": "LinkedIn beschränkt Kontaktexport",
+     "text": "Ab Sonntag können Nutzer ihre LinkedIn‑Kontaktdaten nicht mehr exportieren, da die Plattform die Informationen zurückhält.",
+     "url": "https://www.heise.de/news/Letzte-Chance-LinkedIn-beschraenkt-ab-Sonntag-den-Kontaktexport-11562249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Malware in Mailbird‑Update",
-     "text": "Ein Update der Windows‑Version von Mailbird Next enthielt Malware, wodurch betroffene Systeme infiziert wurden.",
-     "url": "https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html",
+     "title": "Meta Platforms verweigert Werbeprüfung – Strafe in Frankreich",
+     "text": "Meta Platforms hat die Überprüfung von Online‑Werbung durch Adloox blockiert und dafür in Frankreich eine Millionenstrafe erhalten.",
+     "url": "https://www.heise.de/news/Meta-Platforms-verhindert-Ueberpruefung-von-Werbung-Millionenstrafe-in-Frankreich-11562217.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "iOS 27.3 mit neuen Funktionen",
+     "text": "Apple hat iOS 27.3 veröffentlicht, das Safari, Health und den Standby‑Modus aktualisiert, während KI‑Funktionen für Siri und Audio von der EU‑Regulierung ausgenommen bleiben.",
+     "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html",
      "source": "Golem"
     },
     {
-     "title": "Cisco beendet OpenDNS in Belgien",
-     "text": "Cisco schaltet OpenDNS am 17. Dezember in Belgien ab, nachdem bereits Cloudflare den Dienst dort eingestellt hatte.",
-     "url": "https://www.golem.de/news/dns-sperren-auch-cisco-zieht-opendns-lieber-aus-belgien-ab-2612-216377.html",
-     "source": "Golem"
+     "title": "EU‑Verordnung stärkt Betrugsschutz bei Zahlungsdiensten",
+     "text": "Das Europäische Parlament hat die Zahlungsdienste‑Verordnung und PSD3 verabschiedet, die Banken und Plattformen zu mehr Transparenz und Schutz vor Zahlungsbetrug verpflichten.",
+     "url": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     }
    ]
   },
@@ -169,22 +163,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Darm‑Hirn‑Achse und Alzheimer",
-     "text": "Das Mikrobiom produziert Stoffwechselprodukte, die die Genregulation im Gehirn beeinflussen und möglicherweise die Entstehung von Alzheimer mitbestimmen.",
-     "url": "https://www.spektrum.de/news/darm-hirn-achse-mikrobiom-wirkt-aufs-gehirn/2358869",
+     "title": "T‑Rex‑Arme stellen Vogel‑Evolution in Frage",
+     "text": "Ein ungewöhnlicher Fossilfund zeigt, dass die Entwicklung von Dinosaurier‑Vorderbeinen zu Flügeln nicht geradlinig verlief, was die gängige Annahme zur Vogel‑Evolution herausfordert.",
+     "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
      "source": "Spektrum"
     },
     {
-     "title": "Weltraumteleskop Roman erreicht L2",
-     "text": "Das Weltraumteleskop Roman ist am Lagrange‑Punkt L2 angekommen; durch Treibstoffeinsparungen könnte die Mission um mehr als zwanzig Jahre verlängert werden.",
-     "url": "https://www.spektrum.de/news/endlich-angekommen-roman-erreicht-den-lagrange-punkt-l2/2358893",
+     "title": "Entzündungen als Auslöser von Herz‑ und Gefäßerkrankungen",
+     "text": "Studien deuten darauf hin, dass Überreaktionen des Immunsystems bei vielen Herz‑Kreislauf‑Erkrankungen die Hauptursache sein könnten.",
+     "url": "https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564",
      "source": "Spektrum"
     },
     {
-     "title": "Insolvenz von Character.AI",
-     "text": "Der KI‑Chat‑Anbieter Character.AI ist insolvent, und ein US‑Gericht entscheidet über den Verkauf von Millionen Chatverläufen, was die Wertigkeit dieser Daten verdeutlicht.",
-     "url": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
-     "source": "tagesschau"
+     "title": "OpenAI‑KI löst Rätsel um Pi und e",
+     "text": "Ein Sprachmodell von OpenAI hat neue Erkenntnisse zu den mathematischen Konstanten Pi und e gewonnen und damit langjährige Geheimnisse dieser Zahlen beleuchtet.",
+     "url": "https://www.spektrum.de/news/openai-neue-erkenntnisse-ueber-pi-und-die-eulersche-zahl/2358891",
+     "source": "Spektrum"
     }
    ]
   }
@@ -203,92 +197,92 @@
    },
    {
     "name": "S&P 500",
-    "change": -1.1546544259772085,
-    "date": "2026-12-14T14:30:00.000Z"
+    "change": -1.3045897701549625,
+    "date": "2026-12-15T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": -1.1837010339291854,
-    "date": "2026-12-14T14:30:00.000Z"
+    "change": -0.8680099345739212,
+    "date": "2026-12-15T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": -0.13821430213236674,
-    "date": "2026-12-15T01:30:00.000Z"
+    "change": 0.09608615260832121,
+    "date": "2026-12-14T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "Tesla",
-    "change": 3.837670298471285,
-    "date": "2026-12-14T14:30:00.000Z",
-    "reason": "Der Werksleiter in Grünheide setzt voll auf autonomes Fahren.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeVBWTGJMU1RFcTNLRlp6Mk0tRUJSSVJLRmtJdlFUUmRTc1dRSC1rbEV0OHh5ZDlabDJvQUFfOGJUWmVaWjFadmZ1aU50TTBzczJLeUdYc2lBVmVoR1pkRjY3bjUtNUhwdnZUVmgydXVWZDRmSGg0emo2NmlXYWJoSXZSVlJTbnd2eVNoT195ei14dGFDQzJ1WDJoQTFmcWJVZF9fM05UcGxFbm81SS1jYWdzZWk1TVkwV3lhTGRPVGtfUXBzd0xsdnQwV04?oc=5",
-    "source": "Finanzen.ch"
-   },
-   {
-    "name": "BMW",
-    "change": 2.8305299887007918,
-    "date": "2026-12-11T08:00:00.000Z",
+    "name": "Bayer",
+    "change": 4.8350786859940875,
+    "date": "2026-12-14T08:00:00.000Z",
     "reason": "",
-    "headline": "BMW-Aktie: Bernstein startet mit Underperform und Kursziel 50 Euro - AD HOC NEWS",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNajJvLXdwaHNOX2ZRVGdsRWxZNTA1Vjd4SDhKczBoSHo0QUdKam1pcl9HMFBLVjE3bjViVmFONTRYUEJ6X2tTRUFoRVpDODJudW0tWHAzdDZXcW5DZWo1Ti1ibzJDRFVrSmlVNUlwb3R6SnpWM2xjd0VYSkdXM0tjN2RscWVON0VvUDdOWnRENXBLNjZMUnp5bFQwLWg5V2hZckxyc1hocFZjYW9RWXBhVER1S2VhLTlpSzhZLTNTc0ExU2ZISURF?oc=5",
-    "source": "AD HOC NEWS"
+    "headline": "",
+    "url": null,
+    "source": null
    },
    {
     "name": "Volkswagen",
-    "change": 1.8337019889190564,
-    "date": "2026-12-11T08:00:00.000Z",
+    "change": 3.1356788728297724,
+    "date": "2026-12-14T08:00:00.000Z",
     "reason": "",
-    "headline": "Volkswagen Vz-Aktie über 20-Tage-Linie - boerse.de",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUMwY2tXY3ltODRHbTNxUXV3Tnh5UGpLejBfQnZ4blhPQkZuTXBMYmdaa2JUSHdXQ01QcDZubE81Yjg1ZU1UU0llcXFVX2JmbHhTM21jQXdNbXRxLU1LRV9FOVAwMm94LUF1YzlHaXFOLUJsemxlUU50VG5qRFhia1ptS1V4N0F6Mmc?oc=5",
-    "source": "boerse.de"
+    "headline": "",
+    "url": null,
+    "source": null
+   },
+   {
+    "name": "BMW",
+    "change": 2.682921707128827,
+    "date": "2026-12-14T08:00:00.000Z",
+    "reason": "Barclays stuft die BMW‑Aktie hoch, was den Kursanstieg erklärt.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVVZ2RkZaUUJmOHRkUXNKMHZnaU9neW5KUWtVMXJPZTIyMzZqZTF0S1Z0TG9YMEoyVnFiTGZEbWF5RnpRdjAyOWFHaFFOZUMySThOcG4yeFhkXzVvdXNMNDM1VDh2by02TmZwRE1kUFkyNGdDV0RZNjFEM2FWaG5jZEN5bVEzWVRCS0h4cDFOcFZEcGZwTk91WjFrdzByY0tuNEVuMFcyX213ZXpvbjRsT3ZnWktsNC11ejFoaTVhMGNaUFB3UkxuVUZsRUVGMDJQR2ZGRlVETVpuX1ZXdWRMRUFwVUFscTTSAewBQVVfeXFMT3JzR0xJa0FOTER0U2lvZjc2REMzcXJLTXhpTFY0dE02MGx6SGpoYWJWeW12S1RiZGZ0RVRzTEotcmFvQ09KMEhlRUxCUlBPdUNVMWdvdi1WQWtWUmFsc3E5dEZJb1pmd0R0QU9DRU1uSm44RXYzd2N5V09SZnQyQVFQbFc4QlNsdmN3WEUtNnZVOFIwZTRnSUZUbVJRbFp2NW5scVBrY0syVm1oZnhldU1lNDBmdmFrRkhPazR0OTdpZGxvVEdpMkg0RXp3alJIQm1pNmJjSG5SYXVvQzZVNDN2cGVNVFEtMGMwbEY?oc=5",
+    "source": "Simply Wall St"
    },
    {
     "name": "Mercedes-Benz",
-    "change": 1.6752028634047011,
-    "date": "2026-12-11T08:00:00.000Z",
-    "reason": "",
-    "headline": "Kfz-Steuer: Reform nach Gewicht und Leistung, E-Auto-Befreiung nur bis 2030 – was ist dran an den Plänen für Mercedes Aktie und Autoaktien? - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPckUwbDRnX29IV3N0b2ZmdFBGMVhRUHNpNC1Kdm4wc2ZIRE9SaXhKSVpaUVgzMWJwb2lpd3ptVU81ZjMxSmtBLWhpWE12ZGg5d0VEZVFBRHp6S3lOOGt0UXZha3Q0VFFRSDBCWWlHT2ZtVjBKQVJUemx6T0tIOXAzRFJn?oc=5",
-    "source": "AktienCheck.de"
-   },
-   {
-    "name": "Intel",
-    "change": -5.105216537288049,
-    "date": "2026-12-14T14:30:00.000Z",
-    "reason": "",
-    "headline": "Intel Aktie: Finanzchef Zinsner spricht über Kundengeld - Finanztrends",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHhkMC1mZjRHa3Z2OGVhNUY0RmhlVWtOaUtsSkFvLTBLMks5XzZZSjVJblFSdHhGSXItcnNYYlRXNS1GVmNTeldlSFVPUlFWb3R2YVdudEtScDZVazR1WmpWSTFNdFlsSEZ0Q0FVbVhUYVIwY0NFSlNCLXdwOHZwcGl5Wm0yVEJPdEdqRWNRSkhtTU0?oc=5",
-    "source": "Finanztrends"
-   },
-   {
-    "name": "Meta",
-    "change": -4.102774624670746,
-    "date": "2026-12-14T14:30:00.000Z",
-    "reason": "",
-    "headline": "Google überarbeitet Gemini-Agenten grundlegend im Wettstreit mit Meta und OpenAI - aktien.news",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZVhzcmtxdkJXS09DLWVSLXNORlJMM0pVVG5UaWxzeDZjRFNQcFNzVllhQWJ1YmxkZ3NHX290Zzl0TlZKR2c3MmRCdjVCRFlFX0VyT2dUVVp4LTAtX1l6T2pTWldZeFVkSFdWSEl1UUFWd3VObjRpWmxUZVZqdWVfZGRrcjluTnBoN09SOXBPV0NodVJsRmY1a3paZk9CdW9pcnFBTDNYNA?oc=5",
-    "source": "aktien.news"
-   },
-   {
-    "name": "Netflix",
-    "change": -4.0071086875000494,
-    "date": "2026-12-14T14:30:00.000Z",
-    "reason": "Die WM‑Rechte stehen auf dem Prüfstand.",
+    "change": 1.8109942231024467,
+    "date": "2026-12-14T08:00:00.000Z",
+    "reason": "Der Finanzchef Wilhelm will seinen Vertrag nicht verlängern, was die Kursbewegung nach unten erklärt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbVloT2hwX0lRYmF3M3dCS2JobHRyeElXWWowaDRHQ191T0JhckhSX05HckF3c2tIdUV6ek9lUGlVOTZaamxndFhndWd0QmVWbi11TWFLWUQtaXBuXzNDa1J5Qzlwa1Qyem05bGhnS3V6OTRGd1lzR3YxVFVsbkNoV1JJUF85eDZwSmtYaVRVc1JPZXlIemtCcmNYMnd4RWEzbW1BR0lzall5cnRySEdmZEZyQTc?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUJoR0VISm9Za280OE9yZlUxd21OR3psVjVpTXBtazV6NVR0UXRHdXFhbV84eXN6Q2VlLUpIMXdTVDluS254b3NORFN3bE1US3o4enlSSkNzWlVuT1FZVzhiVUdCUDE3Q0QzUUc4R3lNdEZScHByZWtzV0hiam5GWVFJWVN1NHRrMW1OMkxiN1BtdEtMbkpzd3FmeUpScloxU04wMVFIN3BXMFR1TlQ4YnhLZ01PYUY0YnZMTzVHRFdNZ1YxeVVOQkJkTGM?oc=5",
+    "source": "www.sharewise.com"
+   },
+   {
+    "name": "Nvidia",
+    "change": -3.5592957677721526,
+    "date": "2026-12-15T14:30:00.000Z",
+    "reason": "Ein Jahrestief und ein Stopp des Geschäfts mit China belasten die Nvidia‑Aktie.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0ppZkg2cmpGeGpaQy1kTTAzcFQxa0w2SnFHMmQ1aFlsOEk3aDFvM1JuNFNTLTV4RXM4eE5HdmJjcGdaOFFicy1nQ0hwVkRCS09keU84RzFYRXpGN2hEenFDSFVFSXlmV2J2ZTV1NTdoWnpRVHZQTTRMNHlnNGlGUG5sM0NSUXp3TGNQOThXWVFoMm5n?oc=5",
+    "source": "Börse Express"
+   },
+   {
+    "name": "Alibaba",
+    "change": -2.8705295747428194,
+    "date": "2026-12-15T14:30:00.000Z",
+    "reason": "Bloomberg sieht eine Verbindung der Alibaba‑Aktie zur Nvidia‑Chip‑Affäre, was den Kursrückgang erklärt.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDJMR2dLclJxUGVlckExWUJaRHU4SkRvR2ZIVmpBZjhTazEyX0dqdFRwRUtJdERZbG1OT29sTi1oSUdsM1llM2QyU3JJeWhlSFI2UXlMUnhpU2pfZW1yVVNIZEtXemtCZnJ2dmRpUkJMam9mV0NnV0ViQ1NCTHZoeEZwWXNkajdLSGlhazdzUjdJYkxoeHNkTkdwMFV5bHBEdDh3aUpEU09BT2d6dWhKVm4wSHVqanR6Y2xIVkpIVTJ1T3dy?oc=5",
     "source": "AD HOC NEWS"
    },
    {
-    "name": "ASML",
-    "change": -3.1634851250771923,
-    "date": "2026-12-14T14:30:00.000Z",
-    "reason": "ASML gerät im Exportstreit vor Trumps G20‑Gipfel unter Druck.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeGFYVXY1NWhyRU9aWjJ1c0RmcldWMGk3T2ZRdnBfRUFEV0NYaU9fSVJCT2RDMHZnc3M1N2tYTERkUzVZRXQ5YWhtakRCdlBwV1h0WHlRMGpZWTlRV3kxLWlyc3lTRFhxd3MtZmZTel94ZkRsOTA2RzBDSUtmOXZFckV4aWJ3OWtENGlEaA?oc=5",
-    "source": "aktien.news"
+    "name": "TSMC",
+    "change": -1.7914629722269315,
+    "date": "2026-12-15T14:30:00.000Z",
+    "reason": "",
+    "headline": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend mit negativen Vorzeichen - Finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzlRVGtvSWc0VFZKUjBfODllY01PN19KbS1zOWFrUTR6XzNJQUVPbjBsTS1PeV91Z3lCa3YzYTFvSEVwNlZCZDJJd0xLeVFtREwzUV9HQmhaX0hRVkNoNzhMNDdXMzNROVFQajJxLUVjblJTQ2tnZU82aGYxX244VGVraUtPeW4wclNUVUpLRWNtajA1SWs2aG1paVlvbG01OUZYODdRbVlySUd5SXRzeXFleHF1VjdhdUE?oc=5",
+    "source": "Finanzen.ch"
+   },
+   {
+    "name": "Alphabet (Google)",
+    "change": -1.5079294305464952,
+    "date": "2026-12-15T14:30:00.000Z",
+    "reason": "",
+    "headline": "Alphabet Aktie: Ingram Micro und Arrow verkaufen Gemini - Finanztrends",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1VhVmpydzJQVUlKZWRadVpya09GSTZ2dHJSWWJwOUJkWXZSVllxekZNUDZCN1dLeG9qd3N0OTZmX0lRd0V5UFF6a2N6eW1uMDY5WFl0WVJaR2l5R1pNUmVIVjJuVVcwa0VTNWd1WVVERXRPTy1UZUpPdkpuQ3p5dWNOSHRRTjVySTRoeg?oc=5",
+    "source": "Finanztrends"
    }
   ]
  }

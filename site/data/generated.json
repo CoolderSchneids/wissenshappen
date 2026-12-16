@@ -318,5 +318,345 @@
   "q": "W. Spindler wurde in den 1920er Jahren von der Schering AG übernommen.",
   "c": true,
   "why": "Die Übernahme erfolgte Anfang der 1920er Jahre und führte später zum VEB Rewatex."
+ },
+ {
+  "t": "fact",
+  "cat": "Informatik",
+  "url": "https://de.wikipedia.org/wiki/Alan_Turing",
+  "title": "Turing und die Biologie",
+  "text": "Turing legte neben Computern auch Grundlagen für die theoretische Biologie, ein Feld, das er kaum bekannt machte."
+ },
+ {
+  "t": "tf",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Alan_Turing",
+  "q": "Alan Turing war britischer Philosoph.",
+  "c": false,
+  "why": "Turing war Logiker, Mathematiker, Kryptoanalytiker und Informatiker, aber kein professioneller Philosoph."
+ },
+ {
+  "t": "fact",
+  "cat": "Raumfahrt",
+  "url": "https://de.wikipedia.org/wiki/Ariane_V88",
+  "title": "Ariane V88 Fehlstart",
+  "text": "Der Erstflug der Ariane 5 endete nach nur 40 Sekunden, weil ein Softwarefehler die Steuerung zum Absturz brachte."
+ },
+ {
+  "t": "tf",
+  "cat": "Satelliten",
+  "url": "https://de.wikipedia.org/wiki/Ariane_V88",
+  "q": "Vier Forschungssatelliten wurden bei dem Fehlstart zerstört.",
+  "c": true,
+  "why": "Alle vier Satelliten, die das Erdmagnetfeld untersuchen sollten, gingen bei der Explosion verloren."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Ungeschriebene_Lehre",
+  "title": "Platon's mündliche Lehre",
+  "text": "Platon soll seine höchste Prinzipienlehre nie schriftlich festgehalten, sondern nur mündlich überliefert haben."
+ },
+ {
+  "t": "tf",
+  "cat": "Begriff",
+  "url": "https://de.wikipedia.org/wiki/Ungeschriebene_Lehre",
+  "q": "Die ungeschriebene Lehre wird heute Prinzipienlehre genannt.",
+  "c": true,
+  "why": "Moderne Forschung bezeichnet sie als Prinzipienlehre, weil sie auf zwei höchsten Prinzipien beruht."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Amoklauf_an_der_Polytechnischen_Hochschule_Montr%C3%A9al",
+  "title": "Zielgerichtete Gewalt",
+  "text": "Der Täter des Montreal-Massakers wählte seine Opfer gezielt nach einer Liste von Frauen, die er für Feministinnen hielt."
+ },
+ {
+  "t": "tf",
+  "cat": "Zeitdauer",
+  "url": "https://de.wikipedia.org/wiki/Amoklauf_an_der_Polytechnischen_Hochschule_Montr%C3%A9al",
+  "q": "Der Amoklauf dauerte knapp 20 Minuten.",
+  "c": true,
+  "why": "Die Tat erstreckte sich über etwa 20 Minuten, bevor der Täter sich das Leben nahm."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Spie%C3%9Fente",
+  "title": "Spießente als Wintergast",
+  "text": "In Mitteleuropa ist die Spießente meist ein Durchzügler, der von September bis April nur selten brütet."
+ },
+ {
+  "t": "tf",
+  "cat": "Verbreitung",
+  "url": "https://de.wikipedia.org/wiki/Spie%C3%9Fente",
+  "q": "Spießenten brüten regelmäßig in Mitteleuropa.",
+  "c": false,
+  "why": "Sie brüten dort nur unregelmäßig und selten, meist nur als Durchzügler."
+ },
+ {
+  "t": "fact",
+  "cat": "Computergeschichte",
+  "url": "https://de.wikipedia.org/wiki/Zuse_Z3",
+  "title": "Erste digitale Relaismaschine",
+  "text": "Die Z3 nutzte 600 Relais für das Rechenwerk und 1400 für den Speicher – ein Rekord für 1941."
+ },
+ {
+  "t": "quiz",
+  "cat": "Computergeschichte",
+  "url": "https://de.wikipedia.org/wiki/Zuse_Z3",
+  "q": "Welches Jahr wurde die Z3 erstmals vorgestellt?",
+  "a": [
+   "1941",
+   "1938",
+   "1945",
+   "1950"
+  ],
+  "why": "Die Z3 wurde am 12. Mai 1941 von Konrad Zuse präsentiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Dunkle_Materie",
+  "title": "Unsichtbare Masse",
+  "text": "Dunkle Materie macht etwa 85 % der gesamten Materie im Universum aus, obwohl sie nie direkt gesehen wird."
+ },
+ {
+  "t": "quiz",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Dunkle_Materie",
+  "q": "Wofür wird dunkle Materie in Galaxien benötigt?",
+  "a": [
+   "Erklärung der schnellen Sternumlaufbahnen",
+   "Erzeugung von Sternenlicht",
+   "Erwärmung von Gaswolken",
+   "Bildung von Planeten"
+  ],
+  "why": "Sie erklärt, warum Sterne in den äußeren Galaxien schneller rotieren als allein durch sichtbare Materie zu erwarten wäre."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Richard_Wagner",
+  "title": "Durchkomponierte Dramen",
+  "text": "Wagners Opern sind durchkomponiert – es gibt keine gesprochene Dialoge, nur durchgehende Musik."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Richard_Wagner",
+  "q": "Welcher Begriff beschreibt Wagners Stil, bei dem die Musik durchgehend ist?",
+  "a": [
+   "Durchkomponiert",
+   "Arioso",
+   "Recitativ",
+   "Motette"
+  ],
+  "why": "Wagner entwickelte das durchkomponierte Musikdrama, das traditionelle Opernformen überwand."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Apnoetauchen",
+  "title": "Ein Atemzug, ein Tauchgang",
+  "text": "Apnoetaucher halten den Atem nur einmal, bevor sie unter Wasser bleiben – kein Atemgerät nötig."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Apnoetauchen",
+  "q": "Wie nennt man den Zeitraum, in dem ein Apnoetaucher die Luft anhält?",
+  "a": [
+   "Apnoe",
+   "Tauchzeit",
+   "Druckphase",
+   "Aufstieg"
+  ],
+  "why": "Der Begriff Apnoe bezeichnet genau das Luftanhalten beim Freitauchen."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_des_Senats_der_Vereinigten_Staaten",
+  "title": "Gleichberechtigte Vertretung",
+  "text": "Im US-Senat hat jeder Bundesstaat, egal wie groß, exakt zwei Senatoren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_des_Senats_der_Vereinigten_Staaten",
+  "q": "Wie viele Senatoren vertritt jeder US-Bundesstaat?",
+  "a": [
+   "Zwei",
+   "Einen",
+   "Drei",
+   "Fünf"
+  ],
+  "why": "Die Verfassung legt fest, dass jeder Staat unabhängig von seiner Bevölkerung gleichberechtigt durch zwei Senatoren vertreten wird."
+ },
+ {
+  "t": "fact",
+  "cat": "IT‑Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Morris_(Computerwurm)",
+  "title": "Der Morris‑Wurm verbreitete sich durch einen Bug",
+  "text": "Ein Programmierfehler ließ den 1988 gestarteten Morris‑Wurm sich exponentiell ausbreiten und das junge Internet lahmlegen."
+ },
+ {
+  "t": "tf",
+  "cat": "IT‑Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Morris_(Computerwurm)",
+  "q": "Der Morris‑Wurm wurde von einem 23‑jährigen Informatiker geschrieben.",
+  "c": true,
+  "why": "Robert T. Morris war damals 23 Jahre alt, als er den Wurm entwickelte."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stein_von_Rosette",
+  "title": "Der Rosetta‑Stein entschlüsselte Hieroglyphen",
+  "text": "Durch die dreisprachige Inschrift auf dem Rosetta‑Stein konnten Wissenschaftler die ägyptischen Hieroglyphen endlich lesen."
+ },
+ {
+  "t": "tf",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stein_von_Rosette",
+  "q": "Der Rosetta‑Stein stammt aus dem 2. Jahrtausend v. Chr.",
+  "c": false,
+  "why": "Er stammt aus dem Jahr 196 v. Chr., also dem 2. Jahrhundert v. Chr."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Berlin%E2%80%93Hohensch%C3%B6nhausen",
+  "title": "Ein Teil der alten Linie fährt noch heute",
+  "text": "Abschnitte der 1899 eröffneten Straßenbahn Berlin–Hohenschönhausen werden heute von der BVG‑Linie M5 genutzt."
+ },
+ {
+  "t": "tf",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Berlin%E2%80%93Hohensch%C3%B6nhausen",
+  "q": "Die Linie wurde 1910 von der GBS gekauft und umbenannt.",
+  "c": true,
+  "why": "1910 übernahm die Große Berliner Straßenbahn die Gesellschaft und nannte sie Nordöstliche Berliner Vorortbahn."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Ern%C3%A4hrung_bei_Niereninsuffizienz",
+  "title": "Dialyse‑Patienten brauchen mehr Protein",
+  "text": "Bei Dialyse wird die Proteinzufuhr stark erhöht, weil der Körper sonst schnell Mangel entwickelt."
+ },
+ {
+  "t": "tf",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Ern%C3%A4hrung_bei_Niereninsuffizienz",
+  "q": "Vor Dialyse ist die Trinkmenge stark eingeschränkt.",
+  "c": false,
+  "why": "Vor Dialyse ist das Trinkverhalten kaum eingeschränkt; erst während der Behandlung wird die Menge reduziert."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/H%C3%A4morrhoiden",
+  "title": "Hämorrhoiden sind Gefäßpolster",
+  "text": "Hämorrhoiden bestehen aus arteriovenösen Gefäßpolstern, die den Anus beim Schließen unterstützen."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/H%C3%A4morrhoiden",
+  "q": "Hämorrhoiden verursachen nur Schmerzen, nie Blutungen.",
+  "c": false,
+  "why": "Typische Beschwerden sind Blutungen, Juckreiz, Nässen und Stuhlschmieren, nicht nur Schmerzen."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Axolotl",
+  "title": "Ewige Larve",
+  "text": "Der Axolotl bleibt sein Leben lang in der Larvenform und wird nie erwachsen, obwohl er geschlechtsreif wird."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Axolotl",
+  "q": "Axolotl können ihre äußere Gestalt nach der Metamorphose verändern.",
+  "c": false,
+  "why": "Sie bleiben ihr Leben lang larvenhaft, ohne Metamorphose."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Fibonacci-Folge",
+  "title": "Null am Anfang",
+  "text": "In der modernen Schreibweise beginnt die Fibonacci-Folge mit einer Null, obwohl die klassische Definition mit 1,1 startet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Fibonacci-Folge",
+  "q": "Welche Zahl steht am Anfang der heute üblichen Fibonacci‑Folge?",
+  "a": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "why": "Die aktuelle Schreibweise fügt eine führende Null ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Spiele",
+  "url": "https://de.wikipedia.org/wiki/FlatOut_2",
+  "title": "Mac‑Port 2008",
+  "text": "FlatOut 2 erschien erst 2008 als Port für Mac OS X, obwohl das Original 2006 für PC und Konsolen kam."
+ },
+ {
+  "t": "quiz",
+  "cat": "Spiele",
+  "url": "https://de.wikipedia.org/wiki/FlatOut_2",
+  "q": "Welcher Publisher brachte FlatOut 2 2006 für Windows heraus?",
+  "a": [
+   "Empire Interactive",
+   "Bugbear Entertainment",
+   "Virtual Programming",
+   "Microsoft"
+  ],
+  "why": "Empire Interactive war der britische Publisher des Originals."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Ethen",
+  "title": "Süß riechendes Gas",
+  "text": "Ethen ist ein farbloses, hochentzündliches Gas, das einen süßlichen Geruch hat."
+ },
+ {
+  "t": "tf",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Ethen",
+  "q": "Ethen ist das einfachste Alkin.",
+  "c": false,
+  "why": "Ethen ist das einfachste Alken, nicht Alkin."
+ },
+ {
+  "t": "fact",
+  "cat": "Mythologie",
+  "url": "https://de.wikipedia.org/wiki/Keltische_Gottheiten",
+  "title": "Vatergott selten",
+  "text": "Im keltischen Pantheon gibt es kaum überregionale Vatergötter, dafür viele lokale Muttergottheiten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Mythologie",
+  "url": "https://de.wikipedia.org/wiki/Keltische_Gottheiten",
+  "q": "Welche Art von Gottheiten ist im keltischen Raum besonders verbreitet?",
+  "a": [
+   "Muttergottheiten",
+   "Vatergötter",
+   "Kriegsgötter",
+   "Wassergottheiten"
+  ],
+  "why": "Muttergottheiten finden sich in allen keltischen Regionen."
  }
 ]
