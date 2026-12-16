@@ -1018,5 +1018,340 @@
    "Sato Isoroku"
   ],
   "why": "Er wurde als Takano Isoroku geboren und später von der Familie Yamamoto adoptiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Bernsteinzimmer",
+  "title": "Verschwundenes Kunstwerk",
+  "text": "Das prunkvolle Bernsteinzimmer, einst im Berliner Schloss, verschwand 1944 nach seiner Räuberüberstellung und ist bis heute nicht gefunden worden."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Bernsteinzimmer",
+  "q": "Das Bernsteinzimmer wurde 1716 gegen Soldaten an den russischen Zaren getauscht.",
+  "c": true,
+  "why": "König Friedrich Wilhelm I. tauschte das Zimmer 1716 gegen groß gewachsene Soldaten von Peter I."
+ },
+ {
+  "t": "fact",
+  "cat": "Naturphänomen",
+  "url": "https://de.wikipedia.org/wiki/Polarlicht",
+  "title": "Namensherkunft",
+  "text": "Der Name \"Polarlicht\" stammt vom lateinischen \"aurora borealis\", was wörtlich \"Morgenröte im Norden\" bedeutet."
+ },
+ {
+  "t": "tf",
+  "cat": "Naturphänomen",
+  "url": "https://de.wikipedia.org/wiki/Polarlicht",
+  "q": "Polarlichter entstehen durch angeregte Stickstoff‑ und Sauerstoffatome in der Hochatmosphäre.",
+  "c": true,
+  "why": "Energiegeladene Teilchen regen dort die Gase an, wodurch das Leuchten entsteht."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Pluto",
+  "title": "Entfernung zur Sonne",
+  "text": "Pluto ist bis zu 49‑mal weiter von der Sonne entfernt als die Erde, wenn er am sonnenfernsten Punkt seiner Bahn steht."
+ },
+ {
+  "t": "quiz",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Pluto",
+  "q": "Wie groß ist Plutos Durchmesser im Vergleich zum Mond?",
+  "a": [
+   "etwa zwei Drittel",
+   "gleich groß",
+   "doppelt so groß",
+   "ein Viertel so groß"
+  ],
+  "why": "Plutos Durchmesser beträgt rund 2/3 des Mondes."
+ },
+ {
+  "t": "fact",
+  "cat": "Schrift",
+  "url": "https://de.wikipedia.org/wiki/Kanji",
+  "title": "Japanische Erfindungen",
+  "text": "Kanji, die aus China stammen, wurden in Japan um eigene Zeichen erweitert, die Kokuji oder Wasei‑Kanji genannt werden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Schrift",
+  "url": "https://de.wikipedia.org/wiki/Kanji",
+  "q": "Wie heißt das japanische Wort für \"Kanji\" in Hiragana?",
+  "a": [
+   "かんじ",
+   "かんじん",
+   "かんじょ",
+   "かんじく"
+  ],
+  "why": "In Hiragana wird Kanji als かんじ geschrieben."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Gefecht_bei_M%C3%B6ckern",
+  "title": "Dreifaches Gefecht",
+  "text": "Das Gefecht bei Möckern bestand aus drei fast gleichzeitigen Vorpostengefechten, nicht aus einer einzigen Schlacht."
+ },
+ {
+  "t": "tf",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Gefecht_bei_M%C3%B6ckern",
+  "q": "Die alliierten Truppen gewannen das Gefecht bei Möckern trotz zahlenmäßiger Unterlegenheit der Franzosen.",
+  "c": true,
+  "why": "Unter Sayn‑Wittgenstein besiegten sie die zahlenstärkeren Truppen von Eugène de Beauharnais."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Inflation",
+  "title": "Inflation ohne Grund",
+  "text": "Inflation bedeutet steigende Preise, obwohl Menge und Qualität der Güter unverändert bleiben."
+ },
+ {
+  "t": "tf",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Inflation",
+  "q": "Deflation ist das Gegenteil von Inflation.",
+  "c": true,
+  "why": "Bei Deflation fallen die Preise, während Inflation sie steigen lässt."
+ },
+ {
+  "t": "fact",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Dunning-Kruger-Effekt",
+  "title": "Selbstüberschätzung",
+  "text": "Menschen mit wenig Wissen überschätzen oft ihr Können – das ist der Dunning‑Kruger‑Effekt."
+ },
+ {
+  "t": "tf",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Dunning-Kruger-Effekt",
+  "q": "Der Effekt wurde 1999 von Dunning und Kruger beschrieben.",
+  "c": true,
+  "why": "Ihre Studie aus 1999 prägte den Begriff."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Habichtsadler",
+  "title": "Gefährdeter Adler",
+  "text": "Der Habichtsadler ist in Südeuropa stark gefährdet, weil er illegal gejagt wird."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Habichtsadler",
+  "q": "Der Habichtsadler lebt nur in tropischen Regenwäldern.",
+  "c": false,
+  "why": "Er bewohnt trockene, felsige Regionen, nicht Regenwälder."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Schlafst%C3%B6rung",
+  "title": "Vielfältige Ursachen",
+  "text": "Schlafstörungen können durch äußere, psychologische, Verhaltens‑ oder biologische Faktoren ausgelöst werden."
+ },
+ {
+  "t": "tf",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Schlafst%C3%B6rung",
+  "q": "Alle Schlafstörungen haben dieselbe Ursache.",
+  "c": false,
+  "why": "Die Ursachen sind sehr unterschiedlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1968",
+  "title": "Olympia in der Höhe",
+  "text": "Die Olympischen Sommerspiele 1968 fanden wegen der Höhe von Mexiko‑Stadt im Oktober statt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1968",
+  "q": "Wie viele Nationen nahmen 1968 an den Olympischen Spielen teil?",
+  "a": [
+   "112",
+   "50",
+   "200",
+   "75"
+  ],
+  "why": "112 Nationen waren vertreten."
+ },
+ {
+  "t": "fact",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Pompeji",
+  "title": "Plötzliche Versiegelung",
+  "text": "Pompeji wurde 79 n. Chr. von Vulkanasche bedeckt und blieb dadurch fast unverändert erhalten."
+ },
+ {
+  "t": "tf",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Pompeji",
+  "q": "Pompeji wurde vollständig zerstört und ist heute nicht mehr erkennbar.",
+  "c": false,
+  "why": "Die Asche schützte die Stadt, sodass viele Gebäude und Gegenstände erhalten blieben."
+ },
+ {
+  "t": "fact",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Kognitive_Verzerrung",
+  "title": "Unsichtbare Fallen",
+  "text": "Kognitive Verzerrungen verzerren unbewusst unsere Wahrnehmung und führen zu Fehlurteilen, ohne dass wir es merken."
+ },
+ {
+  "t": "quiz",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Kognitive_Verzerrung",
+  "q": "Was ist die Ursache für Urteilsfehler?",
+  "a": [
+   "Kognitive Verzerrungen",
+   "Mangelnde Bildung",
+   "Schlechte Ernährung",
+   "Technische Störungen"
+  ],
+  "why": "Verzerrte Informationsverarbeitung führt zu fehlerhaften Urteilen."
+ },
+ {
+  "t": "fact",
+  "cat": "Bauwerke",
+  "url": "https://de.wikipedia.org/wiki/Berliner_Fernsehturm",
+  "title": "Höhepunkt Deutschlands",
+  "text": "Mit 368 m ist der Berliner Fernsehturm das höchste Bauwerk Deutschlands."
+ },
+ {
+  "t": "tf",
+  "cat": "Bauwerke",
+  "url": "https://de.wikipedia.org/wiki/Berliner_Fernsehturm",
+  "q": "Der Berliner Fernsehturm wurde 1969 als höchster Turm der Welt fertiggestellt.",
+  "c": false,
+  "why": "1969 war er der zweithöchste Fernsehturm der Welt, nicht der höchste."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Devolutionskrieg",
+  "title": "Kurzer Krieg",
+  "text": "Der Devolutionskrieg dauerte nur von 1667 bis 1668 und endete mit dem Frieden von Aachen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Devolutionskrieg",
+  "q": "Welches Datum markierte das Ende des Devolutionskriegs?",
+  "a": [
+   "2. Mai 1668",
+   "15. Juli 1667",
+   "30. September 1669",
+   "1. Januar 1670"
+  ],
+  "why": "Der Frieden von Aachen wurde am 2. Mai 1668 unterzeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Sozialgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Hanseat",
+  "title": "Ursprung des Begriffs",
+  "text": "Ursprünglich bezeichnete \"Hanseat\" ein Mitglied der Oberschicht der Hansestädte Hamburg, Bremen und Lübeck."
+ },
+ {
+  "t": "tf",
+  "cat": "Sozialgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Hanseat",
+  "q": "Heute bedeutet \"Hanseat\" ausschließlich ein historischer Kaufmann aus dem Mittelalter.",
+  "c": false,
+  "why": "Heutzutage wird der Begriff allgemein für Einwohner der ehemaligen Hansestädte verwendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Deutscher_Bundestag",
+  "title": "Einziges Verfassungsorgan",
+  "text": "Der Bundestag ist das einzige Verfassungsorgan, das direkt vom deutschen Volk gewählt wird."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Deutscher_Bundestag",
+  "q": "Der Deutsche Bundestag hat seinen Sitz in München.",
+  "c": false,
+  "why": "Der Sitz des Bundestages ist in Berlin."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/NATO",
+  "title": "Größe des Bündnisses",
+  "text": "Die NATO vereint 32 europäische und nordamerikanische Länder zum gemeinsamen Schutz."
+ },
+ {
+  "t": "quiz",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/NATO",
+  "q": "Wie viele Mitgliedstaaten zählen zur NATO?",
+  "a": [
+   "32",
+   "28",
+   "40",
+   "24"
+  ],
+  "why": "Zurzeit gehören 32 Staaten dem Bündnis an."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Augusta_von_Sachsen-Weimar-Eisenach",
+  "title": "Erste Kaiserin",
+  "text": "Augusta war nach 1871 die erste deutsche Kaiserin."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Augusta_von_Sachsen-Weimar-Eisenach",
+  "q": "Augusta heiratete Wilhelm im Jahr 1825.",
+  "c": false,
+  "why": "Die Hochzeit fand im Juni 1829 statt."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Lovis_Corinth",
+  "title": "Entartete Kunst",
+  "text": "Corinths späte Werke wurden im Nationalsozialismus als entartete Kunst eingestuft."
+ },
+ {
+  "t": "quiz",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Lovis_Corinth",
+  "q": "Welcher Stil prägte Corinths späte Werke?",
+  "a": [
+   "Expressionismus",
+   "Impressionismus",
+   "Kubismus",
+   "Surrealismus"
+  ],
+  "why": "Seine späten Bilder zeigen expressionistische Einflüsse."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Napoleon_Bonaparte",
+  "title": "König von Italien",
+  "text": "Napoleon war von 1805 bis 1814 gleichzeitig König von Italien."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Napoleon_Bonaparte",
+  "q": "Napoleon wurde 1815 zum Kaiser gekrönt.",
+  "c": false,
+  "why": "Er war bereits 1804 zum Kaiser gekrönt und verlor die Macht 1814."
  }
 ]

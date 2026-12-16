@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:27:18.700Z",
+ "updated": "2026-12-16T23:27:32.082Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-     "text": "Die Bundesregierung will enge Grenzen für Vergesellschaftungen von Wohnraum setzen und das Kabinett hat Eckpunkte vereinbart. Die Immobilienwirtschaft begrüßt die Pläne und fordert schnelle Umsetzung.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html",
+     "title": "SPD wählt Doppelspitze",
+     "text": "Manuela Schwesig und Hubertus Heil sollen gemeinsam die SPD führen; die Entscheidung erfolgt auf einem Bundesparteitag im Januar.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
      "source": "tagesschau"
     },
     {
-     "title": "Neue SPD-Führung: Schwesig und Heil als Doppelspitze",
-     "text": "Schwesig und Heil sollen gemeinsam im Januar für den SPD-Parteivorsitz kandidieren. Die Doppelspitze wird als mögliche neue Führung der Partei diskutiert.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html",
+     "title": "Afghanistan-Aufnahmeprogramm erweitert",
+     "text": "Weitere vier Familien und eine Frau aus Afghanistan durften nach Deutschland einreisen, während noch mehrere Hundert auf Aufnahme warten.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
      "source": "tagesschau"
     },
     {
-     "title": "Digitaler Führerschein eingeführt",
-     "text": "Der digitale Führerschein ist ab sofort in Deutschland bei Verkehrskontrollen nutzbar. Eine EU-weite Lösung ist bereits in Arbeit.",
-     "url": "https://www.tagesschau.de/inland/spd-vorsitzende-103.html",
+     "title": "Wohnungswirtschaft begrüßt Begrenzung von Vergesellschaftungen",
+     "text": "Das Kabinett einigte sich auf Eckpunkte, die enge Grenzen für Vergesellschaftungen von Wohnraum setzen; die Immobilienbranche fordert schnelle Umsetzung.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
      "source": "tagesschau"
     }
    ]
@@ -32,13 +32,13 @@
    "items": [
     {
      "title": "Gefangenenaustausch zwischen Ukraine und Russland",
-     "text": "Hunderte Kriegsgefangene wurden zwischen Russland und der Ukraine ausgetauscht, ein weiterer großer Austausch soll noch vor Weihnachten erfolgen.",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
+     "text": "Hunderte Kriegsgefangene wurden zwischen den Konfliktparteien ausgetauscht, und ein größerer Austausch soll noch vor Weihnachten fortgesetzt werden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
      "source": "tagesschau"
     },
     {
-     "title": "Raketenbeschuss auf Kiew mit mehreren Toten",
-     "text": "Russische Raketenangriffe auf Kiew haben mindestens sieben Menschen getötet und Schäden an kritischer Infrastruktur verursacht.",
+     "title": "Putins Drohkulisse in Kaliningrad",
+     "text": "Präsident Putin behauptet, der Westen wolle Kaliningrad entreißen, und kündigt an, das Militär in der strategisch wichtigen Exklave zu verstärken.",
      "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
      "source": "tagesschau"
     }
@@ -49,14 +49,14 @@
    "title": "USA",
    "items": [
     {
-     "title": "KI-Firmen stoppen russisches Anwerbeprogramm",
-     "text": "Anthropic, OpenAI und Meta haben ein russisches KI-gestütztes Anwerbeprogramm für den Ukraine‑Krieg aufgedeckt und gestoppt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
+     "title": "KI-Firmen stoppen russisches Rekrutierungsprogramm",
+     "text": "Anthropic, OpenAI und Meta haben ein russisches Programm aufgedeckt, das junge Männer aus Simbabwe und Ecuador für den Ukraine‑Krieg anwerben wollte.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
-     "text": "Ein ICE‑Beamter, der 2023 Alex Pretti erschoss, wurde angeklagt; das Verfahren könnte zu einer mehrjährigen Haftstrafe führen.",
+     "title": "Grenzschutzbeamter wegen Schuss auf Alex Pretti angeklagt",
+     "text": "Ein US‑Grenzschutzbeamter wurde angeklagt, nachdem er den 37‑jährigen Alex Pretti erschossen hatte, ein Fall, der zuvor die Debatte über ICE‑Einsätze entfachte.",
      "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
      "source": "tagesschau"
     }
@@ -67,9 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Todesopfer nach Explosion in indischer Kohlemine",
-     "text": "Bei einer schweren Explosion in einer indischen Kohlemine sind mindestens 18 Bergleute ums Leben gekommen, weitere 50 wurden verschüttet.",
-     "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
+     "title": "UN‑Soldaten bei israelischem Beschuss getötet",
+     "text": "Vier UN‑Soldaten wurden in Syrien bei einem israelischen Beschuss getötet; Israel spricht von einem unbeabsichtigten Treffer, Syrien wirft einen Völkerrechtsbruch vor.",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Todesopfer nach Explosion in indischer Kohlemine steigen",
+     "text": "Bei einer schweren Explosion in einer indischen Kohlemine sind mindestens 18 Menschen tot, etwa 50 Bergleute wurden verschüttet.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
      "source": "tagesschau"
     }
    ]
@@ -79,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Trump vertieft Zerwürfnis mit Selenskyj nach G20",
-     "text": "US-Präsident Trump nutzte den G20‑Gipfel, um den Druck auf die Ukraine zu erhöhen, obwohl das Thema in der Abschluss­erklärung fehlt.",
-     "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "SPD‑Duo Schwesig und Heil im Fokus",
+     "text": "Manuela Schwesig und Hubertus Heil sollen gemeinsam die SPD führen, wobei Heil die Parteiarbeit in Berlin organisiert und Schwesig den politischen Kurs bestimmt.",
+     "url": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Reiten und Hockey drohen bei Olympia 2032 zu fehlen",
-     "text": "Das IOC hat Reitsport und weitere Disziplinen vorerst aus dem Programm der Olympischen Sommerspiele 2032 gestrichen, was auch für Deutschland Konsequenzen hat.",
-     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Indien und USA streben Handelsgleichgewicht an",
+     "text": "Indien und die USA haben ein vorläufiges Handelsabkommen angekündigt, dessen Details noch unklar sind, aber Hoffnungen auf ein ausgewogeneres Handelsverhältnis weckt.",
+     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -97,34 +103,34 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "VW-Aufsichtsrat genehmigt Audi-Werk in den USA",
-     "text": "Der Aufsichtsrat von VW hat dem Bau eines Audi-Werks in den USA zugestimmt, wobei das Unternehmen auf Steuer‑ und Zollerleichterungen sowie staatliche Zuschüsse hofft.",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Reiche stärkt Gasvorsorge für den Winter",
-     "text": "Wirtschaftsministerin Reiche will die Gasspeicher für den kommenden Winter zusätzlich auffüllen, betont jedoch, dass es keinen Grund zur Sorge gebe.",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Markt erwartet weitere EZB‑Zinserhöhung",
-     "text": "Die Märkte rechnen mit einer dritten Zinserhöhung der Europäischen Zentralbank in diesem Jahr aufgrund der hohen Inflation, wobei Unsicherheit über den Zinsgipfel bleibt.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Freihandel EU‑Indien eröffnet Chancen für deutsche Firmen",
-     "text": "Die Unterzeichnung des Freihandelsabkommens zwischen EU und Indien schafft die größte Freihandelszone der Welt und eröffnet deutschen Unternehmen neue Auftragsmöglichkeiten, obwohl der indische Markt stark umkämpft ist.",
+     "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+     "text": "Die EU und Indien haben das Freihandelsabkommen für die größte Freihandelszone der Welt unterzeichnet, was deutschen Unternehmen mehr Aufträge verspricht, obwohl der indische Markt umkämpft ist.",
      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Inhalt des EU‑Indien‑Freihandelsabkommens",
-     "text": "Nach jahrelangen Verhandlungen haben EU und Indien ein Freihandelsabkommen unterzeichnet, das die gegenseitigen Handelsbeziehungen regelt und neue Möglichkeiten für beide Seiten schafft.",
+     "title": "Freihandelsabkommen EU‑Indien – Inhalte",
+     "text": "Nach jahrelangen Verhandlungen wurde das Freihandelsabkommen zwischen EU und Indien im Januar finalisiert und nun unterschrieben; es regelt umfangreiche Handelsbeziehungen zwischen beiden Seiten.",
      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
      "source": "tagesschau"
+    },
+    {
+     "title": "VW‑Aufsichtsrat genehmigt Audi‑Werk in USA",
+     "text": "Der VW‑Aufsichtsrat stimmte dem Bau eines Audi‑Werks in den USA zu, wobei das Unternehmen auf Steuer‑ und Zollerleichterungen sowie staatliche Zuschüsse hofft.",
+     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "EZB erwartet weitere Zinserhöhung",
+     "text": "Die Märkte rechnen mit einer dritten Zinserhöhung der EZB in diesem Jahr aufgrund der hohen Inflation, wobei unklar bleibt, ob damit der Zinsgipfel erreicht ist.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "USA‑Kontrolle über Nvidia‑Chips nach China",
+     "text": "Trotz US‑Exportkontrollen gelangen Nvidias KI‑Chips nach China; die USA prüfen Schwachstellen in der Lieferkette, um den Fernzugriff auf diese Chips zu verhindern.",
+     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
     }
    ]
   },
@@ -133,28 +139,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Xbox-Controller im Angebot",
-     "text": "Der Xbox-Wireless-Controller ist jetzt bei Amazon für unter 50 Euro erhältlich und funktioniert mit PC, Smartphone und Konsole.",
-     "url": "https://www.golem.de/news/anzeige-xbox-wireless-controller-in-carbon-black-jetzt-unter-50-euro-bei-amazon-2612-216465.html",
-     "source": "Golem"
-    },
-    {
-     "title": "Bosgame M5 Mini‑PC für KI",
-     "text": "Der Bosgame M5 Mini‑PC bietet einen Ryzen AI Max+ 395, 128 GB RAM und eine leistungsstarke Radeon‑iGPU, um große KI‑Modelle lokal auszuführen.",
-     "url": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Google muss wegen KI für Kinder Strafe zahlen",
+     "text": "Google wurde mit einer Milliarde US-Dollar wegen unaufgeforderter KI‑Nutzung bei Kindern bestraft, die höchste US‑Strafe im Kinderdatenschutz.",
+     "url": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "ESA plant eigene Raumkapseln",
-     "text": "Die ESA-Mitglieder beschließen, künftig eigene Astronauten in den Orbit zu befördern, wobei die Umsetzung noch Zeit benötigt.",
-     "url": "https://www.golem.de/news/europaeische-raumfahrt-zehn-milliarden-euro-fuer-europaeische-raumkapseln-2612-216464.html",
-     "source": "Golem"
+     "title": "Innenminister fordern Reform des Computerstrafrechts",
+     "text": "Die Innenministerkonferenz drängt auf eine Gesetzesänderung, die ethische Hacker vor Strafverfolgung schützt.",
+     "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Legoland‑Operation gegen Russland",
-     "text": "Unter dem Codenamen Legoland unterstützen europäische Geheimdienste die Ukraine mit umfangreichen Cyber‑ und Sabotage‑Maßnahmen.",
-     "url": "https://www.golem.de/news/legoland-europas-dienste-greifen-russland-digital-an-2612-216463.html",
-     "source": "Golem"
+     "title": "US‑Bundesstaaten klagen gegen KI‑Entwicklung",
+     "text": "Vier US‑Staaten reichen Klage ein, um einen Stopp riskanter KI‑Entwicklungen zu erzwingen, und berufen sich dabei auf Warnungen von KI‑Führungskräften.",
+     "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Vertrauensverlust in ECC‑256‑Kryptografie",
+     "text": "Das Vertrauen in die weit verbreitete elliptische Kurve P‑256 sinkt rapide, was eine kritische Bestandsaufnahme von Kryptosystemen auslöst.",
+     "url": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     }
    ]
   },
@@ -163,21 +169,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Reifenabrieb verbreitet Mikroplastik",
-     "text": "Der Abrieb von Autoreifen setzt mehr Mikroplastik in die Atmosphäre frei, als bisher angenommen wurde.",
-     "url": "https://www.spektrum.de/news/atmosphaere-verteilt-mehr-reifenabrieb-als-gedacht/2359283",
-     "source": "Spektrum"
-    },
-    {
-     "title": "Echtzeit‑Hormonsensoren für Frauen",
-     "text": "Neue Sensoren ermöglichen die kontinuierliche Messung von Hormonen und könnten die Frauengesundheit grundlegend verändern.",
-     "url": "https://www.spektrum.de/news/frauengesundheit-hormone-einfach-messen-wie-den-puls/2348668",
-     "source": "Spektrum"
-    },
-    {
-     "title": "Erfolge der HPV‑Impfung",
-     "text": "Seit Einführung der HPV‑Impfung ist die Häufigkeit von Gebärmutterhalskrebs bei jungen Frauen um etwa die Hälfte gesunken.",
+     "title": "Erfolg der HPV‑Impfung bei Gebärmutterhalskrebs",
+     "text": "Seit Einführung der HPV‑Impfung ist die Zahl junger Frauen mit Gebärmutterhalskrebs auf etwa die Hälfte gesunken, obwohl die Impfquoten niedrig bleiben.",
      "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
+     "source": "Spektrum"
+    },
+    {
+     "title": "Europas Ziel der unabhängigen bemannten Raumfahrt",
+     "text": "Europa plant, künftig eigenständig Astronauten ins All zu schicken, um in der Raumfahrt unabhängiger zu werden, wobei erste Schritte bereits unternommen wurden.",
+     "url": "https://www.spektrum.de/news/esa-will-eigenstaendig-ins-all-fliegen/2359145",
+     "source": "Spektrum"
+    },
+    {
+     "title": "Japanische Raumsonde MMX zu Phobos und Deimos",
+     "text": "Die japanische Raumsonde Martian Moons eXploration (MMX) ist unterwegs zu den Marsmonden Phobos und Deimos, um diese zu erforschen.",
+     "url": "https://www.spektrum.de/news/raumsonde-mmx-ist-auf-dem-weg-zu-den-marsmonden/2357022",
      "source": "Spektrum"
     }
    ]
@@ -187,102 +193,102 @@
   "indices": [
    {
     "name": "DAX",
-    "change": -1.1707204752797962,
-    "date": "2026-12-16T08:00:00.000Z"
+    "change": -0.8539634273144414,
+    "date": "2026-12-15T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": -0.8175295924469084,
-    "date": "2026-12-16T08:00:00.000Z"
+    "change": -1.1003859778087044,
+    "date": "2026-12-15T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": 0.4550707099955975,
+    "change": 1.1695159998657,
     "date": "2026-12-16T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": 0.7442040449374465,
+    "change": 1.4804033509341785,
     "date": "2026-12-16T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": -0.14955074206000063,
-    "date": "2026-12-16T01:30:00.000Z"
+    "change": -0.1382210229834313,
+    "date": "2026-12-15T01:30:00.000Z"
    }
   ],
   "movers": [
    {
     "name": "AMD",
-    "change": 6.541759332948094,
+    "change": 9.29796360364743,
     "date": "2026-12-16T14:30:00.000Z",
-    "reason": "Deloitte-Partnerschaft für KI",
+    "reason": "Ein Trump‑Signal an Xi ließ den AMD‑Wert um Milliarden steigen.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVQxbXJySFYwdWZzaDRyeWxRMmNYWGpjV0NZZnRxd0FvNkNRMjR3WXRFenJoSkN2Q1VXeW1WcVgtenZ4WGRja1haN3phcjVkUFhUT3JqNGdTd0MwaThOcUFFUUVlM3BqSEJSX05fNXFuc0FkU3FKMDVxQzE4SGs1X3BWbDFhWXdVdTdEU2FfOA?oc=5",
-    "source": "aktien.news"
-   },
-   {
-    "name": "ASML",
-    "change": 4.548776782504493,
-    "date": "2026-12-16T14:30:00.000Z",
-    "reason": "BofA rechnet mit kräftig höherem Umsatzziel",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmtfZEF5dmVBRVFSMm1fMVZleThHcm5yYUF4TjllOGhxQ2Jxa1VIVjBxRWpxTlV5TFZqMnJaVUNBRmpvelo1LUVaeWhhYkViQnQ1cEota2EwUnNOdU9vbFBaekxyQzRuYTBvcnNJODlYdndieUVWZDFqZ2hyNHFfU3RGNHd6OVpLYUJZNDVFbjEzS1VZ?oc=5",
-    "source": "Finanztrends"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ2E1NkJGT0htUlBvTHgxOHVxSzZKdTFIVFZiQnFzd3JrOE9DYlJYQWFrRWJkTWFLcTJlazZ3ek5FVU9hekw1ZW5UaUJRUkNhcDlqbVRmeHFaTTh3WUhrSHk3dlZvNHUwejlaaXN5Vlg5eEpnRllDbFZDQ0FTVTRkMnN4VG44Wi15MlU5LTBUZ3BfZ21QbnRiV01KTG9WRUpyZG90Y0x4d0VwSzJJUHlfcA?oc=5",
+    "source": "AktienCheck.de"
    },
    {
     "name": "TSMC",
-    "change": 4.350838788715317,
+    "change": 5.03764533250084,
     "date": "2026-12-16T14:30:00.000Z",
-    "reason": "Auswahl von Brazos County in Texas für 22,6‑Milliarden‑Dollar‑Chipkomplex",
+    "reason": "TSMC wählt Texas für einen 22,6‑Mrd.–Campus, was als positives Wachstum gewertet wird.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVLcVBnYm5ROGNGdWNITjYtSV9DS2ZjTldMWFo5aEQxMTVxZzhHYzBua1FHU2RJcHdNcjVKYW43ajZoUU9sdjBpUFJDNjRYZHlGMWVuVXNqZ3JkU0JMR25SM1gtUExsYnVxU2kxUXR4QzFBY0NsVzlpN09FLWZRcWREN0lFRS1vdW5JLUYxdWw3cmpCZ3VKSXpFYw?oc=5",
-    "source": "aktien.news"
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVVkd3lHVUwyemZIMG5ycEhvY21hSXpYUlhKZlE1UUQ1c05hX1VFUkdaZHk0UTJPbEtqQk9vNHY2SHlHNTJ1a3BQX2FVUXprS01xR0Zyd1Rab2sxckg2SUZiREJoVjZ4RmdHTC1BQlhCQlFRSl9ZZGFzRm5oam12Uko5TVQ4V003WDJBSDdwVFl1YVM2b0ZWb1c5eHBNX0lvTUlocXRCZzJhVnBtMXFWSWJIQUJ2Rmh0MnFIZ3lfeWlveVZ2Z2dhekJvTm1pOVZ1VWg0MzVQblBYUQ?oc=5",
+    "source": "AD HOC NEWS"
    },
    {
-    "name": "Infineon",
-    "change": 3.29190742556833,
-    "date": "2026-12-16T08:00:00.000Z",
-    "reason": "Partnerschaft für Wafer in Indien",
+    "name": "Intel",
+    "change": 4.540143891095294,
+    "date": "2026-12-16T14:30:00.000Z",
+    "reason": "Intel stieg, weil China mitteilte, dass Trump einer Zusammenarbeit im Chip‑Sektor zugestimmt hat.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjhwRy1KZ2J2UmdFNFBUY3dFc3ZtVWFzWWM5YWpqMnE0UUNiMnVoM2U5bXZEbS1RRGc4TVM3QXl3RGUwTEg2dkxSZnZaclg0dmxqbjAtVHp3UnZqVzQ0bkZzSkJsZzlEZ3FpeDZ6ZmE1cU9vb1ZFSnQ4a2p6dF96SE56UmRsQjBzdnJGSGhSTDl2eWVOQzJUZmE4RDRlTUduZ2FQTGx4NGFFZlU?oc=5",
-    "source": "Börse Express"
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHZ4RXRzeTI4dEFfd2NuUC1xbXd0dXptMWdwV1FvbnZHMzBoRVJIYWRoWlpKc2pUeUI4cV9zcXAzOHhjY1l1QXhzWTRIcVEya2VFWFlHa1JBVHFhMTE4ZmhRQUI0U0ItYzN5cVplUjJfYlM2SERzZVhGSzBUMWppOGJmdE5oaS02eXVGeXJiR2xrbWtUNmQ5S1ZEcUctV0V0TGpJ?oc=5",
+    "source": "TIKR.com"
    },
    {
-    "name": "Rheinmetall",
-    "change": -4.902308998841265,
-    "date": "2026-12-16T08:00:00.000Z",
+    "name": "ASML",
+    "change": 4.518115012252233,
+    "date": "2026-12-16T14:30:00.000Z",
+    "reason": "ASML zieht die Chipwerte nach oben, was den Kursanstieg erklärt.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEY1RUFkWHhFOTlqLUxvVHlFMkJJTWg1dVpVdEZpeXBSLUtmY2xqbTdsZ2J1NTRzZW1Remk3ZXYwVUFvNDhjLXE0MVdfT1RPS0VwWG5pYlIxWXBncElDam5TX3B3UG5kTDVVQ0NjRGZFT3Bpd3ZPdVpVTXJvMjBVQmFoQQ?oc=5",
+    "source": "AktienCheck.de"
+   },
+   {
+    "name": "Deutsche Bank",
+    "change": -3.4564569632411724,
+    "date": "2026-12-15T08:00:00.000Z",
     "reason": "",
-    "headline": "Mittwochshandel in Frankfurt: DAX zeigt sich am Nachmittag leichter - Finanzen.net",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUpXNV9wYWVuWllIdy1SemNzQWpqeDRBc0djY3JmWEhsYUIyZTlteV94ZnQxUzhVc01vSF84ZGwxU0F3SU5xdmF3TjlnR0pUYXlIYTdCNzI0QVpUYmhPRHl1Y1pJOWhOWVhya3hpRHV4b2VXNzF0ZU1Oc2hNN09GTVRldldubzVPSjVQd0NEazk0QjBZNEFSMUVfbnhDR3BaZFhhQnYxcGxDMThJekZCemhpWEZhckg3?oc=5",
+    "headline": "Deutsche Bank Aktie News: Deutsche Bank verbilligt sich am Mittag - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXFIZkI2V3ZxbkREakp5NFZrOWdESFprSmZaNWY0V280TGlLMkVfcXJRYjc0YzVsOVJ1bld5b0dBUUlDdlhIa292YU1Rajc0M1RxUEFyS0JFalUwZ1ZIX1IxUnY4ajdyUWp5UG1rc0xJRmtwVklwWVN3OGd6am9PN09oS0ZadzIzaFVEUjRxNjhNQUVZMW1LdlRB?oc=5",
     "source": "Finanzen.net"
    },
    {
-    "name": "BMW",
-    "change": -3.52863295933894,
-    "date": "2026-12-16T08:00:00.000Z",
-    "reason": "",
-    "headline": "Dividendenperlen: Was kosten die hohen Renditen bei BMW & - Goldesel.de",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kSkpLd3R6NlMzcDIwUlpTb084SVNCZEpjelFaeC0wUm1oRUZacHRURHlPd24ybHVBZ3I1WWdxRjM5ckZmVWgweVFOODVrTFBpNV9TY2NOVlRodU4wdHcwNDNDNHU5cDF0allodDV3b0tRTDZyVXRWbg?oc=5",
-    "source": "Goldesel.de"
+    "name": "Adidas",
+    "change": -3.121169544202962,
+    "date": "2026-12-15T08:00:00.000Z",
+    "reason": "Adidas‑Aktien verlieren, weil die negative Dynamik unter wichtigen gleitenden Durchschnitten anhält.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS01BdExKNG1ZUGhCWktfejVCeXJCWkRoU2UtUmV3djV0X20zM2M1UkI5a3RWdkNnU0h0OEhzWnlTb0pLd1pWcldaWU1kU05Vb1pBUFBLVEp5bFZXckVhY24tVDRWeWFRRm5vT0Q4MC1HN0tWTzNkTmk1ZlhpVTlRODNObUQyWnZXLTZvLUZYdDBpQ0hMMmVn?oc=5",
+    "source": "Traders Union"
    },
    {
-    "name": "Volkswagen",
-    "change": -3.121251275668202,
-    "date": "2026-12-16T08:00:00.000Z",
-    "reason": "Porsche Holding Salzburg erwartet harten Preiskampf 2027",
+    "name": "Siemens",
+    "change": -3.0582849908464826,
+    "date": "2026-12-15T08:00:00.000Z",
+    "reason": "Die KI‑Sorge belastet die Siemens‑Aktie und führt zum Kursverlust.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR013UWMyODJTTGUwZXRna041ZEdqdFhYWTVFY1ZHOUVWTW8wTVk5ZUxrVVdUQUFkeGxQTUZFeVVmMlBkMHc1ak9IT1NSa3pJY2gwZXZQblpDVnJJZ00tVlhDbE5jX1NYOU1RaldMY1NsOFpHbVRFbk85SUJGMFZCcWdaVkEwV1A3TFY4R1AwTjctZ1UtcWthS3F4VFR4SllmY0xKVnl3QjJncUs2ZkN6ZlRyRWNQc1hGTkJ1aGIyVnFxNDBYcF80S0h0Z0hHUQ?oc=5",
-    "source": "finanzen.at"
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdGxTMmdFaFk3R29udHhBaC1zUUh0MmtqLVJlcTJGVDdHYVRaWG95UjVXdDREeHZMZFg4YWhvSHZxS0hsVThnSDBvbTZPNVdMRERwaXBMbWg4cUsxZm5FOWM5LVFqZlVIMkkxOG9mZTFhcUtCNE5oNlBBeEdnbjhYT2hUU2xMc2dIMXNHV0V4TWVxSDJKWUZySHNKZnQ4NEdjTGxSNElndGZ6VlJST09F?oc=5",
+    "source": "AktienCheck.de"
    },
    {
-    "name": "SAP",
-    "change": -2.527508085504071,
-    "date": "2026-12-16T08:00:00.000Z",
-    "reason": "mehr Cloud‑Störungen",
+    "name": "Siemens Energy",
+    "change": -0.8652474232456409,
+    "date": "2026-12-15T08:00:00.000Z",
+    "reason": "Siemens Energy fährt mit angezogener Handbremse, was den leichten Kursrückgang erklärt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2JrSThpdnlOZ0ZsRi1jVGtOaFlaMThvMDZRNW54TjdaRXllcTJOMnZDaVRHY0ZuWG4ybTVRVkhZang5VnE3emE4bktmQVlfMk9MMVgycF9PWndSYS14a3NnQ2pzOHhyVlBsNzJoU1VNUWdqaDRabWs0cGZISzJaMDh5T2hsc0FEY21vX3pfb0IwaU15MUtsUTF5WnhYUDVFUXc4TVZ3?oc=5",
-    "source": "Börse Express"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZVQ4eHh4REtoU09lYlJIVEw4S29QUXpGTU1tc2lrYVpoQ1BETWN1SHd4UWxhY3dyLTFybGpnLVp2TzB4RW56OWUzZlRkV2FvNGdlYVZIRnVCZVVlOXpINnd1eGFwaTcxWlJrYVNISUI2SlhpMVpzZHFob0lQSVRUV0tESDk0clg5bWpqSGNjQ191NFJqREJ4am9vSQ?oc=5",
+    "source": "Finanzen.net"
    }
   ]
  }
