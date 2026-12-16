@@ -658,5 +658,365 @@
    "Wassergottheiten"
   ],
   "why": "Muttergottheiten finden sich in allen keltischen Regionen."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Higgs-Boson",
+  "title": "Higgs‑Boson‑Überraschung",
+  "text": "Das Higgs‑Boson ist das einzige bekannte Teilchen mit Spin 0 im Standardmodell."
+ },
+ {
+  "t": "tf",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Higgs-Boson",
+  "q": "Das Higgs‑Boson ist elektrisch geladen.",
+  "c": false,
+  "why": "Es ist elektrisch neutral."
+ },
+ {
+  "t": "fact",
+  "cat": "IT",
+  "url": "https://de.wikipedia.org/wiki/Stuxnet",
+  "title": "Stuxnet‑Ziel",
+  "text": "Stuxnet griff gezielt Siemens‑Steuerungen an, die industrielle Anlagen steuern."
+ },
+ {
+  "t": "quiz",
+  "cat": "IT",
+  "url": "https://de.wikipedia.org/wiki/Stuxnet",
+  "q": "Welcher Hersteller stand im Fokus von Stuxnet?",
+  "a": [
+   "Siemens",
+   "Microsoft",
+   "Apple",
+   "Google"
+  ],
+  "why": "Stuxnet wurde speziell für Siemens‑S7‑Steuerungen entwickelt."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Windengew%C3%A4chse",
+  "title": "Mutterkorn‑Alkaloide",
+  "text": "Nur in den Windengewächsen wurden bei höheren Pflanzen Mutterkornalkaloide nachgewiesen."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Windengew%C3%A4chse",
+  "q": "Die Süßkartoffel gehört zur Familie der Windengewächse.",
+  "c": true,
+  "why": "Sie ist die wirtschaftlich bedeutendste Art dieser Familie."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hagenbecks_V%C3%B6lkerschau_der_%E2%80%9EFeuerl%C3%A4nder%E2%80%9C_1881%2F82",
+  "title": "Kawesqar‑Schau",
+  "text": "Elf Kawesqar wurden 1881 nach Europa verschleppt und dort zur Schau gestellt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hagenbecks_V%C3%B6lkerschau_der_%E2%80%9EFeuerl%C3%A4nder%E2%80%9C_1881%2F82",
+  "q": "In welchem Jahr begann die Völkerschau der „Feuerländer“?",
+  "a": [
+   "1881",
+   "1899",
+   "1905",
+   "1912"
+  ],
+  "why": "Die Schau startete im Sommer 1881."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Stachelpalmen",
+  "title": "Stachelpalmen‑Stacheln",
+  "text": "Stachelpalmen können bis zu 25 cm lange Stacheln besitzen, die fast die ganze Pflanze bedecken."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Stachelpalmen",
+  "q": "Alle Stachelpalmenarten kommen in Mittelamerika vor.",
+  "c": false,
+  "why": "Nur eine Art erreicht Panama; sonst fehlt die Gattung in Mittelamerika."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Bluetooth",
+  "title": "Namensursprung",
+  "text": "Bluetooth ist nach Harald Blauzahn benannt, einem König, der Skandinavien vereinte."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Bluetooth",
+  "q": "Bluetooth kann nur Daten über 10 Meter übertragen.",
+  "c": false,
+  "why": "Bluetooth-Reichweite liegt je nach Version meist zwischen 10 m und 100 m."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Kongress_der_Vereinigten_Staaten",
+  "title": "Erstes Treffen",
+  "text": "Der US‑Kongress trat erstmals am 4. März 1789 zusammen."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Kongress_der_Vereinigten_Staaten",
+  "q": "Der Kongress sitzt im Weißen Haus.",
+  "c": false,
+  "why": "Der Sitz des Kongresses ist das Kapitol in Washington, D.C."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/H%C3%B6hlentempel_in_Asien",
+  "title": "Größte Zahl",
+  "text": "In Indien gibt es etwa 1 200 dokumentierte Höhlentempel‑Komplexe."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/H%C3%B6hlentempel_in_Asien",
+  "q": "Höhlentempel gibt es nur in Asien.",
+  "c": false,
+  "why": "Höhlentempel finden sich auch in anderen Kontinenten, z. B. im Nahen Osten."
+ },
+ {
+  "t": "fact",
+  "cat": "Gaming",
+  "url": "https://de.wikipedia.org/wiki/Final_Fantasy_XII",
+  "title": "Zodiac Age",
+  "text": "Die überarbeitete HD‑Version heißt \"The Zodiac Age\" und erschien 2017 für PS4."
+ },
+ {
+  "t": "quiz",
+  "cat": "Gaming",
+  "url": "https://de.wikipedia.org/wiki/Final_Fantasy_XII",
+  "q": "Für welche Konsole wurde Final Fantasy XII ursprünglich entwickelt?",
+  "a": [
+   "PlayStation 2",
+   "Xbox 360",
+   "Nintendo Wii",
+   "Sega Dreamcast"
+  ],
+  "why": "Das Spiel erschien 2006 exklusiv für die PlayStation 2."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Flechte",
+  "title": "Symbiose",
+  "text": "Eine Flechte besteht aus mindestens einem Pilz‑ und einem Algen‑ oder Cyanobakterienpartner."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Flechte",
+  "q": "Wie heißt die Wissenschaft, die Flechten untersucht?",
+  "a": [
+   "Lichenologie",
+   "Mykologie",
+   "Botanik",
+   "Entomologie"
+  ],
+  "why": "Lichenologie ist das Fachgebiet der Flechtenkunde."
+ },
+ {
+  "t": "fact",
+  "cat": "Algorithmus",
+  "url": "https://de.wikipedia.org/wiki/Quicksort",
+  "title": "Quicksort‑Trick",
+  "text": "Quicksort braucht nur den Aufruf‑Stack für die Rekursion und keinen zusätzlichen Speicherplatz."
+ },
+ {
+  "t": "quiz",
+  "cat": "Algorithmus",
+  "url": "https://de.wikipedia.org/wiki/Quicksort",
+  "q": "Welcher Entwickler erfand Quicksort?",
+  "a": [
+   "C. A. R. Hoare",
+   "Donald Knuth",
+   "Alan Turing",
+   "John von Neumann"
+  ],
+  "why": "Hoare veröffentlichte den Algorithmus um 1960."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Kernfusion",
+  "title": "Sonnenkraft",
+  "text": "Die Energie der Sonne entsteht ausschließlich durch Kernfusion von Wasserstoff zu Helium."
+ },
+ {
+  "t": "quiz",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Kernfusion",
+  "q": "Welches Phänomen liefert Sterne ihre Energie?",
+  "a": [
+   "Kernfusion",
+   "Kernspaltung",
+   "Radioaktivität",
+   "Chemische Verbrennung"
+  ],
+  "why": "In Sternen verschmelzen leichte Kerne zu schwereren und setzen Energie frei."
+ },
+ {
+  "t": "fact",
+  "cat": "Bauwerk",
+  "url": "https://de.wikipedia.org/wiki/Burg_Stolberg",
+  "title": "Stolberger Lage",
+  "text": "Die Burg Stolberg thront auf einem steilen Kalkfelsen mitten in der Altstadt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Bauwerk",
+  "url": "https://de.wikipedia.org/wiki/Burg_Stolberg",
+  "q": "Was ist Namensgeber der Stadt Stolberg?",
+  "a": [
+   "Burg Stolberg",
+   "Fluss Stol",
+   "Stolberger See",
+   "Stolberger Wald"
+  ],
+  "why": "Die Burg gibt der Stadt ihren Namen."
+ },
+ {
+  "t": "fact",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/Mariazellerbahn",
+  "title": "Spurweite",
+  "text": "Die Mariazellerbahn fährt auf einer schmalen Spur von 760 mm – schmaler als Normalspurbahnen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/Mariazellerbahn",
+  "q": "Wie heißt die ursprüngliche Bezeichnung der Mariazellerbahn?",
+  "a": [
+   "Niederösterreichisch‑steirische Alpenbahn",
+   "Österreichische Bergbahn",
+   "Mariazell‑St. Pölten‑Strecke",
+   "Alpen‑Schmalspurbahn"
+  ],
+  "why": "Der amtliche Name lautete Niederösterreichisch‑steirische Alpenbahn."
+ },
+ {
+  "t": "fact",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Geologische_Zeitskala",
+  "title": "Phanerozoikum‑Start",
+  "text": "Das Phanerozoikum begann vor etwa 541 Millionen Jahren und markiert den ersten kontinuierlichen Fossilbericht."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Geologische_Zeitskala",
+  "q": "Wie werden die Grenzen der geologischen Zeitabschnitte meist bestimmt?",
+  "a": [
+   "Radiometrische Datierung",
+   "Farbige Gesteinslagen",
+   "Magnetische Feldrichtungen",
+   "Seismische Wellen"
+  ],
+  "why": "Radiometrische Methoden liefern ein absolutes numerisches Alter."
+ },
+ {
+  "t": "fact",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Zinseszins",
+  "title": "Zinseszins‑Wirkung",
+  "text": "Durch Zinseszins verdoppelt sich ein Kapital schneller, weil nicht nur das Anfangskapital, sondern auch bereits erhaltene Zinsen erneut verzinst werden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Zinseszins",
+  "q": "Was wird beim Zinseszins zusätzlich zum Grundkapital verzinst?",
+  "a": [
+   "bereits erhaltene Zinsen",
+   "nur das Anfangskapital",
+   "Steuern",
+   "Einmalige Gebühren"
+  ],
+  "why": "Beim Zinseszins werden die bereits angefallenen Zinsen mit dem Kapital erneut verzinst."
+ },
+ {
+  "t": "fact",
+  "cat": "Geowissenschaften",
+  "url": "https://de.wikipedia.org/wiki/Plattentektonik",
+  "title": "Platten bewegen sich",
+  "text": "Die Erdkruste besteht aus mehreren riesigen Platten, die sich über den flüssigen Mantel schieben und dabei Kontinente verschieben."
+ },
+ {
+  "t": "tf",
+  "cat": "Geowissenschaften",
+  "url": "https://de.wikipedia.org/wiki/Plattentektonik",
+  "q": "Plattentektonik erklärt, warum Berge entstehen.",
+  "c": true,
+  "why": "Kollisionen von Platten führen zu Falten und Hebungen, aus denen Berge entstehen."
+ },
+ {
+  "t": "fact",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/John_Ogilby",
+  "title": "Vielseitiger John Ogilby",
+  "text": "John Ogilby war nicht nur Tänzer, sondern auch Übersetzer, Buchhändler und königlicher Zeremonienmeister – ein echtes Universalgenie des 17. Jahrhunderts."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/John_Ogilby",
+  "q": "Welche Tätigkeit hatte John Ogilby nicht?",
+  "a": [
+   "Astronom",
+   "Tänzer",
+   "Übersetzer",
+   "Buchhändler"
+  ],
+  "why": "Ogilby war kein Astronom, sondern vor allem Tänzer, Übersetzer und Buchhändler."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Agnes_Bernauer",
+  "title": "Tragisches Schicksal von Agnes Bernauer",
+  "text": "Agnes Bernauer wurde 1435 von Herzog Ernst in der Donau ertränkt, weil ihre Heirat mit Albrecht als standeswidrig galt."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Agnes_Bernauer",
+  "q": "Agnes Bernauer war die erste Ehefrau von Albrecht III., Herzog von Bayern.",
+  "c": false,
+  "why": "Sie war seine Geliebte; seine erste offizielle Ehe war mit Anna von Braunschweig‑Grubenhagen."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Yamamoto_Isoroku",
+  "title": "Yamamoto und Pearl Harbor",
+  "text": "Admiral Yamamoto plante den Überraschungsangriff auf Pearl Harbor 1941, der die US‑Pazifikflotte schwer beschädigte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Yamamoto_Isoroku",
+  "q": "Welcher Name wurde Yamamoto bei seiner Geburt gegeben?",
+  "a": [
+   "Takano Isoroku",
+   "Yamamoto Isoroku",
+   "Hirohito Yamamoto",
+   "Sato Isoroku"
+  ],
+  "why": "Er wurde als Takano Isoroku geboren und später von der Familie Yamamoto adoptiert."
  }
 ]

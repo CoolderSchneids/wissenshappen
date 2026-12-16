@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:28:11.526Z",
+ "updated": "2026-12-16T15:27:18.700Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Kritik an Siegmunds Regierungserklärung",
-     "text": "Ministerpräsident Siegmund erhielt breite Kritik für seine Regierungserklärung, insbesondere zu den Migrationsplänen und der Medienpolitik.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html",
+     "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+     "text": "Die Bundesregierung will enge Grenzen für Vergesellschaftungen von Wohnraum setzen und das Kabinett hat Eckpunkte vereinbart. Die Immobilienwirtschaft begrüßt die Pläne und fordert schnelle Umsetzung.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "AfD möglicherweise rechtsextremistisch",
-     "text": "Der Verfassungsschutz legte dem Kölner Gericht neue Belege zur Hochstufung der AfD vor, was weitreichende Folgen haben könnte.",
-     "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
+     "title": "Neue SPD-Führung: Schwesig und Heil als Doppelspitze",
+     "text": "Schwesig und Heil sollen gemeinsam im Januar für den SPD-Parteivorsitz kandidieren. Die Doppelspitze wird als mögliche neue Führung der Partei diskutiert.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html",
      "source": "tagesschau"
     },
     {
-     "title": "Bundesgerichtshof im Maskenstreit",
-     "text": "Der BGH entschied in vier Fällen zugunsten des Bundes im Streit um die Bezahlung von Corona-Maskenlieferungen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html",
+     "title": "Digitaler Führerschein eingeführt",
+     "text": "Der digitale Führerschein ist ab sofort in Deutschland bei Verkehrskontrollen nutzbar. Eine EU-weite Lösung ist bereits in Arbeit.",
+     "url": "https://www.tagesschau.de/inland/spd-vorsitzende-103.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Raketenangriff auf Kiew",
-     "text": "Russische Raketen trafen Kiew, mindestens sieben Menschen starben und kritische Infrastruktur wurde beschädigt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+     "title": "Gefangenenaustausch zwischen Ukraine und Russland",
+     "text": "Hunderte Kriegsgefangene wurden zwischen Russland und der Ukraine ausgetauscht, ein weiterer großer Austausch soll noch vor Weihnachten erfolgen.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Lockerung des Verbrenner-Aus",
-     "text": "Das Europaparlament stimmte für eine Lockerung des Verbrenner-Verbots, wodurch Autohersteller nach 2035 weiterhin Verbrennungs‑ und Hybridfahrzeuge verkaufen könnten.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
+     "title": "Raketenbeschuss auf Kiew mit mehreren Toten",
+     "text": "Russische Raketenangriffe auf Kiew haben mindestens sieben Menschen getötet und Schäden an kritischer Infrastruktur verursacht.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "G20-Gipfel: KI und Energie im Fokus",
-     "text": "Beim G20‑Gipfel in Miami dominierten sichere Energiequellen und der Umgang mit Künstlicher Intelligenz die Abschlussdiskussionen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
+     "title": "KI-Firmen stoppen russisches Anwerbeprogramm",
+     "text": "Anthropic, OpenAI und Meta haben ein russisches KI-gestütztes Anwerbeprogramm für den Ukraine‑Krieg aufgedeckt und gestoppt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
      "source": "tagesschau"
     },
     {
-     "title": "USA drohen Kuba erneut",
-     "text": "Die USA sollen mit einer möglichen Intervention in Kuba drohen und gleichzeitig die kubanische Führung ins Exil in der Türkei drängen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+     "title": "ICE-Beamter wegen Tötung von Alex Pretti angeklagt",
+     "text": "Ein ICE‑Beamter, der 2023 Alex Pretti erschoss, wurde angeklagt; das Verfahren könnte zu einer mehrjährigen Haftstrafe führen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,9 +67,9 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Untersuchungskommission zu Hamas‑Überfall",
-     "text": "Premier Eisenkot kündigte eine Untersuchungskommission zum Hamas‑Überfall und Gaza‑Krieg an, um aus Fehlern zu lernen.",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "title": "Todesopfer nach Explosion in indischer Kohlemine",
+     "text": "Bei einer schweren Explosion in einer indischen Kohlemine sind mindestens 18 Bergleute ums Leben gekommen, weitere 50 wurden verschüttet.",
+     "url": "https://www.tagesschau.de/ausland/asien/thailand-abschied-einaescherung-koenigin-sirikit-100.html",
      "source": "tagesschau"
     }
    ]
@@ -79,15 +79,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Ukraine verstärkt Mobilmachung",
-     "text": "Die ukrainische Regierung verschärft die Kriterien für Aufschubanträge zur Mobilmachung, was Zehntausende von wehrpflichtigen Arbeitnehmern betreffen dürfte.",
-     "url": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Trump vertieft Zerwürfnis mit Selenskyj nach G20",
+     "text": "US-Präsident Trump nutzte den G20‑Gipfel, um den Druck auf die Ukraine zu erhöhen, obwohl das Thema in der Abschluss­erklärung fehlt.",
+     "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Krieg im Sudan verschärft humanitäre Krise",
-     "text": "Der anhaltende Krieg im Sudan verschlimmert die humanitäre Lage, während ausländische Akteure wie die Emirate, Äthiopien, Libyen und Russland eigene Interessen verfolgen.",
-     "url": "https://www.dw.com/de/krieg-im-sudan-eine-internationale-und-humanitäre-tragödie/a-80230531?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Reiten und Hockey drohen bei Olympia 2032 zu fehlen",
+     "text": "Das IOC hat Reitsport und weitere Disziplinen vorerst aus dem Programm der Olympischen Sommerspiele 2032 gestrichen, was auch für Deutschland Konsequenzen hat.",
+     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -97,33 +97,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "DAX fällt trotz Jahreszeit",
-     "text": "Der Leitindex DAX verliert deutlich an Wert, getrieben von Konjunktur- und Zinssorgen.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+     "title": "VW-Aufsichtsrat genehmigt Audi-Werk in den USA",
+     "text": "Der Aufsichtsrat von VW hat dem Bau eines Audi-Werks in den USA zugestimmt, wobei das Unternehmen auf Steuer‑ und Zollerleichterungen sowie staatliche Zuschüsse hofft.",
+     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
      "source": "tagesschau"
     },
     {
-     "title": "Mainova ersetzt Kohle durch Gas",
-     "text": "Mainova eröffnet ein Gaskraftwerk in Frankfurt und beendet die Kohleverstromung, was den CO2-Ausstoß senkt, jedoch zu Kontroversen führt.",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
+     "title": "Reiche stärkt Gasvorsorge für den Winter",
+     "text": "Wirtschaftsministerin Reiche will die Gasspeicher für den kommenden Winter zusätzlich auffüllen, betont jedoch, dass es keinen Grund zur Sorge gebe.",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Gas‑ und Rohölpreise sinken",
-     "text": "Der europäische Gaspreis liegt erstmals seit über zwei Monaten unter 70 Euro, gleichzeitig fallen die Rohölpreise, was die Heizkosten der Verbraucher beeinflussen könnte.",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
+     "title": "Markt erwartet weitere EZB‑Zinserhöhung",
+     "text": "Die Märkte rechnen mit einer dritten Zinserhöhung der Europäischen Zentralbank in diesem Jahr aufgrund der hohen Inflation, wobei Unsicherheit über den Zinsgipfel bleibt.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "EU genehmigt Teslas Fahrassistenten",
-     "text": "Die EU-Staaten stimmen für die Zulassung von Teslas teilautonomem Fahrassistenten, wobei Sicherheitsfragen weiterhin bestehen.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+     "title": "Freihandel EU‑Indien eröffnet Chancen für deutsche Firmen",
+     "text": "Die Unterzeichnung des Freihandelsabkommens zwischen EU und Indien schafft die größte Freihandelszone der Welt und eröffnet deutschen Unternehmen neue Auftragsmöglichkeiten, obwohl der indische Markt stark umkämpft ist.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Saturn schließt Filialen",
-     "text": "Die Elektronikhandelskette Saturn reduziert ihr Filialnetz auf eine einzige Filiale, während weitere Veränderungen nach der Übernahme durch einen chinesischen Investor erwartet werden.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
+     "title": "Inhalt des EU‑Indien‑Freihandelsabkommens",
+     "text": "Nach jahrelangen Verhandlungen haben EU und Indien ein Freihandelsabkommen unterzeichnet, das die gegenseitigen Handelsbeziehungen regelt und neue Möglichkeiten für beide Seiten schafft.",
+     "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
      "source": "tagesschau"
     }
    ]
@@ -133,28 +133,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "LinkedIn beschränkt Kontaktexport",
-     "text": "Ab Sonntag können Nutzer ihre LinkedIn‑Kontaktdaten nicht mehr exportieren, da die Plattform die Informationen zurückhält.",
-     "url": "https://www.heise.de/news/Letzte-Chance-LinkedIn-beschraenkt-ab-Sonntag-den-Kontaktexport-11562249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
-    },
-    {
-     "title": "Meta Platforms verweigert Werbeprüfung – Strafe in Frankreich",
-     "text": "Meta Platforms hat die Überprüfung von Online‑Werbung durch Adloox blockiert und dafür in Frankreich eine Millionenstrafe erhalten.",
-     "url": "https://www.heise.de/news/Meta-Platforms-verhindert-Ueberpruefung-von-Werbung-Millionenstrafe-in-Frankreich-11562217.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
-    },
-    {
-     "title": "iOS 27.3 mit neuen Funktionen",
-     "text": "Apple hat iOS 27.3 veröffentlicht, das Safari, Health und den Standby‑Modus aktualisiert, während KI‑Funktionen für Siri und Audio von der EU‑Regulierung ausgenommen bleiben.",
-     "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html",
+     "title": "Xbox-Controller im Angebot",
+     "text": "Der Xbox-Wireless-Controller ist jetzt bei Amazon für unter 50 Euro erhältlich und funktioniert mit PC, Smartphone und Konsole.",
+     "url": "https://www.golem.de/news/anzeige-xbox-wireless-controller-in-carbon-black-jetzt-unter-50-euro-bei-amazon-2612-216465.html",
      "source": "Golem"
     },
     {
-     "title": "EU‑Verordnung stärkt Betrugsschutz bei Zahlungsdiensten",
-     "text": "Das Europäische Parlament hat die Zahlungsdienste‑Verordnung und PSD3 verabschiedet, die Banken und Plattformen zu mehr Transparenz und Schutz vor Zahlungsbetrug verpflichten.",
-     "url": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Bosgame M5 Mini‑PC für KI",
+     "text": "Der Bosgame M5 Mini‑PC bietet einen Ryzen AI Max+ 395, 128 GB RAM und eine leistungsstarke Radeon‑iGPU, um große KI‑Modelle lokal auszuführen.",
+     "url": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
+    },
+    {
+     "title": "ESA plant eigene Raumkapseln",
+     "text": "Die ESA-Mitglieder beschließen, künftig eigene Astronauten in den Orbit zu befördern, wobei die Umsetzung noch Zeit benötigt.",
+     "url": "https://www.golem.de/news/europaeische-raumfahrt-zehn-milliarden-euro-fuer-europaeische-raumkapseln-2612-216464.html",
+     "source": "Golem"
+    },
+    {
+     "title": "Legoland‑Operation gegen Russland",
+     "text": "Unter dem Codenamen Legoland unterstützen europäische Geheimdienste die Ukraine mit umfangreichen Cyber‑ und Sabotage‑Maßnahmen.",
+     "url": "https://www.golem.de/news/legoland-europas-dienste-greifen-russland-digital-an-2612-216463.html",
+     "source": "Golem"
     }
    ]
   },
@@ -163,21 +163,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "T‑Rex‑Arme stellen Vogel‑Evolution in Frage",
-     "text": "Ein ungewöhnlicher Fossilfund zeigt, dass die Entwicklung von Dinosaurier‑Vorderbeinen zu Flügeln nicht geradlinig verlief, was die gängige Annahme zur Vogel‑Evolution herausfordert.",
-     "url": "https://www.spektrum.de/news/t-rex-arme-seltsamer-dinosaurier-stellt-evolution-der-voegel-in-frage/2358990",
+     "title": "Reifenabrieb verbreitet Mikroplastik",
+     "text": "Der Abrieb von Autoreifen setzt mehr Mikroplastik in die Atmosphäre frei, als bisher angenommen wurde.",
+     "url": "https://www.spektrum.de/news/atmosphaere-verteilt-mehr-reifenabrieb-als-gedacht/2359283",
      "source": "Spektrum"
     },
     {
-     "title": "Entzündungen als Auslöser von Herz‑ und Gefäßerkrankungen",
-     "text": "Studien deuten darauf hin, dass Überreaktionen des Immunsystems bei vielen Herz‑Kreislauf‑Erkrankungen die Hauptursache sein könnten.",
-     "url": "https://www.spektrum.de/news/entzuendungen-was-herzkrankheiten-wirklich-vorantreibt/2319564",
+     "title": "Echtzeit‑Hormonsensoren für Frauen",
+     "text": "Neue Sensoren ermöglichen die kontinuierliche Messung von Hormonen und könnten die Frauengesundheit grundlegend verändern.",
+     "url": "https://www.spektrum.de/news/frauengesundheit-hormone-einfach-messen-wie-den-puls/2348668",
      "source": "Spektrum"
     },
     {
-     "title": "OpenAI‑KI löst Rätsel um Pi und e",
-     "text": "Ein Sprachmodell von OpenAI hat neue Erkenntnisse zu den mathematischen Konstanten Pi und e gewonnen und damit langjährige Geheimnisse dieser Zahlen beleuchtet.",
-     "url": "https://www.spektrum.de/news/openai-neue-erkenntnisse-ueber-pi-und-die-eulersche-zahl/2358891",
+     "title": "Erfolge der HPV‑Impfung",
+     "text": "Seit Einführung der HPV‑Impfung ist die Häufigkeit von Gebärmutterhalskrebs bei jungen Frauen um etwa die Hälfte gesunken.",
+     "url": "https://www.spektrum.de/news/deutlich-weniger-krebserkrankungen-nach-einfuehren-der-hpv-impfung/2359194",
      "source": "Spektrum"
     }
    ]
@@ -187,102 +187,102 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 0.16875248378149799,
-    "date": "2026-12-14T08:00:00.000Z"
+    "change": -1.1707204752797962,
+    "date": "2026-12-16T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": -0.004613227860261748,
-    "date": "2026-12-14T08:00:00.000Z"
+    "change": -0.8175295924469084,
+    "date": "2026-12-16T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": -1.3045897701549625,
-    "date": "2026-12-15T14:30:00.000Z"
+    "change": 0.4550707099955975,
+    "date": "2026-12-16T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": -0.8680099345739212,
-    "date": "2026-12-15T14:30:00.000Z"
+    "change": 0.7442040449374465,
+    "date": "2026-12-16T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.09608615260832121,
-    "date": "2026-12-14T01:30:00.000Z"
+    "change": -0.14955074206000063,
+    "date": "2026-12-16T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "Bayer",
-    "change": 4.8350786859940875,
-    "date": "2026-12-14T08:00:00.000Z",
-    "reason": "",
+    "name": "AMD",
+    "change": 6.541759332948094,
+    "date": "2026-12-16T14:30:00.000Z",
+    "reason": "Deloitte-Partnerschaft für KI",
     "headline": "",
-    "url": null,
-    "source": null
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRVQxbXJySFYwdWZzaDRyeWxRMmNYWGpjV0NZZnRxd0FvNkNRMjR3WXRFenJoSkN2Q1VXeW1WcVgtenZ4WGRja1haN3phcjVkUFhUT3JqNGdTd0MwaThOcUFFUUVlM3BqSEJSX05fNXFuc0FkU3FKMDVxQzE4SGs1X3BWbDFhWXdVdTdEU2FfOA?oc=5",
+    "source": "aktien.news"
    },
    {
-    "name": "Volkswagen",
-    "change": 3.1356788728297724,
-    "date": "2026-12-14T08:00:00.000Z",
-    "reason": "",
+    "name": "ASML",
+    "change": 4.548776782504493,
+    "date": "2026-12-16T14:30:00.000Z",
+    "reason": "BofA rechnet mit kräftig höherem Umsatzziel",
     "headline": "",
-    "url": null,
-    "source": null
-   },
-   {
-    "name": "BMW",
-    "change": 2.682921707128827,
-    "date": "2026-12-14T08:00:00.000Z",
-    "reason": "Barclays stuft die BMW‑Aktie hoch, was den Kursanstieg erklärt.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVVZ2RkZaUUJmOHRkUXNKMHZnaU9neW5KUWtVMXJPZTIyMzZqZTF0S1Z0TG9YMEoyVnFiTGZEbWF5RnpRdjAyOWFHaFFOZUMySThOcG4yeFhkXzVvdXNMNDM1VDh2by02TmZwRE1kUFkyNGdDV0RZNjFEM2FWaG5jZEN5bVEzWVRCS0h4cDFOcFZEcGZwTk91WjFrdzByY0tuNEVuMFcyX213ZXpvbjRsT3ZnWktsNC11ejFoaTVhMGNaUFB3UkxuVUZsRUVGMDJQR2ZGRlVETVpuX1ZXdWRMRUFwVUFscTTSAewBQVVfeXFMT3JzR0xJa0FOTER0U2lvZjc2REMzcXJLTXhpTFY0dE02MGx6SGpoYWJWeW12S1RiZGZ0RVRzTEotcmFvQ09KMEhlRUxCUlBPdUNVMWdvdi1WQWtWUmFsc3E5dEZJb1pmd0R0QU9DRU1uSm44RXYzd2N5V09SZnQyQVFQbFc4QlNsdmN3WEUtNnZVOFIwZTRnSUZUbVJRbFp2NW5scVBrY0syVm1oZnhldU1lNDBmdmFrRkhPazR0OTdpZGxvVEdpMkg0RXp3alJIQm1pNmJjSG5SYXVvQzZVNDN2cGVNVFEtMGMwbEY?oc=5",
-    "source": "Simply Wall St"
-   },
-   {
-    "name": "Mercedes-Benz",
-    "change": 1.8109942231024467,
-    "date": "2026-12-14T08:00:00.000Z",
-    "reason": "Der Finanzchef Wilhelm will seinen Vertrag nicht verlängern, was die Kursbewegung nach unten erklärt.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUJoR0VISm9Za280OE9yZlUxd21OR3psVjVpTXBtazV6NVR0UXRHdXFhbV84eXN6Q2VlLUpIMXdTVDluS254b3NORFN3bE1US3o4enlSSkNzWlVuT1FZVzhiVUdCUDE3Q0QzUUc4R3lNdEZScHByZWtzV0hiam5GWVFJWVN1NHRrMW1OMkxiN1BtdEtMbkpzd3FmeUpScloxU04wMVFIN3BXMFR1TlQ4YnhLZ01PYUY0YnZMTzVHRFdNZ1YxeVVOQkJkTGM?oc=5",
-    "source": "www.sharewise.com"
-   },
-   {
-    "name": "Nvidia",
-    "change": -3.5592957677721526,
-    "date": "2026-12-15T14:30:00.000Z",
-    "reason": "Ein Jahrestief und ein Stopp des Geschäfts mit China belasten die Nvidia‑Aktie.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0ppZkg2cmpGeGpaQy1kTTAzcFQxa0w2SnFHMmQ1aFlsOEk3aDFvM1JuNFNTLTV4RXM4eE5HdmJjcGdaOFFicy1nQ0hwVkRCS09keU84RzFYRXpGN2hEenFDSFVFSXlmV2J2ZTV1NTdoWnpRVHZQTTRMNHlnNGlGUG5sM0NSUXp3TGNQOThXWVFoMm5n?oc=5",
-    "source": "Börse Express"
-   },
-   {
-    "name": "Alibaba",
-    "change": -2.8705295747428194,
-    "date": "2026-12-15T14:30:00.000Z",
-    "reason": "Bloomberg sieht eine Verbindung der Alibaba‑Aktie zur Nvidia‑Chip‑Affäre, was den Kursrückgang erklärt.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDJMR2dLclJxUGVlckExWUJaRHU4SkRvR2ZIVmpBZjhTazEyX0dqdFRwRUtJdERZbG1OT29sTi1oSUdsM1llM2QyU3JJeWhlSFI2UXlMUnhpU2pfZW1yVVNIZEtXemtCZnJ2dmRpUkJMam9mV0NnV0ViQ1NCTHZoeEZwWXNkajdLSGlhazdzUjdJYkxoeHNkTkdwMFV5bHBEdDh3aUpEU09BT2d6dWhKVm4wSHVqanR6Y2xIVkpIVTJ1T3dy?oc=5",
-    "source": "AD HOC NEWS"
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmtfZEF5dmVBRVFSMm1fMVZleThHcm5yYUF4TjllOGhxQ2Jxa1VIVjBxRWpxTlV5TFZqMnJaVUNBRmpvelo1LUVaeWhhYkViQnQ1cEota2EwUnNOdU9vbFBaekxyQzRuYTBvcnNJODlYdndieUVWZDFqZ2hyNHFfU3RGNHd6OVpLYUJZNDVFbjEzS1VZ?oc=5",
+    "source": "Finanztrends"
    },
    {
     "name": "TSMC",
-    "change": -1.7914629722269315,
-    "date": "2026-12-15T14:30:00.000Z",
-    "reason": "",
-    "headline": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Abend mit negativen Vorzeichen - Finanzen.ch",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzlRVGtvSWc0VFZKUjBfODllY01PN19KbS1zOWFrUTR6XzNJQUVPbjBsTS1PeV91Z3lCa3YzYTFvSEVwNlZCZDJJd0xLeVFtREwzUV9HQmhaX0hRVkNoNzhMNDdXMzNROVFQajJxLUVjblJTQ2tnZU82aGYxX244VGVraUtPeW4wclNUVUpLRWNtajA1SWs2aG1paVlvbG01OUZYODdRbVlySUd5SXRzeXFleHF1VjdhdUE?oc=5",
-    "source": "Finanzen.ch"
+    "change": 4.350838788715317,
+    "date": "2026-12-16T14:30:00.000Z",
+    "reason": "Auswahl von Brazos County in Texas für 22,6‑Milliarden‑Dollar‑Chipkomplex",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckVLcVBnYm5ROGNGdWNITjYtSV9DS2ZjTldMWFo5aEQxMTVxZzhHYzBua1FHU2RJcHdNcjVKYW43ajZoUU9sdjBpUFJDNjRYZHlGMWVuVXNqZ3JkU0JMR25SM1gtUExsYnVxU2kxUXR4QzFBY0NsVzlpN09FLWZRcWREN0lFRS1vdW5JLUYxdWw3cmpCZ3VKSXpFYw?oc=5",
+    "source": "aktien.news"
    },
    {
-    "name": "Alphabet (Google)",
-    "change": -1.5079294305464952,
-    "date": "2026-12-15T14:30:00.000Z",
+    "name": "Infineon",
+    "change": 3.29190742556833,
+    "date": "2026-12-16T08:00:00.000Z",
+    "reason": "Partnerschaft für Wafer in Indien",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZjhwRy1KZ2J2UmdFNFBUY3dFc3ZtVWFzWWM5YWpqMnE0UUNiMnVoM2U5bXZEbS1RRGc4TVM3QXl3RGUwTEg2dkxSZnZaclg0dmxqbjAtVHp3UnZqVzQ0bkZzSkJsZzlEZ3FpeDZ6ZmE1cU9vb1ZFSnQ4a2p6dF96SE56UmRsQjBzdnJGSGhSTDl2eWVOQzJUZmE4RDRlTUduZ2FQTGx4NGFFZlU?oc=5",
+    "source": "Börse Express"
+   },
+   {
+    "name": "Rheinmetall",
+    "change": -4.902308998841265,
+    "date": "2026-12-16T08:00:00.000Z",
     "reason": "",
-    "headline": "Alphabet Aktie: Ingram Micro und Arrow verkaufen Gemini - Finanztrends",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1VhVmpydzJQVUlKZWRadVpya09GSTZ2dHJSWWJwOUJkWXZSVllxekZNUDZCN1dLeG9qd3N0OTZmX0lRd0V5UFF6a2N6eW1uMDY5WFl0WVJaR2l5R1pNUmVIVjJuVVcwa0VTNWd1WVVERXRPTy1UZUpPdkpuQ3p5dWNOSHRRTjVySTRoeg?oc=5",
-    "source": "Finanztrends"
+    "headline": "Mittwochshandel in Frankfurt: DAX zeigt sich am Nachmittag leichter - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZUpXNV9wYWVuWllIdy1SemNzQWpqeDRBc0djY3JmWEhsYUIyZTlteV94ZnQxUzhVc01vSF84ZGwxU0F3SU5xdmF3TjlnR0pUYXlIYTdCNzI0QVpUYmhPRHl1Y1pJOWhOWVhya3hpRHV4b2VXNzF0ZU1Oc2hNN09GTVRldldubzVPSjVQd0NEazk0QjBZNEFSMUVfbnhDR3BaZFhhQnYxcGxDMThJekZCemhpWEZhckg3?oc=5",
+    "source": "Finanzen.net"
+   },
+   {
+    "name": "BMW",
+    "change": -3.52863295933894,
+    "date": "2026-12-16T08:00:00.000Z",
+    "reason": "",
+    "headline": "Dividendenperlen: Was kosten die hohen Renditen bei BMW & - Goldesel.de",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kSkpLd3R6NlMzcDIwUlpTb084SVNCZEpjelFaeC0wUm1oRUZacHRURHlPd24ybHVBZ3I1WWdxRjM5ckZmVWgweVFOODVrTFBpNV9TY2NOVlRodU4wdHcwNDNDNHU5cDF0allodDV3b0tRTDZyVXRWbg?oc=5",
+    "source": "Goldesel.de"
+   },
+   {
+    "name": "Volkswagen",
+    "change": -3.121251275668202,
+    "date": "2026-12-16T08:00:00.000Z",
+    "reason": "Porsche Holding Salzburg erwartet harten Preiskampf 2027",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR013UWMyODJTTGUwZXRna041ZEdqdFhYWTVFY1ZHOUVWTW8wTVk5ZUxrVVdUQUFkeGxQTUZFeVVmMlBkMHc1ak9IT1NSa3pJY2gwZXZQblpDVnJJZ00tVlhDbE5jX1NYOU1RaldMY1NsOFpHbVRFbk85SUJGMFZCcWdaVkEwV1A3TFY4R1AwTjctZ1UtcWthS3F4VFR4SllmY0xKVnl3QjJncUs2ZkN6ZlRyRWNQc1hGTkJ1aGIyVnFxNDBYcF80S0h0Z0hHUQ?oc=5",
+    "source": "finanzen.at"
+   },
+   {
+    "name": "SAP",
+    "change": -2.527508085504071,
+    "date": "2026-12-16T08:00:00.000Z",
+    "reason": "mehr Cloud‑Störungen",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa2JrSThpdnlOZ0ZsRi1jVGtOaFlaMThvMDZRNW54TjdaRXllcTJOMnZDaVRHY0ZuWG4ybTVRVkhZang5VnE3emE4bktmQVlfMk9MMVgycF9PWndSYS14a3NnQ2pzOHhyVlBsNzJoU1VNUWdqaDRabWs0cGZISzJaMDh5T2hsc0FEY21vX3pfb0IwaU15MUtsUTF5WnhYUDVFUXc4TVZ3?oc=5",
+    "source": "Börse Express"
    }
   ]
  }
