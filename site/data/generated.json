@@ -1728,5 +1728,390 @@
    "Cicero"
   ],
   "why": "Foerster veröffentlichte bedeutende Ausgaben der Werke des spätantiken Rhetors Libanios."
+ },
+ {
+  "t": "fact",
+  "cat": "Kryptographie",
+  "url": "https://de.wikipedia.org/wiki/RSA-Kryptosystem",
+  "title": "RSA‑Geheimnis",
+  "text": "Der öffentliche Schlüssel von RSA lässt sich praktisch nie zurückrechnen, weil das zugrundeliegende mathematische Problem (Primfaktorzerlegung) extrem schwer ist."
+ },
+ {
+  "t": "tf",
+  "cat": "Kryptographie",
+  "url": "https://de.wikipedia.org/wiki/RSA-Kryptosystem",
+  "q": "RSA kann sowohl verschlüsseln als auch digital signieren.",
+  "c": true,
+  "why": "Das gleiche Schlüsselpaar wird für beides verwendet – öffentlich zum Verschlüsseln/Prüfen, privat zum Entschlüsseln/Signieren."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/AlphaFold",
+  "title": "AlphaFold‑Durchbruch",
+  "text": "AlphaFold löste ein jahrzehntelanges Rätsel, indem es aus der Aminosäuresequenz exakt die 3‑D‑Form von Proteinen vorhersagt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/AlphaFold",
+  "q": "Welches Problem hat AlphaFold gelöst?",
+  "a": [
+   "Vorhersage der Protein‑3‑D‑Struktur aus der Sequenz",
+   "Sequenzierung von DNA",
+   "Messung von Enzymaktivität",
+   "Bestimmung von Genexpression"
+  ],
+  "why": "Die Methode sagt die räumliche Anordnung von Atomen im Protein allein aus der Sequenz voraus."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Alberto_Giacometti",
+  "title": "Giacometti‑Figuren",
+  "text": "Giacometti ist berühmt für seine extrem schlanken, fast durchsichtigen Skulpturen, die oft weniger als einen halben Meter hoch sind."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Alberto_Giacometti",
+  "q": "Alberto Giacometti war ein Schweizer Künstler, der ab 1922 in Paris lebte.",
+  "c": true,
+  "why": "Er zog 1922 nach Paris und blieb dort bis zu seinem Lebensende aktiv."
+ },
+ {
+  "t": "fact",
+  "cat": "Vogelkunde",
+  "url": "https://de.wikipedia.org/wiki/Wiesenweihe",
+  "title": "Wiesenweihe‑Migration",
+  "text": "Wiesenweihen verbringen den Winter in Afrika südlich der Sahara und im Süden Asiens, bevor sie im Frühjahr zurückkehren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Vogelkunde",
+  "url": "https://de.wikipedia.org/wiki/Wiesenweihe",
+  "q": "Welcher Lebensraum ist für die Wiesenweihe besonders wichtig?",
+  "a": [
+   "Offene Feuchtgebiete wie Moore",
+   "Dichte Wälder",
+   "Städtische Parks",
+   "Küstenklippen"
+  ],
+  "why": "Sie bevorzugt offene, feuchte bis trockene Flächen wie Verlandungszonen und Niedermoore."
+ },
+ {
+  "t": "fact",
+  "cat": "Zoologie",
+  "url": "https://de.wikipedia.org/wiki/Krebstiere",
+  "title": "Krebstier‑Vielfalt",
+  "text": "Mit rund 67 000 bekannten Arten bilden Krebstiere die artenreichste Gruppe der Gliederfüßer."
+ },
+ {
+  "t": "tf",
+  "cat": "Zoologie",
+  "url": "https://de.wikipedia.org/wiki/Krebstiere",
+  "q": "Krebstiere gehören zum Unterstamm der Arthropoden.",
+  "c": true,
+  "why": "Sie sind ein Unterstamm innerhalb der Gliederfüßer, zu denen auch Insekten und Spinnentiere zählen."
+ },
+ {
+  "t": "fact",
+  "cat": "Biotechnologie",
+  "url": "https://de.wikipedia.org/wiki/CRISPR%2FCas-Methode",
+  "title": "CRISPR-Fehlerquelle",
+  "text": "CRISPR kann unbeabsichtigt DNA-Stellen außerhalb des Zielgens schneiden, sogenannte Off‑Target‑Effekte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biotechnologie",
+  "url": "https://de.wikipedia.org/wiki/CRISPR%2FCas-Methode",
+  "q": "Welches Problem besteht bei der CRISPR‑Technik?",
+  "a": [
+   "Off‑Target‑Effekte",
+   "Hohe Kosten",
+   "Nur für Pflanzen nutzbar",
+   "Erfordert Radioaktivität"
+  ],
+  "why": "Die Methode kann an falschen Genstellen schneiden, was die Genauigkeit einschränkt."
+ },
+ {
+  "t": "fact",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank",
+  "title": "EZB‑Sitz",
+  "text": "Die Europäische Zentralbank hat ihren Hauptsitz in Frankfurt am Main."
+ },
+ {
+  "t": "quiz",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Zentralbank",
+  "q": "Wo befindet sich die Europäische Zentralbank?",
+  "a": [
+   "Frankfurt am Main",
+   "Paris",
+   "Berlin",
+   "Brüssel"
+  ],
+  "why": "Frankfurt ist seit Gründung 1998 Standort der EZB."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/St._Marien_(Hof)",
+  "title": "Grenznähe der Marienkirche",
+  "text": "Die St‑Marien‑Kirche liegt nahe der Grenze zu Thüringen, Sachsen und Tschechien."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/St._Marien_(Hof)",
+  "q": "In welcher Stadt steht die St‑Marien‑Kirche?",
+  "a": [
+   "Hof",
+   "München",
+   "Köln",
+   "Dresden"
+  ],
+  "why": "Die Kirche ist die Hauptkirche von Hof im bayerischen Vogtland."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Speicher",
+  "title": "Verlorene Straßennamen",
+  "text": "Die Rosengasse und Rotkreuzgasse, einst Grenzen des Großen Speichers, existieren heute nicht mehr."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Speicher",
+  "q": "Welcher historische Hof stand in Frankfurt am Main?",
+  "a": [
+   "Der Große Speicher",
+   "Der Römerberg",
+   "Der Kaiserdom",
+   "Der Alte Opernhaus"
+  ],
+  "why": "Der Große Speicher war ein Patrizierhof mit viereckigem Innenhof."
+ },
+ {
+  "t": "fact",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Pyometra",
+  "title": "Häufige Hundekrankheit",
+  "text": "Pyometra ist eine eitrige Entzündung der Gebärmutter, die vor allem bei Hunden vorkommt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Pyometra",
+  "q": "Welches Tier ist am häufigsten von Pyometra betroffen?",
+  "a": [
+   "Hund",
+   "Katze",
+   "Kuh",
+   "Pferd"
+  ],
+  "why": "Die Erkrankung tritt überwiegend bei weiblichen Hunden auf."
+ },
+ {
+  "t": "fact",
+  "cat": "Spieltheorie",
+  "url": "https://de.wikipedia.org/wiki/Gefangenendilemma",
+  "title": "Unerwartete Kooperation",
+  "text": "Im Gefangenendilemma wählen rationale Spieler oft trotzdem kooperieren, obwohl das mathematisch riskanter ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Spieltheorie",
+  "url": "https://de.wikipedia.org/wiki/Gefangenendilemma",
+  "q": "Was passiert, wenn beide Gefangene im Dilemma schweigen?",
+  "a": [
+   "Sie erhalten die geringste Strafe",
+   "Beide gehen ins Gefängnis",
+   "Einer wird freigelassen",
+   "Beide erhalten die Höchststrafe"
+  ],
+  "why": "Schweigen führt zu einer milden Strafe für beide, weil keiner den anderen verrät."
+ },
+ {
+  "t": "fact",
+  "cat": "Genetik",
+  "url": "https://de.wikipedia.org/wiki/Desoxyribonukleins%C3%A4ure",
+  "title": "DNA‑Länge",
+  "text": "Ein einzelnes menschliches Chromosom enthält etwa 150 Millionen DNA‑Basenpaare – das entspricht etwa 5 cm langer Kette, zusammengerollt im Zellkern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Genetik",
+  "url": "https://de.wikipedia.org/wiki/Desoxyribonukleins%C3%A4ure",
+  "q": "Wofür dient die mRNA, die von DNA abgelesen wird?",
+  "a": [
+   "Als Bauplan für Proteine",
+   "Als Energiespeicher",
+   "Zur Zellteilung",
+   "Zur DNA‑Reparatur"
+  ],
+  "why": "mRNA überträgt die genetische Information von DNA zu den Ribosomen, wo Proteine synthetisiert werden."
+ },
+ {
+  "t": "fact",
+  "cat": "Manuskript",
+  "url": "https://de.wikipedia.org/wiki/Bamberg%2C_Staatsbibliothek%2C_Msc.Bibl.22",
+  "title": "Weltkulturerbe‑Manuskript",
+  "text": "Das Bamberg‑Manuskript aus dem Jahr 1000 ist seit 2003 Teil des deutschen Weltdokumentenerbes."
+ },
+ {
+  "t": "quiz",
+  "cat": "Manuskript",
+  "url": "https://de.wikipedia.org/wiki/Bamberg%2C_Staatsbibliothek%2C_Msc.Bibl.22",
+  "q": "Welches biblische Buch ist im Bamberg‑Manuskript mit Kommentar enthalten?",
+  "a": [
+   "Daniel",
+   "Jesaja",
+   "Psalmen",
+   "Offenbarung"
+  ],
+  "why": "Das Manuskript enthält das Hohe Lied Salomos und das Buch Daniel samt Kommentar."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Eisen",
+  "title": "Häufigstes Metall",
+  "text": "Eisen ist nach Aluminium das häufigste Metall in der Erdkruste."
+ },
+ {
+  "t": "quiz",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Eisen",
+  "q": "Welches Elementsymbol steht für Eisen?",
+  "a": [
+   "Fe",
+   "Ir",
+   "Es",
+   "En"
+  ],
+  "why": "Das chemische Symbol für Eisen ist Fe, von lateinisch \"Ferrum\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Mond",
+  "title": "Einziger Erdmond",
+  "text": "Der Mond ist der einzige natürliche Satellit, den die Erde besitzt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Mond",
+  "q": "Wie nennt man den Mond der Erde, um Verwechslungen zu vermeiden?",
+  "a": [
+   "Erdmond",
+   "Luna",
+   "Selen",
+   "Mond"
+  ],
+  "why": "Der Begriff \"Erdmond\" wird verwendet, um ihn von Monden anderer Planeten zu unterscheiden."
+ },
+ {
+  "t": "fact",
+  "cat": "Technikgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Deep_Blue",
+  "title": "Erster Sieg gegen den Weltmeister",
+  "text": "1996 schlug Deep Blue erstmals den amtierenden Schachweltmeister Garri Kasparow in einer regulären Partie – ein Meilenstein für Computer."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technikgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Deep_Blue",
+  "q": "Welches Unternehmen entwickelte Deep Blue?",
+  "a": [
+   "IBM",
+   "Microsoft",
+   "Apple",
+   "Google"
+  ],
+  "why": "Deep Blue wurde von Forschern bei IBM entwickelt."
+ },
+ {
+  "t": "fact",
+  "cat": "Informatik",
+  "url": "https://de.wikipedia.org/wiki/Hashfunktion",
+  "title": "Kleinere Zielmenge",
+  "text": "Eine Hashfunktion wandelt beliebig große Eingaben in feste, meist kürzere Hashwerte um – deshalb können verschiedene Eingaben denselben Wert ergeben."
+ },
+ {
+  "t": "quiz",
+  "cat": "Informatik",
+  "url": "https://de.wikipedia.org/wiki/Hashfunktion",
+  "q": "Was ist ein typisches Merkmal von Hashfunktionen?",
+  "a": [
+   "Sie sind nicht injektiv",
+   "Sie sind immer umkehrbar",
+   "Sie erzeugen längere Ausgaben",
+   "Sie benötigen keine Berechnung"
+  ],
+  "why": "Da die Zielmenge kleiner ist, können unterschiedliche Eingaben denselben Hashwert erhalten."
+ },
+ {
+  "t": "fact",
+  "cat": "Halbleitertechnik",
+  "url": "https://de.wikipedia.org/wiki/Thermische_Oxidation_von_Silizium",
+  "title": "Sehr hohe Temperaturen",
+  "text": "Bei der thermischen Oxidation von Silizium reagiert das Material erst ab über 1100 °C mit Sauerstoff zu einer Siliziumdioxidschicht."
+ },
+ {
+  "t": "quiz",
+  "cat": "Halbleitertechnik",
+  "url": "https://de.wikipedia.org/wiki/Thermische_Oxidation_von_Silizium",
+  "q": "Wie nennt man das Verfahren, das in wenigen Sekunden sehr dünne Oxidschichten erzeugt?",
+  "a": [
+   "Rapid Thermal Oxidation",
+   "Langzeitoxidation",
+   "Plasmasputtern",
+   "Chemisches Ätzen"
+  ],
+  "why": "Rapid Thermal Oxidation erzeugt Schichten dünner als 2 nm in kurzer Zeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Bombardier_Canadair_Regional_Jet",
+  "title": "Ende der Produktion",
+  "text": "Die Fertigung der Bombardier CRJ‑Flugzeuge wurde 2020 nach 1.945 gebauten Exemplaren eingestellt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Bombardier_Canadair_Regional_Jet",
+  "q": "Wie viele Passagiere kann die größte CRJ‑Variante transportieren?",
+  "a": [
+   "104",
+   "50",
+   "80",
+   "120"
+  ],
+  "why": "Die CRJ1000, die 2008 eingeführt wurde, bietet Platz für bis zu 104 Passagiere."
+ },
+ {
+  "t": "fact",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Babesiose_des_Hundes",
+  "title": "Zeckenübertragung",
+  "text": "Die Babesiose beim Hund wird durch Zeckenstiche übertragen und kann ohne Behandlung innerhalb weniger Tage tödlich verlaufen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Babesiose_des_Hundes",
+  "q": "Welche Therapie wird bei Babesiose beim Hund eingesetzt?",
+  "a": [
+   "Antiprotozoika",
+   "Antibiotika",
+   "Impfung",
+   "Chirurgie"
+  ],
+  "why": "Zur Bekämpfung der Babesia‑Erreger werden antiprotozoische Medikamente verwendet."
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:00:42.659Z",
+ "updated": "2026-12-17T21:17:44.184Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Ex-Verkehrsminister Scheuer verurteilt",
-     "text": "Das Landgericht Berlin verurteilte den Ex-Verkehrsminister wegen falscher Angaben im Untersuchungsausschuss zur gescheiterten Pkw-Maut zu einer Bewährungsstrafe.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
+     "title": "Investitionspflicht für Streamingdienste",
+     "text": "Der Bundestag beschloss eine Investitionspflicht für Streaminganbieter, damit Netflix, Amazon Prime und andere künftig Milliarden in deutsche Produktionen investieren müssen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Reformpaket für Mieterschutz beschlossen",
-     "text": "Der Bundestag hat ein Reformpaket verabschiedet, das strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möblierter Wohnungen vorsieht.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+     "title": "Rüstungsdeal mit Israel",
+     "text": "Die Bundeswehr schloss einen Rüstungsdeal mit Israel im Wert von rund 4,3 Milliarden Euro, der Lieferung und spätere Produktion von Raketen vorsieht.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Pflegebedürftige stark gestiegen",
-     "text": "Laut Statistischem Bundesamt waren Ende 2025 etwa 6,4 Millionen Menschen in Deutschland auf Pflege angewiesen, mehr als doppelt so viele wie 2015.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
+     "title": "Beschleunigter Glasfaserausbau",
+     "text": "Der Bundestag beschloss ein Reformpaket, das Genehmigungsverfahren verkürzt und Bürokratie abbaut, um den Ausbau von Glasfaser und Mobilfunk zu beschleunigen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "EU‑Gipfel: Ukraine‑Beitritt weiter vorangetrieben",
-     "text": "Die Staats- und Regierungschefs der EU einigten sich, die Beitrittsverhandlungen mit der Ukraine weiter zu verfolgen, obwohl ein Beitritt vor Kriegsende kaum vorstellbar ist.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "title": "Reform des britischen Oberhauses",
+     "text": "Premier Burnham plant, das britische Oberhaus durch einen gewählten Senat zu ersetzen, um das Parlament im Rahmen seines Zehnjahresplans zu reformieren.",
+     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Gefangenenaustausch zwischen Ukraine und Russland",
-     "text": "Zwischen den Kriegsparteien wurden erneut Hunderte von Kriegsgefangenen ausgetauscht; der bislang größte Austausch soll noch vor Weihnachten fortgesetzt werden.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+     "title": "EU‑Gipfel: Ukraine‑Beitritt",
+     "text": "Auf dem EU‑Gipfel einigten sich die Staats‑ und Regierungschefs, die Beitrittsverhandlungen mit der Ukraine weiter voranzutreiben, obwohl ein Beitritt vor Kriegsende politisch kaum vorstellbar ist.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Trump legt Veto gegen Epstein‑Gesetz ein",
-     "text": "US‑Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein‑Skandals eingelegt, ein seltener Vorgang, der den Druck auf ihn erhöhen könnte.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+     "title": "Senat überstimmt Trumps Veto zu Epstein‑Gesetz",
+     "text": "Der US‑Senat hat das Veto von Präsident Trump zum Epstein‑Gesetz überstimmt, sodass das Gesetz zur weiteren Aufarbeitung des Skandals in Kraft treten kann.",
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "US‑Beamter nach Schüssen auf Alex Pretti angeklagt",
-     "text": "Ein Grenzschutzbeamter wurde angeklagt, nachdem Alex Pretti bei einer Schießerei in den USA tödlich verwundet wurde, ein Fall, der die Debatte über ICE‑Einsätze neu entfachte.",
-     "url": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
+     "title": "Trumps Veto gegen Epstein‑Gesetz",
+     "text": "Präsident Trump legte ein Veto gegen ein Gesetz zur Freigabe weiterer Epstein‑Akten ein, ein seltener Vorgang, der den Druck auf ihn im Epstein‑Fall erhöht.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
      "source": "tagesschau"
     }
    ]
@@ -68,13 +68,13 @@
    "items": [
     {
      "title": "UN‑Soldaten bei israelischem Beschuss getötet",
-     "text": "Vier UN‑Soldaten wurden in Syrien bei einem israelischen Beschuss getötet; Israel bezeichnete das Ereignis als unbeabsichtigten Treffer, Syrien wirft einen Völkerrechtsbruch vor.",
+     "text": "In Syrien wurden vier UN‑Soldaten bei israelischem Beschuss getötet; Israel bezeichnete das Ereignis als unbeabsichtigten Treffer, Syrien wirft einen Völkerrechtsbruch vor.",
      "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Todesopfer nach Explosion in indischer Kohlemine steigen",
-     "text": "Nach einer schweren Explosion in einer indischen Kohlemine sind mindestens 18 Menschen tot, etwa 50 Bergleute wurden verschüttet.",
+     "title": "Explosion in indischer Kohlemine",
+     "text": "Nach einer schweren Explosion in einer indischen Kohlemine sind mindestens 18 Todesopfer gemeldet, wobei etwa 50 Bergleute verschüttet wurden und Sicherheitsmängel kritisiert werden.",
      "url": "https://www.tagesschau.de/ausland/asien/indien-explosion-kohlemine-todesopfer-100.html",
      "source": "tagesschau"
     }
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "US‑Senat billigt Verbot chinesischer Autos bis 2042",
-     "text": "Der US‑Kongress hat ein Verbot für chinesische Autos bis 2042 beschlossen, um die heimische Autobranche vor wachsender Konkurrenz zu schützen.",
-     "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Trump scheitert mit Veto gegen Epstein‑Gesetz",
+     "text": "Der US‑Kongress überstimmte Trumps Veto zum Epstein‑Gesetz, wodurch die Regierung weitere Epstein‑Akten freigeben muss.",
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Weihnachtsstimmung in der Ukraine trotz Krieg",
-     "text": "Trotz anhaltendem Beschuss und Stromausfällen bereiten sich die Ukrainer auf die Feiertage vor, wobei eine angekündigte vorübergehende Waffenruhe Hoffnung schenkt.",
-     "url": "https://www.dw.com/de/möge-ein-wunder-geschehen-weihnachtsstimmung-in-der-ukraine/a-80242617?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "EU droht TikTok mit Milliardenstrafe",
+     "text": "Die EU‑Kommission droht TikTok mit einer Milliarden‑Strafe, wenn das Unternehmen bis Mai keinen Plan zur Entfernung suchtfördernder Inhalte vorlegt.",
+     "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,34 +103,34 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Audi-Werk in USA genehmigt",
-     "text": "Der VW-Aufsichtsrat hat den Bau eines Audi-Werks in den USA beschlossen, wobei das Unternehmen auf Steuer‑ und Zollerleichterungen sowie staatliche Zuschüsse hofft.",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-werken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+     "title": "BGH-Urteil zu Cookie-Drittanbietern",
+     "text": "Der Bundesgerichtshof hat entschieden, dass Drittanbieter von Cookies haftbar gemacht werden können, wenn sie ohne Zustimmung der Nutzer Daten speichern.",
+     "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "ifo‑Index steigt leicht",
-     "text": "Die Stimmung in der deutschen Wirtschaft hat im Dezember erneut leicht zugelegt und erreicht den höchsten Wert seit Frühjahr 2023.",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "DAX startet über 25.000 Punkte",
-     "text": "Der DAX begann den Tag mit deutlichem Plus, getrieben von guten Halbleiter‑Aktien in den USA und steigenden Aufträgen in der deutschen Industrie.",
+     "title": "DAX erholt sich nach EZB‑Zinsanhebung",
+     "text": "Nach der erwarteten Zinsanhebung der EZB hält der DAX seine Gewinne und profitiert von starken Vorgaben an den US‑Börsen.",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Missbrauch von Kassenleistungen",
-     "text": "Dubiose Firmen senden Pflegebedürftigen teure Hilfsmittel wie Bettauflagen, was laut Recherchen von NDR, WDR und SZ im laufenden Jahr rund 720 Millionen Euro an Kassen kostet.",
-     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+     "title": "EZB erhöht Leitzins zum dritten Mal",
+     "text": "Die Europäische Zentralbank hat zum dritten Mal im Jahr den Leitzins angehoben, um einer erwarteten höheren Inflation im Euroraum entgegenzuwirken.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
      "source": "tagesschau"
     },
     {
-     "title": "Klage gegen RWE aus Peru",
-     "text": "Vier peruanische Kläger haben RWE wegen möglicher Flutgefahr durch einen Gletschersee verklagt und fordern Schadensersatz für den Schutz vor einer Flutkatastrophe.",
-     "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+     "title": "Tages‑ und Festgeldzinsen steigen",
+     "text": "Durch die höheren Leitzinsen geben Banken steigende Zinsen für Tages‑ und Festgeld weiter, was die Inflation wirksam bekämpfen soll.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
      "source": "tagesschau"
+    },
+    {
+     "title": "US‑Senat verbietet chinesische Autos bis 2042",
+     "text": "Der US‑Senat hat ein Verbot chinesischer Autos bis 2042 beschlossen, um die heimische Autobranche vor wachsender Konkurrenz zu schützen.",
+     "url": "https://www.dw.com/de/us-senat-billigt-verbot-chinesischer-autos-bis-2042/a-80248006?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
     }
    ]
   },
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Root-Lücke im Linux-Kernel entdeckt",
-     "text": "Seit 2018 existiert im Linux-Kernel eine ausnutzbare Root-Lücke, die Container-Ausbrüche ermöglicht.",
-     "url": "https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html",
-     "source": "Golem"
-    },
-    {
-     "title": "AWS FinOps‑Agent erweitert",
-     "text": "AWS erweitert die Preview seines FinOps‑Agents, der nun organisationsweite Kosten analysiert und per Chat beantwortet.",
-     "url": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Google begrenzt anonyme Suchergebnisse",
+     "text": "Google zeigt anonymen Nutzern nach 30 Treffern keine weiteren Ergebnisse mehr. Ohne Login endet die Suche automatisch.",
+     "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Microsoft‑Störung bei Office 365 und Teams",
-     "text": "Microsoft meldet erneute Anmeldeprobleme in OneDrive und Teams, die vor allem europäische Kunden betreffen.",
-     "url": "https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html",
-     "source": "Golem"
+     "title": "Ionos-Angriff gefährdet Ärztedaten",
+     "text": "Durch den Cyberangriff auf Ionos könnten Daten aus dem eLogbuch der Bundesärztekammer kompromittiert sein. Betroffene Ärztinnen und Ärzte befürchten Identitätsmissbrauch.",
+     "url": "https://www.heise.de/news/Nach-Ionos-Angriff-Betroffene-Aerzte-fuerchten-Identitaetsmissbrauch-11559846.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Googles Security‑KI Gemini Titanium",
-     "text": "Googles Gemini‑4‑Variante Titanium findet in einem 48‑Stunden‑Test über 100 Zero‑Day‑Exploits.",
-     "url": "https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html",
+     "title": "Ransomware belastet Gesundheitswesen stark",
+     "text": "Gesundheitseinrichtungen benötigen nach Ransomware-Angriffen fast vier Wochen für die Wiederherstellung. Der lange Zeitraum ist vor allem auf Personalmangel zurückzuführen.",
+     "url": "https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Airbus meldet kritische KI‑Sicherheitslücken",
+     "text": "Airbus hat 65 besonders kritische Sicherheitslücken in seiner Software identifiziert. Das Unternehmen muss die Reaktionszeiten weiter verkürzen, um die Risiken zu managen.",
+     "url": "https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html",
      "source": "Golem"
     }
    ]
@@ -169,21 +169,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "KI löst Beal‑Vermutung",
-     "text": "OpenAI veröffentlicht einen kürzeren Beweis für die Beal‑Vermutung und eröffnet damit neue Zugänge zu Fermats Satz.",
+     "title": "Wasserverbrauch von Rechenzentren pro KI‑Anfrage",
+     "text": "Rechenzentren verbrauchen große Mengen Wasser und Energie; OpenAI gibt nun den Wasserverbrauch pro KI‑Anfrage an. Experten halten die Zahlen für plausibel, aber wenig praktisch nutzbar.",
+     "url": "https://www.spektrum.de/news/rechenzentren-sind-zwei-teeloeffel-wasser-je-ki-anfrage-viel/2359231",
+     "source": "Spektrum"
+    },
+    {
+     "title": "KI beweist Beal‑Vermutung",
+     "text": "OpenAI hat mithilfe von KI einen Beweis für die Beal‑Vermutung veröffentlicht. Der Ansatz eröffnet zudem neue Verbindungen zu Fermats letztem Satz.",
      "url": "https://www.spektrum.de/news/mathematik-openai-knackt-beal-vermutung-und-grossen-satz-von-fermat/2359408",
      "source": "Spektrum"
     },
     {
-     "title": "Out‑of‑Africa‑Hypothese revidiert",
-     "text": "Archäologische Funde zeigen, dass Menschen vor rund 100 000 Jahren aus Afrika nach Arabien einwanderten, dort jedoch nicht lange blieben.",
+     "title": "Out‑of‑Africa‑Migration scheiterte am Klima",
+     "text": "Archäologische Funde zeigen, dass vor rund 100 000 Jahren Menschen aus Afrika die Arabische Halbinsel besiedelten. Die Gruppe blieb jedoch aufgrund klimatischer Bedingungen nur kurzzeitig.",
      "url": "https://www.spektrum.de/news/out-of-africa-these-praehistorische-siedler-scheiterten-am-klima/2359410",
-     "source": "Spektrum"
-    },
-    {
-     "title": "Hexenprozesse in Bamberg und Würzburg",
-     "text": "Vor 400 Jahren lösten gedruckte Schaurgeschichten in Bamberg und Würzburg eine der schwersten Hexenverfolgungswellen Europas aus.",
-     "url": "https://www.spektrum.de/news/hexenprozesse-in-wuerzburg-und-bamberg-ein-funke-tausend-feuer/2353335",
      "source": "Spektrum"
     }
    ]
@@ -193,102 +193,102 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 1.1285358704251403,
+    "change": 1.418585136470063,
     "date": "2026-12-17T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 1.20933476122711,
+    "change": 1.724061085552231,
     "date": "2026-12-17T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": 1.1695159998657,
-    "date": "2026-12-16T14:30:00.000Z"
+    "change": 3.1906719888291635,
+    "date": "2026-12-17T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": 1.4804118036680025,
-    "date": "2026-12-16T14:30:00.000Z"
+    "change": 4.143871809497401,
+    "date": "2026-12-17T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": -0.16831037373854496,
-    "date": "2026-12-17T01:30:00.000Z"
+    "change": -0.14955074206000063,
+    "date": "2026-12-16T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "AMD",
-    "change": 9.29796360364743,
-    "date": "2026-12-16T14:30:00.000Z",
-    "reason": "Deloitte kooperiert mit AMD im Bereich KI",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWHBxLU1oanNkc0FFUHQxMFJDaDBIc2Ewd1dxV3JGRU5pVHdQb2VTN3NrZWc3c0M4TjRQYnNDbDREU2FteUQ1YjRLa29MS1hBUjBjWVRCaG1YQVNyZ1ZjNXNvcktVSVFKZ3Z1ZVczVmg4MGxmS2l0TnNaOWRmVjhvRFk1dEdRTnJOM1lyenFKUzRyUkRjalQ2eTdHTmwtb0FXYlE?oc=5",
-    "source": "Börse Express"
-   },
-   {
-    "name": "Infineon",
-    "change": 5.521139239662176,
-    "date": "2026-12-17T08:00:00.000Z",
-    "reason": "Infineon erhöht Tempo bei Werken für Rechenzentren",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdEdJR0F1NG1kSUhOV0tMNmFISkZTUnZ0Z044NHp2dmtYUFkzVzFvakVCeW11Rms2a1Y3cWpfNFIxUU5CU1NZTE5QWGtmeklfamFXQnFrVTN0MzN5emM2U2JrRDllTGtmazF4X2c4ZFQzTk1ENHVmVE9WUEVDU0xXQzlVRTdtTFJTZU4xRUxEYXRRSzVwNXU3b1QyNTFEYWpLZm1tTzEwQVVPdw?oc=5",
-    "source": "Börse Express"
-   },
-   {
-    "name": "Siemens Energy",
-    "change": 5.169623375379628,
-    "date": "2026-12-17T08:00:00.000Z",
-    "reason": "Siemens Energy verzeichnet Rekord‑Auftragsbestand",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlpKTGhkREczZmZ4TUFLODN2MWRfaWU0MW9DY3p2dndzQlR2elhIS2VkWkJENzVnUEZZejNvZW5jeS1Mby1KVXZWMWxhWlkzdGpMbFk2SUVmV0hlNGphaG9wSUxoLWtlQzFYQnF0SWUwSWd0VXktd1JsZ1lOSllNNjRBd05iZkNldWN3bklmbnNBU2I1RlNaZFhwRlV1Mjcza3VRSg?oc=5",
-    "source": "XTB.com"
-   },
-   {
-    "name": "TSMC",
-    "change": 5.03764533250084,
-    "date": "2026-12-16T14:30:00.000Z",
+    "name": "Nvidia",
+    "change": 11.753735915511253,
+    "date": "2026-12-17T14:30:00.000Z",
     "reason": "",
     "headline": "",
     "url": null,
     "source": null
    },
    {
-    "name": "Bayer",
-    "change": -2.034149507168981,
-    "date": "2026-12-17T08:00:00.000Z",
+    "name": "AMD",
+    "change": 11.603032028246062,
+    "date": "2026-12-17T14:30:00.000Z",
+    "reason": "Wells Fargo hat AMD als Top‑Chip‑Pick für 2027 benannt.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMlkwd3l2eHhHWUZ6d2dTZmtpeWQxcmZXSVZmaXpxdi1qYjJoay1kdk03a1JZNVcxWlBtZVhzS2lzbXhtLW42Sll6RmNlZndNbFlzRzFKc3pZVXRoUTdPa0hNb0JzdzhJU3RiejRrQzB0T1ZfYWdsMm1ZMW1sd3NoVndKblZnMXBsUkJSYV9DeHh1SHFj?oc=5",
+    "source": "TIKR.com"
+   },
+   {
+    "name": "Intel",
+    "change": 9.207825696567973,
+    "date": "2026-12-17T14:30:00.000Z",
+    "reason": "Intel profitierte von der Chip‑Rally nach dem Toray‑Packaging‑Push.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVjVyZmxCb0tOWkdlc1Z3SWU5cHlaaENyQjlUZk5xemw0SjRzaWVCVTBYRXB5MVJIRkJlRHRqNmkzWVdZMEk1NmdqdHdJOVl4Nzl2WUI4NzM0RWV3d1ZNV2FGRjYzYmFsa19yZnQtVU1TOVdvNFZfWGJoTTNRUWk2Ylkzc3UtQnl5SW8zWV81c2w3T2paNmY4bk9xOTdvcWlxWmRXbzMyTWlTTUFwSF9mVExkcWI?oc=5",
+    "source": "TIKR.com"
+   },
+   {
+    "name": "Broadcom",
+    "change": 7.8656969317090875,
+    "date": "2026-12-17T14:30:00.000Z",
     "reason": "",
-    "headline": "Bayer-Aktie: Start mit deutlichem Minus in den Handel - WELT",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTFlyVl8taVZVWWlrNGhEMHBjXzBxSTBDRy1nTGM2NlhjZmdFWTMtSkpBLXNxOEFUVHNCdzRmaHZiVWRheUlvak9GODdPYmI5YjVkWkVnQmUyR3pObTEwTWNyaWpLdFFQUWxjcXRKS2xPRy1FLWVCWEhkMXlHYjBsUW9BYThyMkczNVR3R2FnTzFyLXA4UHVwWUFDZmpKbUhVQTZMeEU3OUp2MFJ3VExnWlFhRFhCMnFlcDRfc2tYUmp2RE0?oc=5",
-    "source": "WELT"
+    "headline": "Broadcom-Aktie: Ist SpaceX der fünfte Großkunde? Musk dementiert Bericht - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMFQyNW9PN195bUpYX0g4SFRGM2pLc2ZuRU8waFpkQWNhcm9qUDVuYXhiWUU3QWZ3VXo1UjJKYXY3d1ROSGRTR01lN2VSN3ZheVFwTm81V284NmFCQkR5NHExYzZYeDNhNDNkdUMxdUtMOVFrWUMtNEZ1dGkza0U3VWNtb3ViTzNTTzdMaFpNMXJRQnRpbFVoOUt5NzF0Vm42Q3VsRHFOUXh4NEIzZDlzSk5PMDZTU0tyb1k5Wm1XS1hpUmNBWUhEVExidzd6a0xrZEh3d3Vtc1ctTWNVazJJcDQ1bGowaGNlTmExNF9Tcm1SMG8?oc=5",
+    "source": "Finanzen.net"
+   },
+   {
+    "name": "Bayer",
+    "change": -1.634583188215255,
+    "date": "2026-12-17T08:00:00.000Z",
+    "reason": "Ein Gerichtsverfahren in Illinois wegen Saatgut belastet Bayer.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYUQ0YXRidGZyMUNjLUFJVkVCU3ZIUTYxQ0lscUpQQ0E5S2xGNzF1eGRCNTJGaENKNTRfeTdmcmNnVU1EbDFkY2lPUDhqMUxESzFTS3VyeGdkbElHVVJYbUVVU1hRMXU0THlRSVU2RHByU0Q0akVZWlJjbktvX0MzemRuLTNwb1BFbG43MjlVWWxKdlUtWU5sM2ZHblRWbkVTNWNJelNGSQ?oc=5",
+    "source": "Börse Express"
+   },
+   {
+    "name": "Adidas",
+    "change": -1.0348033415265356,
+    "date": "2026-12-17T08:00:00.000Z",
+    "reason": "Technische Probleme trüben die Rekordbilanz von adidas.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMkRQNnVpeWc1alJBZkhEdk9LUUhFdWRDWmJ3NktPQ25PR0pudFBZeWxJOW0xSWFCQVc1YjNTOVRQSWwwektVREd5eFF6anN3WkROdk1sdXE0dnlvV002UzZhTzZuYXYxYUlNVlZqeFNodUZLaVdBUkxjNW4zRm5ET0Vn?oc=5",
+    "source": "Börse Global"
    },
    {
     "name": "BMW",
-    "change": -1.4324695793502595,
+    "change": -0.6480236563275232,
     "date": "2026-12-17T08:00:00.000Z",
     "reason": "",
-    "headline": "E-Mobilität im Bundestag: Grüne fordern 4.000 Euro Kaufprämie und halten am Verbrenner-Aus fest – was heißt das für die Volkswagen Aktie? - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa045c2p4czhCbGJHUUd0dkFDRHhaYmRaQnZxeWR2M2lRZEJwOHNyRFB4dTFXdVBjTkZoUFZYeEVuMEg5OHhXSDRpdkQ0ZWF3LWdyR3lUZ3ZwWFdJVWlBUE9RVEZJRmZNWVM1a3l4dWZCQzdGN3k5Vkp5amVIZ1FXeTh2YVlmNHhPek1TeUJyLVhxQnAxaUVTWHNfSmpubHV3TnQycEx6VUNQOTA?oc=5",
-    "source": "AktienCheck.de"
+    "headline": "BMW Aktie: Siemens ist bei der Neuen Klasse an Bord - Börse Express",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkw3ZHdGSWlSdWVGSm9MR1VFb2xfbzZSX0ppY3RqYzVlMTNnOGZKbWM3aGJLTG1wVEV3V0ozWFNLTEVXbDZFOEZiSlUxNERQTnBmR0xfeVlQX2VNYWpsTmhiZmtieEpJYWlEejZFMndZYVZQc3pYd29PcFZmVXB1WThfelkxSTBvNzdwaXNiUW9keXc2TElEMVg4VXZMdDJtMzRJQg?oc=5",
+    "source": "Börse Express"
    },
    {
     "name": "Mercedes-Benz",
-    "change": -1.256484776846989,
+    "change": -0.532640512355198,
     "date": "2026-12-17T08:00:00.000Z",
-    "reason": "",
-    "headline": "Mercedes-Benz Group-Aktie: Mit leichtem Minus - WELT",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWFVxT1JEUlNwR0s1SGtmUHNuX0gyQXVfMm5pVTM4TjFHSTFsX3V4TVpVaC15WEdGcVNXaF8zX1p0VVRTMTBuQVFSRURIcnZaQ3VrN0xHc1FRODFDUjJJUmVudGhuTFBqY3RLWWxVRVlLWFozNnFmUXpQOWk3ZXVraGp4WnlKUzhJNUVaYzJxZnFoN2pCX3F1a3BqVm9pdnpZWExKeWxLQmZQSUg0UC16am95dEx5My13?oc=5",
-    "source": "WELT"
-   },
-   {
-    "name": "Volkswagen",
-    "change": -0.8047110033408966,
-    "date": "2026-12-17T08:00:00.000Z",
-    "reason": "Unklare Dividendenaussichten belasten die Volkswagen‑Aktie",
+    "reason": "Der US‑Kongress hat ein China‑Autoverbot bis 2042 beschlossen, was Mercedes‑Benz belastet.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHZodTFWVnlCMDhoU2FfMndhOGVTVXR0bFBKZkc3ZGF4a3QyWEdIbHpnaE5zek5RVmxqRDBFMjZzQjJfV2JUZ2NBN2JBSXN6VU5iT0pFYnR0TUt0aVMyNzZnZ1JmUGhfcjBOb1d4eDllY2xqeDRjMkhaSmxHV3Z1eHg3cTBFbHk3Z1J4bUNJb20tWlZpUzRj?oc=5",
-    "source": "sharedeals.de"
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGN5Y0NlUi1HbVc2YkludlZ3bXEzTDdESXJ0RDF1Wl95Tjh1UjVZc05GbGlyeERoYi15WHR0TENSYWxVYlhsSTlGd3FGMlRWTWFjM0NiVzFQQVFlUzNNQy1iT2xWa045UVY0VzBsbkxBODRHQXcxUkE0RDZDalFQbkJDSDFITXBzUHFfQUNvQ1kySElCNS1Cb05JdUZhVkhR?oc=5",
+    "source": "Goldesel.de"
    }
   ]
  }
