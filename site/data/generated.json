@@ -1353,5 +1353,380 @@
   "q": "Napoleon wurde 1815 zum Kaiser gekrönt.",
   "c": false,
   "why": "Er war bereits 1804 zum Kaiser gekrönt und verlor die Macht 1814."
+ },
+ {
+  "t": "fact",
+  "cat": "Kryptographie",
+  "url": "https://de.wikipedia.org/wiki/Asymmetrisches_Kryptosystem",
+  "title": "Öffentlicher Schlüssel",
+  "text": "Jeder kann den öffentlichen Schlüssel nutzen, aber nur der Besitzer des privaten Schlüssels kann die verschlüsselten Daten entschlüsseln."
+ },
+ {
+  "t": "tf",
+  "cat": "Kryptographie",
+  "url": "https://de.wikipedia.org/wiki/Asymmetrisches_Kryptosystem",
+  "q": "Asymmetrische Kryptosysteme benötigen keinen geheimen Schlüssel zwischen den Kommunikationspartnern.",
+  "c": true,
+  "why": "Der private Schlüssel bleibt geheim, der öffentliche Schlüssel ist frei zugänglich."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Fermi-Paradoxon",
+  "title": "Keine Aliens trotz Zeit",
+  "text": "Obwohl die Milchstraße Milliarden von Sternen und potenziell bewohnbare Planeten hat, haben wir bislang keinerlei außerirdische Signale gefunden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Fermi-Paradoxon",
+  "q": "Wer formulierte das Paradoxon, das die Abwesenheit von Aliens trotz hoher Wahrscheinlichkeit beschreibt?",
+  "a": [
+   "Enrico Fermi",
+   "Carl Sagan",
+   "Neil deGrasse Tyson",
+   "Stephen Hawking"
+  ],
+  "why": "Fermi stellte 1950 die Frage, warum wir keine Anzeichen außerirdischen Lebens sehen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Italiens",
+  "title": "Frühe Landwirtschaft",
+  "text": "Um 6100 v. Chr. brachten Seefahrer aus Südanatolien die erste Landwirtschaft nach Italien."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Italiens",
+  "q": "Die ersten Menschen in Italien lebten ausschließlich als Jäger und Sammler bis zum 6. Jahrtausend v. Chr.",
+  "c": true,
+  "why": "Erst mit der Einführung der Landwirtschaft änderten sich ihre Lebensweisen."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Herz-Lungen-Wiederbelebung",
+  "title": "Drei‑Minuten‑Grenze",
+  "text": "Nach etwa drei Minuten ohne Sauerstoff kann das Gehirn irreversible Schäden erleiden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Herz-Lungen-Wiederbelebung",
+  "q": "Wie heißt die Abkürzung für die Wiederbelebung von Herz und Lunge?",
+  "a": [
+   "CPR",
+   "HLW",
+   "AED",
+   "BLS"
+  ],
+  "why": "CPR steht für cardiopulmonary resuscitation, das englische Pendant zur HLW."
+ },
+ {
+  "t": "fact",
+  "cat": "Denkmäler",
+  "url": "https://de.wikipedia.org/wiki/Vietnam_Veterans_Memorial",
+  "title": "Spendenfinanziert",
+  "text": "Das Vietnam Veterans Memorial wurde ausschließlich aus privaten Spenden gebaut."
+ },
+ {
+  "t": "tf",
+  "cat": "Denkmäler",
+  "url": "https://de.wikipedia.org/wiki/Vietnam_Veterans_Memorial",
+  "q": "Das Memorial besteht aus einer Wand, drei Soldaten und einem Frauen‑Gedenkbereich.",
+  "c": true,
+  "why": "Diese drei Elemente bilden die Gedenkstätte in Washington, D.C."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Mikroprozessor",
+  "title": "Mikroprozessor‑Größe",
+  "text": "Ein Mikroprozessor ist ein winziger Computerchip, der alle Hauptfunktionen einer CPU auf wenigen Quadratzentimetern vereint."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Mikroprozessor",
+  "q": "Was ist ein Mikroprozessor?",
+  "a": [
+   "Ein integrierter Schaltkreis, der als CPU dient",
+   "Ein externer Speicherchip",
+   "Ein Kühlsystem für Computer",
+   "Ein Netzwerkrouter"
+  ],
+  "why": "Ein Mikroprozessor ist ein integrierter Schaltkreis, der die zentrale Rechenfunktion eines Computers übernimmt."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Therac-25",
+  "title": "Therac‑25‑Katastrophe",
+  "text": "Durch einen Softwarefehler verabreichte der Therac‑25 in den 1980ern tödliche Strahlendosen, obwohl er nur ein medizinisches Gerät war."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Therac-25",
+  "q": "Der Therac‑25 wurde wegen mechanischer Defekte außer Betrieb genommen.",
+  "c": false,
+  "why": "Der Unfall wurde durch Softwarefehler und mangelhafte Qualitätssicherung verursacht, nicht durch mechanische Defekte."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Weser",
+  "title": "Weser‑Quelle",
+  "text": "Die Weser entsteht erst, wenn die beiden Flüsse Werra und Fulda in Hann. Münden zusammenfließen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Weser",
+  "q": "Wo entsteht die Weser?",
+  "a": [
+   "In Hann. Münden, wo Werra und Fulda zusammenfließen",
+   "Am Meer bei Hamburg",
+   "Im Schwarzwald",
+   "Im Alpenvorland"
+  ],
+  "why": "Die Weser entsteht in Hann. Münden durch den Zusammenfluss von Werra und Fulda."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Ytterbium",
+  "title": "Ytterbiums‑Dichte",
+  "text": "Ytterbium ist trotz seiner Zugehörigkeit zu den Lanthanoiden überraschend leicht und hat die geringste Dichte in seiner Gruppe."
+ },
+ {
+  "t": "tf",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Ytterbium",
+  "q": "Ytterbium hat einen höheren Schmelzpunkt als die meisten anderen Lanthanoide.",
+  "c": false,
+  "why": "Im Gegensatz zu vielen Lanthanoiden hat Ytterbium einen niedrigeren Schmelz‑ und Siedepunkt."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Brillenb%C3%A4r",
+  "title": "Einziger Südamerika‑Bär",
+  "text": "Der Brillenbär ist der einzige Bär, der ausschließlich in Südamerika vorkommt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Brillenb%C3%A4r",
+  "q": "Warum heißt der Brillenbär so?",
+  "a": [
+   "Wegen seiner hellen Gesichtsfärbung",
+   "Weil er eine Brille trägt",
+   "Aufgrund seiner Vorliebe für Glas",
+   "Wegen seiner blauen Augen"
+  ],
+  "why": "Der Name stammt von der auffälligen hellen Färbung um die Augen, die an eine Brille erinnert."
+ },
+ {
+  "t": "fact",
+  "cat": "Energie",
+  "url": "https://de.wikipedia.org/wiki/ITER",
+  "title": "ITER‑Bauzeit",
+  "text": "Der ITER‑Reaktor wird seit 2007 in Südfrankreich gebaut – ein Projekt, das über 15 Jahre dauert, bevor er überhaupt Strom erzeugen kann."
+ },
+ {
+  "t": "quiz",
+  "cat": "Energie",
+  "url": "https://de.wikipedia.org/wiki/ITER",
+  "q": "Welches Prinzip nutzt der ITER‑Reaktor?",
+  "a": [
+   "Tokamak",
+   "Fusionslaser",
+   "Kernspaltung",
+   "Solarzelle"
+  ],
+  "why": "ITER beruht auf dem Tokamak‑Prinzip, bei dem ein magnetisches Feld das Plasma einschließt."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Unicode",
+  "title": "Unicode‑Umfang",
+  "text": "Unicode 18.0 enthält exakt 172 808 unterschiedliche Zeichen – mehr als die meisten Menschen je sehen werden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Unicode",
+  "q": "Wie viele moderne und alte Schriften berücksichtigt Unicode?",
+  "a": [
+   "168",
+   "42",
+   "256",
+   "1024"
+  ],
+  "why": "Das Unicode‑Konsortium hat 168 verschiedene Schriften in den Standard aufgenommen."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft_der_Amateure",
+  "title": "Amateur‑Nationalteam",
+  "text": "Die deutsche Amateur‑Fußballnationalmannschaft bestand ausschließlich aus nicht‑professionellen Spielern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballnationalmannschaft_der_Amateure",
+  "q": "Welche Art von Spielern stellte die deutsche Amateur‑Nationalmannschaft?",
+  "a": [
+   "Nicht‑professionelle",
+   "Profis",
+   "Jugendliche",
+   "Ausländische"
+  ],
+  "why": "Nur Spieler ohne Profivertrag durften für das Amateurteam spielen."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Korsetttierchen",
+  "title": "Korsettträger",
+  "text": "Der Name Loricifera bedeutet wörtlich „Korsettträger“ und beschreibt winzige Meeresbewohner mit einem harten Panzer."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Korsetttierchen",
+  "q": "Zu welcher Gruppe gehören die Korsetttierchen?",
+  "a": [
+   "Ecdysozoa",
+   "Chordata",
+   "Mollusca",
+   "Arthropoda"
+  ],
+  "why": "Loricifera werden den Häutungstieren (Ecdysozoa) zugeordnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Anton_Bruckner",
+  "title": "Späte Anerkennung",
+  "text": "Anton Bruckner wurde erst spät von Zeitgenossen gewürdigt, obwohl er zu den einflussreichsten Komponisten der Romantik zählt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Anton_Bruckner",
+  "q": "In welcher Epoche wirkte Anton Bruckner?",
+  "a": [
+   "Romantik",
+   "Barock",
+   "Klassik",
+   "Moderne"
+  ],
+  "why": "Bruckner komponierte im 19. Jahrhundert, der Romantik‑Zeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Dotcom-Blase",
+  "title": "Platzen der Dotcom-Blase",
+  "text": "Im März 2000 platzte die Dotcom-Blase und ließ viele Kleinanleger in Industrieländern ihr Vermögen verlieren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Dotcom-Blase",
+  "q": "Welches Jahr markierte das Platzen der Dotcom-Blase?",
+  "a": [
+   "2000",
+   "1995",
+   "2005",
+   "2010"
+  ],
+  "why": "Die Blase platzte im März 2000 und verursachte erhebliche Verluste."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Westliche_Honigbiene",
+  "title": "Bienen als Staatstiere",
+  "text": "Die Westliche Honigbiene bildet komplexe Staaten, in denen jede Biene eine feste Aufgabe hat."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Westliche_Honigbiene",
+  "q": "Wie nennt man die Westliche Honigbiene im Oberdeutschen?",
+  "a": [
+   "Imme",
+   "Biene",
+   "Honigbiene",
+   "Apis"
+  ],
+  "why": "Im Oberdeutschen wird die Westliche Honigbiene oft \"Imme\" genannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Brandenburg_(Spezialeinheit)",
+  "title": "Brandenburger hinter feindlichen Linien",
+  "text": "Brandenburger führten überraschende Angriffe und Hinterhalte hinter feindlichen Linien im Zweiten Weltkrieg durch."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Brandenburg_(Spezialeinheit)",
+  "q": "Welcher Zweck stand bei den Brandenburgern im Vordergrund?",
+  "a": [
+   "Operationen hinter feindlichen Linien",
+   "Luftaufklärung",
+   "Panzerunterstützung",
+   "Marineoperationen"
+  ],
+  "why": "Ihre Hauptaufgabe war das Durchführen von Operationen hinter feindlichen Linien."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Samoanische_Rugby-Union-Nationalmannschaft",
+  "title": "Rugby als Nationalsport Samoas",
+  "text": "In Samoa ist Rugby Union die beliebteste Sportart und gilt als Nationalsport."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Samoanische_Rugby-Union-Nationalmannschaft",
+  "q": "Wie heißt das Rugbyteam Samoas umgangssprachlich?",
+  "a": [
+   "Manu Samoa",
+   "Samoa Warriors",
+   "Pacific Eagles",
+   "Island Lions"
+  ],
+  "why": "Der Spitzname des Teams ist \"Manu Samoa\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Richard_Foerster_(Altphilologe)",
+  "title": "Foerster und die Laokoon-Gruppe",
+  "text": "Richard Foerster ist für seine Arbeiten zur berühmten antiken Skulptur Laokoon-Gruppe bekannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Richard_Foerster_(Altphilologe)",
+  "q": "Welcher antike Redner stand im Fokus von Foersters Editionen?",
+  "a": [
+   "Libanios",
+   "Chorikios",
+   "Demosthenes",
+   "Cicero"
+  ],
+  "why": "Foerster veröffentlichte bedeutende Ausgaben der Werke des spätantiken Rhetors Libanios."
  }
 ]

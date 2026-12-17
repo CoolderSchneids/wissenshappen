@@ -1,5 +1,5 @@
 {
- "time": "2026-12-16T23:27:32.082Z",
+ "time": "2026-12-17T11:00:42.659Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,29 +8,27 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 76,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 22,
-  "https://rss.dw.com/xml/rss-de-eco": 9,
-  "https://www.heise.de/rss/heise-atom.xml": 153,
+  "https://rss.dw.com/xml/rss-de-all": 77,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 26,
+  "https://rss.dw.com/xml/rss-de-eco": 8,
+  "https://www.heise.de/rss/heise-atom.xml": 156,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 39,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 59,
-  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 30,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 40,
-  "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 36,
-  "https://news.google.com/rss/search?q=%22Siemens%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 59,
-  "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 76
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 64,
+  "https://news.google.com/rss/search?q=%22Infineon%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 62,
+  "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 74,
+  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": "HTTP 429",
+  "https://news.google.com/rss/search?q=%22Bayer%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 97,
+  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 55,
+  "https://news.google.com/rss/search?q=%22Mercedes-Benz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 59,
+  "https://news.google.com/rss/search?q=%22Volkswagen%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100
  },
  "stocks": {
   "cnbc": "HTTP 404",
   "geladen": 30
  },
- "errors": [
-  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera"
- ],
+ "errors": [],
  "cardsAdded": 40,
  "pool": {
   "themen": 111,
