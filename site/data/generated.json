@@ -2113,5 +2113,390 @@
    "Chirurgie"
   ],
   "why": "Zur Bekämpfung der Babesia‑Erreger werden antiprotozoische Medikamente verwendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hanse",
+  "title": "Hanse‑Handelspower",
+  "text": "Die Hanse verband über 200 Städte und kontrollierte im Mittelalter fast den gesamten Seehandel im Nordmeer."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hanse",
+  "q": "Die Hanse bestand nur aus deutschen Kaufleuten.",
+  "c": false,
+  "why": "Auch Händler aus Dänemark, Schweden und anderen Küstenregionen gehörten zur Hanse."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Schwarzer_Donnerstag",
+  "title": "Schwarzer Donnerstag",
+  "text": "Der Börsencrash 1929 begann an einem Donnerstag, nicht am Freitag, obwohl er in Europa oft so genannt wird."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Schwarzer_Donnerstag",
+  "q": "Welches Jahr markiert den Beginn der Great Depression?",
+  "a": [
+   "1929",
+   "1914",
+   "1939",
+   "1945"
+  ],
+  "why": "Der Crash am 24. Oktober 1929 löste die weltweite Wirtschaftskrise aus."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Volksstaat_W%C3%BCrttemberg",
+  "title": "Unblutige Revolution",
+  "text": "Württemberg wurde 1918 ohne Blutvergießen von einem Königreich in einen freien Volksstaat umgewandelt."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Volksstaat_W%C3%BCrttemberg",
+  "q": "Württemberg blieb nach 1919 ein Königreich.",
+  "c": false,
+  "why": "Die Verfassung von 1919 ersetzte das Königreich durch die demokratische Republik \"Freier Volksstaat\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Hummeln",
+  "title": "Wehrstachel bei Hummeln",
+  "text": "Nur weibliche Hummeln besitzen einen Stachel, den sie zur Verteidigung einsetzen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Hummeln",
+  "q": "In welchen Klimazonen sind Hummeln vorwiegend zu finden?",
+  "a": [
+   "gemäßigte und kühle Regionen der Nordhalbkugel",
+   " tropische Regenwälder",
+   " Wüstenregionen",
+   " antarktische Eisflächen"
+  ],
+  "why": "Hummeln bevorzugen kühlere, gemäßigte Lebensräume, besonders in Nordamerika und Europa."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Sauerland",
+  "title": "Rothaargebirge‑Spitze",
+  "text": "Das Rothaargebirge im Sauerland beherbergt die höchsten Berge der Region, etwa 843 Meter hoch."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Sauerland",
+  "q": "Das Sauerland liegt ausschließlich in Hessen.",
+  "c": false,
+  "why": "Das Sauerland liegt hauptsächlich in Westfalen, teilweise erstreckt es sich nach Hessen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kalter_Krieg",
+  "title": "Kalter Krieg ohne direkte Schlacht",
+  "text": "Trotz atomarer Aufrüstung kam es nie zu einem direkten Gefecht zwischen USA und Sowjetunion."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kalter_Krieg",
+  "q": "Welcher Konflikt war ein Stellvertreterkrieg im Kalten Krieg?",
+  "a": [
+   "Vietnamkrieg",
+   "Kalter Krieg",
+   "Mauerfall",
+   "Sputnik"
+  ],
+  "why": "Der Vietnamkrieg war ein typischer Stellvertreterkrieg, bei dem die Supermächte ihre Interessen über lokale Kräfte ausspielten."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/ARPANET",
+  "title": "ARPANET als Internet‑Vorgänger",
+  "text": "ARPANET, 1968 gestartet, war das erste paketvermittelte Netzwerk und legte das Fundament für das heutige Internet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/ARPANET",
+  "q": "Welcher Institution gehörte die Entwicklung des ARPANET an?",
+  "a": [
+   "MIT",
+   "NASA",
+   "UNESCO",
+   "WHO"
+  ],
+  "why": "Das Massachusetts Institute of Technology (MIT) war maßgeblich an der frühen Entwicklung des ARPANET beteiligt."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Notation_(Musik)",
+  "title": "Notenschrift vor Aufnahmen",
+  "text": "Vor der Tonaufnahme war Notenschrift die einzige Möglichkeit, Musik dauerhaft zu bewahren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Notation_(Musik)",
+  "q": "Was dokumentiert die musikalische Notation?",
+  "a": [
+   "Tonhöhe, Dauer und Lautstärke",
+   "Farbpalette",
+   "Kochrezepte",
+   "Astronomische Daten"
+  ],
+  "why": "Noten erfassen die wesentlichen Parameter von Klang: Höhe, Länge und Lautstärke."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Beyk%C3%B6y-Texte",
+  "title": "Beyköy‑Texte meist Fälschungen",
+  "text": "Nur die 1889 entdeckte Inschrift aus dem 13. Jahrhundert gilt als authentisch; der Rest ist wahrscheinlich modern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Beyk%C3%B6y-Texte",
+  "q": "Wo wurden die Beyköy‑Texte gefunden?",
+  "a": [
+   "Westanatolien",
+   "Südamerika",
+   "Australien",
+   "Skandinavien"
+  ],
+  "why": "Die Texte stammen aus der Region Westanatolien, nördlich von Afyonkarahisar."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Bahnhof_Anklam",
+  "title": "Eröffnung 1863",
+  "text": "Der Bahnhof Anklam nahm am 16. März 1863 den Betrieb mit der Angermünde‑Stralsunder Eisenbahn auf."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Bahnhof_Anklam",
+  "q": "In welchem deutschen Bundesland liegt der Bahnhof Anklam?",
+  "a": [
+   "Mecklenburg‑Vorpommern",
+   "Bayern",
+   "Sachsen",
+   "Hessen"
+  ],
+  "why": "Anklam liegt im Land Mecklenburg‑Vorpommern an der Ostsee."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Jahr-2000-Problem",
+  "title": "Y2K‑Bug",
+  "text": "Viele Computer speicherten das Jahr nur mit zwei Ziffern, sodass 1999 plötzlich zu 1900 wurde und Systeme fehlerhaft reagierten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Jahr-2000-Problem",
+  "q": "Welches Datum war die Hauptangst beim Y2K‑Problem?",
+  "a": [
+   "31. Dezember 1999",
+   "1. Januar 2000",
+   "31. Dezember 2000",
+   "1. Januar 1999"
+  ],
+  "why": "Der Bug sollte am Jahreswechsel 1999/2000 auftreten, weil Systeme das neue Jahrhundert nicht korrekt verarbeiteten."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Electoral_College",
+  "title": "538 Wahlleute",
+  "text": "Das Electoral College besteht aus exakt 538 Wahlleuten – die Summe aus 435 Abgeordneten, 100 Senatoren und 3 Wahlleuten des District of Columbia."
+ },
+ {
+  "t": "quiz",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Electoral_College",
+  "q": "Wie viele Wahlleute hat das US‑Electoral College?",
+  "a": [
+   "538",
+   "435",
+   "500",
+   "600"
+  ],
+  "why": "538 ergibt sich aus 435 Abgeordneten, 100 Senatoren und 3 Wahlleuten für Washington, D.C."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Nagel-Schreckenberg-Modell",
+  "title": "Einfaches Verkehrsmodell",
+  "text": "Das Nagel‑Schreckenberg‑Modell nutzt nur wenige Regeln, um Staus und Verkehrsfluss realistisch zu simulieren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Nagel-Schreckenberg-Modell",
+  "q": "In welchem Jahr wurde das Nagel‑Schreckenberg‑Modell veröffentlicht?",
+  "a": [
+   "1992",
+   "1985",
+   "2000",
+   "1978"
+  ],
+  "why": "Das Modell wurde 1992 von Kai Nagel und Michael Schreckenberg vorgestellt."
+ },
+ {
+  "t": "fact",
+  "cat": "Soziologie",
+  "url": "https://de.wikipedia.org/wiki/Organisationskultur",
+  "title": "Kultur im Unternehmen",
+  "text": "Organisationskultur umfasst geteilte Werte, Normen und Verhaltensweisen, die das tägliche Arbeiten prägen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Soziologie",
+  "url": "https://de.wikipedia.org/wiki/Organisationskultur",
+  "q": "Welcher Begriff wird synonym zu Organisationskultur verwendet?",
+  "a": [
+   "Unternehmenskultur",
+   "Betriebsrat",
+   "Finanzstruktur",
+   "Produktpalette"
+  ],
+  "why": "Unternehmenskultur beschreibt dasselbe Konzept wie Organisationskultur."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Maria_I._(England)",
+  "title": "Maria I. – die Blutige",
+  "text": "Maria I. ließ über 300 protestantische Adlige hinrichten, was ihr den Beinamen „die Blutige“ einbrachte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Maria_I._(England)",
+  "q": "Welcher Titel wurde Maria I. wegen ihrer Religionspolitik gegeben?",
+  "a": [
+   "die Blutige",
+   "die Friedliche",
+   "die Weitblickende",
+   "die Kluge"
+  ],
+  "why": "Durch die Verfolgung von Protestanten erhielt sie den spöttischen Beinamen „die Blutige“."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Exoplanet",
+  "title": "Exoplanet-Entdeckung",
+  "text": "Der erste bestätigte Exoplanet wurde 1992 um einen Pulsar gefunden, nicht um einen Stern wie die Sonne."
+ },
+ {
+  "t": "quiz",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Exoplanet",
+  "q": "Welcher Himmelskörper war der erste, um den ein Exoplanet entdeckt wurde?",
+  "a": [
+   "Ein Pulsar",
+   "Ein roter Riese",
+   "Ein brauner Zwerg",
+   "Ein weißer Zwerg"
+  ],
+  "why": "1992 fand man den Planeten um den Pulsar PSR B1257+12, bevor Sterne im Fokus standen."
+ },
+ {
+  "t": "fact",
+  "cat": "Technologie",
+  "url": "https://de.wikipedia.org/wiki/Mooresches_Gesetz",
+  "title": "Mooresche Überraschung",
+  "text": "Moores Vorhersage gilt seit über 50 Jahren, obwohl die Transistorgröße inzwischen an physikalische Grenzen stößt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technologie",
+  "url": "https://de.wikipedia.org/wiki/Mooresches_Gesetz",
+  "q": "Wie oft verdoppelt sich laut Moores Gesetz die Transistorzahl typischerweise?",
+  "a": [
+   "12 bis 24 Monate",
+   "Alle 5 Jahre",
+   "Einmal pro Jahrzehnt",
+   "Nie"
+  ],
+  "why": "Die Verdopplungszeit wird meist mit 12, 18 oder 24 Monaten angegeben."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/3._Sinfonie_(Schumann)",
+  "title": "Rheinische Inspiration",
+  "text": "Schumanns 3. Sinfonie wurde von der Aussicht auf den Kölner Dom inspiriert, nicht nur vom Umzug."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/3._Sinfonie_(Schumann)",
+  "q": "Welcher Ort beeinflusste Schumanns 3. Sinfonie besonders?",
+  "a": [
+   "Der Kölner Dom",
+   "Die Berliner Philharmonie",
+   "Der Pariser Eiffelturm",
+   "Der Wiener Stephansdom"
+  ],
+  "why": "Schumann nannte den Dom als Bildquelle für die lebensfrohe Stimmung."
+ },
+ {
+  "t": "fact",
+  "cat": "Audio",
+  "url": "https://de.wikipedia.org/wiki/Mikrofon",
+  "title": "Hydrofon-Name",
+  "text": "Mikrofone, die unter Wasser funktionieren, heißen Hydrofone – ein spezieller Begriff, den viele nicht kennen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Audio",
+  "url": "https://de.wikipedia.org/wiki/Mikrofon",
+  "q": "Wie nennt man ein Mikrofon, das unter Wasser Schall aufnimmt?",
+  "a": [
+   "Hydrofon",
+   "Unterwasserlautsprecher",
+   "Aquamarin",
+   "Wassermikro"
+  ],
+  "why": "Hydrofone wandeln Wasserschall in elektrische Signale um."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Todesfuge",
+  "title": "Paradoxe Chiffren",
+  "text": "In Celans \"Todesfuge\" steht die Zeile „Schwarze Milch der Frühe“, ein scheinbarer Widerspruch, der das Grauen andeutet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Todesfuge",
+  "q": "Welches Bild verwendet Celan in der \"Todesfuge\" als paradoxen Hinweis?",
+  "a": [
+   "Schwarze Milch der Frühe",
+   "Rote Sonne des Abends",
+   "Grüner Himmel des Morgens",
+   "Blaue Erde des Nachts"
+  ],
+  "why": "Die ungewöhnliche Kombination verdeckt das Thema, bleibt aber eindringlich."
  }
 ]
