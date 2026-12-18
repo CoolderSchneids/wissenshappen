@@ -1,5 +1,5 @@
 {
- "time": "2026-12-18T10:37:58.413Z",
+ "time": "2026-12-18T21:12:55.894Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,32 +8,28 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 83,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 22,
+  "https://rss.dw.com/xml/rss-de-all": 85,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 20,
   "https://rss.dw.com/xml/rss-de-eco": 9,
-  "https://www.heise.de/rss/heise-atom.xml": 156,
+  "https://www.heise.de/rss/heise-atom.xml": 150,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 38,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 66,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 32,
-  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 63,
-  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 37,
+  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 86,
+  "https://news.google.com/rss/search?q=%22Infineon%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 81,
+  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 49,
+  "https://news.google.com/rss/search?q=%22Microsoft%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 80,
   "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Volkswagen%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100
+  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 38
  },
  "stocks": {
   "cnbc": "HTTP 404",
   "geladen": 30
  },
- "errors": [
-  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera"
- ],
+ "errors": [],
  "cardsAdded": 40,
  "pool": {
   "themen": 111,
-  "ausgezeichnet": 7523
+  "ausgezeichnet": 7525
  }
 }

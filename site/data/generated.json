@@ -2498,5 +2498,365 @@
    "Blaue Erde des Nachts"
   ],
   "why": "Die ungewöhnliche Kombination verdeckt das Thema, bleibt aber eindringlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Algorithmus",
+  "url": "https://de.wikipedia.org/wiki/Dijkstra-Algorithmus",
+  "title": "Ursprung des Namens",
+  "text": "Dijkstra benannte den Algorithmus nach sich selbst, weil er 1956 die Idee für das kürzeste‑Pfad‑Problem entwickelte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Algorithmus",
+  "url": "https://de.wikipedia.org/wiki/Dijkstra-Algorithmus",
+  "q": "Welches Prinzip nutzt Dijkstras Algorithmus?",
+  "a": [
+   "gieriges Vorgehen",
+   "Zufallsauswahl",
+   "Backtracking",
+   "Dynamische Programmierung"
+  ],
+  "why": "Der Algorithmus wählt stets den momentan kürzesten bekannten Weg, ein typisches Greedy‑Verfahren."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Gravitationswelle",
+  "title": "Erste Vorhersage",
+  "text": "Henri Poincaré erwähnte 1905 bereits die Möglichkeit von Gravitationswellen, lange bevor Einstein sie 1916 vorhersagte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Gravitationswelle",
+  "q": "Wie wirken sich Gravitationswellen auf Raum und Zeit aus?",
+  "a": [
+   "Sie dehnen und stauchen sie",
+   "Sie erwärmen sie",
+   "Sie färben sie rot",
+   "Sie lassen sie verschwinden"
+  ],
+  "why": "Wellen strecken und stauchen kurzzeitig Abstände, also Raum und Zeit selbst."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Helgoland",
+  "title": "Zerfall der Hauptinsel",
+  "text": "Die ursprüngliche Hauptinsel Helgolands zerbrach 1721 bei einer Flut, sodass nur noch die heutige Düne übrig blieb."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Helgoland",
+  "q": "Wie viele Einwohner hat die Gemeinde Helgoland?",
+  "a": [
+   "1297",
+   "5000",
+   "250",
+   "8000"
+  ],
+  "why": "Die offizielle Einwohnerzahl beträgt 1 297."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+  "title": "Vom Pfalzort zur Finanzmetropole",
+  "text": "Frankfurt entwickelte sich von einer mittelalterlichen Kaiserpfalz zu einer der führenden Bankenmetropolen Europas."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_von_Frankfurt_am_Main",
+  "q": "Welches Bauwerk markierte den frühen Frankfurter Ursprung?",
+  "a": [
+   "Der Römerberg",
+   "Der Fernsehturm",
+   "Der Palmengarten",
+   "Der Hauptbahnhof"
+  ],
+  "why": "Der Römerberg mit seiner Furt und dem Domhügel war das Gründungszentrum."
+ },
+ {
+  "t": "fact",
+  "cat": "Bauwerk",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Oberhausen",
+  "title": "Namensgeber des Bahnhofs",
+  "text": "Der Bahnhof, 1846 gebaut und 1847 eröffnet, gab dem späteren Ort Oberhausen seinen Namen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Bauwerk",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Oberhausen",
+  "q": "In welchem Stil ist Schloss Oberhausen gebaut?",
+  "a": [
+   "Klassizistisch",
+   "Gotisch",
+   "Barock",
+   "Renaissance"
+  ],
+  "why": "Das Schloss ist ein klassizistisches Bauwerk aus der Mitte des 19. Jahrhunderts."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Compiler",
+  "title": "Compiler‑Übersetzer",
+  "text": "Ein Compiler verwandelt Quellcode sofort in ausführbaren Maschinencode – anders als ein Interpreter, der Zeile für Zeile arbeitet."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Compiler",
+  "q": "Ein Compiler erzeugt direkt ausführbaren Maschinencode.",
+  "c": true,
+  "why": "Der Compiler übersetzt den gesamten Quellcode in Maschinencode, der vom Prozessor ohne weitere Interpretation ausgeführt werden kann."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Placebo",
+  "title": "Placebo‑Effekt",
+  "text": "Ein Placebo enthält keinen wirksamen Wirkstoff, kann aber durch Erwartungshaltung gesundheitliche Verbesserungen auslösen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Placebo",
+  "q": "Was ist ein Placebo?",
+  "a": [
+   "Ein Scheinmedikament ohne wirksamen Wirkstoff",
+   "Ein starkes Schmerzmittel",
+   "Ein Antibiotikum",
+   "Ein Impfstoff"
+  ],
+  "why": "Ein Placebo ist ein Scheinmedikament, das keinen relevanten Wirkstoff enthält, aber durch Erwartungshaltung wirken kann."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Guadalcanal_(Schiff%2C_1943)",
+  "title": "U‑505‑Kaperung",
+  "text": "Die USS Guadalcanal kaperte 1944 das deutsche U‑Boot U 505 – die erste US‑Kaperung seit 1815."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Guadalcanal_(Schiff%2C_1943)",
+  "q": "Die Guadalcanal war ein Geleitflugzeugträger der Casablanca‑Klasse.",
+  "c": true,
+  "why": "Die USS Guadalcanal (CVE‑60) gehörte zur Casablanca‑Klasse und diente 1943‑1946 als Geleitflugzeugträger."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Triple-Osteotomie",
+  "title": "Triple‑Osteotomie",
+  "text": "Bei der Triple‑Osteotomie werden alle drei Beckenknochen durchtrennt, um Hüftdysplasie zu korrigieren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Triple-Osteotomie",
+  "q": "Wie viele Knochen werden bei einer Triple‑Osteotomie durchtrennt?",
+  "a": [
+   "Drei",
+   "Zwei",
+   "Vier",
+   "Fünf"
+  ],
+  "why": "Der Name ‚Triple‘ bezieht sich darauf, dass alle drei Beckenknochen geschnitten werden."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Mathematik_in_der_Bl%C3%BCtezeit_des_Islam",
+  "title": "Islamische Mathematik‑Blüte",
+  "text": "Im 8.‑13. Jahrhundert erweiterten islamische Gelehrte antike griechische und indische Mathematik um zahlreiche neue Konzepte."
+ },
+ {
+  "t": "tf",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Mathematik_in_der_Bl%C3%BCtezeit_des_Islam",
+  "q": "Al‑Chwarizmi war ein bedeutender Mathematiker der islamischen Blütezeit.",
+  "c": true,
+  "why": "Al‑Chwarizmi zählt zu den wichtigsten Mathematikern dieser Epoche und prägte die Algebra."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Tiefseerinne",
+  "title": "Tiefseegräben",
+  "text": "Der Marianengraben ist mit 11.034 m die tiefste natürlich vorkommende Stelle der Erdoberfläche."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Tiefseerinne",
+  "q": "Tiefseerinnen sind immer breiter als 10 km.",
+  "c": false,
+  "why": "Sie sind meist schmal, nicht breit."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Supraleiter",
+  "title": "Supraleitung entdeckt",
+  "text": "1911 entdeckte Heike Kamerlingh Onnes, dass manche Materialien bei niedriger Temperatur keinen elektrischen Widerstand mehr haben."
+ },
+ {
+  "t": "tf",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Supraleiter",
+  "q": "Supraleiter leiten Strom ohne Energieverlust.",
+  "c": true,
+  "why": "Ihr Widerstand wird praktisch null."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Landesb%C3%BChne_Niedersachsen_Nord",
+  "title": "Landesbühne Nord",
+  "text": "Die Landesbühne Niedersachsen Nord reist seit den 1950ern durch Ostfriesland, das Emsland und das Oldenburger Münsterland."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Landesb%C3%BChne_Niedersachsen_Nord",
+  "q": "Die LBNN hat nur einen festen Spielort.",
+  "c": false,
+  "why": "Sie spielt an vielen Orten in einer Region von 720.000 Menschen."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Geraniol",
+  "title": "Geraniol in Pflanzen",
+  "text": "Geraniol, ein Monoterpen‑Alkohol, kommt in hohen Konzentrationen in ätherischen Ölen von Zitronengräsern vor."
+ },
+ {
+  "t": "tf",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Geraniol",
+  "q": "Geraniol ist ein gesättigter Kohlenwasserstoff.",
+  "c": false,
+  "why": "Es ist ein ungesättigter Monoterpen‑Alkohol."
+ },
+ {
+  "t": "fact",
+  "cat": "Anatomie",
+  "url": "https://de.wikipedia.org/wiki/Vagina_des_Menschen",
+  "title": "Vagina und Hymen",
+  "text": "Das Hymen befindet sich am Übergang zwischen Scheidenvorhof und Vagina."
+ },
+ {
+  "t": "tf",
+  "cat": "Anatomie",
+  "url": "https://de.wikipedia.org/wiki/Vagina_des_Menschen",
+  "q": "Die Vagina ist ausschließlich ein äußeres Organ.",
+  "c": false,
+  "why": "Sie ist ein inneres Organ, Teil des Geburtskanals."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+  "title": "EU‑Bevölkerung",
+  "text": "Die EU beherbergt rund 450 Millionen Menschen – fast ein Fünftel der Weltbevölkerung."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+  "q": "Wie viele Staaten gehören zur Europäischen Union?",
+  "a": [
+   "27",
+   "24",
+   "30",
+   "22"
+  ],
+  "why": "Die EU besteht aus 27 Mitgliedstaaten."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
+  "title": "Chinas Größe",
+  "text": "China ist nach Indien das zweitbevölkerungsreichste Land und das drittgrößte nach Fläche."
+ },
+ {
+  "t": "quiz",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
+  "q": "Wie nennt die Verfassung Chinas ihre Regierungsform?",
+  "a": [
+   "demokratische Diktatur des Volkes",
+   "parlamentarische Demokratie",
+   "konstitutionelle Monarchie",
+   "föderale Republik"
+  ],
+  "why": "Die Verfassung spricht von einer „demokratischen Diktatur des Volkes“."
+ },
+ {
+  "t": "fact",
+  "cat": "Beruf",
+  "url": "https://de.wikipedia.org/wiki/Scherenschleifer",
+  "title": "Scherenschleifer‑Ausbildung",
+  "text": "Scherenschleifer ist ein Anlernberuf, der viel praktische Erfahrung erfordert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Handwerk",
+  "url": "https://de.wikipedia.org/wiki/Scherenschleifer",
+  "q": "Was schärfen Scherenschleifer hauptsächlich?",
+  "a": [
+   "Messer und Scheren",
+   "Holzlatten",
+   "Glasfenster",
+   "Metallrohre"
+  ],
+  "why": "Sie spezialisieren sich auf das Schärfen von Messern, Scheren und ähnlichen Schneidwerkzeugen."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Carlsbahn",
+  "title": "Carlsbahn‑Ende",
+  "text": "Der letzte Abschnitt der Carlsbahn wurde 1986 stillgelegt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Carlsbahn",
+  "q": "In welchem Jahr wurde die Carlsbahn eröffnet?",
+  "a": [
+   "1848",
+   "1820",
+   "1901",
+   "1935"
+  ],
+  "why": "Die Eisenbahnstrecke nahm 1848 ihren Betrieb auf."
+ },
+ {
+  "t": "fact",
+  "cat": "Bergsteigen",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Nordw%C3%A4nde_der_Alpen",
+  "title": "Eiger‑Nordwand",
+  "text": "Die Nordwand des Eigers gilt als eine der gefährlichsten Kletterrouten der Alpen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Alpen",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Nordw%C3%A4nde_der_Alpen",
+  "q": "Welche drei Berge gehören zu den klassischen großen Nordwänden?",
+  "a": [
+   "Eiger, Grandes Jorasses, Matterhorn",
+   "Mont Blanc, Zugspitze, Großglockner",
+   "K2, Annapurna, Makalu",
+   "Denali, Kilimandscharo, Aconcagua"
+  ],
+  "why": "Die klassischen drei Nordwände sind Eiger, Grandes Jorasses und Matterhorn."
  }
 ]

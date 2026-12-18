@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:37:58.413Z",
+ "updated": "2026-12-18T21:12:55.894Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Bundesrat beschließt Spritpreisdeckel",
-     "text": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt, nachdem die Bundesregierung den Ländern Zugeständnisse gemacht hatte, um einen Vermittlungsausschuss zu vermeiden.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+     "title": "Bundesrat beschließt Arbeitsgruppe für AfD-Prüfverfahren",
+     "text": "Zwölf von 16 Bundesländern stimmten im Bundesrat für die Einrichtung einer Arbeitsgruppe, die den rechtlichen Umgang mit der AfD prüfen soll.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Bundesländer fordern AfD-Arbeitsgruppe, Innenminister schlägt Alternative vor",
-     "text": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen, während Innenminister Dobrindt stattdessen ein unabhängiges Richtergremium vorschlägt, was zu deutlicher Kritik führt.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
+     "title": "Ilse Aigner als Bundespräsidentin vorgeschlagen",
+     "text": "Die Spitzen von Union, SPD und Grünen haben Ilse Aigner offiziell für das Amt der Bundespräsidentin nominiert; ihre Wahl am 30. Januar gilt als sicher.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Außenministertreffen im Format E4‑R4 in Berlin",
-     "text": "Außenminister Wadephul empfängt seine Amtskollegen im neuen Format E4‑R4, um festgefahrene diplomatische Bemühungen wieder in Bewegung zu bringen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
+     "title": "Bundesrat beschließt weitere Gesetze",
+     "text": "Der Bundesrat hat unter anderem Pflegereform, Zuckersteuer und Spritpreisdeckel beschlossen, die zum Teil bereits ab Januar gelten.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Ukraine greift Krim‑Brücke erneut an",
-     "text": "Nach Angaben Russlands hat die Ukraine die Brücke zur annektierten Krim erneut angegriffen, wodurch der Verkehr eingestellt wurde.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+     "title": "Estland fertig mit Grenzanlagen zu Russland",
+     "text": "Estland hat mehrere Kilometer Zäune, Patrouillenwege und Überwachungstechnik an seiner Grenze zu Russland installiert, nachdem es die Grenzübergänge bereits geschlossen hatte.",
+     "url": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
      "source": "tagesschau"
     },
     {
-     "title": "EU‑Gipfel: Ukraine‑Beitrittsverhandlungen werden vorangetrieben",
-     "text": "Die Staats- und Regierungschefs der EU haben beschlossen, den Beitrittsprozess der Ukraine weiter zu beschleunigen, obwohl ein Beitritt vor Kriegsende kaum vorstellbar ist.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "title": "Bootsunfall vor Lampedusa mit vielen Toten",
+     "text": "Ein Flüchtlingsboot sank kurz vor Lampedusa, wobei mindestens 16 Menschen, vor allem Frauen und Kinder, ums Leben kamen.",
+     "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
      "source": "tagesschau"
     }
    ]
@@ -55,9 +55,9 @@
      "source": "tagesschau"
     },
     {
-     "title": "US‑Präsident unter Druck: Trump mit Epstein‑Veto krachend gescheitert",
-     "text": "Das Veto von Präsident Trump wurde im Repräsentantenhaus überwältigend überstimmt, wodurch das zweite Epstein‑Transparenz‑Gesetz wirksam wird.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+     "title": "Nvidia‑Skandal vor US‑Kongress verhandelt",
+     "text": "Im US‑Kongress wurde der Nvidia‑Skandal thematisiert, wobei Handelsminister Lutnick erstmals öffentlich vernommen wurde.",
+     "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,9 +67,9 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "UN‑Soldaten bei israelischem Beschuss getötet",
-     "text": "Vier UN‑Soldaten wurden in Syrien bei einem Beschuss der israelischen Armee getötet; Israel spricht von einem unbeabsichtigten Treffer, Syrien wirft einen Völkerrechtsbruch vor.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "title": "Netanjahu‑Lager mobilisiert nach Krawallen gegen Eisenkot",
+     "text": "Die rechte Opposition in Israel plant erneut Proteste gegen Premier Eisenkot, nachdem es zuvor zu gewaltsamen Ausschreitungen und Festnahmen kam.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
      "source": "tagesschau"
     }
    ]
@@ -79,15 +79,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Russland meldet neuen Angriff der Ukraine auf Krim‑Brücke",
-     "text": "Der von Moskau eingesetzte Gouverneur Sergej Aksjonow erklärte, dass die Ukraine die Krim‑Brücke erneut angegriffen habe, wodurch der Verkehr vorübergehend unterbrochen sei.",
-     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Weihnachtsmarkt-Attentat 2016 in Berlin – zehn Jahre später",
+     "text": "Der Anschlag auf den Berliner Weihnachtsmarkt forderte 13 Todesopfer und 67 Verletzte; die Folgen des Terroranschlags sind nach wie vor spürbar.",
+     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Deutschland und Israel schließen Raketendeal",
-     "text": "Deutschland erweitert die Rüstungskooperation mit Israel durch einen Milliarden‑Raketendeal, während gleichzeitig der US‑Kongress sein Veto gegen das Epstein‑Gesetz überstimmt.",
-     "url": "https://www.dw.com/de/news-kompakt-deutschland-und-israel-schließen-raketen-deal/a-80260481?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Trumps Veto gekippt – Epstein‑Files weiter untersucht",
+     "text": "Der US‑Kongress hat Trumps Veto überstimmt, sodass ein neues Transparenz‑Gesetz zu den Epstein‑Files in Kraft tritt und die Aufarbeitung des Skandals fortsetzt.",
+     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -97,33 +97,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "EZB hebt Leitzins an",
-     "text": "Die Europäische Zentralbank hat zum dritten Mal in diesem Jahr den Leitzins erhöht, weil sie im Euroraum mit steigender Inflation rechnet.",
-     "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
+     "title": "Bund steigt bei Panzerbauer KNDS ein",
+     "text": "Der Bund erhöht seine Beteiligung am Panzerbauer KNDS auf 50 Prozent, wobei Deutschland und Frankreich künftig gleich viele Anteile halten.",
+     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Marktbericht DAX",
-     "text": "Der DAX startete gemächlich, der große Verfallstag zeigte keine Verwerfungen, jedoch gibt es trübe Nachrichten aus der deutschen Konjunktur.",
-     "url": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
+     "title": "Chinas Autohersteller profitieren von E‑Auto‑Prämie",
+     "text": "Die staatliche Kaufprämie für Elektroautos fördert vor allem Hersteller außerhalb der EU, insbesondere aus China, die ein Drittel der geförderten Fahrzeuge produzieren.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "RWE-Klage aus Peru",
-     "text": "Vier Personen aus Peru haben eine Klimaklage gegen den Energiekonzern RWE eingereicht und fordern Schadensersatz für mögliche Flutkatastrophen durch einen Gletschersee.",
-     "url": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
+     "title": "EZB bleibt beim Zinsausblick vorsichtig",
+     "text": "Die Europäische Zentralbank erwartet weiterhin hartnäckige Inflation und signalisiert für das kommende Jahr einen möglichen weiteren Zinsschritt.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "BGH-Urteil zu Cookie-Drittanbietern",
-     "text": "Der Bundesgerichtshof entschied, dass Drittanbieter von Cookies haftbar gemacht werden können, wenn sie ohne Einwilligung der Nutzer Daten speichern.",
-     "url": "https://www.tagesschau.de/video/video-1703242.html",
+     "title": "Bundesbank prognostiziert Wachstum bis 2029",
+     "text": "Die Bundesbank sieht ein moderates Wirtschaftswachstum in Deutschland bis 2029, getrieben durch staatliche Investitionen und steigende Exporte, trotz struktureller Probleme.",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "US-Senat verbietet chinesische Autos",
-     "text": "Der US-Senat hat ein Verbot für chinesische Autos bis 2042 beschlossen, um die US-Autobranche vor wachsender Konkurrenz zu schützen.",
-     "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+     "title": "Bundesrat beschließt Spritpreisdeckel",
+     "text": "Nach Zugeständnissen der Bundesregierung hat der Bundesrat den Spritpreisdeckel für das neue Jahr beschlossen und damit einen Vermittlungsausschuss vermieden.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
      "source": "tagesschau"
     }
    ]
@@ -133,28 +133,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Model‑Schau: Neue Modelle und Architekturen",
-     "text": "Kurz vor Weihnachten werden neue LLM‑Modelle, Architekturen und Ideen vorgestellt, auch aus Deutschland.",
-     "url": "https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Lokale KI ohne Cloud",
+     "text": "Große Sprach‑ und Bildmodelle können jetzt lokal und ohne Abonnement betrieben werden; der Beitrag zeigt, welche Hardware dafür ausreicht und testet verschiedene Agenten.",
+     "url": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Schwimmende Offshore‑Windräder im Mittelmeer",
-     "text": "Ein Pilotprojekt mit schwimmenden Windrädern soll Anfang 2027 starten und wird von der EU finanziert.",
-     "url": "https://www.golem.de/news/offshore-windpark-schwimmende-windraeder-koennten-mittelmeer-erschliessen-2612-216542.html",
-     "source": "Golem"
-    },
-    {
-     "title": "Bundesrat stimmt Spritpreisdeckel zu",
-     "text": "Die Bundesregierung gibt den Ländern beim Spritpreisdeckel Zugeständnisse, wodurch ein Vermittlungsverfahren entfällt.",
-     "url": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Apple‑Patch‑Dringlichkeit",
+     "text": "Apple‑Nutzer sollten ihre Geräte sofort auf Version 27.3 aktualisieren, da mehrere kritische Sicherheitslücken und ein Zero‑Day‑Exploit bestehen.",
+     "url": "https://www.heise.de/news/Kartellamt-Oeffentlich-Rechtliche-duerfen-gemeinsame-Streaming-Tochter-gruenden-11566766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "KI‑gestützte schnelle Spieleentwicklung",
-     "text": "Der COO von Epic Games erklärt, dass ein kleines Team mit KI ein Open‑World‑Spiel in wenigen Monaten fertigstellen könnte.",
-     "url": "https://www.golem.de/news/spieleentwicklung-epic-manager-haelt-gta-in-vier-monaten-fuer-machbar-2612-216538.html",
-     "source": "Golem"
+     "title": "eBay passt sich DSA an",
+     "text": "Nach rund einem Jahr will eBay Beanstandungen nach den Vorgaben der deutschen Aufsichtsbehörde im Rahmen des Digital Services Act beheben.",
+     "url": "https://www.heise.de/news/eBay-will-sich-DSA-Vorschriften-anpassen-11566696.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Cyberangriff auf Orlen",
+     "text": "Eine Hackerattacke traf Polens größten Energiekonzern Orlen und störte Kartenzahlungen, Tanklager sowie den Flughafen Warschau, während die Raffinerien weiterliefen.",
+     "url": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     }
    ]
   },
@@ -163,22 +163,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Ebola‑Ausbruch in der DR Kongo",
-     "text": "Seit 2026 sind über 6 700 Menschen an Ebola gestorben, ein Ende des Ausbruchs ist nicht in Sicht.",
-     "url": "https://www.spektrum.de/news/mehr-als-6700-ebola-tote-in-der-demokratischen-republik-kongo/2359537",
+     "title": "BepiColombo‑Mission in Darmstadt",
+     "text": "Zum 10. Dezember 2026 wurde die europäisch‑japanische Merkursonde BepiColombo im ESA‑Kontrollzentrum in Darmstadt beobachtet, wobei ein Redakteur den Moment live erlebte.",
+     "url": "https://www.spektrum.de/news/zu-besuch-bei-der-esa-in-darmstadt-eine-nacht-mit-bepicolombo/2359059",
      "source": "Spektrum"
     },
     {
-     "title": "Patienten als Forschungspartner",
-     "text": "Krebsforscher fordern die Einbindung von Patienten in die Konzeption klinischer Studien, um bessere Studiendesigns zu erreichen.",
-     "url": "https://www.spektrum.de/news/patientenbeteiligung-in-der-krebsforschung-warum-sie-wichtig-ist/2358014",
+     "title": "Molekül auf Titan und Ursprung des Lebens",
+     "text": "Ein neu entdecktes Molekül auf dem Saturnmond Titan bestätigt die Annahme, dass dessen Atmosphäre chemische Vorstufen von Lebensmolekülen enthält.",
+     "url": "https://www.spektrum.de/alias/bilder-der-woche/verhaltensbiologie-schnecken-die-sich-schmuck-auf-die-schale-kleben/2359318",
      "source": "Spektrum"
     },
     {
-     "title": "Rehabilitation verletzter Wildtiere an der Uni Gießen",
-     "text": "Die Justus‑Liebig‑Universität Gießen versorgt verletzte Wildtiere, die durch Klimawandel und menschliche Eingriffe geschädigt wurden, mit medizinischer Hilfe.",
-     "url": "https://www.tagesschau.de/video/video-1701610.html",
-     "source": "tagesschau"
+     "title": "Ebola‑Ausbruch in der DR Kongo",
+     "text": "Seit 2026 sind über 6700 Menschen an Ebola in der Demokratischen Republik Kongo gestorben; Experten sehen kein Ende des Ausbruchs in Sicht.",
+     "url": "https://www.spektrum.de/news/babylons-zweitwichtigstes-epos-liest-sich-ploetzlich-ganz-anders/2359459",
+     "source": "Spektrum"
     }
    ]
   }
@@ -187,102 +187,84 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 0.3889879029727261,
+    "change": 1.1494150324817376,
     "date": "2026-12-18T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 0.3767846435505984,
+    "change": 1.1453785158598517,
     "date": "2026-12-18T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": 3.1906719888291635,
-    "date": "2026-12-17T14:30:00.000Z"
+    "change": 1.4552702532805384,
+    "date": "2026-12-18T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": 4.143888468345525,
-    "date": "2026-12-17T14:30:00.000Z"
+    "change": 1.916447814835509,
+    "date": "2026-12-18T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.10226645749316088,
-    "date": "2026-12-18T01:30:00.000Z"
+    "change": -0.16832385420577634,
+    "date": "2026-12-17T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "Nvidia",
-    "change": 11.753735915511253,
-    "date": "2026-12-17T14:30:00.000Z",
-    "reason": "Die Aktie stieg, weil eine Anhörung im US‑Senat Anleger aufmerksam machte.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNanc0dzBQSjBjOFU3T0hMcFAzTVFsQ2tKM3U0am8wTHhkUDNFYk1RWnAxZU9JUEVZbnpPeEt2d0VCUjgxM3luRFpDVldXV3h1VDh0eGRlQlVUd1hZSjY1Z2szeDR2WkFlU1M5dklHeUl3NjZwR2haM0QwZ1lkUE5SQlRELWZZLWRmc3doWUUxYXlwUkY3aFNreXRPWTdzdEJGUHR0eG9RV3hrWWdjNzVkWDBDX1JPWlozSXJqVXM0ekhlVjZmS1JtR0dUWTFfQUNSLTdWZDgwZFV1NmFlZWtYd3BwLU50NGsx?oc=5",
-    "source": "Business Insider Deutschland"
-   },
-   {
-    "name": "AMD",
-    "change": 11.603032028246062,
-    "date": "2026-12-17T14:30:00.000Z",
+    "name": "Tesla",
+    "change": 4.600693521561983,
+    "date": "2026-12-18T14:30:00.000Z",
     "reason": "",
-    "headline": "AMD-Aktie: Champions-Check im Monat Dezember - boerse.de",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUTZPWHgtTlJ5TUtUUzJXd3N1V2paa0ExY094Yjh1WlZqQU9pcm5ycmoydkh0V1hnX0Z0ZDZYYU8xSW43Nm9yVE1MdkNzZVQ5b0NxUkQ0VFdXZHV5NFZNNDJjanBSZGtCQTVwcjJLU1Qwc1R3Y0lZMFhkQUFPaVg2ZVpFV0Z0RUlGNEJ3a2dYQdIBlAFBVV95cUxORVlRWllKejlHTkdGSEZwbm1BYjF4VTA2UUdTazFxT29URF8zYVNzUVlvR1VWRjkybmFvX0ZQTGJDdzgzdDIyanVNcFZQRFhrYjZKeDBvczNJU08tdDFMZmxLZFlPNFFQT1A5VF8xUmQzTkhjU1p5dmVzckw1bER4WnRVVC1rSlVPRjNmaDVuckp6c0Ja?oc=5",
-    "source": "boerse.de"
+    "headline": "Tesla Aktie: Kalifornien prüft Tests ohne Aufpasser - Börse Express",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS2x1WnVoOFFzUGFtVmx6eV9Wd21TbThsWTl2SlE2NFBQczA4NzhHeXEweUZtaTFTYWNFXzRtdG0xdVZyUHBjXzhVZjFvZnNySmpDWFdsTjlIS0RDRFFDS3FkWHF5b05RVFRhS2Y5bmRtTU9uaHdvMXpWTlNqbW5RZkxQRkNPQlpVb3hoM3BpRDVoMFkxQ1liUmtOV1RPNm9NU2tiU1BB?oc=5",
+    "source": "Börse Express"
    },
    {
-    "name": "Intel",
-    "change": 9.207825696567973,
-    "date": "2026-12-17T14:30:00.000Z",
-    "reason": "",
-    "headline": "Warum die Intel-Aktie heute unter Druck gerät - Investing.com Deutsch",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVEtGTnp3ZUtRaFJEd0QwQ0pjUzh2b3F1Y2ZMT1Nfc2R2LWtoMWxXN0toUjJFTEtoanVfWTFJYVhFSHczVGMwWEIwOEtaS2lSU2x0YnhkSFpEbWZtWm1NcEpyNTg4cUNMRWxiNUozd2tTQW9VSzBNdEliLXFEQzFDVDNldDVkVWlMSVNEZDJNRW5VaUZCQ3BldFJpV3F2WENMZ2xfT0gwcHc?oc=5",
-    "source": "Investing.com Deutsch"
-   },
-   {
-    "name": "Broadcom",
-    "change": 7.8656969317090875,
-    "date": "2026-12-17T14:30:00.000Z",
-    "reason": "Die Aktie erhielt einen neuen Umsatzschub durch KI.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd0tsRUNXaGFQczRHVGdFcl9PQkJrT2xDYWVvMFJxR1dRRWg1NEZvcDEyTHlTai1NMjAtUGJVMzVYRW95NGZKUFAzTkhUX21Za09YVVVZOUFQS0V5bnpQVW5kV2xJbTlJSUhhNTJnbVZzcTZUb0tPWW85eDJvSU9IRjRlRXZYSDkwWmxVeWRMQVZXbFJLWUwwNEszNjJ1NTBmNThaemdNekpjUmlHeFY5aVZ2cW4yVGc0NnFYSkQ3bGZ0Zk3SAcgBQVVfeXFMTnN3alVab0JzYW9rRU55S1JTZFdzenIyc1JNZUtnSGxhRl9pcU91ZEZTZnFtYWFpMTNjYnYxZlpoZnhkV042YVZ0ZlgzWXBRM254aUdQSXF0Uk5NSEhuYWp0MGM0REFkTDQzYmwyMEFwbUppbEU0N19aOEY2SjdSSzg1bmJWSm5xTFF5THllQXJMeTNaRzF6WVdqN1NJT1daQXV0ZS1XMU41NVE4cWNmdGFrb3RPSXk5dV9pbEpOdkhNdGFKakdxU0s?oc=5",
-    "source": "Simply Wall St"
-   },
-   {
-    "name": "BMW",
-    "change": -0.5835910785844001,
+    "name": "Infineon",
+    "change": 4.253546610654135,
     "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Die Underperform‑Bewertung von Bernstein Research führte zu Kursverlusten.",
+    "reason": "",
+    "headline": "Infineon Aktie: Gericht sagt, das Innoscience-Verbot reicht - Börse Express",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdml5VDBjLVk4NXAtdTVvaWRIR2lYdVNHYl9tVmJtVWoxT2daZGtIdlp5a2M4TXROQUxBWlNsajhrRTVGb1NqN2FjV3ZwcEVmTlN0VW1lbHJKMFNHelNHNk90a1N4VkZLTTZ2enZSSTJrdkxyVThDUVVPVzRveXE4V3NGRDdESUNkYTdKLUN6RkJUaDVMdjdkNTR2Y2xsS2o4bGNTeGZQMDYtb3hWU3c?oc=5",
+    "source": "Börse Express"
+   },
+   {
+    "name": "Adidas",
+    "change": 3.105192523270861,
+    "date": "2026-12-18T08:00:00.000Z",
+    "reason": "Steigende Aktie wegen schwacher Nike-Zahlen",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZk56R045SDFqRUNHMWRZdHpyVmR5TDhaejE1NWR5aUw2cThZQVpwVU5MaUNaYi1zYmcxeTl3c2Z2MGNjYWJzbU04QkUtcGpFSnZoY19sVTdKb3Z5TVNkS0RaUDVreUMtZXJoRmkxVTVTaTRmeTVVWmlXMVBqUVg2RERaVjhoWVRiLTRxbVdhQU5lUzRrZkxrNWctYmRTVE5tY3JUV3h5RWxlN08taDBEQjdYUkFwMm1aZF8wRk95cw?oc=5",
-    "source": "finanzen.at"
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZnNNZjdReTctcmRXeEtGanlKLXhwY1p5U2VXQ3hNb0tSOVppQVhrWmFWbFVRYVRFVjNxY0Fwc0Y1d1hpSlZ0Q3RGUVg5Rm40U255RDB5cUZ1ZUt5Zm9uQg?oc=5",
+    "source": "재경일보"
+   },
+   {
+    "name": "Microsoft",
+    "change": 2.9485385540810816,
+    "date": "2026-12-18T14:30:00.000Z",
+    "reason": "",
+    "headline": "Microsoft Aktie: The Information sieht Copilot-Absatz bremsen - Finanztrends",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb0t1NHZLNUxJaktnVkZYRDdwOXU1SXlCLUtXdWJVX3VhcFIwMW8tOUs2RUJGMVpZTFFWVHJTWGxwMVJ2ZXRzd3ZPRUg3SUVua2ZLaXlzZTZ0U3NVQVlMX3FXb1JJWEtIclVEb2NtNkpxMmdUTXduNnB0OURhMnJTeVNzdjllckV6bHlaQmNuWkFXc3V6aEtockR3?oc=5",
+    "source": "Finanztrends"
    },
    {
     "name": "Rheinmetall",
-    "change": -0.5398196451030013,
+    "change": -1.3844739677263296,
     "date": "2026-12-18T08:00:00.000Z",
-    "reason": "",
-    "headline": "Rheinmetall: Milliardenschwerer Rahmenvertrag - 4investors.de",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SbHJKS1JJQk5jNkQ5MWtLejVRYW02cVdtLWlSczVSaXRiR3N2Qm5SZVZmZnhrOHF2RThpTVJSTU9Yenpfb3JjNWMxX2ltb2ZSQVM0eVdpaXMxUU83bkJITUdOTW9kRC05eEhZX00yZjhmU0otLTV6VUFRS1I?oc=5",
-    "source": "4investors.de"
-   },
-   {
-    "name": "Volkswagen",
-    "change": -0.2788972770721987,
-    "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Sorgen wegen chinesischer Elektrofahrzeuge ließen die Aktie fallen.",
+    "reason": "Kursverlust wegen Verpuffen des SMArt155-Auftrags",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWnotbUM4VTFlYzlnRWFGbV96T3VvQmZhYXZ2NXhpc0h4a2VTbkpuZFA4TGp2TUVlYlUydUhfbldnaXRXdmRlWFhFTV84Qm1yblpOTl9PRWxfclZjY2pBUHJFN202a3pyVU5ZSnRnV3h2OHpLXy1FR0I1Y1FIaU1hNmNEYjNGc0NHY0RSbmxSNUVrN2pkSS0yb3V3QWhoS0ZBX2EzU19KV19LWTlaYzFNakZuSUZsNEJwdFEyUmJZQjVMOWVNWEdrVE1HYzNhQXc?oc=5",
-    "source": "finanzen.at"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGdWX2RPdlJtbnVSWUZmWEt4cTNzd2lzTmkwUTdOWlJ4cFlONnV1TjM3aC1GWGRlRkcxbDU0WHZEU2hhQXZyWWVfMm8xN3Nfek5hZFRSMEdWT25aNFVEMEFVbnkyaDB5MFJoUUo5SXotQURVN1lRTzl6NEd0aTRtVnRjaF9DNFo3ZVp3Z2I5R1RCUGFWQmhIaXNwcHNndFdoOTBsWG4yaTNiS1dmN2c?oc=5",
+    "source": "AktienCheck.de"
    },
    {
-    "name": "Deutsche Bank",
-    "change": -0.08589458485988022,
-    "date": "2026-12-18T08:00:00.000Z",
+    "name": "TSMC",
+    "change": -0.5629175580126322,
+    "date": "2026-12-18T14:30:00.000Z",
     "reason": "",
-    "headline": "Deutsche Bank-Aktie: Unveränderter Start in den Handelstag - WELT",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZGxYelNkYTlSTk1LckJ2MWpQUElhdDAyb2lwOGhRV3ZTeExDQVZWWWxkMkh6eXlBbXliVGxPOWt3WnNMVlpIcjBKVngzMDdzLTZldGlXMUVyRlNMXzJVNmQxdlRJUVZjN0ptZUFkeDBHN2d5d1pkczhSVEs4UXI1a01mZXNlanFIVmJsMTZxcW5TSzdEWEpabHNNSlpUekV5YV8tYzNVcDZ4bjVhTndxbFVHTFZEdWp0cXJmSUVZVElFaVg1bDZZR3hEYw?oc=5",
-    "source": "WELT"
+    "headline": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Freitagnachmittag leichter - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTWFQV3lXN2MxNU5lSjB6emdlcFFtYzEwaFZiWFdLaXFMMmxLNlRQV0dEZ3c4d3cyMWVMeGZVUVJRdm5zb1g2U0d5NFdSbWZDYi1keER2RnM3U2xBOWcybE9HTmVkQTdaMklld0dhS3dKaG9xUzR3Q0F1UW1FMjBzRnMxYi0yYnlITldscEEzYkVSakYybk9CWHRDZXZORGtDak92cVNiVFBLMkxRRmgtR3d1U242UQ?oc=5",
+    "source": "Finanzen.net"
    }
   ]
  }
