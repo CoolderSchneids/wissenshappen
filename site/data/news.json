@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:07:04.462Z",
+ "updated": "2026-12-19T20:18:45.666Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Tschentscher fordert Vorbereitung für AfD-Verbotsverfahren",
-     "text": "Hamburgs Erster Bürgermeister Tschentscher sieht im Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung, ein mögliches Verbotsverfahren gut vorzubereiten.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+     "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
+     "text": "Beim Gedenken an die Opfer des Anschlags am Breitscheidplatz wurden berührende Reden gehalten; der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Dobrindt lehnt Arbeitsgruppe zum AfD-Verbot ab",
-     "text": "Innenminister Dobrindt hält die Einrichtung einer Arbeitsgruppe zum rechtlichen Umgang mit der AfD für wenig sinnvoll und will der Forderung des Bundesrates nicht nachkommen.",
+     "title": "Polizei festnimmt Islamisten in Berlin",
+     "text": "Zehn Jahre nach dem Weihnachtsmarktanschlag herrschte erhöhte Alarmbereitschaft, ein mutmaßlicher Gefährder, der trotz Auflagen Weihnachtsmärkte besuchte, wurde festgenommen.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Dobrindt lehnt AfD‑Verbandsarbeitsgruppe ab",
+     "text": "Der Bundesrat fordert die Einrichtung einer Arbeitsgruppe zum rechtlichen Umgang mit der AfD, Innenminister Dobrindt hält dies für wenig sinnvoll und will der Forderung nicht nachkommen.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Bundesrat beschließt Arbeitsgruppe für AfD‑Prüfverfahren",
-     "text": "Zwölf der 16 Bundesländer stimmten im Bundesrat für die Einrichtung einer Arbeitsgruppe, die ein mögliches AfD‑Verbot prüfen soll, nach einer lebhaften Debatte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,14 +31,14 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Rumänien beschuldigt Russland von Angriffen auf Handelsschiffe",
-     "text": "Rumänien wirft Russland vor, Drohnenangriffe im Schwarzen Meer auf mehrere Handelsschiffe verübt zu haben, zuletzt vor seiner Küste.",
-     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+     "title": "Bootsunglück vor Lampedusa mit vielen Toten",
+     "text": "Ein Flüchtlingsboot sank kurz vor Lampedusa, mindestens 16 Menschen, vor allem Frauen und Kinder, kamen dabei ums Leben.",
+     "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Ukraine greift Krim‑Brücke erneut an",
-     "text": "Nach Angaben der Ukraine wurde die Brücke zur annektierten Krim erneut angegriffen, wodurch der Verkehr eingestellt wurde.",
+     "title": "Angriff auf die Krim‑Brücke",
+     "text": "Nach Angaben der Ukraine wurde die Brücke zur annektierten Krim erneut angegriffen, der Verkehr wurde eingestellt.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
      "source": "tagesschau"
     }
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Demokraten planen schnelle Gesetzesinitiativen nach Wahlsieg",
-     "text": "Nach einem erwarteten Regierungswechsel im US‑Kongress wollen die Demokraten Anfang Januar zahlreiche populäre Gesetze einbringen, selbst bei möglichem Veto von Trump.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+     "title": "Oklahoma klagt wegen Epstein‑Akten",
+     "text": "Der Bundesstaat Oklahoma verklagt das Justizministerium, um weitere Dokumente im Epstein‑Skandal zu erhalten, nachdem das Trump‑Veto überstimmt wurde.",
+     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Trumps Veto zu Epstein‑Gesetz überstimmt",
-     "text": "Das US‑Präsidenten‑Veto gegen das zweite Epstein‑Transparenz‑Gesetz wurde im Kongress überwältigend überstimmt und das Gesetz tritt in Kraft.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
+     "title": "Kongress überstimmt Trumps Veto zu Epstein‑Gesetz",
+     "text": "Trotz des Veto‑Versuchs des Präsidenten hat der Kongress das Epstein‑Gesetz verabschiedet und die weitere Aufklärung des Skandals vorangetrieben.",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,9 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Netanjahu‑Lager mobilisiert nach Krawallen gegen Eisenkot",
-     "text": "Die rechte Opposition in Israel hat nach gewaltsamen Ausschreitungen ein Lager mobilisiert, um erneut gegen die Regierung von Premier Eisenkot zu protestieren.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
+     "title": "Israel droht Lebensader palästinensischer Banken zu kappen",
+     "text": "Ein Abkommen ermöglicht die Nutzung des israelischen Schekels in den palästinensischen Gebieten; ein drohendes Ende dieses Arrangements könnte dramatische Folgen haben.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Polizei bereitet sich auf rechte Proteste in Israel vor",
+     "text": "Die israelische Polizei stellt ein Großaufgebot bereit, da rechte Demonstrationen mit gewalttätigen Parolen wie „Tod den Arabern“ erwartet werden.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
      "source": "tagesschau"
     }
    ]
@@ -79,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "US‑Spezialist wegen Insiderwette gegen Maduro verurteilt",
-     "text": "Ein Angehöriger einer US‑Spezialeinheit wurde wegen einer Insiderwette über den Sturz des venezolanischen Präsidenten Maduro zu einer Haftstrafe verurteilt.",
-     "url": "https://www.dw.com/de/us-soldat-wegen-insiderwette-vor-maduro-sturz-verurteilt/a-80265674?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Steinmeier kritisiert Staat nach Breitscheidplatz‑Anschlag",
+     "text": "Beim Gedenken an das Attentat vor zehn Jahren bemängelte Bundespräsident Steinmeier staatliche Versäumnisse und forderte das Schließen von Lücken.",
+     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Trumps Veto zu Epstein‑Files gekippt",
-     "text": "Der US‑Kongress hat das Veto des Präsidenten gegen ein Transparenz‑Gesetz zu den Epstein‑Files überstimmt, das nun in Kraft tritt.",
-     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "USA verkaufen Waffen an Israel im Milliarden‑Wert",
+     "text": "Eine US‑Senatorin kritisiert den Waffenverkauf an Israel und fordert die Einhaltung einer Waffenruhe im Gazastreifen.",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -97,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "VW-Krise birgt Chancen für Beschäftigte",
-     "text": "Die Krise bei VW belastet Niedersachsen stark, bietet jedoch einigen Beschäftigten neue Möglichkeiten.",
-     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+     "title": "Wirtschaft vor acht vom 18.12.2026",
+     "text": "Sendung „Wirtschaft vor acht“ vom 18.12.2026 behandelt aktuelle Wirtschaftsthemen.",
+     "url": "https://www.tagesschau.de/video/video-1703840.html",
      "source": "tagesschau"
     },
     {
-     "title": "Bund investiert 50 % in Panzerbauer KNDS",
-     "text": "Der Bund erhöht seine Beteiligung am deutsch‑französischen Panzerbauer KNDS auf die Hälfte, der unter anderem den Leopard 2 produziert.",
+     "title": "Bund steigt bei Panzerbauer KNDS ein",
+     "text": "Der Bund erhöht seine Beteiligung am Panzerbauer KNDS auf 50 Prozent, wobei Deutschland und Frankreich künftig gleich viele Anteile halten.",
      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Chinesische Autohersteller profitieren von E‑Auto‑Prämie",
-     "text": "Die staatliche Kaufprämie für Elektroautos fördert vor allem Hersteller außerhalb der EU, insbesondere aus China.",
+     "title": "Chinas Autohersteller profitieren von E‑Auto‑Prämie",
+     "text": "Die staatliche Kaufprämie für Elektroautos fördert vor allem Hersteller außerhalb der EU, insbesondere aus China, die ein Drittel der geförderten Fahrzeuge produzieren.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "EZB bleibt beim Zinsausblick vorsichtig",
-     "text": "Die Europäische Zentralbank erwartet anhaltend hohe Inflation und signalisiert für das nächste Jahr einen möglichen weiteren Zinsschritt.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-     "source": "tagesschau"
+     "title": "Nachhaltigkeit von Asiens Aufstieg",
+     "text": "Der Handelskonflikt zwischen USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen, während die globale Wirtschaft im Spannungsfeld der Großmächte neu gestaltet wird.",
+     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
     },
     {
-     "title": "Bundesbank prognostiziert moderates Wachstum bis 2029",
-     "text": "Die Bundesbank sieht dank staatlicher Investitionen und steigender Exporte ein kontinuierliches Wirtschaftswachstum, warnt jedoch vor strukturellen Problemen.",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
+     "title": "EZB bleibt beim Zinsausblick vorsichtig",
+     "text": "Die EZB erwartet anhaltend hohe Inflation und signalisiert, dass im kommenden Jahr ein weiterer Zinsschritt wahrscheinlich ist.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
      "source": "tagesschau"
     }
    ]
@@ -133,28 +139,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "BYD stellt Nürburgring-Rekord auf",
-     "text": "Der BYD Denza Z Racing erzielte auf der Nordschleife einen neuen Bestzeitrekord und war damit 4.569 Sekunden schneller als Porsche.",
-     "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
+     "title": "Siri AI auf HomePod möglich",
+     "text": "Der Code der iOS‑27.4‑Beta deutet darauf hin, dass Siri AI künftig auf dem HomePod verfügbar sein wird und Apple Intelligence acht neue Sprachen unterstützt.",
+     "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
      "source": "Golem"
     },
     {
-     "title": "Deutschlandticket‑App wieder funktionsfähig",
-     "text": "Init Cloud Solutions hat die Deutschlandticket‑App nach einem Ausfall wieder zum Laufen gebracht, weitere Details zum Grund des Fehlers fehlen noch.",
-     "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Gigawatt‑Batteriespeicher in BW genehmigt",
+     "text": "In Pulverdingen wurde eine Genehmigung für einen riesigen Batteriespeicher erteilt, der den Tagesstromverbrauch von hunderttausenden Einfamilienhäusern decken kann.",
+     "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "KI‑Notaus bei Adobe und Fujifilm‑Warnung",
-     "text": "Adobe integriert einen Schalter zum Abschalten von KI‑Funktionen, während Fujifilm vor einer potenziellen Hack‑Firmware warnt.",
-     "url": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "GPT‑gestützte Rekonstruktion von Epstein‑Akten",
+     "text": "Ein Stanford‑Student hat mit GPT‑6.3 geschwärzte Teile öffentlicher Epstein‑Dokumente zu etwa 90 % lesbar gemacht.",
+     "url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Vorratsdatenspeicherung von IP‑Adressen",
-     "text": "Provider müssen künftig IP‑Adressen drei Monate lang speichern; der Bundesdatenschutzbeauftragte hält diese Frist für zu lang.",
-     "url": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html",
-     "source": "Golem"
+     "title": "Node.js 26.15.1 kritisches Sicherheitsupdate",
+     "text": "Das Node.js‑Projekt veröffentlicht die Version 26.15.1 als kritisches Sicherheitsupdate, das während Randzeiten ausgerollt wird.",
+     "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     }
    ]
   },
@@ -163,20 +169,20 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Würdigung von Carl Sagan",
-     "text": "Am 20. Dezember 1996 verstarb der Astronom und Wissenschaftskommunikator Carl Sagan im Alter von 62 Jahren; zum 30. Todestag wird sein Wirken gewürdigt.",
-     "url": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
+     "title": "Süßstoffe und Suchtgefahr",
+     "text": "Süßungsmittel ersetzen Zucker in vielen Getränken und Snacks, stehen jedoch im Verdacht, das Verlangen nach Süßem zu verstärken.",
+     "url": "https://www.spektrum.de/frage/zuckerersatz-machen-suessstoffe-suechtig/2357497",
      "source": "Spektrum"
     },
     {
      "title": "Patroclus‑Asteroiden und Entstehung des Sonnensystems",
-     "text": "Zwei Jupiter‑Trojaner, die Patroclus‑Gruppe, liefern Hinweise darauf, wie die Planeten vor Milliarden Jahren ihre Bahnen wechselten.",
+     "text": "Zwei Jupiter‑Begleiter‑Asteroiden, Patroclus, können Aufschluss darüber geben, wie die Planeten vor Milliarden Jahren ihre Bahnen wechselten.",
      "url": "https://www.spektrum.de/podcast/sternengeschichten-patroclus-und-die-entstehung-des-sonnensystems/2359556",
      "source": "Spektrum"
     },
     {
      "title": "RWE wegen möglicher Flutkatastrophe verklagt",
-     "text": "Vier Personen aus Peru haben gegen den Energiekonzern RWE Klage eingereicht und fordern Schadensersatz für mögliche Überschwemmungen durch einen Gletschersee.",
+     "text": "Vier Personen aus Peru haben RWE eine Klimaklage zugestellt und fordern Schadensersatz für mögliche Überschwemmungen durch einen Gletschersee.",
      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
      "source": "tagesschau"
     }
@@ -216,16 +222,16 @@
     "name": "Tesla",
     "change": 4.600693521561983,
     "date": "2026-12-18T14:30:00.000Z",
-    "reason": "Seaport erhöht Zielkurs und sieht große Chance",
+    "reason": "EU‑Rückenwind für das Assistenzsystem von Tesla",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb3g2bG5SZ20xUE5hNEtxRDUxY2Y5Tm12QjEzTENmSkxhYk4xVTI0VU05Zk9JNnVPTGx1Q1lUQlEtbElJU2Y4Z20tdmdlZFlrQy11d1dDS1E3T3B2WTNEbTUzMjMxenJEaHZIRUtzeTRfREM4MDBpR2NDazZTTVZuejExZDJCWGI1VkpmQ2NscWpjT3dTV0NsU1pSaWszN1FjTG5sWUpSV1FzaFN3SUJmSllnVUIzSFBxQy1EU1Nxbw?oc=5",
-    "source": "TIKR.com"
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2EtWUtMTE56blZMVkNZQ3FCSUU3VnB0c2VUZEFNblZISnlpX3V0Yi05cERJcHlfbG5KZHozdF8tTDdsRk53LVlhYktuR016WldIWUhBY0pBZW1ZZXhzWHdWTDB2emZSTWU3QlFfLUlQamZlWDlqTFZLcFVwb2QzU0tXWkFoUXdtTTRRY0tHWUF5aXdNTlJlclJVVHJSUzJ3aGRWMmNOLWVDZE1nMW15S3EzUzBic2FLMWc?oc=5",
+    "source": "AD HOC NEWS"
    },
    {
     "name": "Infineon",
     "change": 4.253546610654135,
     "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Gericht stärkt GaN-Patent",
+    "reason": "Münchner Gericht stärkt GaN‑Patent von Infineon",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzRZdGQ4RkZBYnJLMk9DczNlbWNyaGlkQW40MC1HTGFnT05qUHJJUmtMQzhHTUN3UjllNlZPbS1CSHBDRGJfdVlfM2lSSmFGWDlRTkotX3RyNTVhT0dKYzg2MDZpVnVINVNyYjkwNVI3c0ZyWTZXUFdzNWpSODVPY0RNZHo0eXR1UThLdm5ubFpiNlY4ZUZIMEpPMW5zVjBtOVJ2NFpnaUFPY2pZTVF3TGR1eFk?oc=5",
     "source": "AD HOC NEWS"
@@ -234,8 +240,8 @@
     "name": "Adidas",
     "change": 3.105192523270861,
     "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Schwache Nike-Zahlen schaffen Chance für Adidas",
-    "headline": "",
+    "reason": "",
+    "headline": "Adidas-Aktie legt nach schwachen Nike-Zahlen deutlich zu - 재경일보",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZnNNZjdReTctcmRXeEtGanlKLXhwY1p5U2VXQ3hNb0tSOVppQVhrWmFWbFVRYVRFVjNxY0Fwc0Y1d1hpSlZ0Q3RGUVg5Rm40U255RDB5cUZ1ZUt5Zm9uQg?oc=5",
     "source": "재경일보"
    },
@@ -243,25 +249,25 @@
     "name": "Microsoft",
     "change": 2.9485385540810816,
     "date": "2026-12-18T14:30:00.000Z",
-    "reason": "Beschleunigtes Tempo beim Quantenschutz",
+    "reason": "Microsoft beschleunigt Post‑Quanten‑Kryptografie",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX09yWm9vSU13VmF2NVh1dVJtTV9HTmVaV3ZnNkhzb3dGZkVEQUZTTllWZXJVelJkdFlPWXFKQ1lORF9hc3BaTENheEhtWnZjak1LWVM5a19BSjY1ZTZxYkxVZExPci1veDEzSW9DOHV0Z1c4cVVWMHZOaWpHY3JVV0loM0R4V0I5X3dV?oc=5",
-    "source": "Finanztrends"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1lsM1UxbW9zVWV4RlFwTGl6SWZaQ3hTNjNEblluR0ZrY1c4N2pUcmU1b3ExX1h1WFZEQlhyT3VEZGxVVzM1NnRZQVJqRFhhT3diS3kyYnRsQlFRa2xETWVROHo0anpPWWlmNmtybnppR0c0S3VXdHAwOTdBbVZBbU50ZW9WYzJ4bTNmNWdHUVREQXc5WDhURkRQWVNiQ3dWdDNUTkdR?oc=5",
+    "source": "aktien.news"
    },
    {
     "name": "Rheinmetall",
     "change": -1.3844739677263296,
     "date": "2026-12-18T08:00:00.000Z",
     "reason": "",
-    "headline": "Rheinmetall Aktie: Bundeswehr ruft Artilleriemunition für über 1 Milliarde ab - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1dYWFBBLVc1TFN3M2FYWEZwRUJXcjF2UzJ6QmFHbFFvaHA1TV96OXpjZndGeHlPYlUtQWp1U3VlcUlYNF9YRGREUjUzQ1hyTlhHcTBQcGY1bGktaGd4UjYwYjk2MTJBMm9mMGczX1Z0LXJQT2tKT1djSU04aEZwbFBqaWJLNTNhclM1R0h1OVNtMVdrQmNWR0lraXZEcl9LM0FweW1NUzc1T2Z4U1E?oc=5",
+    "headline": "Rheinmetall vs. Hensoldt: Das neue Rüstungs-Duell – welcher Verteidigungswert geht stärker ins Jahr 2027? - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnlKZ2tBVkFtVkUtNjduTDhvUnZQQ09mLUpnYnNISnpnd20zNFQwbjJiR2E1alMzSkF2T0xUMUhJVDR0VlcycExmSldxdnV1aUpGcXBjY2dwb3YtZTMyQlVGTTdxNU5iSjQxdFBtYkxLb0N6TlI1cThlS2dNX012VmVzSG1lSzJvWGd1V1dJaUlJTW9MYjRMRC1tQjJrY1pRNlM4VmtEWU5tVHRpLXNN?oc=5",
     "source": "AktienCheck.de"
    },
    {
     "name": "TSMC",
     "change": -0.5629175580126322,
     "date": "2026-12-18T14:30:00.000Z",
-    "reason": "JPMorgan kürzt CoWoS-Prognose",
+    "reason": "JPMorgan stutzt CoWoS‑Prognose für TSMC",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX1ItUnlETVEyTkZVZThzS1RvMHY4X0k5WXRJdEFxd1BDZENBSkFVT2owLVlXRjlEMTBuS0E0a3dXeldKMm5rS3ZCcGtxazBEMFVDWGo5bDZDZ3lMMGxPRkFBTU9aRmY5SEcxVmgwNmJPc3k5bDY5LXZwR2RRdndZQQ?oc=5",
     "source": "Finanztrends"

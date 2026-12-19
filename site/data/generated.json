@@ -3193,5 +3193,340 @@
    "Lotus Engineering"
   ],
   "why": "Die italienische Werkstatt Zagato entwickelte die exklusive Karosserie für den Bristol 406."
+ },
+ {
+  "t": "fact",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Indexfonds",
+  "title": "Passiver Indexfonds",
+  "text": "Ein Indexfonds kauft exakt die gleichen Wertpapiere wie ein Börsenindex – er folgt dem Markt ohne aktive Auswahl."
+ },
+ {
+  "t": "tf",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Indexfonds",
+  "q": "Indexfonds nutzen immer Derivate, um die Indexentwicklung nachzubilden.",
+  "c": false,
+  "why": "Viele Indexfonds kaufen die echten Wertpapiere, Derivate sind nur eine von mehreren Methoden."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Schr%C3%B6dingers_Katze",
+  "title": "Katze im Kasten",
+  "text": "Schrödingers Gedankenexperiment zeigt, dass ein Teilchen gleichzeitig in zwei Zuständen sein kann – bis man nachschaut."
+ },
+ {
+  "t": "quiz",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Schr%C3%B6dingers_Katze",
+  "q": "In welchem Jahr stellte Schrödinger das Katzen‑Experiment vor?",
+  "a": [
+   "1935",
+   "1925",
+   "1945",
+   "1955"
+  ],
+  "why": "Das Experiment wurde 1935 veröffentlicht, um die Paradoxien der Quantenmechanik zu verdeutlichen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Doggerbank-Zwischenfall",
+  "title": "Russischer Beschuss 1904",
+  "text": "Russische Kriegsschiffe beschossen 1904 britische Fischerboote vor der Doggerbank – ein Irrtum im Vorfeld des Russisch‑Japanischen Krieges."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Doggerbank-Zwischenfall",
+  "q": "Der Doggerbank‑Zwischenfall ereignete sich während des Ersten Weltkriegs.",
+  "c": false,
+  "why": "Der Vorfall geschah 1904, also vor dem Ersten Weltkrieg."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Ballonbombe",
+  "title": "Ballonbomben selten wirksam",
+  "text": "Ballonbomben tragen Spreng‑ oder Brandladungen, treffen aber selten ihr Ziel und blieben deshalb unbedeutend im Krieg."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Ballonbombe",
+  "q": "Wofür wurden Ballonbomben hauptsächlich eingesetzt?",
+  "a": [
+   "Brand- oder Sprengladung abwerfen",
+   "Luftaufklärung",
+   "Truppentransport",
+   "Funkkommunikation"
+  ],
+  "why": "Sie waren unbemannte Ballons, die nach einer Zeit eine Ladung abwarfen, jedoch selten trafen."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Tiger_Force",
+  "title": "Tiger Force Verbrechen",
+  "text": "Die US‑Spezialeinheit Tiger Force verübte 1967 in Vietnam Kriegsverbrechen, deren Aufklärung bis 1975 dauerte."
+ },
+ {
+  "t": "tf",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Tiger_Force",
+  "q": "Alle mutmaßlichen Täter der Tiger‑Force‑Verbrechen wurden verurteilt.",
+  "c": false,
+  "why": "Niemand aus den verdächtigen Mannschaften oder Offizieren wurde angeklagt."
+ },
+ {
+  "t": "fact",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliches_neuronales_Netz",
+  "title": "Neuronale Netze imitieren das Gehirn",
+  "text": "Künstliche neuronale Netze sind von den Verbindungen im menschlichen Gehirn inspiriert, obwohl sie nur mathematische Modelle sind."
+ },
+ {
+  "t": "tf",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliches_neuronales_Netz",
+  "q": "Künstliche neuronale Netze bestehen aus echten biologischen Neuronen.",
+  "c": false,
+  "why": "Sie verwenden künstliche, nicht biologische, Bausteine."
+ },
+ {
+  "t": "fact",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Aktie",
+  "title": "Aktien sind Anteile",
+  "text": "Eine Aktie verbrieft den Besitzanteil an einer Aktiengesellschaft – man wird damit Miteigentümer."
+ },
+ {
+  "t": "tf",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Aktie",
+  "q": "Eine Aktie ist immer ein festverzinsliches Wertpapier.",
+  "c": false,
+  "why": "Aktien geben keinen festen Zins, sondern Beteiligungsrechte."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Emden",
+  "title": "Emden ist klein, aber küstenreich",
+  "text": "Mit rund 49 000 Einwohnern ist Emden die kleinste kreisfreie Stadt Niedersachsens, liegt aber an der Nordsee‑Küste."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Emden",
+  "q": "Emden liegt im Südwesten Deutschlands.",
+  "c": false,
+  "why": "Emden liegt im Nordwesten Niedersachsens an der Emsmündung."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Burg_Groitzsch",
+  "title": "Älteste Steinbauten Sachsens",
+  "text": "Die Wiprechtsburg Groitzsch enthält die ältesten bekannten Steinbauten in Sachsen, aus dem späten 11. Jahrhundert."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Burg_Groitzsch",
+  "q": "Die Burg Groitzsch wurde im 15. Jahrhundert erbaut.",
+  "c": false,
+  "why": "Sie stammt aus dem späten 11. bis frühen 12. Jahrhundert."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Operation_Seroja",
+  "title": "Operation Seroja dauerte fast vier Jahre",
+  "text": "Indonesiens Invasion Osttimors (Operation Seroja) begann 1975 und endete 1979 – fast vier Jahre Krieg."
+ },
+ {
+  "t": "tf",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Operation_Seroja",
+  "q": "Operation Seroja war eine rein humanitäre Mission.",
+  "c": false,
+  "why": "Sie war eine militärische Invasion, die zu einer humanitären Tragödie führte."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Transistor",
+  "title": "Kleines Bauteil, große Wirkung",
+  "text": "Ein einzelner Transistor kann Millionen von Schaltern in einem Mikrochip ersetzen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Transistor",
+  "q": "Welches Bauteil ermöglichte die Miniaturisierung moderner Computer?",
+  "a": [
+   "Transistor",
+   "Kondensator",
+   "Widerstand",
+   "Dioden"
+  ],
+  "why": "Transistoren ersetzen viele größere Bauteile und erlauben kompakte Schaltungen."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Vier-Farben-Satz",
+  "title": "Vier Farben reichen immer",
+  "text": "Jede flache Landkarte lässt sich mit nur vier Farben färben, ohne gleiche Nachbarfarben."
+ },
+ {
+  "t": "tf",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Vier-Farben-Satz",
+  "q": "Der Vier‑Farben‑Satz gilt nur für dreidimensionale Karten.",
+  "c": false,
+  "why": "Er bezieht sich ausschließlich auf zweidimensionale, euklidische Karten."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Psychomachia",
+  "title": "Erstes allegorisches Gedicht",
+  "text": "Die Psychomachia ist das erste durchgehend allegorische Gedicht der abendländischen Literatur."
+ },
+ {
+  "t": "quiz",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Psychomachia",
+  "q": "Welches Werk stellte erstmals Tugenden und Laster als kämpfende Figuren dar?",
+  "a": [
+   "Psychomachia",
+   "Ilias",
+   "Odyssee",
+   "Edda"
+  ],
+  "why": "Prudentius' Psychomachia prägte die allegorische Dichtung des Mittelalters."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Frau_Stuckhatorin",
+  "title": "Eine seltene Stuckateurin",
+  "text": "Frau Stuckhatorin war eine der wenigen bekannten Stuckateurinnen des 17. Jahrhunderts."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Frau_Stuckhatorin",
+  "q": "Frau Stuckhatorin war Mitglied einer Handwerkszunft.",
+  "c": false,
+  "why": "Frauen durften damals nicht in Zünften Mitglied werden."
+ },
+ {
+  "t": "fact",
+  "cat": "Weltraum",
+  "url": "https://de.wikipedia.org/wiki/STS-1",
+  "title": "Erster wiederverwendbarer Flug",
+  "text": "STS‑1 war der erste bemannte Flug eines wiederverwendbaren Raumfahrzeugs."
+ },
+ {
+  "t": "quiz",
+  "cat": "Weltraum",
+  "url": "https://de.wikipedia.org/wiki/STS-1",
+  "q": "Welches Space‑Shuttle startete 1981 als erstes wiederverwendbares Raumfahrzeug?",
+  "a": [
+   "Columbia",
+   "Discovery",
+   "Atlantis",
+   "Challenger"
+  ],
+  "why": "Columbia (STS‑1) markierte den Beginn der Shuttle-Ära."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gutenberg-Bibel",
+  "title": "Erste Druckrevolution",
+  "text": "Die Gutenberg‑Bibel war das allererste Buch, das mit beweglichen Lettern gedruckt wurde – ein Meilenstein für die Verbreitung von Wissen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gutenberg-Bibel",
+  "q": "Nur etwa 150 Exemplare der Gutenberg‑Bibel wurden auf Papier gedruckt.",
+  "c": true,
+  "why": "Zusätzlich gab es rund 30 Exemplare auf Pergament, insgesamt also etwa 180 Kopien."
+ },
+ {
+  "t": "fact",
+  "cat": "Technologie",
+  "url": "https://de.wikipedia.org/wiki/Quantencomputer",
+  "title": "Quanten‑Supermacht",
+  "text": "Quantencomputer nutzen Superposition, sodass ein Qubit gleichzeitig mehrere Zustände darstellen kann – das ist im klassischen Computer unmöglich."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technologie",
+  "url": "https://de.wikipedia.org/wiki/Quantencomputer",
+  "q": "Welches physikalische Phänomen ermöglicht die enorme Parallelität von Quantencomputern?",
+  "a": [
+   "Superposition",
+   "Magnetismus",
+   "Elektrostatischer Widerstand",
+   "Thermische Ausdehnung"
+  ],
+  "why": "Durch Superposition kann ein Qubit mehrere Werte gleichzeitig tragen, was viele Berechnungen parallel erlaubt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Attentat_von_Sarajevo",
+  "title": "Auslöser des Ersten Weltkriegs",
+  "text": "Das Attentat von Sarajevo 1914 löste die Julikrise aus, die letztlich zum Ausbruch des Ersten Weltkriegs führte."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Attentat_von_Sarajevo",
+  "q": "Gavrilo Princip handelte allein, ohne Unterstützung einer größeren Gruppe.",
+  "c": false,
+  "why": "Er war Mitglied der serbisch‑nationalistischen Bewegung Mlada Bosna, die von der Geheimgesellschaft Schwarze Hand unterstützt wurde."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Langobardenfeldzug",
+  "title": "Karl der Große erobert Italien",
+  "text": "Im Sommer 773 startete Karl der Große seinen Feldzug gegen die Langobarden und eroberte ihr Reich bereits im Juni 774."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Langobardenfeldzug",
+  "q": "Welcher fränkische König führte den Langobardenfeldzug?",
+  "a": [
+   "Karl der Große",
+   "Ludwig der Bayer",
+   "Heinrich I.",
+   "Otto der Große"
+  ],
+  "why": "Karl der Große führte die Kampagne, die das Langobardenreich ins Fränkische Reich eingliederte."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Repr%C3%A4sentantenhaus_der_Vereinigten_Staaten",
+  "title": "Zweikammer‑System der USA",
+  "text": "Das US‑Repräsentantenhaus ist zusammen mit dem Senat die zweite Kammer des Kongresses – ein Erbe des britischen Bikameralismus."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Repr%C3%A4sentantenhaus_der_Vereinigten_Staaten",
+  "q": "Abgeordnete des Repräsentantenhauses werden alle vier Jahre gewählt.",
+  "c": false,
+  "why": "Sie werden alle zwei Jahre im November der geraden Jahre gewählt."
  }
 ]
