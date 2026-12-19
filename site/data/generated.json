@@ -2858,5 +2858,340 @@
    "Denali, Kilimandscharo, Aconcagua"
   ],
   "why": "Die klassischen drei Nordwände sind Eiger, Grandes Jorasses und Matterhorn."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Neue_Seidenstra%C3%9Fe",
+  "title": "Belt and Road Initiative",
+  "text": "Der offizielle chinesische Name bedeutet „Ein Gürtel, eine Straße“ und verbindet über 100 Länder seit 2013."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Neue_Seidenstra%C3%9Fe",
+  "q": "Die Neue Seidenstraße ist ein rein historisches Projekt ohne aktuelle Bauvorhaben.",
+  "c": false,
+  "why": "Seit 2013 werden neue Infrastrukturprojekte aktiv umgesetzt."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Enigma_(Maschine)",
+  "title": "Enigma‑Entschlüsselung",
+  "text": "Die Alliierten knackten Enigma fast durchgängig, doch das blieb bis 1974 geheim."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Enigma_(Maschine)",
+  "q": "Enigma‑Maschinen wurden ausschließlich von der deutschen Marine eingesetzt.",
+  "c": false,
+  "why": "Sie wurden von der Wehrmacht und anderen Achsenmächten verwendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Griechische_Landschildkr%C3%B6te",
+  "title": "Langlebige Schildkröte",
+  "text": "Griechische Landschildkröten können ein dem Menschen vergleichbar hohes Alter erreichen."
+ },
+ {
+  "t": "tf",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Griechische_Landschildkr%C3%B6te",
+  "q": "Die Art ist nicht vom Aussterben bedroht, weil sie häufig als Haustier gehalten wird.",
+  "c": false,
+  "why": "Habitatverlust und Haustierhandel gefährden den Wildbestand stark."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Forrest-Sherman-Klasse",
+  "title": "Erste Nachkriegs‑Zerstörer",
+  "text": "Die Forrest‑Sherman‑Klasse war die erste neue Zerstörerreihe der US‑Marine nach 1945."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Forrest-Sherman-Klasse",
+  "q": "Alle Schiffe der Klasse blieben unverändert bis zu ihrer Außerdienststellung.",
+  "c": false,
+  "why": "Mehrere Schiffe wurden zu Decatur‑ bzw. Barry‑Klassen umgerüstet."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Westpf%C3%A4lzer_Wandermusikantentum",
+  "title": "Weltreisende Westpfälzer",
+  "text": "Tausende Westpfälzer Musikanten zogen zwischen 1850 und dem Ersten Weltkrieg um die ganze Welt."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Westpf%C3%A4lzer_Wandermusikantentum",
+  "q": "Das Wandermusikantentum begann erst nach dem Ersten Weltkrieg.",
+  "c": false,
+  "why": "Es entwickelte sich etwa ab 1830, mit Blütezeit 1850‑1914."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Relativit%C3%A4tstheorie",
+  "title": "Zeitdehnung",
+  "text": "Ein Astronaut, der mit fast Lichtgeschwindigkeit reist, altert langsamer als Menschen auf der Erde – das ist Zeitdehnung."
+ },
+ {
+  "t": "tf",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Relativit%C3%A4tstheorie",
+  "q": "Die allgemeine Relativitätstheorie erklärt Gravitation als Krümmung von Raum und Zeit.",
+  "c": true,
+  "why": "Einstein zeigte, dass Massen die Raumzeit verbiegen und so die Anziehungskraft erzeugen."
+ },
+ {
+  "t": "fact",
+  "cat": "Künstliche Intelligenz",
+  "url": "https://de.wikipedia.org/wiki/AlphaGo",
+  "title": "Go‑Meister",
+  "text": "AlphaGo besiegte 2016 den weltbesten Go‑Spieler Lee Sedol, obwohl das Spiel mehr mögliche Züge hat als Atome im Universum."
+ },
+ {
+  "t": "quiz",
+  "cat": "Künstliche Intelligenz",
+  "url": "https://de.wikipedia.org/wiki/AlphaGo",
+  "q": "Welches Unternehmen entwickelte AlphaGo?",
+  "a": [
+   "DeepMind",
+   "Google",
+   "IBM",
+   "Microsoft"
+  ],
+  "why": "DeepMind, ein Tochterunternehmen von Alphabet, entwickelte das Programm."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Mill_Valley",
+  "title": "Blick auf die Bucht",
+  "text": "Von Mill Valley aus hat man einen klaren Blick auf die Richardson Bay, ein beliebtes Ziel für Segler."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Mill_Valley",
+  "q": "Mill Valley liegt etwa 23 km nördlich von San Francisco.",
+  "c": true,
+  "why": "Die Stadt liegt im Marin County, nördlich der Metropole."
+ },
+ {
+  "t": "fact",
+  "cat": "Maritime Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Leopoldus_Primus",
+  "title": "Piratenabwehr",
+  "text": "Die Leopoldus Primus war das erste Hamburger Konvoischiff, das speziell gegen Piraten auf den Handelsrouten nach Spanien eingesetzt wurde."
+ },
+ {
+  "t": "quiz",
+  "cat": "Maritime Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Leopoldus_Primus",
+  "q": "Nach welchem Herrscher war die Leopoldus Primus benannt?",
+  "a": [
+   "Leopold I",
+   "Karl V",
+   "Friedrich II",
+   "Wilhelm II"
+  ],
+  "why": "Sie trug den Namen des römisch-deutschen Kaisers Leopold I."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Sieben_Chancen",
+  "title": "Millionen‑Erbe",
+  "text": "Im Stummfilm „Sieben Chancen“ muss der Protagonist innerhalb weniger Stunden heiraten, um sieben Millionen Dollar zu erhalten."
+ },
+ {
+  "t": "tf",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Sieben_Chancen",
+  "q": "„Sieben Chancen“ ist eine Stummfilmkomödie aus dem Jahr 1925 mit Buster Keaton.",
+  "c": true,
+  "why": "Der Film wurde 1925 veröffentlicht und zeigt Keaton in der Hauptrolle."
+ },
+ {
+  "t": "fact",
+  "cat": "Technikgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Konrad_Zuse",
+  "title": "Erster Computer",
+  "text": "Zuses Z3 von 1941 war der weltweit erste vollautomatische, programmgesteuerte Rechner, der in binärer Gleitkommaarbeitete."
+ },
+ {
+  "t": "tf",
+  "cat": "Erfindungen",
+  "url": "https://de.wikipedia.org/wiki/Konrad_Zuse",
+  "q": "Konrad Zuse war ursprünglich Bauingenieur, bevor er Computer entwickelte.",
+  "c": true,
+  "why": "Zuse studierte Bauingenieurwesen und wechselte später zur Rechnertechnik."
+ },
+ {
+  "t": "fact",
+  "cat": "Software",
+  "url": "https://de.wikipedia.org/wiki/Linux",
+  "title": "Linux‑Lizenz",
+  "text": "1992 ermöglichte die GPL‑Lizenz des Linux‑Kernels die rasche Verbreitung freier Betriebssysteme."
+ },
+ {
+  "t": "quiz",
+  "cat": "Personen",
+  "url": "https://de.wikipedia.org/wiki/Linux",
+  "q": "Wer wird im Linux‑Projekt als BDFL bezeichnet?",
+  "a": [
+   "Linus Torvalds",
+   "Richard Stallman",
+   "Steve Jobs",
+   "Bill Gates"
+  ],
+  "why": "Torvalds koordiniert die Kernel‑Entwicklung und trägt den Titel \"Benevolent Dictator for Life\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Kapitalgesellschaft_(Vereinigtes_K%C3%B6nigreich)",
+  "title": "Britische Ltd.",
+  "text": "Eine britische Limited Company kann mit sehr geringem Nominalkapital gegründet werden, was 2006 zu über 30 000 deutschen Niederlassungen führte."
+ },
+ {
+  "t": "tf",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Kapitalgesellschaft_(Vereinigtes_K%C3%B6nigreich)",
+  "q": "Eine Ltd. ist im Vereinigten Königreich immer börsennotiert.",
+  "c": false,
+  "why": "Ltd. bezeichnet meist nicht börsennotierte Privatgesellschaften, ähnlich der deutschen GmbH."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Aue_(Sachsen)",
+  "title": "Aue 2019",
+  "text": "Seit Januar 2019 ist Aue ein Ortsteil der Kreisstadt Aue‑Bad Schlema im sächsischen Erzgebirgskreis."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verwaltung",
+  "url": "https://de.wikipedia.org/wiki/Aue_(Sachsen)",
+  "q": "Welches Gremium vertritt die Ortschaft Aue?",
+  "a": [
+   "Ortschaftsrat",
+   "Stadtrat",
+   "Bundestag",
+   "Landtag"
+  ],
+  "why": "Nach sächsischer Gemeindeordnung hat Aue einen eigenen Ortschaftsrat und einen Ortsvorsteher."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Schenkelhalsfraktur",
+  "title": "Häufige Hüftfraktur",
+  "text": "Die Schenkelhalsfraktur tritt vor allem bei älteren Menschen nach einem seitlichen Sturz auf und betrifft Frauen häufiger wegen Osteoporose."
+ },
+ {
+  "t": "tf",
+  "cat": "Anatomie",
+  "url": "https://de.wikipedia.org/wiki/Schenkelhalsfraktur",
+  "q": "Eine Schenkelhalsfraktur betrifft den Oberschenkelknochen nahe dem Knie.",
+  "c": false,
+  "why": "Die Fraktur liegt am Oberschenkelhals, also nahe dem Hüftgelenk, nicht beim Knie."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Goldener_Schnitt",
+  "title": "Goldener Schnitt in der Natur",
+  "text": "Der Goldene Schnitt erscheint in Sonnenblumen, wo die Anordnung der Samen das Verhältnis 1:1,618 widerspiegelt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Goldener_Schnitt",
+  "q": "Welches antike Werk nutzt den Goldenen Schnitt?",
+  "a": [
+   "Die Parthenon-Tempel",
+   "Die Sphinx von Gizeh",
+   "Der Koloss von Rhodos",
+   "Der Tower of Pisa"
+  ],
+  "why": "Der Parthenon in Athen wurde nach dem Goldenen Schnitt proportioniert."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/B%C3%A4rtierchen",
+  "title": "Bärtierchen überleben im All",
+  "text": "Bärtierchen können im Vakuum des Weltraums überleben, indem sie in einen Ruhezustand verfallen."
+ },
+ {
+  "t": "tf",
+  "cat": "Namensherkunft",
+  "url": "https://de.wikipedia.org/wiki/B%C3%A4rtierchen",
+  "q": "Der Name 'Bärtierchen' leitet sich von ihrer langsamen Fortbewegung ab.",
+  "c": true,
+  "why": "Ihr langsamer Gang erinnert an Bären, woraus der deutsche Name entstand."
+ },
+ {
+  "t": "fact",
+  "cat": "Bildungsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Grund-_und_Mittelschule_Memmingen-Amendingen",
+  "title": "Prügelstrafe in Memmingen",
+  "text": "Ein 1979‑Urteil über eine Ohrfeige an einem Schüler führte zur Abschaffung der Prügelstrafe in Bayern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Grund-_und_Mittelschule_Memmingen-Amendingen",
+  "q": "Welches Gericht tolerierte 1979 die Prügelstrafe?",
+  "a": [
+   "Bayerisches Oberstes Landesgericht",
+   "Bundesverfassungsgericht",
+   "Europäischer Gerichtshof",
+   "Oberlandesgericht München"
+  ],
+  "why": "Das Bayerische Oberste Landesgericht entschied, dass die Prügelstrafe damals noch zulässig war."
+ },
+ {
+  "t": "fact",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Maria_Immaculata_(B%C3%BCren)",
+  "title": "Jesuitenkirche im italienischen Stil",
+  "text": "Maria Immaculata ist eine der wenigen süddeutschen Kirchen im italienisch beeinflussten spätbarocken Stil."
+ },
+ {
+  "t": "tf",
+  "cat": "Bauzeit",
+  "url": "https://de.wikipedia.org/wiki/Maria_Immaculata_(B%C3%BCren)",
+  "q": "Der Bau der Kirche Maria Immaculata dauerte von 1754 bis 1773.",
+  "c": true,
+  "why": "Die Bauarbeiten erstreckten sich über fast 20 Jahre, von 1754 bis 1773."
+ },
+ {
+  "t": "fact",
+  "cat": "Automobil",
+  "url": "https://de.wikipedia.org/wiki/Bristol_406_Zagato",
+  "title": "Bristol 406 Zagato – ein Sammlerstück",
+  "text": "Der Bristol 406 Zagato gilt heute als einer der teuersten Klassiker der Marke Bristol."
+ },
+ {
+  "t": "quiz",
+  "cat": "Design",
+  "url": "https://de.wikipedia.org/wiki/Bristol_406_Zagato",
+  "q": "Wer entwarf die Karosserie des Bristol 406 Zagato?",
+  "a": [
+   "Zagato",
+   "Pininfarina",
+   "Ferrari Design",
+   "Lotus Engineering"
+  ],
+  "why": "Die italienische Werkstatt Zagato entwickelte die exklusive Karosserie für den Bristol 406."
  }
 ]
