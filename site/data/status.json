@@ -1,5 +1,5 @@
 {
- "time": "2026-12-20T14:42:48.505Z",
+ "time": "2026-12-20T20:35:46.339Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -15,19 +15,21 @@
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 60,
-  "https://news.google.com/rss/search?q=%22Infineon%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 52,
-  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 35,
-  "https://news.google.com/rss/search?q=%22Microsoft%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 86,
-  "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 97,
-  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 22
+  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 55,
+  "https://news.google.com/rss/search?q=%22Infineon%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 53,
+  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 34,
+  "https://news.google.com/rss/search?q=%22Microsoft%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 73,
+  "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 90,
+  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 19
  },
  "stocks": {
   "cnbc": "HTTP 404",
   "geladen": 30
  },
- "errors": [],
- "cardsAdded": 10,
+ "errors": [
+  "wikipedia Finanzkrise 2007–2008: HTTP 404"
+ ],
+ "cardsAdded": 40,
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7525

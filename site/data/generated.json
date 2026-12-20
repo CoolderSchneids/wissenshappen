@@ -3943,5 +3943,365 @@
   "q": "Alle Lebewesen besitzen dieselben Luciferine.",
   "c": false,
   "why": "Luciferine sind artspezifisch; verschiedene Organismen nutzen unterschiedliche Varianten."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Riemannsche_Vermutung",
+  "title": "Riemannsche Vermutung",
+  "text": "Alle nicht-trivialen Nullstellen der Zeta-Funktion liegen exakt auf der Linie mit Realteil ½ – das ist bislang unbelegt."
+ },
+ {
+  "t": "tf",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Riemannsche_Vermutung",
+  "q": "Die Riemannsche Vermutung besagt, dass alle Nullstellen der Zeta‑Funktion reelle Zahlen sind.",
+  "c": false,
+  "why": "Nur die trivialen Nullstellen sind negative gerade Zahlen; die interessanten Nullstellen sind komplex und haben Realteil ½."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Photosynthese",
+  "title": "Photosynthese",
+  "text": "Pflanzen können Sonnenlicht in chemische Energie umwandeln und damit ihre Nahrung selbst herstellen."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Photosynthese",
+  "q": "Chlorophyll ist das einzige Pigment, das bei der Photosynthese Licht absorbiert.",
+  "c": false,
+  "why": "Zusätzlich zu Chlorophyll gibt es weitere Pigmente wie Carotinoide, die ebenfalls Licht einfangen."
+ },
+ {
+  "t": "fact",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Kantonsschule_Schaffhausen",
+  "title": "Kantonsschule Schaffhausen",
+  "text": "Die Schule liegt am Emmersberg und bietet sowohl ein vierjähriges Kurzzeitgymnasium als auch eine dreijährige Fachmittelschule."
+ },
+ {
+  "t": "tf",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Kantonsschule_Schaffhausen",
+  "q": "Die Kantonsschule Schaffhausen ist ausschließlich eine Berufsschule.",
+  "c": false,
+  "why": "Sie ist eine allgemeinbildende Mittelschule mit Maturitäts- und Fachmittelschulangeboten."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Berkelium",
+  "title": "Berkelium",
+  "text": "Berkelium wurde 1949 erstmals aus Americium erzeugt – ein künstlich hergestelltes, silbrig‑weißes Metall."
+ },
+ {
+  "t": "tf",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Berkelium",
+  "q": "Berkelium kommt natürlich in großen Mengen in der Erdkruste vor.",
+  "c": false,
+  "why": "Es ist ein künstlich erzeugtes Transuran, das nur in Kernreaktoren entsteht."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Ein_Zimmer_f%C3%BCr_sich_allein",
+  "title": "Ein Zimmer für sich allein",
+  "text": "Virginia Woolfs 1929 erschienener Essay gilt als einer der meistzitierten Texte der Frauenbewegung."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Ein_Zimmer_f%C3%BCr_sich_allein",
+  "q": "Der Essay \"Ein Zimmer für sich allein\" wurde erstmals 1978 ins Deutsche übersetzt.",
+  "c": true,
+  "why": "Renate Gerhardt veröffentlichte 1978 die erste deutsche Übersetzung des Essays."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/QR-Code",
+  "title": "Ursprung des QR-Codes",
+  "text": "Der QR-Code wurde 1994 von Nippondenso in Japan erfunden und ist dank integrierter Fehlerkorrektur besonders robust."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/QR-Code",
+  "q": "Der QR-Code wurde von einem deutschen Unternehmen entwickelt.",
+  "c": false,
+  "why": "Der Erfinder war das japanische Unternehmen Nippondenso, nicht ein deutsches Unternehmen."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Ameisen",
+  "title": "Alter der Ameisen",
+  "text": "Die ältesten fossilen Ameisen stammen aus der Kreidezeit und sind etwa 100 Millionen Jahre alt."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Ameisen",
+  "q": "Spanien hat die höchste Artenvielfalt an Ameisen in Europa.",
+  "c": true,
+  "why": "Spanien und Griechenland weisen die größte Artenzahl auf."
+ },
+ {
+  "t": "fact",
+  "cat": "Küche",
+  "url": "https://de.wikipedia.org/wiki/Gefilte_Fisch",
+  "title": "Gefilte Fisch Herkunft",
+  "text": "Gefilte Fisch ist ein traditionelles kaltes Fischgericht, das besonders bei aschkenasischen Juden zu festlichen Anlässen serviert wird."
+ },
+ {
+  "t": "quiz",
+  "cat": "Küche",
+  "url": "https://de.wikipedia.org/wiki/Gefilte_Fisch",
+  "q": "Welche Fischarten werden für Gefilte Fisch typischerweise verwendet?",
+  "a": [
+   "Karpfen, Hecht oder Weißfisch",
+   "Lachs, Thunfisch, Kabeljau",
+   "Forelle, Barsch, Hering",
+   "Sardine, Makrele, Seeteufel"
+  ],
+  "why": "Die klassische Rezeptur nutzt Karpfen, Hecht oder Weißfisch."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Matrei_in_Osttirol",
+  "title": "Flächenstärke von Matrei",
+  "text": "Mit 277,8 km² ist Matrei nach Sölden die flächenmäßig zweitgrößte Gemeinde Tirols."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Matrei_in_Osttirol",
+  "q": "Welcher Wirtschaftszweig dominiert in Matrei?",
+  "a": [
+   "Tourismus",
+   "Bergbau",
+   "Automobilproduktion",
+   "Textilindustrie"
+  ],
+  "why": "Der Tourismus ist in Matrei besonders bedeutend, auch im Winter."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Schwieberdingen",
+  "title": "Lage von Schwieberdingen",
+  "text": "Schwieberdingen liegt etwa fünf Kilometer von Ludwigsburg und zehn Kilometer von Stuttgart entfernt."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Schwieberdingen",
+  "q": "Schwieberdingen gehört zur Metropolregion Stuttgart.",
+  "c": true,
+  "why": "Die Gemeinde ist Teil der europäischen Metropolregion Stuttgart."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Machu_Picchu",
+  "title": "Höhe der Inka-Stadt",
+  "text": "Machu Picchu liegt 2.430 Meter über dem Meeresspiegel – höher als die meisten europäischen Hauptstädte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Machu_Picchu",
+  "q": "In welchem Jahrhundert wurde Machu Picchu erbaut?",
+  "a": [
+   "15. Jahrhundert",
+   "12. Jahrhundert",
+   "18. Jahrhundert",
+   "20. Jahrhundert"
+  ],
+  "why": "Die Inka errichteten die Stadt im 15. Jahrhundert."
+ },
+ {
+  "t": "fact",
+  "cat": "Technologie",
+  "url": "https://de.wikipedia.org/wiki/Blockchain",
+  "title": "Selbst‑Verknüpfung",
+  "text": "Jeder Block einer Blockchain enthält den kryptographischen Hash des vorherigen Blocks – das macht nachträgliche Änderungen praktisch unmöglich."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technologie",
+  "url": "https://de.wikipedia.org/wiki/Blockchain",
+  "q": "Was wird in jedem Block einer Blockchain typischerweise gespeichert?",
+  "a": [
+   "Hash des vorherigen Blocks",
+   "Namen des Erstellers",
+   "GPS‑Koordinaten",
+   "Wetterdaten"
+  ],
+  "why": "Der Hash verknüpft die Blöcke sicher miteinander."
+ },
+ {
+  "t": "fact",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Memmingen",
+  "title": "Grenzlage",
+  "text": "Memmingen liegt an der Iller, die dort die Grenze zu Baden‑Württemberg bildet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Memmingen",
+  "q": "Welche historischen Rechte erhielt Memmingen im Jahr 1525?",
+  "a": [
+   "Freiheitsrechte",
+   "Steuerprivilegien",
+   "Handelsmonopol",
+   "Befreiung von Wehrpflicht"
+  ],
+  "why": "1525 wurden den Bürgern Freiheitsrechte zugesprochen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Jugoslawischer_Kriegsschauplatz",
+  "title": "Längstes Kriegsende",
+  "text": "Der Partisanenkrieg in Jugoslawien dauerte bis Mai 1945 – mehrere Wochen nach dem offiziellen Kriegsende in Europa."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Jugoslawischer_Kriegsschauplatz",
+  "q": "Wie wird der Widerstandskrieg in Jugoslawien von den Kommunisten genannt?",
+  "a": [
+   "Volksbefreiungskrieg",
+   "Befreiungskrieg",
+   "Kampf um Freiheit",
+   "Heimatarbeit"
+  ],
+  "why": "Der offizielle Begriff war Volksbefreiungskrieg."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Gr%C3%BCne_Huschspinne",
+  "title": "Einzige Riesenkrabbenspinne",
+  "text": "Die Grüne Huschspinne ist die einzige natürlich vorkommende Riesenkrabbenspinne in Mitteleuropa."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Gr%C3%BCne_Huschspinne",
+  "q": "Welche Farbe dominiert bei weiblichen Grünen Huschspinnen?",
+  "a": [
+   "Grün",
+   "Blau",
+   "Schwarz",
+   "Weiß"
+  ],
+  "why": "Weibchen zeigen vorwiegend eine ausgeprägte Grünfärbung."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Halbleiterindustrie",
+  "title": "Chipindustrie‑Geheimnis",
+  "text": "Die Halbleiterindustrie liefert mehr als 90 % aller weltweit genutzten Computerchips."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Halbleiterindustrie",
+  "q": "Welcher Begriff beschreibt die Halbleiterbranche?",
+  "a": [
+   "Chipindustrie",
+   "Mikrowellenherstellung",
+   "Batterieproduktion",
+   "Kunststoffverarbeitung"
+  ],
+  "why": "Die Branche wird oft als Chip‑ oder Mikroelektronikindustrie bezeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Ada_Lovelace",
+  "title": "Ada Lovelace und Poesie",
+  "text": "Ada Lovelace war die Tochter des berühmten Dichters Lord Byron."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Ada_Lovelace",
+  "q": "Was war Ada Lovelace' Hauptberuf?",
+  "a": [
+   "Mathematikerin",
+   "Balletttänzerin",
+   "Malerin",
+   "Arzt"
+  ],
+  "why": "Ada Lovelace ist bekannt als eine der ersten Computerprogrammiererinnen."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Hammondorgel",
+  "title": "Hammond‑Erfindung",
+  "text": "Laurens Hammond erfand 1935 die elektromechanische Orgel, die heute in Jazz‑ und Rock‑Bands beliebt ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Hammondorgel",
+  "q": "Welches Bauteil ist charakteristisch für die Hammondorgel?",
+  "a": [
+   "Rotierendes Zahnradpaar",
+   "Stahlseile",
+   "Papierrollen",
+   "Lichtschranken"
+  ],
+  "why": "Die Orgel nutzt rotierende Zahnradpaare zur Tonerzeugung."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Friedrich_II._(HRR)",
+  "title": "König von Jerusalem",
+  "text": "Friedrich II. regierte 1225 iure uxoris als König von Jerusalem, weil er Isabellas Mann war."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Friedrich_II._(HRR)",
+  "q": "Wie lange verbrachte Friedrich II. von seiner Regierungszeit in Italien?",
+  "a": [
+   "28 Jahre",
+   "5 Jahre",
+   "12 Monate",
+   "40 Jahre"
+  ],
+  "why": "Von seinen 39 Regierungsjahren war er 28 Jahre in Italien aktiv."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesetzgebung",
+  "url": "https://de.wikipedia.org/wiki/Contagious_Diseases_Acts",
+  "title": "Militärische Motivation",
+  "text": "Die Contagious Diseases Acts wurden eingeführt, um Geschlechtskrankheiten bei britischen Soldaten zu reduzieren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Gesetzgebung",
+  "url": "https://de.wikipedia.org/wiki/Contagious_Diseases_Acts",
+  "q": "Welches Ziel verfolgten die Contagious Diseases Acts?",
+  "a": [
+   "Bekämpfung von Geschlechtskrankheiten",
+   "Förderung des Handels",
+   "Erhöhung der Steuereinnahmen",
+   "Verbesserung der Bildung"
+  ],
+  "why": "Die Gesetze sollten die Verbreitung von Geschlechtskrankheiten im Militär eindämmen."
  }
 ]
