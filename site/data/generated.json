@@ -3528,5 +3528,345 @@
   "q": "Abgeordnete des Repräsentantenhauses werden alle vier Jahre gewählt.",
   "c": false,
   "why": "Sie werden alle zwei Jahre im November der geraden Jahre gewählt."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz",
+  "title": "KI kann eigenständig lernen",
+  "text": "Künstliche Intelligenz kann aus Daten Muster erkennen und ihr Verhalten ohne menschliche Programmierung anpassen."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz",
+  "q": "Künstliche Intelligenz ist ausschließlich ein Teil der Biologie.",
+  "c": false,
+  "why": "KI gehört zur Informatik, nicht zur Biologie."
+ },
+ {
+  "t": "fact",
+  "cat": "Wahrscheinlichkeit",
+  "url": "https://de.wikipedia.org/wiki/Ziegenproblem",
+  "title": "Unerwartete Gewinnchance",
+  "text": "Beim Monty‑Hall‑Problem steigt die Gewinnchance, wenn man nach dem Öffnen einer Ziegentür die Tür wechselt, auf 2/3."
+ },
+ {
+  "t": "tf",
+  "cat": "Wahrscheinlichkeit",
+  "url": "https://de.wikipedia.org/wiki/Ziegenproblem",
+  "q": "Die Intuition der meisten Menschen stimmt beim Monty‑Hall‑Problem.",
+  "c": false,
+  "why": "Menschen überschätzen meist die Chance beim Beibehalten der ersten Wahl."
+ },
+ {
+  "t": "fact",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Georg_Forster",
+  "title": "Pionier der Reiseliteratur",
+  "text": "Georg Forster gilt als einer der ersten Autoren, die wissenschaftliche Beobachtungen in Reiseberichte integrierten."
+ },
+ {
+  "t": "tf",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Georg_Forster",
+  "q": "Georg Forster war ausschließlich ein Naturforscher ohne literarisches Werk.",
+  "c": false,
+  "why": "Er schrieb neben Naturforschung auch Essays und Reiseberichte."
+ },
+ {
+  "t": "fact",
+  "cat": "Zoologie",
+  "url": "https://de.wikipedia.org/wiki/Stei%C3%9Fh%C3%BChner",
+  "title": "Verwandtschaft zu Laufvögeln",
+  "text": "Obwohl Steißhühner hühnerähnlich aussehen, sind ihre nächsten Verwandten die Laufvögel, nicht die Hühnervögel."
+ },
+ {
+  "t": "tf",
+  "cat": "Zoologie",
+  "url": "https://de.wikipedia.org/wiki/Stei%C3%9Fh%C3%BChner",
+  "q": "Steißhühner leben ausschließlich in europäischen Wäldern.",
+  "c": false,
+  "why": "Sie bewohnen Wälder, Savannen und Grasländer von Mexiko bis Chile."
+ },
+ {
+  "t": "fact",
+  "cat": "Schachgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Walter_Grimshaw",
+  "title": "Erster Schach‑Problemwettbewerb",
+  "text": "Walter Grimshaw gewann 1854 das erste offizielle Turnier für Schachaufgaben, ein Meilenstein der Schachkomposition."
+ },
+ {
+  "t": "tf",
+  "cat": "Schachgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Walter_Grimshaw",
+  "q": "Walter Grimshaw war ausschließlich ein Schachspieler ohne andere Berufe.",
+  "c": false,
+  "why": "Er war zudem Pfandleiher und veröffentlichte zahlreiche Aufgaben in Zeitungen."
+ },
+ {
+  "t": "fact",
+  "cat": "Theorie",
+  "url": "https://de.wikipedia.org/wiki/Turingmaschine",
+  "title": "Ursprung des Namens",
+  "text": "Der Name stammt von Alan Turing, der das Modell 1936/37 entwickelte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Theorie",
+  "url": "https://de.wikipedia.org/wiki/Turingmaschine",
+  "q": "Welches Jahr wurde die Turingmaschine eingeführt?",
+  "a": [
+   "1936/37",
+   "1945",
+   "1950",
+   "1960"
+  ],
+  "why": "Turing stellte das Konzept 1936/37 vor."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Penicilline",
+  "title": "Erste Quelle",
+  "text": "Das erste Penicillin wurde aus dem Schimmel Penicillium notatum isoliert."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Penicilline",
+  "q": "Penicilline wurden erst nach 1950 breit eingesetzt.",
+  "c": false,
+  "why": "Der therapeutische Einsatz begann bereits 1942."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schlacht_um_Midway",
+  "title": "Unerwarteter Ausgang",
+  "text": "Nur ein US‑Träger sank, dafür vier japanische Flugzeugträger."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schlacht_um_Midway",
+  "q": "Welcher Konflikt wurde durch die Schlacht um Midway entscheidend beeinflusst?",
+  "a": [
+   "Pazifikkrieg",
+   "Kalter Krieg",
+   "Erster Weltkrieg",
+   "Vietnamkrieg"
+  ],
+  "why": "Midway war ein Wendepunkt im Pazifikkrieg."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Le_Bal_des_Laze_(Lied)",
+  "title": "Veröffentlichung",
+  "text": "Der Song erschien 1968 als Single und auf einer EP in Frankreich."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Le_Bal_des_Laze_(Lied)",
+  "q": "Michel Polnareff schrieb den Text allein.",
+  "c": false,
+  "why": "Der Text stammt hauptsächlich von Pierre Delanoë, Polnareff half mit."
+ },
+ {
+  "t": "fact",
+  "cat": "Internet",
+  "url": "https://de.wikipedia.org/wiki/Marxists_Internet_Archive",
+  "title": "Größtes Archiv",
+  "text": "MIA ist das größte Online‑Archiv für Originaltexte marxistischer Autoren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Internet",
+  "url": "https://de.wikipedia.org/wiki/Marxists_Internet_Archive",
+  "q": "Unter welcher Lizenz stehen die Inhalte des MIA?",
+  "a": [
+   "Creative Commons",
+   "Public Domain",
+   "GNU GPL",
+   "MIT"
+  ],
+  "why": "MIA veröffentlicht Inhalte unter der Creative Commons License."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Domain_Name_System",
+  "title": "DNS‑Geheimnis",
+  "text": "DNS übersetzt nicht nur Namen, sondern kann auch ganze Webseiten verstecken, indem es mehrere IP‑Adressen für einen Namen liefert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Domain_Name_System",
+  "q": "Wofür steht die Abkürzung DNS?",
+  "a": [
+   "Domain Name System",
+   "Digital Network Service",
+   "Data Number Sequence",
+   "Direct Naming Scheme"
+  ],
+  "why": "DNS ist das System, das lesbare Domain‑Namen in IP‑Adressen umwandelt."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Global_Positioning_System",
+  "title": "GPS‑Signal‑Mysterium",
+  "text": "GPS‑Satelliten senden ein Signal, das im Weltraum schneller als Licht zu reisen scheint – das liegt an der speziellen Relativitätstheorie."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Global_Positioning_System",
+  "q": "GPS ist ausschließlich für militärische Zwecke gedacht.",
+  "c": false,
+  "why": "Seit den 1990er‑Jahren ist GPS für zivile Anwendungen frei verfügbar."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Saalhof",
+  "title": "Saalhof‑Altertümlich",
+  "text": "Der Saalhof ist das einzige erhaltene Bauwerk in Frankfurt, das noch aus dem 12. Jahrhundert stammt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Saalhof",
+  "q": "Welcher Gebäudetyp wurde im Saalhof zuerst errichtet?",
+  "a": [
+   "Wohnturm",
+   "Kaufhaus",
+   "Kirche",
+   "Mühle"
+  ],
+  "why": "Ursprünglich war im Saalhof ein Wohnturm mit anschließendem zweigeschossigem Wohnbau gebaut."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Ariadne_musica",
+  "title": "Vorgänger von Bachs Werk",
+  "text": "Fischers \"Ariadne musica\" nutzte 20 Tonarten und gilt als Vorläufer von Bachs \"Wohltemperiertem Klavier\"."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Ariadne_musica",
+  "q": "Ariadne musica enthält ausschließlich Kirchenlieder.",
+  "c": false,
+  "why": "Neben Kirchenlied‑Ricercaren enthält das Werk 20 Präludien und Fugen in verschiedenen Tonarten."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Talfest",
+  "title": "Ägyptisches Trunkenheitsfest",
+  "text": "Das Talfest wurde im alten Ägypten als \"Fest der Trunkenheit\" gefeiert und war eng mit dem Totenkult verbunden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Talfest",
+  "q": "In welcher Jahreszeit wurde das ägyptische Talfest gefeiert?",
+  "a": [
+   "Schemu (Herbst)",
+   "Winter",
+   "Frühling",
+   "Sommer"
+  ],
+  "why": "Das Talfest fiel in die altägyptische Jahreszeit Schemu, die dem Herbst entspricht."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/R%C3%B6misches_Reich",
+  "title": "S.P.Q.R. bedeutet mehr als ein Name",
+  "text": "Der lateinische Ausdruck S.P.Q.R. steht für „Der Senat und das Volk von Rom“ und war die offizielle Bezeichnung des römischen Staates seit Augustus."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/R%C3%B6misches_Reich",
+  "q": "Das Römische Reich endete im 7. Jahrhundert n. Chr. mit dem Untergang Byzanz.",
+  "c": false,
+  "why": "Das Byzantinische Reich bestand nach dem Untergang des weströmischen Reiches weiter und fiel erst 1453."
+ },
+ {
+  "t": "fact",
+  "cat": "Weltraum",
+  "url": "https://de.wikipedia.org/wiki/Voyager_1",
+  "title": "Entfernteste Menschenschöpfung",
+  "text": "Voyager 1 ist das am weitesten von der Erde entfernte von Menschen gebaute Objekt und bleibt das voraussichtlich noch lange."
+ },
+ {
+  "t": "quiz",
+  "cat": "Weltraum",
+  "url": "https://de.wikipedia.org/wiki/Voyager_1",
+  "q": "Welcher Planet wurde von Voyager 1 nicht besucht?",
+  "a": [
+   "Mars",
+   "Jupiter",
+   "Saturn",
+   "Uranus"
+  ],
+  "why": "Voyager 1 flog nur an den äußeren Planeten Jupiter und Saturn vorbei, nicht an Mars."
+ },
+ {
+  "t": "fact",
+  "cat": "Automobil",
+  "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_W_198",
+  "title": "Flügeltüren als Markenzeichen",
+  "text": "Der Mercedes‑Benz 300 SL war einer der ersten Serienwagen mit Flügeltüren, die sich nach außen öffnen."
+ },
+ {
+  "t": "tf",
+  "cat": "Automobil",
+  "url": "https://de.wikipedia.org/wiki/Mercedes-Benz_W_198",
+  "q": "Mehr als 3 000 Stück des Mercedes‑Benz W 198 wurden gebaut.",
+  "c": true,
+  "why": "Insgesamt wurden 1 400 Coupés und 1 858 Roadster hergestellt, also über 3 200 Fahrzeuge."
+ },
+ {
+  "t": "fact",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_des_christlichen_M%C3%B6nchtums_in_Pal%C3%A4stina",
+  "title": "Zwei Klosterformen in Palästina",
+  "text": "Palästinas frühes Christentum unterschied zwischen ummauerten Koinobion‑Klöstern und offenen Lawra‑Einsiedlerkolonien."
+ },
+ {
+  "t": "quiz",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_des_christlichen_M%C3%B6nchtums_in_Pal%C3%A4stina",
+  "q": "Welches Wort beschreibt eine ummauerte Klosteranlage?",
+  "a": [
+   "Koinobion",
+   "Lawra",
+   "Abtei",
+   "Klosterhof"
+  ],
+  "why": "Koinobion bezeichnet den von einer Mauer umschlossenen Gebäudekomplex mit Kirche."
+ },
+ {
+  "t": "fact",
+  "cat": "Gaming",
+  "url": "https://de.wikipedia.org/wiki/Xenoblade_Chronicles",
+  "title": "Ursprünglicher Arbeitstitel",
+  "text": "Xenoblade Chronicles wurde 2009 erstmals unter dem Arbeitstitel „Monado: Beginning of the World“ angekündigt."
+ },
+ {
+  "t": "tf",
+  "cat": "Gaming",
+  "url": "https://de.wikipedia.org/wiki/Xenoblade_Chronicles",
+  "q": "Xenoblade Chronicles erschien zuerst 2012 in Nordamerika.",
+  "c": false,
+  "why": "Das Spiel kam 2011 nach Europa und Australien, erst 2012 kam die nordamerikanische Veröffentlichung."
  }
 ]

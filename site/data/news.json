@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:18:45.666Z",
+ "updated": "2026-12-20T10:13:18.777Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Gedenken zum 10. Jahrestag des Breitscheidplatz-Anschlags",
-     "text": "Beim Gedenken an die Opfer des Anschlags am Breitscheidplatz wurden berührende Reden gehalten; der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+     "title": "Verkehrsminister testet Ticketschranke",
+     "text": "Der Verkehrsminister will in Deutschland Schranken einführen, die den Zugang zum Bahnsteig nur mit gültiger Fahrkarte erlauben, ähnlich wie in Frankreich und Großbritannien. Er plant, die Idee in Tests zu prüfen.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Polizei festnimmt Islamisten in Berlin",
-     "text": "Zehn Jahre nach dem Weihnachtsmarktanschlag herrschte erhöhte Alarmbereitschaft, ein mutmaßlicher Gefährder, der trotz Auflagen Weihnachtsmärkte besuchte, wurde festgenommen.",
+     "text": "Nach zehn Jahren seit dem Anschlag auf den Berliner Weihnachtsmarkt erhöht die Polizei die Alarmbereitschaft und nimmt einen mutmaßlichen Gefährder fest, der trotz Auflagen Weihnachtsmärkte besucht haben soll.",
      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Dobrindt lehnt AfD‑Verbandsarbeitsgruppe ab",
-     "text": "Der Bundesrat fordert die Einrichtung einer Arbeitsgruppe zum rechtlichen Umgang mit der AfD, Innenminister Dobrindt hält dies für wenig sinnvoll und will der Forderung nicht nachkommen.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+     "title": "Özdemir fordert Kooperation zum AfD‑Verbot",
+     "text": "Ministerpräsident Özdemir drängt auf Zusammenarbeit für eine Arbeitsgruppe, die das AfD‑Verbotsverfahren prüfen soll, nachdem der Bundesrat dafür gestimmt hat und Innenminister Dobrindt zögert.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Bootsunglück vor Lampedusa mit vielen Toten",
-     "text": "Ein Flüchtlingsboot sank kurz vor Lampedusa, mindestens 16 Menschen, vor allem Frauen und Kinder, kamen dabei ums Leben.",
-     "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
+     "title": "US‑Geheimdienste verdächtigen Russland für Serbien‑Explosionen",
+     "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien, bei denen 16 Menschen starben und über 1.700 verletzt wurden, sehen US‑Nachrichtendienste Russland als Verantwortlichen.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Angriff auf die Krim‑Brücke",
-     "text": "Nach Angaben der Ukraine wurde die Brücke zur annektierten Krim erneut angegriffen, der Verkehr wurde eingestellt.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
+     "title": "Rumänien beschuldigt Russland von Angriffen auf Handelsschiffe",
+     "text": "Rumänien wirft Russland vor, Drohnenangriffe auf Handelsschiffe im Schwarzen Meer durchzuführen, wobei beim letzten Vorfall drei Schiffe vor der Küste ins Visier genommen wurden.",
+     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Oklahoma klagt wegen Epstein‑Akten",
-     "text": "Der Bundesstaat Oklahoma verklagt das Justizministerium, um weitere Dokumente im Epstein‑Skandal zu erhalten, nachdem das Trump‑Veto überstimmt wurde.",
-     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html",
+     "title": "US‑Militär tötet mutmaßliche Drogenschmuggler",
+     "text": "Die US‑Armee griff ein mutmaßliches Drogenschmuggler‑Boot vor der südamerikanischen Küste an und tötete vier Personen, wobei Kritiker die Rechtmäßigkeit des Einsatzes in internationalen Gewässern hinterfragen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Kongress überstimmt Trumps Veto zu Epstein‑Gesetz",
-     "text": "Trotz des Veto‑Versuchs des Präsidenten hat der Kongress das Epstein‑Gesetz verabschiedet und die weitere Aufklärung des Skandals vorangetrieben.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
+     "title": "US‑Demokraten planen schnelles Gesetzespaket",
+     "text": "Nach der erwarteten Machtübernahme im US‑Kongress im Januar wollen die Demokraten rasch zahlreiche populäre Gesetze einbringen, wobei sie selbst bei möglichem Veto von Trump mit Erfolgen rechnen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Israel droht Lebensader palästinensischer Banken zu kappen",
-     "text": "Ein Abkommen ermöglicht die Nutzung des israelischen Schekels in den palästinensischen Gebieten; ein drohendes Ende dieses Arrangements könnte dramatische Folgen haben.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
+     "title": "Ukrainischer Angriff auf Krim‑Brücke",
+     "text": "Nach Angaben russischer Behörden wurden bei einem neuen ukrainischen Angriff rund 200 Drohnen und Raketen auf die Krim‑Brücke abgefeuert, das Prestige‑Projekt von Präsident Putin.",
+     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Polizei bereitet sich auf rechte Proteste in Israel vor",
-     "text": "Die israelische Polizei stellt ein Großaufgebot bereit, da rechte Demonstrationen mit gewalttätigen Parolen wie „Tod den Arabern“ erwartet werden.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+     "title": "Proteste gegen israelische Regierung in Tel Aviv",
+     "text": "Anhänger des ehemaligen Ministerpräsidenten Netanjahu demonstrieren zum zweiten Mal in Folge gegen die neue israelische Regierung und blockieren Straßen, wobei es zu Zusammenstößen mit der Polizei kommt.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Steinmeier kritisiert Staat nach Breitscheidplatz‑Anschlag",
-     "text": "Beim Gedenken an das Attentat vor zehn Jahren bemängelte Bundespräsident Steinmeier staatliche Versäumnisse und forderte das Schließen von Lücken.",
-     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "USA vermuten Russland hinter Serbien‑Explosion",
+     "text": "US‑Geheimdienste gehen laut einem Medienbericht davon aus, dass Russland für die kürzlich in Serbien stattgefundene Explosionskatastrophe verantwortlich ist, während das russische Außenministerium von \"Russophobie\" spricht.",
+     "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "USA verkaufen Waffen an Israel im Milliarden‑Wert",
-     "text": "Eine US‑Senatorin kritisiert den Waffenverkauf an Israel und fordert die Einhaltung einer Waffenruhe im Gazastreifen.",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Steinmeier kritisiert Staat nach Breitscheidplatz‑Attentat",
+     "text": "Beim Gedenken an den Anschlag am Breitscheidplatz vor zehn Jahren wirft Bundespräsident Steinmeier den Staat dafür verantwortlich, dass er damals versagt habe, und fordert die Schließung entstandener Lücken.",
+     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +103,15 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Wirtschaft vor acht vom 18.12.2026",
-     "text": "Sendung „Wirtschaft vor acht“ vom 18.12.2026 behandelt aktuelle Wirtschaftsthemen.",
-     "url": "https://www.tagesschau.de/video/video-1703840.html",
+     "title": "Wasserstoffbus im Brandenburg",
+     "text": "Ein Brandenburger Landkreis plant den Umstieg von Diesel- auf Wasserstoffbusse, um den steigenden Spritpreisen entgegenzuwirken. Die Wirtschaftlichkeit des Projekts wird kritisch geprüft.",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Bund steigt bei Panzerbauer KNDS ein",
-     "text": "Der Bund erhöht seine Beteiligung am Panzerbauer KNDS auf 50 Prozent, wobei Deutschland und Frankreich künftig gleich viele Anteile halten.",
-     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Chinas Autohersteller profitieren von E‑Auto‑Prämie",
-     "text": "Die staatliche Kaufprämie für Elektroautos fördert vor allem Hersteller außerhalb der EU, insbesondere aus China, die ein Drittel der geförderten Fahrzeuge produzieren.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Nachhaltigkeit von Asiens Aufstieg",
-     "text": "Der Handelskonflikt zwischen USA und China eröffnet Südostasien und Indien neue wirtschaftliche Chancen, während die globale Wirtschaft im Spannungsfeld der Großmächte neu gestaltet wird.",
-     "url": "https://www.dw.com/de/zwischen-trump-und-xi-wie-nachhaltig-ist-asiens-aufstieg/a-80261410?maca=de-rss-de-eco-1018-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "EZB bleibt beim Zinsausblick vorsichtig",
-     "text": "Die EZB erwartet anhaltend hohe Inflation und signalisiert, dass im kommenden Jahr ein weiterer Zinsschritt wahrscheinlich ist.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
+     "title": "Chancen in der VW‑Krise",
+     "text": "Die Krise bei Volkswagen belastet Niedersachsen stark, eröffnet jedoch für einige Beschäftigte neue Möglichkeiten. Es wird diskutiert, wie Betroffene von der Situation profitieren können.",
+     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,28 +121,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Siri AI auf HomePod möglich",
-     "text": "Der Code der iOS‑27.4‑Beta deutet darauf hin, dass Siri AI künftig auf dem HomePod verfügbar sein wird und Apple Intelligence acht neue Sprachen unterstützt.",
-     "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
+     "title": "Eisen‑Zink‑Batterie getestet",
+     "text": "Eine etablierte Batterie ersetzt Nickel durch Eisen, was Kosten senkt und die Verfügbarkeit erhöht.",
+     "url": "https://www.golem.de/news/kochsalzbatterie-eisen-zink-statt-nickel-fuer-guenstige-grossbatterie-getestet-2612-216561.html",
      "source": "Golem"
     },
     {
-     "title": "Gigawatt‑Batteriespeicher in BW genehmigt",
-     "text": "In Pulverdingen wurde eine Genehmigung für einen riesigen Batteriespeicher erteilt, der den Tagesstromverbrauch von hunderttausenden Einfamilienhäusern decken kann.",
-     "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Trivago‑Datenleck",
+     "text": "Phishing‑Nachrichten zu Hotelbuchungen erreichen Kunden von Trivago Deals, Hinweis auf einen IT‑Vorfall.",
+     "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "GPT‑gestützte Rekonstruktion von Epstein‑Akten",
-     "text": "Ein Stanford‑Student hat mit GPT‑6.3 geschwärzte Teile öffentlicher Epstein‑Dokumente zu etwa 90 % lesbar gemacht.",
-     "url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Drei Millionen Batteriespeicher in Deutschland",
+     "text": "In Deutschland sind über drei Millionen Batteriespeicher aktiv, wobei Großspeicher ein Rekordplus verzeichnen.",
+     "url": "https://www.heise.de/news/Ueber-3-Millionen-Batteriespeicher-in-Deutschland-registriert-11567020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Node.js 26.15.1 kritisches Sicherheitsupdate",
-     "text": "Das Node.js‑Projekt veröffentlicht die Version 26.15.1 als kritisches Sicherheitsupdate, das während Randzeiten ausgerollt wird.",
-     "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
+     "title": "iOS 27.4: Siri‑AI für HomePod",
+     "text": "Die Beta von iOS 27.4 deutet auf die Einführung von Siri‑AI auf dem HomePod sowie acht neue Sprachen für Apple Intelligence hin.",
+     "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
+     "source": "Golem"
     }
    ]
   },
@@ -169,20 +151,20 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Süßstoffe und Suchtgefahr",
-     "text": "Süßungsmittel ersetzen Zucker in vielen Getränken und Snacks, stehen jedoch im Verdacht, das Verlangen nach Süßem zu verstärken.",
+     "title": "Süßstoffe und Suchtpotenzial",
+     "text": "Süßungsmittel ersetzen Zucker in vielen Produkten, stehen jedoch im Verdacht, das Verlangen nach Süßem zu verstärken.",
      "url": "https://www.spektrum.de/frage/zuckerersatz-machen-suessstoffe-suechtig/2357497",
      "source": "Spektrum"
     },
     {
-     "title": "Patroclus‑Asteroiden und Entstehung des Sonnensystems",
-     "text": "Zwei Jupiter‑Begleiter‑Asteroiden, Patroclus, können Aufschluss darüber geben, wie die Planeten vor Milliarden Jahren ihre Bahnen wechselten.",
-     "url": "https://www.spektrum.de/podcast/sternengeschichten-patroclus-und-die-entstehung-des-sonnensystems/2359556",
+     "title": "Würdigung von Carl Sagan",
+     "text": "Zum 30. Todestag von Carl Sagan wird sein Beitrag zur Astronomie und Wissenschaftskommunikation gewürdigt.",
+     "url": "https://www.spektrum.de/news/carl-sagan-eine-wuerdigung-zum-todestag/2355886",
      "source": "Spektrum"
     },
     {
-     "title": "RWE wegen möglicher Flutkatastrophe verklagt",
-     "text": "Vier Personen aus Peru haben RWE eine Klimaklage zugestellt und fordern Schadensersatz für mögliche Überschwemmungen durch einen Gletschersee.",
+     "title": "RWE‑Klimaklage aus Peru",
+     "text": "Vier Personen aus Peru klagen RWE, weil der Energiekonzern für mögliche Flutschäden durch einen Gletschersee haften soll.",
      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
      "source": "tagesschau"
     }
@@ -222,52 +204,52 @@
     "name": "Tesla",
     "change": 4.600693521561983,
     "date": "2026-12-18T14:30:00.000Z",
-    "reason": "EU‑Rückenwind für das Assistenzsystem von Tesla",
+    "reason": "Plantausbau in Grünheide mit tausenden neuen Mitarbeitern",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2EtWUtMTE56blZMVkNZQ3FCSUU3VnB0c2VUZEFNblZISnlpX3V0Yi05cERJcHlfbG5KZHozdF8tTDdsRk53LVlhYktuR016WldIWUhBY0pBZW1ZZXhzWHdWTDB2emZSTWU3QlFfLUlQamZlWDlqTFZLcFVwb2QzU0tXWkFoUXdtTTRRY0tHWUF5aXdNTlJlclJVVHJSUzJ3aGRWMmNOLWVDZE1nMW15S3EzUzBic2FLMWc?oc=5",
-    "source": "AD HOC NEWS"
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTluY0ZJUk5EYU9vbnd4Zi1MMWwxWGQtcmxaajZHSkttRzRTNENLeXFnZXFiRGIxamNkSmRpb1NYMklBdGJGMU1vMDNfNTF2ZVRWV01zRTd3bGNpSl9BbklBQUpmZWlnc2JOUW1ndEhtVFRjc0VpZks3TTNJQlQ1X2ZFN04yR1hmTThseGNPT2swbnVaLURYak5rUXJOMkp1T2JqRWg1TFpXLThscVZUUl9lMGVCbmhzREdr?oc=5",
+    "source": "Finanzen.net"
    },
    {
     "name": "Infineon",
     "change": 4.253546610654135,
     "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Münchner Gericht stärkt GaN‑Patent von Infineon",
+    "reason": "Waferfertigung in Indien mit CUMI",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzRZdGQ4RkZBYnJLMk9DczNlbWNyaGlkQW40MC1HTGFnT05qUHJJUmtMQzhHTUN3UjllNlZPbS1CSHBDRGJfdVlfM2lSSmFGWDlRTkotX3RyNTVhT0dKYzg2MDZpVnVINVNyYjkwNVI3c0ZyWTZXUFdzNWpSODVPY0RNZHo0eXR1UThLdm5ubFpiNlY4ZUZIMEpPMW5zVjBtOVJ2NFpnaUFPY2pZTVF3TGR1eFk?oc=5",
-    "source": "AD HOC NEWS"
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR1NXUWxGQ1ZuZlFySkd4c1JsMzdkUVE2M193TU1YMVZ5N2pnZkxzVzZMNG43Z2FXc2Zad1dLVTBkcWhvWTR4bVRPV1NrN3owbXkwSzVtalN1ZXZnR3c1am8tZ3JmLUgtSG9pbGNlV0l4QXVMeE9RZ0tLNE9KODlya25ZRWxDbWFaVTdzWHNpamVhZzAtVmc?oc=5",
+    "source": "Finanztrends"
    },
    {
     "name": "Adidas",
     "change": 3.105192523270861,
     "date": "2026-12-18T08:00:00.000Z",
-    "reason": "",
-    "headline": "Adidas-Aktie legt nach schwachen Nike-Zahlen deutlich zu - 재경일보",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xZnNNZjdReTctcmRXeEtGanlKLXhwY1p5U2VXQ3hNb0tSOVppQVhrWmFWbFVRYVRFVjNxY0Fwc0Y1d1hpSlZ0Q3RGUVg5Rm40U255RDB5cUZ1ZUt5Zm9uQg?oc=5",
-    "source": "재경일보"
+    "reason": "Nike‑Schwäche bietet adidas Chance auf mehr Regalfläche",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZnRBNm9jUjlVbHp4enhtdm11R19jdlAxQXdhXzMyRjZaRXFKVTNKazFhZzBVZ2VxcGtCRHRBREhZY0c5QWhIeUJYdlllRmp3RzUyaTJfdXBMUzYtQTRkekNUOEZSVy1INU5YcHc1N1BNUnRGWG5WNW1OVG1xcGxUeVo3YVdjRmRXR0MzX0I1aHBaZ251Q0lEd2tsSG1qSkRUSkxPTg?oc=5",
+    "source": "AktienCheck.de"
    },
    {
     "name": "Microsoft",
     "change": 2.9485385540810816,
     "date": "2026-12-18T14:30:00.000Z",
-    "reason": "Microsoft beschleunigt Post‑Quanten‑Kryptografie",
+    "reason": "Morgan Stanley empfiehlt Microsoft erneut",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY1lsM1UxbW9zVWV4RlFwTGl6SWZaQ3hTNjNEblluR0ZrY1c4N2pUcmU1b3ExX1h1WFZEQlhyT3VEZGxVVzM1NnRZQVJqRFhhT3diS3kyYnRsQlFRa2xETWVROHo0anpPWWlmNmtybnppR0c0S3VXdHAwOTdBbVZBbU50ZW9WYzJ4bTNmNWdHUVREQXc5WDhURkRQWVNiQ3dWdDNUTkdR?oc=5",
-    "source": "aktien.news"
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96VjZnQTlNSDQtaFQwOU1kbWZwTlRFbjRIZUJSdlhZbHZFWWJmQVhtTUpVT2Y3cTJXMG42M1UybUxNMTJvejVMSjBIaXBxb2pncFJ5X0F1LXNrNjZ3ODM4VFl3cjNfOF93eEpCX3ZR?oc=5",
+    "source": "AktienCheck.de"
    },
    {
     "name": "Rheinmetall",
     "change": -1.3844739677263296,
     "date": "2026-12-18T08:00:00.000Z",
     "reason": "",
-    "headline": "Rheinmetall vs. Hensoldt: Das neue Rüstungs-Duell – welcher Verteidigungswert geht stärker ins Jahr 2027? - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnlKZ2tBVkFtVkUtNjduTDhvUnZQQ09mLUpnYnNISnpnd20zNFQwbjJiR2E1alMzSkF2T0xUMUhJVDR0VlcycExmSldxdnV1aUpGcXBjY2dwb3YtZTMyQlVGTTdxNU5iSjQxdFBtYkxLb0N6TlI1cThlS2dNX012VmVzSG1lSzJvWGd1V1dJaUlJTW9MYjRMRC1tQjJrY1pRNlM4VmtEWU5tVHRpLXNN?oc=5",
-    "source": "AktienCheck.de"
+    "headline": "Rheinmetall-Aktie: Der ganz große Börsen-Irrtum! - Börse Express",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcHBHSmNpZXFLRl9tSVo0eXNqbmRVTlpaVE1ScnVPXzBzM2lRb3JpRUdqUThyR2NrekVrdkV5R256UUNDVkhZWHFwN3hfWUtRNWZIdGNvenNrdXNrX21BZlpiRmNKcGtRcjFxc09LZ2o0NzNFUFhaenBaQWxwSGFRTGxBQ0JhQ3VFRE9EckxzMXZPVzN6a2xLclk5Tl9iM0RvNEE?oc=5",
+    "source": "Börse Express"
    },
    {
     "name": "TSMC",
     "change": -0.5629175580126322,
     "date": "2026-12-18T14:30:00.000Z",
-    "reason": "JPMorgan stutzt CoWoS‑Prognose für TSMC",
+    "reason": "JPMorgan kürzt CoWoS‑Prognose",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX1ItUnlETVEyTkZVZThzS1RvMHY4X0k5WXRJdEFxd1BDZENBSkFVT2owLVlXRjlEMTBuS0E0a3dXeldKMm5rS3ZCcGtxazBEMFVDWGo5bDZDZ3lMMGxPRkFBTU9aRmY5SEcxVmgwNmJPc3k5bDY5LXZwR2RRdndZQQ?oc=5",
     "source": "Finanztrends"
