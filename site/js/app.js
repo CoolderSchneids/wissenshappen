@@ -2,6 +2,7 @@ import { el, shuffle, store, link, pick } from './util.js';
 import { seedCards } from './seed.js';
 import { generated } from './generators.js';
 import { GAMES, openGame } from './games.js';
+import { initWissen } from './wissen/hub.js';
 
 const $ = s => document.querySelector(s);
 const load = async (path, fallback) => {
@@ -131,6 +132,9 @@ function more() {
 /* ---------- Spiele ---------- */
 $('#games').append(el('div', { class: 'wrap' }, el('h1', { text: 'Spiele' }), el('div', { class: 'tiles' },
   GAMES.map(g => el('button', { class: 'tile', onclick: () => openGame(g.id) }, el('span', { text: g.icon }), el('b', { text: g.name }), el('small', { text: g.desc }))))));
+
+/* ---------- Wissen ---------- */
+initWissen($('#wissen'));
 
 /* ---------- Start ---------- */
 renderNews();

@@ -1,5 +1,6 @@
 import { el, rnd, pick, shuffle, store } from './util.js';
 import { WORDS } from './words.js';
+import { openOverlay } from './overlay.js';
 
 export const GAMES = [
   { id: 'sudoku', name: 'Sudoku', icon: '🔢', desc: '3 Stufen, endlos' },
@@ -8,16 +9,9 @@ export const GAMES = [
   { id: 'mines', name: 'Minenfeld', icon: '💣', desc: 'Logisch aufdecken' }
 ];
 
-const overlay = document.querySelector('#overlay');
 const body = document.querySelector('#ov-body');
-let cleanup = null;
-function close() { cleanup?.(); cleanup = null; overlay.hidden = true; body.replaceChildren(); }
-document.querySelector('#ov-close').addEventListener('click', close);
 export function openGame(id) {
-  close();
-  overlay.hidden = false;
-  document.querySelector('#ov-title').textContent = GAMES.find(g => g.id === id).name;
-  cleanup = { sudoku, wort, 2048: game2048, mines }[id]() ?? null;
+  openOverlay(GAMES.find(g => g.id === id).name, () => ({ sudoku, wort, 2048: game2048, mines }[id]() ?? null));
 }
 function onKey(fn) { document.addEventListener('keydown', fn); return () => document.removeEventListener('keydown', fn); }
 
