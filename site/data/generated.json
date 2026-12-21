@@ -4638,5 +4638,355 @@
    "120"
   ],
   "why": "Zwischen 1941 und 1944 entstanden 175 Schiffe in elf Werften."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/K%C3%B6nigskobra",
+  "title": "Größte Giftschlange",
+  "text": "Die Königskobra kann bis zu 5,59 Meter lang werden und ist damit die längste Giftschlange der Welt."
+ },
+ {
+  "t": "tf",
+  "cat": "Verhalten",
+  "url": "https://de.wikipedia.org/wiki/K%C3%B6nigskobra",
+  "q": "Königskobras bauen Nester aus Erde.",
+  "c": true,
+  "why": "Sie ist die einzige Schlange, die Bodennester anlegt."
+ },
+ {
+  "t": "fact",
+  "cat": "Paläontologie",
+  "url": "https://de.wikipedia.org/wiki/Foraminiferen",
+  "title": "Vielfältige Einzeller",
+  "text": "Foraminiferen umfassen etwa 10 000 lebende und 40 000 fossile Arten – die größte Gruppe der Rhizaria."
+ },
+ {
+  "t": "quiz",
+  "cat": "Taxonomie",
+  "url": "https://de.wikipedia.org/wiki/Foraminiferen",
+  "q": "Wie nennt man Foraminiferen auch?",
+  "a": [
+   "Kammerlinge",
+   "Algen",
+   "Quallen",
+   "Fische"
+  ],
+  "why": "Der alternative Name lautet Kammerlinge."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Meister_des_Registrum_Gregorii",
+  "title": "Namensloser Buchmaler",
+  "text": "Der Meister des Registrum Gregorii ist unbekannt, erhielt seinen Namen erst durch ein Blatt mit Papst Gregor I."
+ },
+ {
+  "t": "tf",
+  "cat": "Zeitgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Meister_des_Registrum_Gregorii",
+  "q": "Er wirkte unter Erzbischof Egbert von Trier im 10. Jahrhundert.",
+  "c": true,
+  "why": "Seine Tätigkeit datiert auf 977–993 n. Chr."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Kamal_El-Helbawy",
+  "title": "Londoner Sprecher",
+  "text": "Kamal El‑Helbawy war von 1995 bis 1997 offizieller Sprecher der internationalen Muslimbruderschaft in London."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Kamal_El-Helbawy",
+  "q": "Welches Land verließ El‑Helbawy 1994?",
+  "a": [
+   "Ägypten",
+   "Saudi‑Arabien",
+   "Türkei",
+   "Marokko"
+  ],
+  "why": "Er zog 1994 nach London, Großbritannien."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Mainz",
+  "title": "Gemeinsame Hauptstadtgrenze",
+  "text": "Mainz und Wiesbaden teilen sich die einzige gemeinsame Stadtgrenze zweier deutscher Landeshauptstädte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Mainz",
+  "q": "Welches Unternehmen hat seinen Sitz in Mainz?",
+  "a": [
+   "Biontech",
+   "Siemens",
+   "BASF",
+   "Volkswagen"
+  ],
+  "why": "Biontech ist dort ansässig."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Lake_Erie_(Schiff)",
+  "title": "Testschiff für Raketenabwehr",
+  "text": "Die USS Lake Erie dient seit 1998 als Testschiff für die seegestützte Komponente der National Missile Defense."
+ },
+ {
+  "t": "tf",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Lake_Erie_(Schiff)",
+  "q": "Die USS Lake Erie ist ein Zerstörer der US Navy.",
+  "c": false,
+  "why": "Sie ist ein Lenkwaffenkreuzer der Ticonderoga‑Klasse, kein Zerstörer."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Deutsche_Studentenschaft",
+  "title": "Studentenbund übernimmt Kontrolle",
+  "text": "1931 übernahm der NS‑Studentenbund die Deutsche Studentenschaft und legte sie 1936 faktisch zusammen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Deutsche_Studentenschaft",
+  "q": "Die Deutsche Studentenschaft bestand bis 1960.",
+  "c": false,
+  "why": "Sie wurde 1945 durch das Kontrollratsgesetz Nr. 2 verboten."
+ },
+ {
+  "t": "fact",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/Kettle_Falls_Railroad_Bridge",
+  "title": "Brücke wegen Stausee verlegt",
+  "text": "Durch den Franklin‑Delano‑Roosevelt‑Stausee musste die Kettle‑Falls‑Eisenbahnbrücke 1941 fünf Kilometer südlich verlegt werden."
+ },
+ {
+  "t": "tf",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/Kettle_Falls_Railroad_Bridge",
+  "q": "Die Kettle Falls Bridge ist eine zweispurige Betonbrücke.",
+  "c": false,
+  "why": "Sie ist eine eingleisige Fachwerkbrücke aus Stahl."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Hebron",
+  "title": "Frühbronzezeitliche Befestigung",
+  "text": "Hebrons Geschichte beginnt mit einer befestigten Stadt aus der Frühbronzezeit am Tell er‑Rumēde."
+ },
+ {
+  "t": "tf",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_der_Stadt_Hebron",
+  "q": "Hebron war im Mittelalter die Hauptstadt Palästinas.",
+  "c": false,
+  "why": "Hebron ist heute Hauptstadt des Gouvernements Hebron, nicht des gesamten Palästinas."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Warschauer_Aufstand",
+  "title": "63‑tägiger Aufstand",
+  "text": "Der Warschauer Aufstand dauerte 63 Tage, von 1. August bis 2. Oktober 1944, bevor die Widerständler kapitulierten."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Warschauer_Aufstand",
+  "q": "Die Rote Armee unterstützte die polnischen Aufständischen aktiv im Warschauer Aufstand.",
+  "c": false,
+  "why": "Die Rote Armee griff erst nach dem Aufstand ein und half kaum beim Kampf."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Kaffee",
+  "title": "Kaffee‑Farbe",
+  "text": "Der Röstgrad bestimmt, ob Kaffee braun oder fast schwarz erscheint – ein visueller Hinweis auf Geschmack und Stärke."
+ },
+ {
+  "t": "quiz",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Kaffee",
+  "q": "Welcher Bestandteil macht Kaffee psychotrop?",
+  "a": [
+   "Koffein",
+   "Zucker",
+   "Milch",
+   "Wasser"
+  ],
+  "why": "Koffein wirkt stimulierend auf das zentrale Nervensystem und ist für die psychotropen Effekte verantwortlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kuren",
+  "title": "Kuren‑Seefahrer",
+  "text": "Die Kuren waren nicht nur Bauern, sondern auch aktive Seefahrer und Seeräuber, die bis nach Schweden und Dänemark vordrangen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kuren",
+  "q": "In welchem Jahrhundert tauchten die Kuren erstmals in Quellen auf?",
+  "a": [
+   "9. Jahrhundert",
+   "5. Jahrhundert",
+   "15. Jahrhundert",
+   "20. Jahrhundert"
+  ],
+  "why": "Historische Aufzeichnungen erwähnen die Kuren erstmals im 9. Jahrhundert."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Aubing",
+  "title": "Ältester Nachweis",
+  "text": "Aubings Geschichte lässt sich bis zum 16. April 1010 zurückverfolgen – ein seltenes genaues Datum für einen Stadtteil."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Aubing",
+  "q": "Welcher Baustil prägt die Pfarrkirche St. Quirin?",
+  "a": [
+   "Gotischer Turm aus dem 13. Jahrhundert",
+   "Barocker Innenraum",
+   "Römisch‑klassische Kuppel",
+   "Moderne Glasfassade"
+  ],
+  "why": "Der Turm der Kirche stammt aus dem 13. Jahrhundert und zeigt gotische Merkmale."
+ },
+ {
+  "t": "fact",
+  "cat": "Zahnmedizin",
+  "url": "https://de.wikipedia.org/wiki/Totalprothese",
+  "title": "Material der Prothese",
+  "text": "Totalprothesen bestehen aus Polymethylmethacrylat (PMMA), einem leichten Kunststoff, der sich gut an den Kiefer anpasst."
+ },
+ {
+  "t": "quiz",
+  "cat": "Zahnmedizin",
+  "url": "https://de.wikipedia.org/wiki/Totalprothese",
+  "q": "Was hält eine Totalprothese im Mund?",
+  "a": [
+   "Saug‑, Adhäsions‑ und Kohäsionskräfte",
+   "Magnetische Befestigung",
+   "Klebeband",
+   "Schrauben"
+  ],
+  "why": "Durch Saug‑, Adhäsions‑ und Kohäsionskräfte bleibt die Prothese sicher im Kiefer."
+ },
+ {
+  "t": "fact",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Tyrannis",
+  "title": "Entstehungszeit",
+  "text": "Tyrannis entstand im 7. Jahrhundert v. Chr. und verbreitete sich über den gesamten Mittelmeerraum der griechischen Kolonien."
+ },
+ {
+  "t": "quiz",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Tyrannis",
+  "q": "Bis zu welcher Epoche war Tyrannis verbreitet?",
+  "a": [
+   "Hellenismus",
+   "Römische Republik",
+   "Mittelalter",
+   "Neuzeit"
+  ],
+  "why": "Die Herrschaftsform blieb bis in die hellenistische Zeit, also bis etwa 300 v. Chr., verbreitet."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/A7V",
+  "title": "A7V – Der Einzelpanzer",
+  "text": "Nur 20 Exemplare des A7V wurden gebaut, sodass er kaum das Kriegsgeschehen des Ersten Weltkriegs beeinflusste."
+ },
+ {
+  "t": "tf",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/A7V",
+  "q": "Der A7V war der einzige in Serie gefertigte deutsche Panzer im Ersten Weltkrieg.",
+  "c": true,
+  "why": "Tatsächlich war er das einzige Serienmodell, jedoch in sehr geringer Stückzahl."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/%C3%96sterreich_in_der_Zeit_des_Nationalsozialismus",
+  "title": "Anschluss‑Datum",
+  "text": "Der Anschluss Österreichs an das Deutsche Reich erfolgte exakt am 13. März 1938."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/%C3%96sterreich_in_der_Zeit_des_Nationalsozialismus",
+  "q": "Welches Datum markiert den Beginn der nationalsozialistischen Herrschaft in Österreich?",
+  "a": [
+   "13. März 1938",
+   "1. September 1939",
+   "8. Mai 1945",
+   "27. April 1945"
+  ],
+  "why": "Der Anschluss geschah am 13. März 1938 und leitete die NS‑Zeit in Österreich ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/VfB_L%C3%BCbeck",
+  "title": "VfB Lübeck – Aufstiegssprünge",
+  "text": "Der VfB Lübeck schaffte 2020 und 2023 jeweils den Aufstieg in die 3. Liga, verlor jedoch beide Male sofort wieder den Platz."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/VfB_L%C3%BCbeck",
+  "q": "Der VfB Lübeck erreichte 1968/69 die Bundesliga‑Aufstiegsrunde.",
+  "c": true,
+  "why": "In der Saison 1968/69 qualifizierte sich die Mannschaft für die Aufstiegsrunde zur Bundesliga."
+ },
+ {
+  "t": "fact",
+  "cat": "Sprachwissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Luwische_Sprache",
+  "title": "Luwisch – Weit verbreitet",
+  "text": "Luwisch war vermutlich die am weitesten verbreitete anatolische Sprache im 2. und 1. Jahrtausend v. Chr."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sprachwissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Luwische_Sprache",
+  "q": "Welche beiden Schriftsysteme nutzte die luwische Sprache?",
+  "a": [
+   "Keilschrift und Hieroglyphen",
+   "Latein und Kyrillisch",
+   "Griechisch und Phönizisch",
+   "Runen und Hieroglyphen"
+  ],
+  "why": "Luwisch wurde in Keilschrift‑Luwisch und Hieroglyphen‑Luwisch geschrieben."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/AIDS",
+  "title": "AIDS‑Ursache",
+  "text": "AIDS entsteht durch die Zerstörung des Immunsystems, die eine HIV‑Infektion auslöst."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/AIDS",
+  "q": "AIDS ist das Ergebnis einer HIV‑Infektion, die das Immunsystem schwächt.",
+  "c": true,
+  "why": "Die HIV‑Infektion führt zum Immunschwund, wodurch AIDS‑symptome auftreten."
  }
 ]
