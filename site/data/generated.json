@@ -4303,5 +4303,340 @@
    "Verbesserung der Bildung"
   ],
   "why": "Die Gesetze sollten die Verbreitung von Geschlechtskrankheiten im Militär eindämmen."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Schwarzes_Loch",
+  "title": "Name seit 1967",
+  "text": "Der Begriff „Schwarzes Loch“ wurde erst 1967 von John Archibald Wheeler eingeführt, obwohl das Phänomen schon früher theoretisch beschrieben war."
+ },
+ {
+  "t": "tf",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Schwarzes_Loch",
+  "q": "Gravitationswellen von einer Schwarzen-Loch‑Fusion wurden 2016 von LIGO gemessen.",
+  "c": true,
+  "why": "LIGO registrierte 2016 erstmals Gravitationswellen, die von der Kollision zweier Schwarzer Löcher stammten."
+ },
+ {
+  "t": "fact",
+  "cat": "Computer",
+  "url": "https://de.wikipedia.org/wiki/Unix",
+  "title": "Ursprung im Labor",
+  "text": "Unix entstand 1969 im Bell‑Laboratories, um die Softwareentwicklung zu unterstützen, und wurde später zum Vorbild zahlreicher Betriebssysteme."
+ },
+ {
+  "t": "tf",
+  "cat": "Computer",
+  "url": "https://de.wikipedia.org/wiki/Unix",
+  "q": "Unix wurde bis in die 1990er Jahre hauptsächlich nur an Universitäten eingesetzt.",
+  "c": true,
+  "why": "Erst ab den 2000er Jahren verbreitete sich Unix massenhaft in allen Bereichen der Computertechnik."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Mauersegler",
+  "title": "Langer Zug",
+  "text": "Der Mauersegler ist ein Langstreckenzieher, der im Sommer in Mitteleuropa brütet und den Winter in Afrika südlich des Äquators verbringt."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Mauersegler",
+  "q": "Mauersegler und Schwalbe sind eng verwandt.",
+  "c": false,
+  "why": "Die Ähnlichkeit beruht auf konvergenter Evolution, nicht auf enger Verwandtschaft."
+ },
+ {
+  "t": "fact",
+  "cat": "Meeresbiologie",
+  "url": "https://de.wikipedia.org/wiki/Galapagoshai",
+  "title": "Namensgeber",
+  "text": "Der Galapagoshai erhielt seinen Namen, weil das erste beschriebene Exemplar von den Galápagos‑Inseln stammte."
+ },
+ {
+  "t": "tf",
+  "cat": "Meeresbiologie",
+  "url": "https://de.wikipedia.org/wiki/Galapagoshai",
+  "q": "Mit 3,70 m Länge ist der Galapagoshai einer der kleinsten Haie seiner Gattung.",
+  "c": false,
+  "why": "Er erreicht bis zu 3,70 m und gehört zu den größeren Arten der Gattung Carcharhinus."
+ },
+ {
+  "t": "fact",
+  "cat": "Alltagskultur",
+  "url": "https://de.wikipedia.org/wiki/Rasierpinsel",
+  "title": "Wasseraufnahme",
+  "text": "Ein Rasierpinsel muss genug Wasser aufnehmen, um beim Aufschäumen von Seife oder Creme einen dichten Schaum zu erzeugen."
+ },
+ {
+  "t": "tf",
+  "cat": "Alltagskultur",
+  "url": "https://de.wikipedia.org/wiki/Rasierpinsel",
+  "q": "Rasierpinsel werden ausschließlich zum Auftragen von Rasierschaum im Gesicht verwendet.",
+  "c": false,
+  "why": "Sie können den Schaum auch in einer Rasierschale aufschlagen, bevor er ins Gesicht kommt."
+ },
+ {
+  "t": "fact",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/LNER-Klasse_A3",
+  "title": "A3‑Lokomotive mit Dreizylinder‑Motor",
+  "text": "Die LNER‑Klasse A3 war die erste britische Schnellzuglokomotive mit einem Dreizylinder‑Triebwerk."
+ },
+ {
+  "t": "tf",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/LNER-Klasse_A3",
+  "q": "Alle A3‑Lokomotiven wurden von Anfang an als solche gebaut.",
+  "c": false,
+  "why": "Ursprünglich wurden sie als Klasse A1 gebaut und erst ab 1927 umgebaut."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Hamburg",
+  "title": "Freie und Hansestadt",
+  "text": "Hamburg trägt den Titel „Freie und Hansestadt“, weil es seit dem Mittelalter eine eigenständige Reichsstadt und Mitglied der Hanse war."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Hamburg",
+  "q": "Hamburg ist ein Stadtstaat innerhalb Deutschlands.",
+  "c": true,
+  "why": "Als Stadtstaat bildet Hamburg zugleich ein Bundesland der Bundesrepublik."
+ },
+ {
+  "t": "fact",
+  "cat": "Sprachgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Alts%C3%BCdarabische_Sprachen",
+  "title": "Letzte Inschrift 669 n. Chr.",
+  "text": "Die jüngste erhaltene Inschrift in altsüdarabischer Sprache stammt aus dem Jahr 669 n. Chr. in der himjarischen Ära."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sprachgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Alts%C3%BCdarabische_Sprachen",
+  "q": "Welches Ereignis verdrängte das Altsüdarabische?",
+  "a": [
+   "Einführung des Islams 630 n. Chr.",
+   "Römische Eroberung",
+   "Christliche Missionierung",
+   "Wanderung nach Afrika"
+  ],
+  "why": "Mit dem Islam, der 630 n. Chr. kam, wurde Arabisch zur dominanten Schriftsprache."
+ },
+ {
+  "t": "fact",
+  "cat": "Paläontologie",
+  "url": "https://de.wikipedia.org/wiki/Baryonyx",
+  "title": "Fast vollständiges Baryonyx‑Skelett",
+  "text": "Ein nahezu vollständiges Baryonyx‑Skelett aus England gilt als eines der besterhaltenen Theropodenfossilien Europas."
+ },
+ {
+  "t": "tf",
+  "cat": "Paläontologie",
+  "url": "https://de.wikipedia.org/wiki/Baryonyx",
+  "q": "Baryonyx war ein rein pflanzenfressender Dinosaurier.",
+  "c": false,
+  "why": "Baryonyx hatte ein krokodilähnliches Maul und jagte Fische."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/AY-3-8500",
+  "title": "AY‑3‑8500 – Pong‑Chip",
+  "text": "Der AY‑3‑8500‑Chip von 1976 ermöglichte das Spielen von sieben Videospielen, fünf davon basierten stark auf Pong."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/AY-3-8500",
+  "q": "Wie viele Spiele bot der AY‑3‑8500‑Chip?",
+  "a": [
+   "Sieben",
+   "Drei",
+   "Zehn",
+   "Fünf"
+  ],
+  "why": "Der Chip enthielt fünf Pong‑Varianten und zwei Schießspiele, insgesamt sieben Spiele."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Indigoterie",
+  "title": "Indigoterie‑Standort",
+  "text": "Indigoterien lagen immer direkt neben den Indigofeldern, weil die geernteten Pflanzen sofort verarbeitet werden mussten."
+ },
+ {
+  "t": "tf",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Indigoterie",
+  "q": "Eine Indigoterie bestand aus nur einer einzigen Verarbeitungsreihe.",
+  "c": false,
+  "why": "Typischerweise gab es zwei bis drei übereinander liegende Beckenreihen."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/St._Michaelis_(Oberkleen)",
+  "title": "Barocke Kanzel",
+  "text": "Die Kanzel von St. Michaelis ist mit aufwendigem hölzernem Schnitzwerk verziert – ein selten erhaltenes Original aus 1769."
+ },
+ {
+  "t": "quiz",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/St._Michaelis_(Oberkleen)",
+  "q": "Welcher Turm ist Teil der St. Michaelis‑Kirche?",
+  "a": [
+   "Ein spätgotischer Wehrturm aus dem 15. Jahrhundert",
+   "Ein neugotischer Glockenturm aus dem 19. Jahrhundert",
+   "Ein barocker Turm aus dem 18. Jahrhundert",
+   "Ein moderner Stahlrahmen"
+  ],
+  "why": "Der erhaltene Westturm stammt aus dem 15. Jahrhundert und ist ein spätgotischer Wehrturm."
+ },
+ {
+  "t": "fact",
+  "cat": "Buchgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Septembertestament",
+  "title": "Schneller Druck",
+  "text": "Luthers Septembertestament wurde in nur zehn Wochen auf der Wartburg fertiggestellt und 3000 Exemplare wurden sofort gedruckt."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Septembertestament",
+  "q": "Der Titel des Septembertestaments lautete \"Das Neue Testament Deutsch\".",
+  "c": false,
+  "why": "Der originale Titel war \"Das Newe Testament Deůtzsch\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Antennendiagramm",
+  "title": "Richtdiagramm‑Begriff",
+  "text": "Ein Antennendiagramm, das die Richtcharakteristik zeigt, wird auch Richtdiagramm genannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Antennendiagramm",
+  "q": "In welchem Koordinatensystem kann ein Antennendiagramm als Oberfläche dargestellt werden?",
+  "a": [
+   "Kugelkoordinaten",
+   "Polarkoordinaten",
+   "Zylinderkoordinaten",
+   "Kartesische Koordinaten"
+  ],
+  "why": "Als Oberfläche wird das Diagramm in räumlichen Kugelkoordinaten visualisiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Schifffahrt",
+  "url": "https://de.wikipedia.org/wiki/Cabo_Machichaco",
+  "title": "Explosive Ladung",
+  "text": "Beim Unglück der Cabo Machichaco explodierten 43 Tonnen Sprengstoff, was eine Druckwelle erzeugte, die ein Erdbeben auslöste."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Cabo_Machichaco",
+  "q": "Die Cabo Machichaco sank nach einer Kollision mit einem anderen Schiff.",
+  "c": false,
+  "why": "Sie explodierte beim Entladen wegen einer Sprengstoffladung, nicht durch Kollision."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+  "title": "Descartes' berühmtes Diktum",
+  "text": "Descartes formulierte das berühmte \"Ich denke, also bin ich\" – ein Satz, der die Grundlage moderner Philosophie bildet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Descartes",
+  "q": "Welcher Satz ist René Descartes zugeschrieben?",
+  "a": [
+   "Ich denke, also bin ich",
+   "Cogito, ergo sum",
+   "Ich bin, weil ich denke",
+   "Denken ist Existenz"
+  ],
+  "why": "Der Satz \"Ich denke, also bin ich\" stammt von Descartes und ist zentral für sein Denken."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Euphronios",
+  "title": "Pionier der Rotfigur",
+  "text": "Euphronios gilt als einer der ersten Meister der rotfigurigen Vasenmalerei, einer Revolution im antiken Griechenland."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Euphronios",
+  "q": "Euphronios wirkte ausschließlich im 4. Jahrhundert v. Chr.",
+  "c": false,
+  "why": "Er war aktiv am Übergang vom späten 6. zum frühen 5. Jahrhundert v. Chr."
+ },
+ {
+  "t": "fact",
+  "cat": "Wohltätigkeit",
+  "url": "https://de.wikipedia.org/wiki/Wilhelm_Riedel_(Tuchfabrikant)",
+  "title": "Stiftungen für Arme",
+  "text": "Wilhelm Riedel gründete Stiftungen, die bis heute kostenloses Wohnen für Witwen, Waisen und alte Menschen bieten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wohltätigkeit",
+  "url": "https://de.wikipedia.org/wiki/Wilhelm_Riedel_(Tuchfabrikant)",
+  "q": "Welche Stadt ehrte Wilhelm Riedel 1903 als Ehrenbürger?",
+  "a": [
+   "Cottbus",
+   "Berlin",
+   "Peitz",
+   "Hamburg"
+  ],
+  "why": "Für sein soziales Engagement wurde er 1903 zum Ehrenbürger von Cottbus ernannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Halkyon",
+  "title": "Falscher Platon-Dialog",
+  "text": "Der Dialog \"Halkyon\" wird Platon zugeschrieben, stammt aber nachweislich von einem unbekannten Autor aus der hellenistischen Zeit."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Halkyon",
+  "q": "Der Verfasser des \"Halkyon\" hieß eindeutig Leon.",
+  "c": false,
+  "why": "Der Name \"Leon\" wird nur vermutet; die wahre Urheberschaft bleibt unbekannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Fletcher-Klasse",
+  "title": "Längste Dienstzeit",
+  "text": "Ein Fletcher‑Zerstörer diente von 1942 bis 2002 – über 60 Jahre, länger als jedes andere Kriegsschiff seiner Klasse."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Fletcher-Klasse",
+  "q": "Wie viele Fletcher‑Zerstörer wurden insgesamt gebaut?",
+  "a": [
+   "175",
+   "150",
+   "200",
+   "120"
+  ],
+  "why": "Zwischen 1941 und 1944 entstanden 175 Schiffe in elf Werften."
  }
 ]
