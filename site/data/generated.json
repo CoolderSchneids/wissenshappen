@@ -5333,5 +5333,365 @@
   "q": "Ummidia Quadratilla war nie verwitwet.",
   "c": false,
   "why": "Sie war früh verwitwet und zog ihren Enkel selbst groß."
+ },
+ {
+  "t": "fact",
+  "cat": "Videospiele",
+  "url": "https://de.wikipedia.org/wiki/Anno_1404",
+  "title": "Veröffentlichungsdatum",
+  "text": "Anno 1404 erschien am 25. Juni 2009, obwohl es ein historisches Aufbauspiel ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Videospiele",
+  "url": "https://de.wikipedia.org/wiki/Anno_1404",
+  "q": "Welcher französische Konzern veröffentlichte Anno 1404?",
+  "a": [
+   "Ubisoft",
+   "Activision",
+   "Electronic Arts",
+   "Nintendo"
+  ],
+  "why": "Ubisoft war für die Veröffentlichung des Spiels verantwortlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Armee_(Deutsches_Kaiserreich)",
+  "title": "Einziges Vor‑WWI‑Kommando",
+  "text": "Nur das Armee‑Oberkommando in Ostasien existierte bereits vor dem Ersten Weltkrieg."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Armee_(Deutsches_Kaiserreich)",
+  "q": "Wie viele Armeeoberkommandos wurden im Ersten Weltkrieg eingerichtet?",
+  "a": [
+   "20",
+   "10",
+   "5",
+   "30"
+  ],
+  "why": "Insgesamt wurden zwanzig verschiedene Oberkommandos geschaffen."
+ },
+ {
+  "t": "fact",
+  "cat": "Elektrotechnik",
+  "url": "https://de.wikipedia.org/wiki/Synchronmaschine",
+  "title": "Erregerfeld nötig",
+  "text": "Synchronmaschinen benötigen ein zusätzliches Erregerfeld, anders als Asynchronmaschinen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Elektrotechnik",
+  "url": "https://de.wikipedia.org/wiki/Synchronmaschine",
+  "q": "Was läuft bei einer Synchronmaschine exakt synchron zum Statorfeld?",
+  "a": [
+   "Rotor",
+   "Stator",
+   "Lüfter",
+   "Kühlwasser"
+  ],
+  "why": "Der Rotor dreht synchron mit dem Drehfeld des Stators."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Siebenarmiger_Leuchter_(Essen)",
+  "title": "Ältester siebenarmiger Leuchter",
+  "text": "Der Essener siebenarmige Leuchter aus dem Jahr 1000 ist der älteste erhaltene seiner Art."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Siebenarmiger_Leuchter_(Essen)",
+  "q": "Wo befindet sich der siebenarmige Leuchter heute?",
+  "a": [
+   "Im Westwerk des Essener Doms",
+   "Im Louvre",
+   "Im British Museum",
+   "Im Vatikan"
+  ],
+  "why": "Er steht im Erdgeschoss des Westwerks des Essener Doms."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Hutiaconga",
+  "title": "Größtes kubanisches Säugetier",
+  "text": "Die Hutiaconga ist das größte natürlich vorkommende Säugetier Kubas."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Hutiaconga",
+  "q": "Wie viel kann eine Hutiaconga wiegen?",
+  "a": [
+   "Bis zu sieben Kilogramm",
+   "Ein Kilogramm",
+   "Zwanzig Kilogramm",
+   "Fünf Gramm"
+  ],
+  "why": "Sie erreicht ein Gewicht von bis zu sieben Kilogramm."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Mexiko-Stadt",
+  "title": "Einzigartige Verwaltung",
+  "text": "Mexiko‑Stadt ist keine Stadt eines Bundesstaates, sondern eine eigenständige Gebietskörperschaft mit über 9 Millionen Einwohnern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Bevölkerung",
+  "url": "https://de.wikipedia.org/wiki/Mexiko-Stadt",
+  "q": "Wie viele Menschen lebten 2020 in der Metropolregion von Mexiko‑Stadt?",
+  "a": [
+   "über 21 Millionen",
+   "unter 10 Millionen",
+   "etwa 15 Millionen",
+   "ca. 5 Millionen"
+  ],
+  "why": "Die Metropolregion Zona Metropolitana del Valle de México zählt mehr als 21 Millionen Einwohner."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/N-Wagen",
+  "title": "Silberlinge",
+  "text": "Die n‑Wagen wurden wegen ihres unverchromten, perlschliff‑ähnlichen Stahlkörpers als „Silberlinge“ bezeichnet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/N-Wagen",
+  "q": "Wie viele Doppeltüren pro Seite hatten die n‑Wagen?",
+  "a": [
+   "zwei",
+   "keine",
+   "vier",
+   "eine"
+  ],
+  "why": "Jede Seite der n‑Wagen hatte zwei Doppeltüren an den Drittelungspunkten für schnellen Fahrgastwechsel."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Max_Ernst",
+  "title": "Doppelte Staatsbürgerschaft",
+  "text": "Max Ernst erhielt 1948 die US‑ und 1958 die französische Staatsbürgerschaft, obwohl er deutsch geboren war."
+ },
+ {
+  "t": "tf",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/Max_Ernst",
+  "q": "Max Ernst war ausschließlich deutscher Staatsbürger.",
+  "c": false,
+  "why": "Er wurde später US‑ und französischer Staatsbürger."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Severer",
+  "title": "Kurze Unterbrechung",
+  "text": "Die severische Dynastie erlebte 217‑218 n. Chr. eine einjährige Unterbrechung ihrer Herrschaft."
+ },
+ {
+  "t": "quiz",
+  "cat": "Römische Kaiser",
+  "url": "https://de.wikipedia.org/wiki/Severer",
+  "q": "Wie viele Kaiser gehörten zur severischen Dynastie?",
+  "a": [
+   "fünf",
+   "drei",
+   "sieben",
+   "neun"
+  ],
+  "why": "Fünf Kaiser bildeten die von Septimius Severus gegründete Dynastie."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_M%C3%BCnchen_Baureihe_R",
+  "title": "Erste Niederflurstraßenbahn",
+  "text": "Die Baureihe R ist die erste Niederflur‑Triebwagen‑Generation der Münchner Straßenbahn."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_M%C3%BCnchen_Baureihe_R",
+  "q": "Die R‑Wagen sind ausschließlich Oberflur‑Triebwagen.",
+  "c": false,
+  "why": "Sie sind die ersten Niederflur‑Straßenbahnen der MVG."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Hemerochorie",
+  "title": "Menschliche Mitwirkung",
+  "text": "Bei der Hemerochorie hilft der Mensch nicht nur beim Anbau, sondern auch beim unabsichtlichen Verbreiten von Unkraut."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Hemerochorie",
+  "q": "Anthropochorie bezeichnet ausschließlich die Ausbreitung von Pflanzen durch Tiere.",
+  "c": false,
+  "why": "Der Begriff wird oft synonym zu Hemerochorie verwendet, nicht nur für Tiere."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kreuzzug_gegen_Bosnien",
+  "title": "Kreuzzug gegen Bosnien",
+  "text": "Der ungarische Kreuzzug 1235‑1241 richtete sich gegen die dualistischen Bogomilen, nicht gegen ein fremdes Land."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kreuzzug_gegen_Bosnien",
+  "q": "Welcher religiöse Gruppe stand im Zentrum des ungarischen Kreuzzugs 1235‑1241?",
+  "a": [
+   "Bogomilen",
+   "Katholiken",
+   "Lutheraner",
+   "Juden"
+  ],
+  "why": "Der Kreuzzug war gegen die dualistischen Bogomilen gerichtet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Neckarsulm",
+  "title": "Namensherkunft",
+  "text": "Neckarsulm erhielt seinen Namen durch die Nähe der Sulm‑Mündung in den Neckar."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Neckarsulm",
+  "q": "Neckarsulm ist seit 1973 keine Kreisstadt mehr.",
+  "c": true,
+  "why": "Seit 1973 ist Neckarsulm eine Große Kreisstadt, nicht mehr Kreisstadt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Weener",
+  "title": "Einzige Stadt im Rheiderland",
+  "text": "Weener ist die einzige Stadt, die vollständig im historischen Rheiderland liegt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Weener",
+  "q": "An welchem Fluss liegt Weener?",
+  "a": [
+   "Ems",
+   "Rhein",
+   "Elbe",
+   "Donau"
+  ],
+  "why": "Weener erstreckt sich linksseits der Ems."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Gabriel_von_Max",
+  "title": "Umfangreiche Sammlung",
+  "text": "Gabriel von Max sammelte 60‑80 000 Objekte aus Zoologie, Anthropologie, Ethnologie und Prähistorie."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Gabriel_von_Max",
+  "q": "Seine Sammlung wird heute im Louvre gezeigt.",
+  "c": false,
+  "why": "Die Sammlung befindet sich in den Reiss‑Engelhorn‑Museen in Mannheim."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Mohrenhaus",
+  "title": "Verstecktes Weinbergshaus",
+  "text": "Das Mohrenhaus steht mitten in einem heute bewaldeten Weinberg und wurde von den Baumeistern Gebrüder Ziller erbaut."
+ },
+ {
+  "t": "tf",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Mohrenhaus",
+  "q": "Das Mohrenhaus liegt in Radebeul, nicht in Dresden.",
+  "c": true,
+  "why": "Radebeul ist eine eigenständige Stadt in Sachsen, nicht Teil von Dresden."
+ },
+ {
+  "t": "fact",
+  "cat": "Gaming",
+  "url": "https://de.wikipedia.org/wiki/Kid_Icarus%3A_Uprising",
+  "title": "Engel im Shooter",
+  "text": "Im Spiel \"Kid Icarus: Uprising\" steuert man den Engel Pit, der mit Palutena gegen die Unterweltgöttin Medusa kämpft."
+ },
+ {
+  "t": "quiz",
+  "cat": "Gaming",
+  "url": "https://de.wikipedia.org/wiki/Kid_Icarus%3A_Uprising",
+  "q": "Für welche Konsole erschien Kid Icarus: Uprising zuerst?",
+  "a": [
+   "Nintendo 3DS",
+   "Nintendo Switch",
+   "Wii U",
+   "PlayStation Vita"
+  ],
+  "why": "Das Spiel wurde 2012 exklusiv für die Nintendo 3DS veröffentlicht."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Wechsell%C3%A4uten",
+  "title": "Unendliche Glockenvariationen",
+  "text": "Beim Wechselläuten darf keine Reihenfolge der Glocken während eines mehrstündigen Läutens zweimal vorkommen."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Wechsell%C3%A4uten",
+  "q": "Wechselläuten ist ausschließlich in Deutschland verbreitet.",
+  "c": false,
+  "why": "Die Kunstform ist vor allem im angelsächsischen Kulturraum verbreitet."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Harnr%C3%B6hre",
+  "title": "Gemeinsamer Ausgangspunkt",
+  "text": "Die Harnröhre beginnt immer am unteren Ende der Harnblase, egal ob bei Mann oder Frau."
+ },
+ {
+  "t": "quiz",
+  "cat": "Anatomie",
+  "url": "https://de.wikipedia.org/wiki/Harnr%C3%B6hre",
+  "q": "Wo mündet die weibliche Harnröhre?",
+  "a": [
+   "Im Scheidenvorhof",
+   "An der Penisspitze",
+   "Im After",
+   "Im Afterbereich"
+  ],
+  "why": "Bei Frauen endet die Harnröhre im Scheidenvorhof, nicht im After."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Jeanbon_St._Andr%C3%A9",
+  "title": "Napoleons Präfekt",
+  "text": "Jeanbon St. André war von 1802 bis zum Ende des Empire Präfekt des Département du Mont‑Tonnerre mit Sitz in Mainz."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Jeanbon_St._Andr%C3%A9",
+  "q": "Jeanbon St. André war nie Generalkommissar für die linksrheinischen Départements.",
+  "c": false,
+  "why": "Er war seit 1801 Generalkommissar für die vier linksrheinischen Départements."
  }
 ]
