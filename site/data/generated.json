@@ -4988,5 +4988,350 @@
   "q": "AIDS ist das Ergebnis einer HIV‑Infektion, die das Immunsystem schwächt.",
   "c": true,
   "why": "Die HIV‑Infektion führt zum Immunschwund, wodurch AIDS‑symptome auftreten."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Tee",
+  "title": "Coffeingehalt von Tee",
+  "text": "Eine Tasse Tee (250 ml) enthält je nach Blattteil 25–75 mg Koffein, weniger als ein Espresso."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Tee",
+  "q": "Tee wird ausschließlich aus den Blättern der Teepflanze hergestellt.",
+  "c": false,
+  "why": "Manchmal werden auch Blattknospen oder Stängel (Kukicha) verwendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Laches_(Platon)",
+  "title": "Platon über Tugend",
+  "text": "Im Dialog „Laches“ untersucht Sokrates, ob Tapferkeit eine eigenständige Tugend ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Laches_(Platon)",
+  "q": "Welcher griechische Philosoph schrieb den Dialog „Laches“?",
+  "a": [
+   "Platon",
+   "Aristoteles",
+   "Sokrates",
+   "Thukydides"
+  ],
+  "why": "Der Dialog ist einem frühen Werk Platons zuzuordnen."
+ },
+ {
+  "t": "fact",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Marie_Curie",
+  "title": "Einzigartige Nobelpreisträgerin",
+  "text": "Marie Curie ist die einzige Frau, die zweimal Nobelpreise in unterschiedlichen Fachgebieten erhielt."
+ },
+ {
+  "t": "tf",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Marie_Curie",
+  "q": "Marie Curie prägte den Begriff „radioaktiv“.",
+  "c": true,
+  "why": "Sie führte das Wort für die von Uran ausgehende Strahlung ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Porphyrios",
+  "title": "Vielseitiger Gelehrter",
+  "text": "Porphyrios schrieb neben Philosophie auch Werke zur Astronomie, Astrologie und Musikwissenschaft."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Porphyrios",
+  "q": "Welcher antike Denker war für seine Arbeiten zu Musik und Astrologie bekannt?",
+  "a": [
+   "Porphyrios",
+   "Plotin",
+   "Sokrates",
+   "Epikur"
+  ],
+  "why": "Seine erhaltenen Schriften zeigen ein breites Interessensspektrum."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/J%C3%B6rg_Lanz_von_Liebenfels",
+  "title": "Ariosophie‑Begründer",
+  "text": "Jörg Lanz von Liebenfels prägte den Begriff Ariosophie und gründete den Neutemplerorden."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/J%C3%B6rg_Lanz_von_Liebenfels",
+  "q": "Lanz von Liebenfels lieferte direkte ideologische Vorlagen für Hitler.",
+  "c": false,
+  "why": "Neuere Forschungen sehen seine Selbstinszenierung als unbegründet an."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Metallica_(Album)",
+  "title": "Unerwartetes Cover",
+  "text": "Das fünfte Metallica-Album heißt wegen seines fast komplett schwarzen Covers \"The Black Album\"."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Metallica_(Album)",
+  "q": "Bob Rock war der einzige Produzent des Albums.",
+  "c": false,
+  "why": "Bob Rock war Hauptproduzent, aber das Album wurde von mehreren Personen mitproduziert."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Nosseni-Altar",
+  "title": "Schwerste Zerstörung",
+  "text": "Der Nosseni-Altar überlebte die Bombardierung 1945 und wurde erst in den 1990ern wiederaufgebaut."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Nosseni-Altar",
+  "q": "In welcher Kirche steht der Nosseni-Altar seit 2002?",
+  "a": [
+   "Loschwitzer Kirche",
+   "Sophienkirche",
+   "Kölner Dom",
+   "Berliner Dom"
+  ],
+  "why": "Nach der Rekonstruktion wurde er in die Loschwitzer Kirche versetzt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Zwinger_(M%C3%BCnster)",
+  "title": "Gefängnis und Hinrichtungsstätte",
+  "text": "Im Nationalsozialismus diente der Zwinger in Münster gleichzeitig als Gestapo-Gefängnis und Hinrichtungsort."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Zwinger_(M%C3%BCnster)",
+  "q": "Der Zwinger ist heute Teil des Stadtmuseums Münster.",
+  "c": true,
+  "why": "Nach seiner Umwandlung in ein Mahnmal gehört er zum Stadtmuseum."
+ },
+ {
+  "t": "fact",
+  "cat": "Entdeckung",
+  "url": "https://de.wikipedia.org/wiki/Britische_Mount-Everest-Expedition_1924",
+  "title": "Nur von Nordseite erreichbar",
+  "text": "Vor dem Zweiten Weltkrieg konnten britische Everest-Expeditionen nur von der tibetischen Nordseite aus starten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Entdeckung",
+  "url": "https://de.wikipedia.org/wiki/Britische_Mount-Everest-Expedition_1924",
+  "q": "Welches Jahr war die zweite britische Everest-Expedition?",
+  "a": [
+   "1924",
+   "1922",
+   "1921",
+   "1930"
+  ],
+  "why": "Die Expedition von 1924 war die zweite, nach der von 1922."
+ },
+ {
+  "t": "fact",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Wallfahrtskirche_Birnau",
+  "title": "Der Honigschlecker",
+  "text": "Der berühmteste Skulptur von Joseph Anton Feuchtmayer in Birnau ist ein Putto mit Bienenkorb, genannt \"Honigschlecker\"."
+ },
+ {
+  "t": "tf",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Wallfahrtskirche_Birnau",
+  "q": "Die Wallfahrtskirche Birnau wurde 1746–1749 von Peter Thumb erbaut.",
+  "c": true,
+  "why": "Der Vorarlberger Baumeister Peter Thumb leitete den Bau zwischen 1746 und 1749."
+ },
+ {
+  "t": "fact",
+  "cat": "Biochemie",
+  "url": "https://de.wikipedia.org/wiki/Rosalind_Franklin",
+  "title": "Franklins Foto rettete die DNA",
+  "text": "Ein einzelnes Röntgenfoto von Franklin zeigte das berühmte \"X-Form\"-Muster, das entscheidend für das Erkennen der Doppelhelix war."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wissenschaftsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Rosalind_Franklin",
+  "q": "Welcher Forscher veröffentlichte 1953 zusammen mit Franklin einen Artikel über DNA?",
+  "a": [
+   "Raymond Gosling",
+   "James Watson",
+   "Francis Crick",
+   "Maurice Wilkins"
+  ],
+  "why": "Franklin und ihr Doktorand Gosling zeigten das Röntgenbild, das Watson und Crick später nutzten."
+ },
+ {
+  "t": "fact",
+  "cat": "Lateinische Literatur",
+  "url": "https://de.wikipedia.org/wiki/Carmen_contra_paganos",
+  "title": "Ein antikes Protestgedicht",
+  "text": "Das \"Carmen contra paganos\" kritisierte im 4. Jahrhundert die vielen Götter Roms – ein frühes christliches Manifest."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Carmen_contra_paganos",
+  "q": "Das Gedicht wurde von einem bekannten römischen Dichter verfasst.",
+  "c": false,
+  "why": "Der Autor ist unbekannt; das Werk ist anonym."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Truppen%C3%BCbungsplatz_Ralsko",
+  "title": "Ralsko – ein riesiges Sperrgebiet",
+  "text": "Der tschechische Truppenübungsplatz Ralsko erstreckt sich über etwa 250 km² und war während des Kalten Krieges streng gesperrt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Truppen%C3%BCbungsplatz_Ralsko",
+  "q": "In welchem Land liegt der ehemalige Truppenübungsplatz Ralsko?",
+  "a": [
+   "Tschechien",
+   "Polen",
+   "Deutschland",
+   "Österreich"
+  ],
+  "why": "Ralsko befindet sich im Norden Tschechiens, nahe der Grenze zu Deutschland."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Joshua_Lawrence_Chamberlain",
+  "title": "Chamberlain rettete Gettysburg",
+  "text": "Im Kampf um Little Round Top führte Chamberlain seine Truppe im Alleingang und hielt die Unionstruppen gegen die Konföderierten."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Joshua_Lawrence_Chamberlain",
+  "q": "Nach dem Krieg wurde Chamberlain fünfmal zum Gouverneur von Maine gewählt.",
+  "c": false,
+  "why": "Er wurde viermal hintereinander für jeweils ein Jahr gewählt."
+ },
+ {
+  "t": "fact",
+  "cat": "Stadtgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Wasserversorgung_in_Hamburg",
+  "title": "Hamburgs erstes modernes Wassernetz",
+  "text": "Nach dem Brand von 1842 entstand in Hamburg das erste moderne städtische Wasserversorgungs‑ und Kanalsystem Europas."
+ },
+ {
+  "t": "quiz",
+  "cat": "Infrastruktur",
+  "url": "https://de.wikipedia.org/wiki/Wasserversorgung_in_Hamburg",
+  "q": "Wie viele Wasserwerke betreibt Hamburg heute?",
+  "a": [
+   "17",
+   "12",
+   "20",
+   "5"
+  ],
+  "why": "Das Netz wurde seit 1848 kontinuierlich ausgebaut und umfasst derzeit 17 Wasserwerke."
+ },
+ {
+  "t": "fact",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Ozonabbau",
+  "title": "Unerwarteter Einfluss",
+  "text": "Halogenierte Kältemittel aus Kühlschränken erhöhen den Ozonabbau stärker als alle anderen menschengemachten Gase zusammen."
+ },
+ {
+  "t": "tf",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Ozonabbau",
+  "q": "Der Ozonabbau ist ein rein natürliches Phänomen ohne menschlichen Einfluss.",
+  "c": false,
+  "why": "Menschliche Emissionen von halogenierten Substanzen beschleunigen den Ozonabbau erheblich."
+ },
+ {
+  "t": "fact",
+  "cat": "Essen",
+  "url": "https://de.wikipedia.org/wiki/Rag%C3%B9",
+  "title": "Weißer Ragù",
+  "text": "Es gibt eine italienische Ragù-Variante ohne Tomaten, die stattdessen auf Brühe und Wein basiert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Essen",
+  "url": "https://de.wikipedia.org/wiki/Rag%C3%B9",
+  "q": "Welcher Wein wird traditionell in einer Ragù alla bolognese verwendet?",
+  "a": [
+   "Rotwein",
+   "Weißwein",
+   "Sekt",
+   "Bier"
+  ],
+  "why": "Rotwein ist die klassische Zutat für die Bolognese-Version."
+ },
+ {
+  "t": "fact",
+  "cat": "Fotografie",
+  "url": "https://de.wikipedia.org/wiki/Robert_H._Vance",
+  "title": "Verlorene Meisterwerke",
+  "text": "Fast alle frühen Fotos von Robert H. Vance aus dem amerikanischen Westen sind heute verloren."
+ },
+ {
+  "t": "tf",
+  "cat": "Fotografie",
+  "url": "https://de.wikipedia.org/wiki/Robert_H._Vance",
+  "q": "Vance betrieb ausschließlich Galerien in San Francisco.",
+  "c": false,
+  "why": "Er führte mehrere Galerien in Nordkalifornien, nicht nur in San Francisco."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Nash%C3%B6rner",
+  "title": "Zwei Hörner",
+  "text": "Einige heutige Nashornarten besitzen zwei Hörner, obwohl das Wort „Rhinoceros“ nur ein Horn bedeutet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Nash%C3%B6rner",
+  "q": "Wie viele Zehen hat ein lebendes Nashorn an jedem Fuß?",
+  "a": [
+   "Drei",
+   "Vier",
+   "Zwei",
+   "Fünf"
+  ],
+  "why": "Alle lebenden Nashornarten haben jeweils drei Zehen pro Fuß."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Ummidia_Quadratilla",
+  "title": "Privates Theater",
+  "text": "Ummidia Quadratilla gründete eine private Theatergruppe, die in Rom große Popularität erlangte."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Ummidia_Quadratilla",
+  "q": "Ummidia Quadratilla war nie verwitwet.",
+  "c": false,
+  "why": "Sie war früh verwitwet und zog ihren Enkel selbst groß."
  }
 ]

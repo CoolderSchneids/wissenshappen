@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:37:45.496Z",
+ "updated": "2026-12-22T11:42:48.655Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Kosten für Pflegeheime steigen stark",
-     "text": "Der Eigenanteil der Bewohner an den Pflegeheimkosten ist deutlich gestiegen, während die Pflegeversicherung nur einen Teil übernimmt.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
+     "title": "Merz lehnt AfD‑Verbots‑Arbeitsgruppe ab",
+     "text": "Der Bundesrat will eine Arbeitsgruppe zur Prüfung eines AfD‑Verbots einrichten, Kanzler Merz spricht sich klar dagegen aus. Auch andere Union‑Stimmen sehen darin den falschen Weg.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "AfD‑Verbot: Streit um Arbeitsgruppe",
-     "text": "Der Bundesrat fordert eine Bund‑Länder‑Arbeitsgruppe zur Prüfung eines AfD‑Verbots, Innenminister Dobrindt lehnt dies ab, die SPD sucht nach einem Kompromiss.",
+     "title": "Dobrindt bremst Länderinitiative zum AfD‑Verbot",
+     "text": "Bundesinnenminister Dobrindt hält die vom Bundesrat geforderte Bund‑Länder‑Arbeitsgruppe für wenig sinnvoll, während mehrere Länder dennoch darauf drängen.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Steuerreform verzögert sich",
-     "text": "Die schwarz‑rote Koalition schafft es nicht, ein Einkommensteuerreform‑Paket zu schnüren, sodass die Reform nicht vor Weihnachten kommt.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+     "title": "SPD sucht Kompromiss bei AfD‑Verbotsprüfung",
+     "text": "Die SPD besteht auf die Einrichtung einer Arbeitsgruppe zur AfD‑Verbotsprüfung, bietet jedoch gleichzeitig eine Kompromisslösung an.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Explosion in serbischer Sprengstofffabrik",
-     "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik bleibt die Regierung ungewöhnlich ruhig, obwohl mögliche russische Beteiligung diskutiert wird.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+     "title": "Spanien erreicht Rekordtourismus",
+     "text": "Im Jahr 2026 besuchten rund 100 Millionen ausländische Gäste Spanien, womöglich verdrängen sie Frankreich als meistbesuchtes Land.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Polen festnimmt mutmaßliche russische Agenten",
-     "text": "Polnische Behörden haben vier mutmaßliche russische Agenten und einen Italiener festgenommen, die angeblich Brandanschläge für das russische Militär planen wollten.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+     "title": "Italien nimmt Asylbewerber aus Deutschland zurück",
+     "text": "Nach vier Jahren nimmt Italien wieder Asylbewerber aus Deutschland im Rahmen des Dublin‑Verfahrens auf, ein Fall verdeutlicht die damit verbundenen Herausforderungen.",
+     "url": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Pollard wird vorläufige UN‑Generalsekretärin",
-     "text": "Die UN‑Staaten haben die langjährige Diplomatin Pollard als vorläufige Generalsekretärin für zwei Monate ab Januar nominiert.",
-     "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+     "title": "US‑Kongress verbietet Wetten auf Todesfälle und Kriege",
+     "text": "Der US‑Kongress beschließt ein Verbot von Wetten auf Terrorismus, Attentate, Krieg und militärische Operationen der USA; die Umsetzung bedarf noch der Zustimmung von Präsident Trump.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Trump attackiert republikanische Abgeordnete",
-     "text": "Präsident Trump postete Bilder von Grabsteinen, um republikanische Abgeordnete zu kritisieren, die 2021 für seine Amtsenthebung stimmten.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
+     "title": "US‑Kongress verschärft Chip‑Exportkontrollen gegen China",
+     "text": "Der US‑Kongress beschließt strengere Exportbeschränkungen für fortschrittliche Computerchips, um den Zugang Chinas zu amerikanischer Halbleitertechnologie zu erschweren.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Weihnachten in Gaza trotz Krieg",
-     "text": "Christen in Gaza feiern Weihnachten trotz anhaltender Zerstörung und Vertreibung; ein Besuch des höchsten katholischen Vertreters spendet Hoffnung.",
-     "url": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+     "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
+     "text": "",
+     "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Neuer ukrainischer Angriff auf Krim‑Brücke",
-     "text": "Ein erneuter ukrainischer Angriff mit Drohnen und Raketen zielte auf die Krim‑Brücke, das Prestige‑Projekt von Präsident Putin.",
-     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+     "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+     "text": "",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Russlands Sabotagekrieg in Europa",
-     "text": "Russische Geheimdienste setzen vermehrt auf Sabotage in Europa, wobei Brandsätze und Sprengstoff eingesetzt werden, um ihre Ziele zu verfolgen.",
+     "title": "Russlands Sabotagekrieg in Europa eskaliert",
+     "text": "Geheimdienste Moskaus setzen vermehrt Brandsätze und Sprengstoff in Europa ein, um Sabotageakte zu verüben und politische Ziele zu verfolgen.",
      "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Serbiens Ex‑Regierungschef Vucevic festgenommen",
-     "text": "Die serbische Polizei nahm den ehemaligen Ministerpräsidenten Vucevic und weitere Verdächtige wegen Korruptionsvorwürfen fest.",
-     "url": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "AfD‑Remigrationspläne in Sachsen‑Anhalt",
+     "text": "Die neue Landesregierung plant eine Koordinierungsstelle für Remigration, deren Umsetzung jedoch auf Widerstand und praktische Schwierigkeiten stößt.",
+     "url": "https://www.dw.com/de/sachsen-anhalt-wie-weit-reichen-die-remigrationspläne-der-afd/a-80270353?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,34 +103,34 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Marktbericht: Plus zum Wochenstart",
-     "text": "Der DAX verzeichnete zum Beginn der Weihnachtswoche seinen dritten Gewinntag in Folge, was die Börse wieder nach oben trieb.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+     "title": "DAX steigt vor Weihnachten trotz KI‑Sorgen",
+     "text": "Der DAX kletterte kurz vor den Feiertagen zeitweise über 26.000 Punkte. Gleichzeitig wachsen Bedenken wegen neuer US‑Exportkontrollen für KI‑Chips.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "IG Metall plant Warnstreiks bei VW",
-     "text": "Im Tarifkonflikt mit Volkswagen fordert die IG Metall höhere Löhne und will zum Jahresanfang Warnstreiks einsetzen, um Druck zu erzeugen.",
-     "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+     "title": "Commerzbank‑Vorstände bieten Rücktritt an",
+     "text": "Im Kampf um die Übernahme durch UniCredit boten vier Vorstände der Commerzbank Aufhebungsverträge an, um eine Eskalation auf der Hauptversammlung zu verhindern.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Telekom plant KI‑Gigafactory",
-     "text": "Die Deutsche Telekom will in Bayern ein großes KI‑Rechenzentrum errichten, um die wachsende Nachfrage nach Künstlicher Intelligenz zu bedienen.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+     "title": "EZB‑Aufseherin rät zu Bargeldreserve",
+     "text": "Angesichts zunehmender Cyberangriffe auf Banken empfiehlt Anneli Tuominen, Aufseherin der EZB, den Haushalten, ausreichend Bargeld für Notfälle bereitzuhalten.",
+     "url": "https://www.tagesschau.de/video/video-1705268.html",
      "source": "tagesschau"
     },
     {
-     "title": "Stellenabbau bei Automobilherstellern",
-     "text": "Mercedes, BMW und VW bieten Abfindungen an, weil beim Umstieg auf E‑Mobilität zu viele Beschäftigte in der Branche überschüssig geworden sind.",
-     "url": "https://www.dw.com/de/stellenabbau-bei-mercedes-bmw-vw-diese-abfindungen-gibt-es/a-80261823?maca=de-rss-de-eco-1018-xml-mrss",
-     "source": "DW"
+     "title": "Abfindungen beim Stellenabbau in der Autoindustrie",
+     "text": "Die deutschen Autobauer reduzieren Personal im Zuge der E‑Mobilitätswende und bieten betroffenen Beschäftigten Abfindungen an.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+     "source": "tagesschau"
     },
     {
      "title": "ifo‑Institut: Weiterer Stellenabbau geplant",
-     "text": "Trotz verbesserter Wirtschaftsaussichten sinkt die Einstellungsbereitschaft, insbesondere in der Autoindustrie, während die Elektrobranche weiterhin Fachkräfte sucht.",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
-     "source": "tagesschau"
+     "text": "Trotz verbesserter Wirtschaftsaussichten sinkt die Einstellungsbereitschaft, vor allem in der Autoindustrie, während die Elektrobranche weiterhin Fachkräfte sucht.",
+     "url": "https://www.dw.com/de/stellenabbau-bei-mercedes-bmw-vw-diese-abfindungen-gibt-es/a-80261823?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
     }
    ]
   },
@@ -139,28 +139,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "AT&T erzielt millionenschwere Einigung zu Datenlecks",
-     "text": "AT&T schließt separate Vereinbarungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.",
-     "url": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "LPDIMM-Modul von Longsys",
+     "text": "Longsys stellt LPDIMM vor, ein steckbares Modul für LPDDR5, das günstiger als LPCAMM sein soll.",
+     "url": "https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html",
+     "source": "Golem"
+    },
+    {
+     "title": "Govee‑Sicherheitslücke",
+     "text": "Eine Schwachstelle bei Govee ermöglichte die Übernahme von 14,8 Millionen Nutzerkonten durch einen hartkodierten Schlüssel.",
+     "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Tech-Konzerne verbieten Benchmark-Tests",
-     "text": "Laut einer Stanford-Studie untersagen immer mehr Technologieunternehmen unabhängige Benchmarks und drohen Forschern mit rechtlichen Schritten.",
-     "url": "https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
+     "title": "SAP kauft Pigment",
+     "text": "SAP plant die Milliardenübernahme von Pigment, einer KI‑basierten Plattform für Datenintegration außerhalb der SAP‑Umgebung.",
+     "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html",
+     "source": "Golem"
     },
     {
-     "title": "EU und Großbritannien lockern Zölle für E‑Autos",
-     "text": "Die geplanten zehn Prozent Zölle auf europäische Elektroautos werden kurz vor Jahresende vorerst ausgesetzt.",
-     "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
-    },
-    {
-     "title": "EZB rät zu Bargeldvorrat wegen Cyberangriffen",
-     "text": "Die EZB‑Bankenaufseherin empfiehlt Verbrauchern, angesichts steigender Cyberangriffe Bargeld für Notfälle vorzuhalten.",
-     "url": "https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
+     "title": "Nextcloud‑2FA‑Umgehung",
+     "text": "Eine Lücke in Nextcloud‑Servern lässt die Zwei‑Faktor‑Authentifizierung mit einem NUL‑Byte umgehen, weshalb sofortige Absicherung nötig ist.",
+     "url": "https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html",
+     "source": "Golem"
     }
    ]
   },
@@ -169,21 +169,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Anthropic nutzt KI für molekulare Forschung",
-     "text": "Anthropic setzt seine KI auf Gen‑ und Proteindatenbanken ein, um ungewöhnliche Muster zu entdecken, die etablierte biologische Grundsätze infrage stellen könnten.",
-     "url": "https://www.spektrum.de/news/ki-anthropic-veroeffentlicht-vielversprechende-conjectures/2359904",
+     "title": "Solarmodul‑Müll",
+     "text": "In Deutschland stehen rund 5 Millionen Photovoltaikanlagen, deren auslaufende Module in den kommenden Jahren zu einem Müllproblem oder Rohstoffschatz werden könnten.",
+     "url": "https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817",
      "source": "Spektrum"
     },
     {
-     "title": "OpenAI‑KI löst Millenniums‑Problem",
-     "text": "Eine von OpenAI entwickelte KI hat offenbar die Birch‑Swinnerton‑Dyer‑Vermutung zu elliptischen Kurven gelöst, ein seit über 60 Jahren offenes Millenniums‑Problem.",
-     "url": "https://www.spektrum.de/news/900-seiten-beweis-openai-ki-bringt-naechstes-millennium-problem-zu-fall/2359796",
+     "title": "Quantenrealität",
+     "text": "Das Video erklärt, was in der Quantenphysik als real gilt, etwa Verschränkung und Kontextabhängigkeit, und stellt Einstein’s Zweifel dar.",
+     "url": "https://www.spektrum.de/video/urknall-weltall-und-das-leben-was-ist-real/2359792",
      "source": "Spektrum"
     },
     {
-     "title": "Starship‑Testflug von SpaceX abgesagt",
-     "text": "Der für den 20. Dezember 2026 geplante Testflug der Starship‑Rakete wurde wegen eines Problems am Boden verschoben.",
-     "url": "https://www.spektrum.de/news/starship-testflug-abgesagt-problem-am-boden/2359763",
+     "title": "Protonentherapie bei Krebs",
+     "text": "Die Protonentherapie bietet hochpräzise Bestrahlung für bestimmte Tumoren, hat Vorteile gegenüber konventioneller Strahlentherapie, aber auch klare Grenzen.",
+     "url": "https://www.spektrum.de/podcast/hoergang-protonentherapie-bei-krebs-wer-profitiert-wirklich/2359789",
      "source": "Spektrum"
     }
    ]
@@ -193,13 +193,13 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 1.1494150324817376,
-    "date": "2026-12-18T08:00:00.000Z"
+    "change": 0.692982594998437,
+    "date": "2026-12-22T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 1.1453785158598517,
-    "date": "2026-12-18T08:00:00.000Z"
+    "change": 0.24008791228302684,
+    "date": "2026-12-22T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
@@ -208,41 +208,32 @@
    },
    {
     "name": "Nasdaq",
-    "change": 0.5187342635984082,
+    "change": 0.5187185683967144,
     "date": "2026-12-21T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.10226645749316088,
-    "date": "2026-12-18T01:30:00.000Z"
+    "change": -0.5850465339344191,
+    "date": "2026-12-22T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "Infineon",
-    "change": 4.253546610654135,
-    "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Mehrjahresvertrag mit Resonac für SiC‑Materialien",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdWdsTnllQlJlRTlIb0l2eVpzMVpCSi1xM3RwMnQ5bC1Bc1JENzI4V0NjYmtseFpJb01xbnhKLWxKd2UwV3VEclVqTDZGNV9BcWlVZkZfZkRZSkNoZFVPeWF2MHI0dExTU1R1bUp1WTRveVItOWRvMEVmRWNzUHFxQ2U3TWxaenFEU3FYMXNqX1NFbzA2MTExdC1zRGhVZEd4QXpKUGdFQzNKbUFpbGVCTTlrU0o5cHRCR0VsZWxOanlXaUl3amR5dVJIRk1Ec2RKSVE?oc=5",
-    "source": "finanzen.at"
-   },
-   {
-    "name": "Adidas",
-    "change": 3.105192523270861,
-    "date": "2026-12-18T08:00:00.000Z",
-    "reason": "",
-    "headline": "adidas Aktie News: adidas am Montagmittag kaum verändert - finanzen.ch",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdlhMMGMzOTRxbk1mZU9HNWdaUUhzX3pYOV9mRXQwa0RMaVRzREhiMEJ5SVdmMGVYMGdPNjBNbjBTN2FhS1ZhVVUzUk9Pa0d0WkhYMkh0LTVndGZXZkQwc0htTG5jSVphd0h5UnJncElJU19TMzMwZ2lSdUZXRWpXbHV3V0xKUnlUWEE0VFhpdkkyN1lU?oc=5",
-    "source": "finanzen.ch"
-   },
-   {
     "name": "Alphabet (Google)",
     "change": 2.7151452061613846,
     "date": "2026-12-21T14:30:00.000Z",
+    "reason": "Rasante KI‑Launches",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX0Nuc3pKbWN2NmVNUmJ3QTBtOWNhZEpzejlud0dySkVvNGFTVVBZR1V5U3BfM2ptMGJyUmNQMUNaNmVfVzVDODFPVm1PSWFKTE1jekdEVmVoOXdyY3Rsb0had1NsdXVJNGZ3LVlJaTR3ZmdBZFAzWGN1UUoxTk5XVUtUbWJEWnlWRW11V0E5QQ?oc=5",
+    "source": "aktien.news"
+   },
+   {
+    "name": "Mercedes-Benz",
+    "change": 2.549940543271445,
+    "date": "2026-12-22T08:00:00.000Z",
     "reason": "",
-    "headline": "Alphabet Aktienanalyse: Cloud wächst um 103 Prozent, Investitionen fressen den Cashflow – wie viel Gemini-Fantasie steckt nach dem Sprung in der Alphabet Aktie? - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWExwN21UNjladlpWNDFZcHNOVGttbG1zVjhZQWNEMGR1S3NBdG9nZ3dVV0RnOHd5cEVXVzhRSDV3NE5HVjNENjJUR3FZcXlvSWN2RlFCT2Y1TzlsZVNJSWc0S0lOSHVfV3VyLV9NUWcyeW5nSkZsRzFtQ0M3UDZ0R3VNS0pXOUxGVE0wallncmxCZU84d2hsNW93YkJsR3Atanc?oc=5",
+    "headline": "Daimler Truck Aktie Prognose 2027: 63 oder nur 39 Euro? - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wTGhGQ3hCRXRPM1pNZUI4UkNuczBqazdKUDlLZ3BuY2lXU05tRTJUcUV5Q1ZFQXpNMHNOQ0N1SFJGWWwtcWZKUW8xOTBPcnNaTTlDM3E2MTVPZVhaTHlhSl93X1RFZU9fbmlRSUdXbHFjZw?oc=5",
     "source": "AktienCheck.de"
    },
    {
@@ -250,45 +241,54 @@
     "change": 2.5028456786602593,
     "date": "2026-12-21T14:30:00.000Z",
     "reason": "",
-    "headline": "Netflix Aktienanalyse: 42 Prozent unter dem Rekord, Free Cashflow von 12 Milliarden – ist der Rücksetzer übertrieben oder berechtigt? - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSTdRTkpmM3pIeTgtNjhaWFJFYlBvRWNvTjNHRHNIRGlhS0NJQXBpaFJ3QkxLWGFkUE84T0RBUlNWN0ZnV0xDUWVVazFVVHFqb1lfWVpGdjZISVV2VHFtbU42TTlaTUFjNE1FZWJCbWlaYUcwc016MDgxYXBmZVNZZ2VZQXdGcngtNGlSQXRHMWxkMWZyZTc5SnVDdTZvNVJTN1k4?oc=5",
+    "headline": "Netflix Aktie Prognose 2027: 32 Prozent Luft zum Kursziel - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0TDZ4cW13YTVZeWRKWDdFV080cDJ6VXJkOWJPdmZYeGxITnYxS0JBSXRSVnRxREdtV3lUT0NZbVE3MHlDbzd4SEpZNmxpRmRGRkFBOEtWRnkzTmo4cGhQd093MktaTE5peFE?oc=5",
+    "source": "AktienCheck.de"
+   },
+   {
+    "name": "BMW",
+    "change": 2.3666636149088482,
+    "date": "2026-12-22T08:00:00.000Z",
+    "reason": "Cashflow‑Ziel wird weiter verfolgt",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmZwV3JWQVowX3Fyc1RLN0ozaFdhMGxjeWVoLUx1NEhjNGlVUGFyUEdZOUppcG5aRU5haFQ0c3dueTk4bDVLY1BHN2ZpVi1rQW91NkNWZ25RUXJTS2VBemxVSVgzdmxaNVlEM18zZHZPOUllYzN1Z0tqcEp5b1VmVzRfd2hDWTd6b0ItM1RraHJpZw?oc=5",
+    "source": "Börse Express"
+   },
+   {
+    "name": "Infineon",
+    "change": -2.389795502495129,
+    "date": "2026-12-22T08:00:00.000Z",
+    "reason": "US‑Exportkontrollen belasten China‑Geschäft",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTF9PbkdZdXVlMG1aaTVOR3M2OWsxQXQtQVJCaURnMFhKV0M2dDdOQUNyM3lHZ2pXMF9HVXREczh5dU9DYkl6SkVJa243T0FLVVdjRUU5UzlRdFJVVEo5dk9Xeldsa2FQblZxM3pvZmtJMmN4ZGt3eXVSVXlIVnVSMVVwQ09nZ1UtVzIxTkdHU2IwZXgzT3dvTEd3ekdGaFZJbDNVN1F1MA?oc=5",
     "source": "AktienCheck.de"
    },
    {
     "name": "ASML",
     "change": -1.8035034228584768,
     "date": "2026-12-21T14:30:00.000Z",
-    "reason": "US‑Kongress beschließt neue China‑Beschränkungen",
+    "reason": "US‑Gesetz bedroht China‑Geschäft",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWZKQ3A1X2pqek56X1BYSDNqU2JWeU5aMzhVa3lMOU1JX1pQU1p1N1ExcVo1ZE1MdjlZYjl4VVFQcXl4aURlc0ZDQW5BYVNBZzRnM0dsa0NocFctdVFXUmZ2ekRRSFozWk40dHRwQjVzLXRvQmhfa2ROYWozWlBpck5lYVFGY3BYZVY3czlEVVc0bjZfQkRHc2RUQVR6U3V3LVE?oc=5",
-    "source": "Goldesel.de"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUtyMHNqWHFtQlZQQW5kcnE2SGF0b0JBeTdaMWFvX3ZWczd3aHRLYUdaZkoydl93NFA5OTJoNldEc2hoMm5zRWhHaC1lZFV2Tlo2ZjQyeDVYb3IyZWJSa0d5OVNTN3JlNFFmSTZhQWNNUzBLZUxrdGJqMk5PZWMwd0REN01fTHFZNTFlNWJHM0d3b2J5aUlOTmVyOE5YZw?oc=5",
+    "source": "ECOreporter.de"
    },
    {
     "name": "AMD",
     "change": -1.5404461431184124,
     "date": "2026-12-21T14:30:00.000Z",
-    "reason": "OpenAI’s tougher lenders are bad news for AMD",
+    "reason": "Analyst streicht Kaufvotum",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanVjbl9xd0M0NzkwYjZ4VC01anVYa05FdHR2cG9rcTRUd0sweHdQUkRhMDFwWlZyUWFFNGM2N05WWG5wby1zUEdlLWxodWNVRjljc2N0YU1TYXFfbHpHWllJdkNreExyMW1pNTNPWDdCR25qZ2Y2ZU1ZazltakdBbkoydXlyWVo5SWRHQWdqMWx0X3MtUDRqWTBwaC1XTlVoeTFHa213?oc=5",
-    "source": "TIKR.com"
-   },
-   {
-    "name": "Rheinmetall",
-    "change": -1.3844739677263296,
-    "date": "2026-12-18T08:00:00.000Z",
-    "reason": "Sabotage‑Sorgen und Rahmenvertrag",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUnliM25tYzZybkczTGg5RHBYeVZYcXZXY3RaamY4T2Q0NTl0ekMwMGZXZzRtaDk5Z2ZqcTJ0RVVYMG9kVENId2NhY3pVUktSYTBjSWtQMy1aNzFTNi02NkJUTG11NDAyb2VqZnFjTlU0QkVvUkZKaG91ZHgzYldndFRjZEVUYlZvV2xKRENJZWVYX01mbzhrNVNsbjNLWncwalpjRFh3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU9FNGN1NDl2cnFHZVdKTWs2UWZ2UWFDdkRhNi1oc1M2QnRybkFiazQtT2laYmpuZWIwdU42c2RDdUk2MmhpYWVNVUJRTGlOTndkeXVvWTdZcHo5WXQxSnFrZVY1cnVnTjh2bTdiYndSYmtybHN0YmVJYzktcU9tUjF0dlZvTGQ4dnF6Nkx2S0lDNnhNQ29r?oc=5",
     "source": "Börse Express"
    },
    {
     "name": "Tesla",
     "change": -0.4550830316658039,
     "date": "2026-12-21T14:30:00.000Z",
-    "reason": "",
-    "headline": "Tesla Aktie: Bewertung trifft Robotik-Vision - Börse Express",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGlLbTZidFRiZDhsRkZhb3Ytd0kzaEljSm9OWDVlbkJJOXktdno3ekdXU1RxVkttemlKR3lXZ0NWbkFRaElrQUstbmpQQ2szd0YtRkNyckxmZUpFczBKdUtaYTNhUGJjVTdOV0tzNEhIY0hDUDVtN2pKRVJ4TVVHdy1OOVdHUzMwYzd0SmxYSWdHcUlLclZXWkhUMA?oc=5",
-    "source": "Börse Express"
+    "reason": "Grünheide stoppt Model Y",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdU5HTzRjS0ZyMmpYdzkxMVVnN3hpWldmS0hCRndxM2s5YWJkdE45NVNNNzZPM0V5N0lZR1RYWE1HZlZxUElvYUdmVjJmbmxnS0tSdEtraGRBcjlyX3hIRHdnRDBUd1QtZjB2Q2FmY0R4TlFpcHQ5OVBmcGRwNkxjQmNSVkY?oc=5",
+    "source": "AktienCheck.de"
    }
   ]
  }
