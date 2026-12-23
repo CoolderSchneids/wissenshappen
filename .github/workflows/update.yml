@@ -2,7 +2,13 @@ name: Aktualisieren und veröffentlichen
 on:
   schedule:
     - cron: '23 4,17 * * *'   # UTC, in Deutschland morgens und abends
+    - cron: '40 8,12,15,18,22 * * 1-5'   # nur Wirtschaftstabellen, werktags mehrmals
   workflow_dispatch:
+    inputs:
+      only_markets:
+        description: 'Nur Wirtschaftstabellen aktualisieren (schnell)'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['site/**', 'scripts/**', '.github/workflows/**']
@@ -29,6 +35,7 @@ jobs:
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CARD_CALLS: ${{ github.event_name == 'push' && '1' || '4' }}
+          ONLY_MARKETS: ${{ (github.event.schedule == '40 8,12,15,18,22 * * 1-5' || github.event.inputs.only_markets == 'true') && '1' || '' }}
       - name: Speichern
         run: |
           git config user.name 'github-actions[bot]'

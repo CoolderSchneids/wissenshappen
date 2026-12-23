@@ -1,6 +1,7 @@
 // Holt News, Kurse und Wikipedia-Texte und lässt Groq daraus Karten schreiben.
 // Fällt eine Quelle oder die KI aus, bleibt der alte Stand erhalten.
 import { readFile, writeFile } from 'node:fs/promises';
+import { buildMarkets } from './markets.mjs';
 
 const KEY = process.env.GROQ_API_KEY ?? '';
 const MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-120b';
@@ -296,7 +297,19 @@ ${articles.map((a, n) => `## ${n}: ${a.title}\n${a.text}`).join('\n\n')}`);
 }
 
 /* ---------- Ablauf ---------- */
+async function markets() {
+  try { await writeJson('markets.json', await buildMarkets(await readJson('markets.json', null), status)); }
+  catch (e) { note('markets', e); }
+}
 async function main() {
+  await markets();
+  if (process.env.ONLY_MARKETS) {
+    status.groq = 'nur Wirtschaftstabellen';
+    const prev = await readJson('status.json', {});
+    await writeJson('status.json', { ...prev, markets: status.markets, marketsTime: status.time, errors: [...status.errors, ...(prev.errors ?? [])].slice(0, 20) });
+    console.log(JSON.stringify(status.markets, null, 2));
+    return;
+  }
   try {
     const { sections, ai } = await buildNews();
     let stocks = null;

@@ -2,7 +2,7 @@
 import { el } from '../util.js';
 import { TABLES } from './catalog.js';
 
-const lazy = (path, fn) => async () => { const m = await import(path); m[fn](); };
+const lazy = (path, fn, ...args) => async () => { const m = await import(path); m[fn](...args); };
 
 const SECTIONS = [
   { title: '3D-Modelle', model: true, items: [
@@ -17,6 +17,11 @@ const SECTIONS = [
   ] },
   { title: 'Informatik', items: TABLES.filter(t => t.cat === 'info') },
   { title: 'Mathematik', items: TABLES.filter(t => t.cat === 'mathe') },
+  { title: 'Wirtschaft', items: [
+    { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen, tagesaktuell', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') },
+    { icon: '🇺🇸', name: 'Top 50 USA', desc: 'Größte Unternehmen nach Börsenwert', kw: 'usa amerika aktien nvidia apple microsoft börsenwert marktkapitalisierung größte unternehmen', open: lazy('./markets.js', 'openMarkets', 'usa') },
+    { icon: '🇨🇳', name: 'Top 50 China', desc: 'Größte Unternehmen nach Börsenwert', kw: 'china tencent alibaba moutai aktien börsenwert marktkapitalisierung größte unternehmen', open: lazy('./markets.js', 'openMarkets', 'china') }
+  ] },
   { title: 'Welt und Alltag', items: TABLES.filter(t => t.cat === 'welt') },
   { title: 'Rechner', items: [
     { icon: '🔄', name: 'Einheiten-Rechner', desc: 'Länge, Masse, Energie …', kw: 'umrechnen einheit meter kilometer pfund celsius fahrenheit', open: lazy('./tools.js', 'openUnits') },
@@ -43,7 +48,7 @@ export function initWissen(root) {
     grids.push({ sec, grid });
     wrap.append(sec);
   }
-  wrap.append(el('p', { class: 'hubnote', text: 'Daten: NASA, IAU, CODATA 2022, Periodic-Table-JSON (CC BY-SA 3.0). Werte teils gerundet, ohne Gewähr.' }));
+  wrap.append(el('p', { class: 'hubnote', text: 'Daten: NASA, IAU, CODATA 2022, Periodic-Table-JSON (CC BY-SA 3.0). Wirtschaftstabellen: Yahoo Finance, CNBC. Werte teils gerundet, ohne Gewähr.' }));
   search.addEventListener('input', () => {
     const q = search.value.trim().toLowerCase();
     for (const { sec, grid } of grids) {
