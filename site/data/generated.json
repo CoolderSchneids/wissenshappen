@@ -6198,5 +6198,80 @@
    "1960"
   ],
   "why": "Die Eingemeindung erfolgte 1977."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Uferj%C3%A4ger",
+  "title": "Uferjäger – die Wasser-Spinnen",
+  "text": "Uferjäger, auch Floßspinnen genannt, gehören zu den größten natürlich vorkommenden Spinnen Mitteleuropas und leben fast ausschließlich an Gewässern."
+ },
+ {
+  "t": "tf",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Uferj%C3%A4ger",
+  "q": "Uferjäger sind Teil der Familie der Fischerspinnen.",
+  "c": true,
+  "why": "Die Gattung Dolomedes gehört zur Familie Dolomedidae, den Fischerspinnen."
+ },
+ {
+  "t": "fact",
+  "cat": "Frieden",
+  "url": "https://de.wikipedia.org/wiki/Mairead_Corrigan",
+  "title": "Nobelpreis für Friedensarbeit",
+  "text": "Mairead Corrigan erhielt 1976 gemeinsam mit Betty Williams den Friedensnobelpreis für die Gründung der Community of Peace People."
+ },
+ {
+  "t": "tf",
+  "cat": "Frieden",
+  "url": "https://de.wikipedia.org/wiki/Mairead_Corrigan",
+  "q": "Mairead Corrigan war Mitbegründerin der Friedensbewegung der USA.",
+  "c": false,
+  "why": "Sie gründete die nordirische Bewegung Community of Peace People."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Oblast_Kaliningrad",
+  "title": "Kleinstes russisches Gebiet",
+  "text": "Kaliningrad ist die kleinste Oblast Russlands, aber größer als das deutsche Bundesland Schleswig‑Holstein."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Oblast_Kaliningrad",
+  "q": "Kaliningrad wird in Russland wegen seines Bernsteins \"Bernsteinland\" genannt.",
+  "c": true,
+  "why": "Der Name verweist auf den reichen Bernsteinvorkommen im Gebiet."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Schachprogramm",
+  "title": "Schach auf dem Handy",
+  "text": "Heutige Schachprogramme laufen nicht nur auf PCs, sondern auch auf gängigen Mobilgeräten wie Smartphones."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Schachprogramm",
+  "q": "Die ersten Schachcomputer wurden in den 1970er‑Jahren kommerziell verkauft.",
+  "c": true,
+  "why": "Erst seit den 1970er‑Jahren gab es spezielle Schachcomputer im Handel."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Armenische_Sozialistische_Sowjetrepublik",
+  "title": "Kurzlebige Sowjetrepublik",
+  "text": "Die Armenische Sozialistische Sowjetrepublik bestand von 1920 bis 1991, bevor sie in die Republik Armenien umbenannt wurde."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Armenische_Sozialistische_Sowjetrepublik",
+  "q": "Die Republik Armenien wurde erst 1995 nach der Unabhängigkeit benannt.",
+  "c": false,
+  "why": "Die Umbenennung erfolgte bereits am 23. August 1991, kurz vor der Unabhängigkeit."
  }
 ]
