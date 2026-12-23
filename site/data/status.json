@@ -33,17 +33,38 @@
  "cardsAdded": 10,
  "markets": {
   "daxListe": "Wikipedia",
+  "cnbcFehler": "186× z. B. BAYN.DE: HTTP 404 | ADS.DE: HTTP 404 | BAS.DE: HTTP 404 | AIR.DE: HTTP 404 | ALV.DE: HTTP 404 | BEI.DE: HTTP 404",
+  "probe": {
+   "SAP-DE": "HTTP 404",
+   "BRK.B": "HTTP 404",
+   "BRK-B": "HTTP 404",
+   "BABA": "HTTP 404",
+   "700-HK": "HTTP 404",
+   "0700-HK": "HTTP 404",
+   "600519-CN": "HTTP 404",
+   "600519-SH": "HTTP 404",
+   "600519.SS": "HTTP 404",
+   "300750-CN": "HTTP 404",
+   "601398-CN": "HTTP 404"
+  },
+  "cnbcFelder": null,
   "yahooSession": "HTTP 429",
-  "cnbc": "HTTP 404",
-  "geladen": "0 von 186",
-  "quellen": {},
-  "fx": {},
-  "dax": "nur 0 Kurse, alter Stand bleibt",
+  "ohneBoersenwert": 186,
+  "geladen": "186 von 186",
+  "quellen": {
+   "yahoo-chart": 189
+  },
+  "fx": {
+   "HKD": 7.835599899291992,
+   "CNY": 6.6915998458862305,
+   "EUR": 0.9354000091552734
+  },
   "usa": "nur 0 Unternehmen mit Börsenwert (0 berechnet), alter Stand bleibt",
   "china": "nur 0 Unternehmen mit Börsenwert (0 berechnet), alter Stand bleibt"
  },
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7525
- }
+ },
+ "marketsTime": "2026-12-23T10:23:46.752Z"
 }
