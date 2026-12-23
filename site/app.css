@@ -181,3 +181,6 @@ sub,sup{font-size:.72em;line-height:0}
 .up{color:#3ddc84}.down{color:#ff6b6b}.dim{color:var(--muted)}
 .msum{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:4px 2px 4px}
 .stamp{font-size:13px;color:var(--muted);margin:0 2px 10px}
+.mk td,.mk th{padding-left:7px;padding-right:7px}
+.mk td.num{white-space:nowrap;font-size:13px}
+.mk th.num{white-space:nowrap}

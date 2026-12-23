@@ -4,8 +4,8 @@ import { openOverlay } from '../overlay.js';
 
 const VIEWS = [
   { id: 'dax', label: '🇩🇪 DAX', title: 'DAX-Unternehmen', hint: 'Alle 40 DAX-Unternehmen mit Kurs und Veränderung zum Vortag. Tipp auf eine Überschrift sortiert um.' },
-  { id: 'usa', label: '🇺🇸 USA 50', title: 'Größte US-Unternehmen', hint: 'Die 50 börsenwertesten US-Unternehmen, Börsenwert in US-Dollar.' },
-  { id: 'china', label: '🇨🇳 China 50', title: 'Größte chinesische Unternehmen', hint: 'Die 50 börsenwertesten Unternehmen Chinas (Shanghai, Shenzhen, Hongkong, US-Notierungen), in US-Dollar umgerechnet. Bei Doppelnotierungen kann die Zahl je nach Börsenplatz abweichen.' }
+  { id: 'usa', label: '🇺🇸 USA 50', title: 'Größte US-Unternehmen', hint: 'Die 50 größten US-Unternehmen nach Börsenwert (in US-Dollar). Kurs und Veränderung sind live, die Rangliste und der Börsenwert gelten für den unten genannten Stand.' },
+  { id: 'china', label: '🇨🇳 China 50', title: 'Größte chinesische Unternehmen', hint: 'Die 50 größten Unternehmen Chinas nach Börsenwert (in US-Dollar; Shanghai, Shenzhen, Hongkong, US-Notierungen). Kurs und Veränderung sind live, die Rangliste und der Börsenwert gelten für den unten genannten Stand.' }
 ];
 const de = (x, o) => new Intl.NumberFormat('de-DE', o).format(x);
 const money = (v, cur) => { try { return de(v, { style: 'currency', currency: cur, maximumFractionDigits: v >= 1000 ? 0 : 2 }); } catch { return `${de(v, { maximumFractionDigits: 2 })} ${cur}`; } };
@@ -40,7 +40,7 @@ export function openMarkets(start = 'dax') {
     const sum = el('div', { class: 'msum' });
     const search = el('input', { class: 'search', type: 'search', placeholder: 'Unternehmen suchen …', 'aria-label': 'Suchen' });
     const wrap = el('div', { class: 'tscroll' });
-    const note = el('p', { class: 'hubnote', text: 'Kurse von Yahoo Finance bzw. CNBC, je nach Börse bis zu 15 Minuten oder mehr verzögert, außerhalb der Handelszeiten gilt der letzte Schlusskurs. Die Tabellen werden werktags mehrmals aktualisiert. Keine Anlageberatung, ohne Gewähr.' });
+    const note = el('p', { class: 'hubnote', text: 'Kurse von Yahoo Finance, je nach Börse bis zu 15 Minuten oder mehr verzögert, außerhalb der Handelszeiten gilt der letzte Schlusskurs. Die Tabellen werden werktags mehrmals aktualisiert. Keine Anlageberatung, ohne Gewähr.' });
     let data = null;
 
     const ALLCOLS = [['rank', '#', 'num'], ['n', 'Unternehmen', ''], ['c', 'Heute', 'num'], ['cap', 'Wert', 'num']];
@@ -59,7 +59,7 @@ export function openMarkets(start = 'dax') {
       const hasCap = rows.some(r => (r.usd ?? r.m) > 0);
       const COLS = ALLCOLS.filter(c => hasCap || (c[0] !== 'rank' && c[0] !== 'cap'));
       if (!hasCap && (sortKey === 'rank' || sortKey === 'cap')) { sortKey = 'n'; dir = 1; }
-      stamp.textContent = `Stand der Kurse: ${when(set.asOf)}`;
+      stamp.textContent = `Stand der Kurse: ${when(set.asOf)}` + (hasCap && data.capDate ? ` · Rangliste und Börsenwert: ${new Date(data.capDate).toLocaleDateString('de-DE')}` : '');
       const up = rows.filter(r => r.c > 0).length, down = rows.filter(r => r.c < 0).length;
       const total = rows.reduce((n, r) => n + (r.usd ?? r.m ?? 0), 0);
       const cur = view.id === 'dax' ? 'EUR' : 'USD';

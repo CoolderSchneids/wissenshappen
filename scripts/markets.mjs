@@ -2,6 +2,7 @@
 // Quellen: Yahoo Finance (Kurs, Veränderung), Zusammensetzung des DAX: Wikipedia.
 // Fehlt eine Quelle, bleibt der alte Stand stehen. Die Kurse sind je nach Börse bis zu 15 Minuten verzögert.
 
+import { USA, CHINA, RANK_DATE } from './ranking.mjs';
 const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const WIKI_UA = 'Wissenshappen/1.0 (https://github.com/CoolderSchneids/wissenshappen)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -26,39 +27,7 @@ export const DAX_POOL = [
 ];
 export const DAX_DEFAULT = ['ADS', 'AIR', 'ALV', 'BAS', 'BAYN', 'BEI', 'BMW', 'BNR', 'CBK', 'CON', 'DTG', 'DBK', 'DB1', 'DHL', 'DTE', 'EOAN', 'FRE', 'FME', 'HNR1', 'HEI', 'HEN3', 'IFX', 'MBG', 'MRK', 'MTX', 'MUV2', 'QIA', 'RHM', 'RWE', 'SAP', 'SRT3', 'SIE', 'ENR', 'SHL', 'SY1', 'VOW3', 'VNA', 'ZAL', 'PAH3', 'G24'].map(s => s + '.DE');
 
-export const US = Object.entries({
-  NVDA: 'Nvidia', AAPL: 'Apple', MSFT: 'Microsoft', GOOGL: 'Alphabet', AMZN: 'Amazon', AVGO: 'Broadcom', META: 'Meta', TSLA: 'Tesla', 'BRK-B': 'Berkshire Hathaway', JPM: 'JPMorgan Chase',
-  WMT: 'Walmart', LLY: 'Eli Lilly', V: 'Visa', ORCL: 'Oracle', XOM: 'Exxon Mobil', MA: 'Mastercard', NFLX: 'Netflix', COST: 'Costco', JNJ: 'Johnson & Johnson', PG: 'Procter & Gamble',
-  HD: 'Home Depot', PLTR: 'Palantir', BAC: 'Bank of America', ABBV: 'AbbVie', KO: 'Coca-Cola', UNH: 'UnitedHealth', CVX: 'Chevron', CSCO: 'Cisco', AMD: 'AMD', WFC: 'Wells Fargo',
-  CRM: 'Salesforce', TMUS: 'T-Mobile US', MRK: 'Merck & Co.', IBM: 'IBM', PM: 'Philip Morris', ABT: 'Abbott', GEV: 'GE Vernova', LIN: 'Linde', VZ: 'Verizon', T: 'AT&T',
-  MCD: "McDonald's", PEP: 'PepsiCo', MU: 'Micron', INTU: 'Intuit', UBER: 'Uber', DIS: 'Walt Disney', AMGN: 'Amgen', QCOM: 'Qualcomm', LRCX: 'Lam Research', AMAT: 'Applied Materials',
-  GE: 'GE Aerospace', CAT: 'Caterpillar', GS: 'Goldman Sachs', MS: 'Morgan Stanley', RTX: 'RTX', TMO: 'Thermo Fisher', NOW: 'ServiceNow', ADBE: 'Adobe', BLK: 'BlackRock',
-  BKNG: 'Booking', TXN: 'Texas Instruments', INTC: 'Intel', ISRG: 'Intuitive Surgical', C: 'Citigroup', NEE: 'NextEra Energy', ANET: 'Arista Networks', KLAC: 'KLA', SCHW: 'Charles Schwab',
-  APP: 'AppLovin', SPGI: 'S&P Global', TJX: 'TJX', BSX: 'Boston Scientific', DHR: 'Danaher', LOW: "Lowe's", PFE: 'Pfizer', HON: 'Honeywell', UNP: 'Union Pacific', ACN: 'Accenture'
-});
-export const CN = Object.entries({
-  '0700.HK': 'Tencent', BABA: 'Alibaba', '600519.SS': 'Kweichow Moutai', '300750.SZ': 'CATL', '601398.SS': 'ICBC', '601288.SS': 'Agricultural Bank of China', '601939.SS': 'China Construction Bank',
-  '601857.SS': 'PetroChina', '601988.SS': 'Bank of China', '0941.HK': 'China Mobile', '601318.SS': 'Ping An', '3690.HK': 'Meituan', '1810.HK': 'Xiaomi', '002594.SZ': 'BYD', '0883.HK': 'CNOOC',
-  '600028.SS': 'Sinopec', '601628.SS': 'China Life', '600036.SS': 'China Merchants Bank', PDD: 'PDD Holdings', '601899.SS': 'Zijin Mining', NTES: 'NetEase', JD: 'JD.com', BIDU: 'Baidu',
-  '688981.SS': 'SMIC', '600276.SS': 'Jiangsu Hengrui', '601138.SS': 'Foxconn Industrial Internet', '600030.SS': 'CITIC Securities', '000333.SZ': 'Midea', '600900.SS': 'China Yangtze Power',
-  '688256.SS': 'Cambricon', '601088.SS': 'China Shenhua', '601658.SS': 'Postal Savings Bank', '601166.SS': 'Industrial Bank', '601328.SS': 'Bank of Communications', '002475.SZ': 'Luxshare',
-  '000063.SZ': 'ZTE', '300760.SZ': 'Mindray', '000858.SZ': 'Wuliangye', '300308.SZ': 'Zhongji Innolight', '300502.SZ': 'Eoptolink', '002371.SZ': 'Naura', '1024.HK': 'Kuaishou', '0728.HK': 'China Telecom',
-  '0992.HK': 'Lenovo', '0388.HK': 'HKEX', TCOM: 'Trip.com', '300274.SZ': 'Sungrow', '002415.SZ': 'Hikvision', '601816.SS': 'Beijing-Shanghai High-Speed Railway', '600887.SS': 'Inner Mongolia Yili',
-  '000651.SZ': 'Gree Electric', '600309.SS': 'Wanhua Chemical', '601919.SS': 'COSCO Shipping', '601766.SS': 'CRRC', '601728.SS': 'China Telecom (A)', '000725.SZ': 'BOE Technology',
-  '002714.SZ': 'Muyuan Foods', '601985.SS': 'China National Nuclear Power', '601669.SS': 'PowerChina', '600031.SS': 'Sany Heavy Industry', '300059.SZ': 'East Money', '601211.SS': 'Guotai Haitong',
-  '600809.SS': 'Shanxi Xinghuacun Fenjiu', '002352.SZ': 'SF Holding', '300124.SZ': 'Inovance', '603259.SS': 'WuXi AppTec', '601600.SS': 'Aluminum Corp. of China', '600048.SS': 'Poly Developments'
-});
-
-/* ---------- Hilfsfunktionen ---------- */
 const FALLBACK_CUR = s => (s.endsWith('.DE') ? 'EUR' : s.endsWith('.HK') ? 'HKD' : /\.S[SZ]$/.test(s) ? 'CNY' : 'USD');
-export const parseCap = v => {
-  const m = String(v ?? '').trim().replace(/,/g, '').match(/^([\d.]+)\s*([KMBT])?$/i);
-  if (!m) return null;
-  return parseFloat(m[1]) * ({ K: 1e3, M: 1e6, B: 1e9, T: 1e12 }[(m[2] ?? '').toUpperCase()] ?? 1);
-};
-// FX: Einheiten der Währung pro US-Dollar. USD-Wert = Betrag / Kurs
-export const toUsd = (amount, cur, fx) => (cur === 'USD' ? amount : fx[cur] ? amount / fx[cur] : null);
-export function pickTop(rows, n) { return rows.filter(r => r.usd > 0).sort((a, b) => b.usd - a.usd).slice(0, n); }
 export function daxFromWikitext(text, pool = DAX_POOL) {
   const h = /^(=+)[ \t]*[^=\n]*Zusammensetzung[^=\n]*=+[ \t]*$/m.exec(text);
   if (!h) return null;
@@ -102,33 +71,28 @@ const row = (s, n, q, usd) => ({ s, n, p: q.price, c: q.change == null ? null : 
 export async function buildMarkets(old, status) {
   const st = (status.markets = {});
   const members = await daxMembers(st);
-  // Nur der DAX wird derzeit geladen. USA/China brauchen eine Quelle für Börsenwerte (siehe country()).
-  const symbols = [...members, 'HKD=X', 'CNY=X', 'EUR=X'];
+  const symbols = [...members, ...USA.map(x => x[0]), ...CHINA.map(x => x[0])];
   const q = new Map();
   let blocked = false;
   for (const s of symbols) {
     if (blocked) break;
-    try { q.set(s, await yahooChart(s)); await sleep(300); } catch (e) { blocked = /429/.test(e.message); st.yahoo = `${s}: ${e.message}`; }
+    try { q.set(s, await yahooChart(s)); } catch (e) { if (/429/.test(e.message)) blocked = true; (st.fehler ??= []).length < 25 && st.fehler.push(`${s}: ${e.message}`); }
+    await sleep(250);
   }
-  st.geladen = `${[...q.keys()].filter(s => !s.endsWith('=X')).length} von ${members.length}`;
-  const fx = { HKD: q.get('HKD=X')?.price, CNY: q.get('CNY=X')?.price, EUR: q.get('EUR=X')?.price };
-  const result = { updated: new Date().toISOString(), fx, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null };
+  st.geladen = `${q.size} von ${symbols.length}`;
+  const result = { updated: new Date().toISOString(), capDate: RANK_DATE, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null };
 
   const daxRows = members.map(s => ({ s, q: q.get(s) })).filter(x => x.q && fresh(x.q.time)).map(x => row(x.s, nameOf(DAX_POOL, x.s), x.q, null));
-  daxRows.sort((a, b) => (b.m ?? 0) - (a.m ?? 0) || a.n.localeCompare(b.n, 'de'));
+  daxRows.sort((a, b) => a.n.localeCompare(b.n, 'de'));
   if (daxRows.length >= 30) result.dax = { asOf: latest(daxRows), rows: daxRows };
   else st.dax = `nur ${daxRows.length} Kurse, alter Stand bleibt`;
-  return result;
-}
-// Für USA und China: Zeilen mit Börsenwert in US-Dollar sammeln, die 50 größten nehmen (sobald eine Quelle für Börsenwerte vorhanden ist).
-export function country(list, quotes, fx, n = 50) {
-  const rows = [];
-  for (const [s, name] of list) {
-    const x = quotes.get(s);
-    if (!x || !x.cap || !fresh(x.time)) continue;
-    const usd = toUsd(x.cap, x.cur, { ...fx, USD: 1 });
-    if (usd) rows.push(row(s, name, x, usd));
+
+  for (const [key, list] of [['usa', USA], ['china', CHINA]]) {
+    // Reihenfolge und Börsenwert stammen aus der festen Liste, Kurs und Veränderung live.
+    const rows = list.filter(([s]) => q.has(s) && fresh(q.get(s).time)).map(([s, n, bn]) => row(s, n, q.get(s), bn * 1e9));
+    if (rows.length >= 35) result[key] = { asOf: latest(rows), rows };
+    else st[key] = `nur ${rows.length} von ${list.length} Kursen, alter Stand bleibt`;
   }
-  return pickTop(rows, n);
+  return result;
 }
 const latest = rows => rows.map(r => r.t).filter(Boolean).sort().at(-1) ?? new Date().toISOString();
