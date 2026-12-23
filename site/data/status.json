@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T10:29:11.292Z",
+ "time": "2026-12-23T11:34:40.086Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -9,29 +9,28 @@
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
   "https://rss.dw.com/xml/rss-de-all": 79,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 19,
-  "https://rss.dw.com/xml/rss-de-eco": 7,
-  "https://www.heise.de/rss/heise-atom.xml": 155,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 20,
+  "https://rss.dw.com/xml/rss-de-eco": 8,
+  "https://www.heise.de/rss/heise-atom.xml": 154,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 38,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
+  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 90,
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 91,
   "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 27,
-  "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 56,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 79,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 39,
-  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 82
+  "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 59,
+  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 80,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 43,
+  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 85
  },
  "stocks": {
   "cnbc": "HTTP 404",
   "geladen": 30
  },
  "errors": [
-  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 10,
+ "cardsAdded": 40,
  "markets": {
   "daxListe": "Wikipedia",
   "geladen": "40 von 40"

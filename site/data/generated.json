@@ -5853,5 +5853,350 @@
   "q": "Der Streik endete mit einem Sieg der Arbeiter.",
   "c": false,
   "why": "Er endete am 6. Februar 1897 mit einer klaren Niederlage der Streikenden."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Lausanne",
+  "title": "Lausanne am Genfersee",
+  "text": "Lausanne liegt am Genfersee und ist nach Zürich, Genf und Basel die viertgrößte Stadt der Schweiz."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Lausanne",
+  "q": "Lausanne ist die Hauptstadt des Kantons Zürich.",
+  "c": false,
+  "why": "Lausanne ist Hauptstadt des Kantons Waadt, nicht Zürich."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Waschb%C3%A4r",
+  "title": "Waschbär in Europa",
+  "text": "Der Waschbär ist seit den 1950er Jahren als Neozoon in Europa verbreitet, nachdem er aus Gehegen entkommen war."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Waschb%C3%A4r",
+  "q": "Welches Merkmal beschreibt den Waschbären am besten?",
+  "a": [
+   "Nachtaktive Allesfresser",
+   "Tagaktive Pflanzenfresser",
+   "Wasserscheue Pflanzenfresser",
+   "Tagaktive Fleischfresser"
+  ],
+  "why": "Waschbären sind überwiegend nachtaktiv und ernähren sich vielseitig."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Elisabeth_von_Brandenburg_(1510%E2%80%931558)",
+  "title": "Reformationsfürstin",
+  "text": "Elisabeth von Brandenburg setzte von 1540 bis 1553 die Reformation im heutigen Südniedersachsen aktiv durch."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Elisabeth_von_Brandenburg_(1510%E2%80%931558)",
+  "q": "Elisabeth von Brandenburg war nie verheiratet.",
+  "c": false,
+  "why": "Sie heiratete und wurde Herzogin von Braunschweig-Calenberg-Göttingen."
+ },
+ {
+  "t": "fact",
+  "cat": "Getränke",
+  "url": "https://de.wikipedia.org/wiki/Apfelwein",
+  "title": "Alkoholgehalt von Apfelwein",
+  "text": "Apfelwein enthält natürlich 5 bis 7 Vol.-% Alkohol, weil der gesamte Zucker vergoren wird."
+ },
+ {
+  "t": "quiz",
+  "cat": "Getränke",
+  "url": "https://de.wikipedia.org/wiki/Apfelwein",
+  "q": "Welcher Geschmack dominiert Apfelwein?",
+  "a": [
+   "Herb-sauer",
+   "Süßlich",
+   "Bitter",
+   "Salzig"
+  ],
+  "why": "Durch vollständige Gärung bleibt kein Restzucker, daher ist der Geschmack herb und sauer."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Mandevilla",
+  "title": "Mandevilla in Europa",
+  "text": "Einige Mandevilla-Arten werden in Europa als Zimmer- oder Gartenpflanzen kultiviert."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Mandevilla",
+  "q": "Mandevilla gehört zur Familie der Rosengewächse.",
+  "c": false,
+  "why": "Mandevilla ist Teil der Familie Apocynaceae, nicht der Rosengewächse."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Aortendissektion",
+  "title": "Plötzlicher Schmerz",
+  "text": "Eine Aortendissektion verursacht plötzlich heftige Schmerzen und kann innerhalb von Minuten lebensbedrohlich werden."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Aortendissektion",
+  "q": "Eine Aortendissektion war in den 1960er Jahren meist nicht tödlich.",
+  "c": false,
+  "why": "Erst in den 1960er Jahren war die Erkrankung meist tödlich, erst moderne Operationen senkten die Sterblichkeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Schach",
+  "url": "https://de.wikipedia.org/wiki/Michail_Tal",
+  "title": "Jüngster Weltmeister 1960",
+  "text": "Mikhail Tal wurde 1960 im Alter von 23 Jahren zum jüngsten Schachweltmeister seiner Zeit gekrönt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Schach",
+  "url": "https://de.wikipedia.org/wiki/Michail_Tal",
+  "q": "Wie hieß Tal’s Spitzname?",
+  "a": [
+   "Zauberer von Riga",
+   "Schachkönig",
+   "Bauernkönig",
+   "König der Züge"
+  ],
+  "why": "Sein aggressiver, taktische Stil brachte ihm den Beinamen „Zauberer von Riga\" ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Streik_im_%C3%96ffentlichen_Dienst_1974",
+  "title": "Million Beschäftigte streiken",
+  "text": "Im Februar 1974 streikten rund eine Million Beschäftigte im öffentlichen Dienst in Deutschland."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Streik_im_%C3%96ffentlichen_Dienst_1974",
+  "q": "Der Streik 1974 führte zu einer Lohnsteigerung von exakt 11 % plus mindestens 170 DM.",
+  "c": true,
+  "why": "Nach drei Tagen einigten sich die Gewerkschaften auf diese Erhöhung, deutlich über dem Arbeitgeberangebot."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Boethius",
+  "title": "Verurteilung zum Hochverräter",
+  "text": "Boethius wurde wegen angeblicher Unterstützung einer Verschwörung gegen den ostgotischen König als Hochverräter hingerichtet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Boethius",
+  "q": "Unter welchem König diente Boethius?",
+  "a": [
+   "Theoderich",
+   "Kaiser Konstantin",
+   "König Alarich",
+   "Kaiser Justinian"
+  ],
+  "why": "Boethius wirkte während der Herrschaft des Ostgotenkönigs Theoderich."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Osedax",
+  "title": "Wurzelartige Ernährung",
+  "text": "Osedax‑Weibchen lösen Knochen mit Säure auf und ernähren sich über ein wurzelartiges System von den freigesetzten Nährstoffen."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Osedax",
+  "q": "Männliche Osedax‑Würmer sind genauso groß wie die Weibchen.",
+  "c": false,
+  "why": "Männchen sind mikroskopisch klein, fast wie Larven, und leben in den Röhren der Weibchen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Aalen",
+  "title": "Aalens Lage",
+  "text": "Aalen liegt im Tal des oberen Kocher, in der Aalener Bucht am Nordrand der Schwäbischen Alb."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Aalen",
+  "q": "Aalen liegt südlich von Stuttgart.",
+  "c": false,
+  "why": "Aalen liegt etwa 70 km östlich von Stuttgart, nicht südlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Supernova",
+  "title": "Supernova‑Helligkeit",
+  "text": "Eine Supernova kann kurzzeitig so hell leuchten wie eine ganze Galaxie."
+ },
+ {
+  "t": "tf",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Supernova",
+  "q": "Eine Supernova entsteht, wenn ein Stern seine Masse verliert und schrumpft.",
+  "c": false,
+  "why": "Eine Supernova entsteht durch eine Explosion, die den Stern vernichtet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hauptverwaltung_A",
+  "title": "Leiter der HVA",
+  "text": "Markus Wolf war langjähriger Leiter der Hauptverwaltung A, dem Auslandsgeheimdienst der DDR."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hauptverwaltung_A",
+  "q": "Die HVA hatte ihren Sitz in Berlin-Mitte.",
+  "c": false,
+  "why": "Die HVA war in der Zentrale des MfS in Berlin-Lichtenberg ansässig."
+ },
+ {
+  "t": "fact",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Focke-Wulf_Fw_44",
+  "title": "Fw 44 bei den Olympischen Spielen",
+  "text": "Die Fw 44 gewann bei der Kunstflugmeisterschaft zu den Olympischen Spielen 1936 den ersten Platz."
+ },
+ {
+  "t": "tf",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Focke-Wulf_Fw_44",
+  "q": "Die Fw 44 war ein einmotoriges Segelflugzeug.",
+  "c": false,
+  "why": "Die Fw 44 war ein zweisitziger Doppeldecker, kein Segelflugzeug."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Limestor_Dalkingen",
+  "title": "UNESCO‑Status",
+  "text": "Seit 2005 ist das Limestor Dalkingen Teil des UNESCO‑Weltkulturerbes Limes."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Limestor_Dalkingen",
+  "q": "Das Limestor Dalkingen wurde 1972 als UNESCO‑Weltkulturerbe anerkannt.",
+  "c": false,
+  "why": "Die UNESCO‑Anerkennung erfolgte 2005; 1972 wurde das Freilichtmuseum eröffnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Scheidengras",
+  "title": "Einzigartiges Scheidengras",
+  "text": "Scheidengras ist die einzige Art ihrer Gattung Coleanthus und gehört zur Familie der Süßgräser."
+ },
+ {
+  "t": "quiz",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Scheidengras",
+  "q": "Wie heißt die Gattung, zu der das Scheidengras gehört?",
+  "a": [
+   "Coleanthus",
+   "Poa",
+   "Festuca",
+   "Bromus"
+  ],
+  "why": "Scheidengras ist die einzige Art der Gattung Coleanthus."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stiftskirche_Walbeck",
+  "title": "Ottonische Ruine über dem Allertal",
+  "text": "Die Ruine der Stiftskirche Walbeck thront 25 Meter über dem Allertal auf einem Kalksteinfelsen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stiftskirche_Walbeck",
+  "q": "Auf welchem Fels liegt die Ruine der Stiftskirche Walbeck?",
+  "a": [
+   "Kalkstein",
+   "Sandstein",
+   "Granit",
+   "Basalt"
+  ],
+  "why": "Die Ruine steht auf einem Kalksteinfelsen."
+ },
+ {
+  "t": "fact",
+  "cat": "Entomologie",
+  "url": "https://de.wikipedia.org/wiki/Blaufl%C3%BCgelige_%C3%96dlandschrecke",
+  "title": "Blauflügelige Ödlandschrecke",
+  "text": "Ihr Name stammt von den leuchtend blauen Flügelzeichnungen, die sie in trockenen Lebensräumen zeigt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Entomologie",
+  "url": "https://de.wikipedia.org/wiki/Blaufl%C3%BCgelige_%C3%96dlandschrecke",
+  "q": "Welche Farbe haben die Flügel der Blauflügeligen Ödlandschrecke?",
+  "a": [
+   "Blau",
+   "Grün",
+   "Rot",
+   "Gelb"
+  ],
+  "why": "Die Art ist nach ihren blauen Flügeln benannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Charlie_Haden",
+  "title": "Charlie Haden und Free Jazz",
+  "text": "Charlie Haden spielte 1960 im legendären Doppel‑Quartett von Ornette Coleman auf dem Album \"Free Jazz\"."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Charlie_Haden",
+  "q": "Mit welchem Saxophonisten bildete Haden 1960 das Doppel‑Quartett?",
+  "a": [
+   "Ornette Coleman",
+   "John Coltrane",
+   "Charlie Parker",
+   "Stan Getz"
+  ],
+  "why": "Das Doppel‑Quartett war Teil von Ornette Colemans Album."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kloster_Arnsburg",
+  "title": "Kloster Arnsburg seit 1977",
+  "text": "Seit 1977 gehört das ehemalige Zisterzienserkloster Arnsburg zum Stadtteil Lich in Hessen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kloster_Arnsburg",
+  "q": "In welchem Jahr wurde das Kloster Arnsburg Teil von Lich?",
+  "a": [
+   "1977",
+   "1803",
+   "1810",
+   "1960"
+  ],
+  "why": "Die Eingemeindung erfolgte 1977."
  }
 ]
