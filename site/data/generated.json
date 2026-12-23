@@ -5778,5 +5778,80 @@
   "q": "Die antike Philosophie begann erst nach dem römischen Reich.",
   "c": false,
   "why": "Sie entstand bereits im 6. Jahrhundert v. Chr. im griechischen Mittelmeerraum."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Otto_I._(HRR)",
+  "title": "Erste Kaiserkrönung in Rom",
+  "text": "Otto I. wurde 962 in Rom zum Kaiser gekrönt – die erste offizielle Krönung eines deutschen Herrschers in der Stadt des Papstes."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Otto_I._(HRR)",
+  "q": "Otto I. war gleichzeitig König von Italien und Kaiser des Heiligen Römischen Reiches.",
+  "c": true,
+  "why": "Nach seiner Krönung 962 war er sowohl König von Italien als auch Kaiser des Reiches."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Konferenz_von_Guadeloupe",
+  "title": "Harrier-Flugzeuge für China",
+  "text": "Auf der Guadeloupe-Konferenz 1979 wurde beschlossen, britische Harrier-Kampfflugzeuge an die Volksrepublik China zu verkaufen – ein ungewöhnlicher Schritt im Kalten Krieg."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Konferenz_von_Guadeloupe",
+  "q": "Die Guadeloupe-Konferenz diente ausschließlich der Vorbereitung des G7-Gipfels in Tokio.",
+  "c": false,
+  "why": "Sie behandelte neben Tokio auch Themen wie SALT‑II, Iran‑Krise und Waffenexporte."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Raubw%C3%BCrger",
+  "title": "Umbenennung 2016",
+  "text": "2016 wurde der Raubwürger neu klassifiziert, weil der Taigaraubwürger als eigene Art von Lanius excubitor getrennt wurde."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Raubw%C3%BCrger",
+  "q": "Der Raubwürger ist größer als ein Adler.",
+  "c": false,
+  "why": "Er ist etwa amselgroß, also deutlich kleiner als ein Adler."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Pitcairn",
+  "title": "Entfernung zu Kontinenten",
+  "text": "Pitcairn liegt rund 5.000 km von Neuseeland und etwa 5.400 km von Südamerika entfernt – eine der abgelegensten bewohnten Inseln der Erde."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Pitcairn",
+  "q": "Pitcairn ist die einzige bewohnte Insel der Pitcairninseln.",
+  "c": true,
+  "why": "Alle anderen Inseln des Archipels sind unbewohnt."
+ },
+ {
+  "t": "fact",
+  "cat": "Arbeitsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Hamburger_Hafenarbeiterstreik_1896%2F97",
+  "title": "Fast 17.000 Streikende",
+  "text": "Im Hamburger Hafenarbeiterstreik 1896/97 beteiligten sich auf dem Höhepunkt fast 17.000 Arbeiter – ein Rekord für das Deutsche Kaiserreich."
+ },
+ {
+  "t": "tf",
+  "cat": "Arbeitsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Hamburger_Hafenarbeiterstreik_1896%2F97",
+  "q": "Der Streik endete mit einem Sieg der Arbeiter.",
+  "c": false,
+  "why": "Er endete am 6. Februar 1897 mit einer klaren Niederlage der Streikenden."
  }
 ]

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T10:17:04.953Z",
+ "time": "2026-12-23T10:29:11.292Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -9,18 +9,18 @@
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
   "https://rss.dw.com/xml/rss-de-all": 79,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 18,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 19,
   "https://rss.dw.com/xml/rss-de-eco": 7,
-  "https://www.heise.de/rss/heise-atom.xml": 154,
+  "https://www.heise.de/rss/heise-atom.xml": 155,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 38,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 89,
+  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 91,
   "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 27,
   "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 56,
   "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 79,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 42,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 39,
   "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 82
  },
  "stocks": {
@@ -28,43 +28,16 @@
   "geladen": 30
  },
  "errors": [
+  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
  "cardsAdded": 10,
  "markets": {
   "daxListe": "Wikipedia",
-  "cnbcFehler": "186× z. B. BAYN.DE: HTTP 404 | ADS.DE: HTTP 404 | BAS.DE: HTTP 404 | AIR.DE: HTTP 404 | ALV.DE: HTTP 404 | BEI.DE: HTTP 404",
-  "probe": {
-   "SAP-DE": "HTTP 404",
-   "BRK.B": "HTTP 404",
-   "BRK-B": "HTTP 404",
-   "BABA": "HTTP 404",
-   "700-HK": "HTTP 404",
-   "0700-HK": "HTTP 404",
-   "600519-CN": "HTTP 404",
-   "600519-SH": "HTTP 404",
-   "600519.SS": "HTTP 404",
-   "300750-CN": "HTTP 404",
-   "601398-CN": "HTTP 404"
-  },
-  "cnbcFelder": null,
-  "yahooSession": "HTTP 429",
-  "ohneBoersenwert": 186,
-  "geladen": "186 von 186",
-  "quellen": {
-   "yahoo-chart": 189
-  },
-  "fx": {
-   "HKD": 7.835599899291992,
-   "CNY": 6.6915998458862305,
-   "EUR": 0.9354000091552734
-  },
-  "usa": "nur 0 Unternehmen mit Börsenwert (0 berechnet), alter Stand bleibt",
-  "china": "nur 0 Unternehmen mit Börsenwert (0 berechnet), alter Stand bleibt"
+  "geladen": "40 von 40"
  },
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7525
- },
- "marketsTime": "2026-12-23T10:23:46.752Z"
+ }
 }
