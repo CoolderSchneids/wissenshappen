@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T15:18:11.383Z",
+ "time": "2026-12-23T21:58:18.858Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,7 +8,7 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 75,
+  "https://rss.dw.com/xml/rss-de-all": 76,
   "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 21,
   "https://rss.dw.com/xml/rss-de-eco": 8,
   "https://www.heise.de/rss/heise-atom.xml": 150,
@@ -17,32 +17,27 @@
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
   "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 53,
-  "https://news.google.com/rss/search?q=%22Allianz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 53,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 50,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 37,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 84,
-  "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100
+  "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 29,
+  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 39,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 58,
+  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 86,
+  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21,
+  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": "HTTP 429"
  },
  "stocks": {
   "cnbc": "HTTP 404",
   "geladen": 30
  },
  "errors": [
-  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
-  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
-  "groq Versuch 2: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
-  "groq Versuch 3: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 10,
+ "cardsAdded": 40,
  "markets": {
   "daxListe": "Wikipedia",
   "geladen": "140 von 140"
  },
  "pool": {
   "themen": 111,
-  "ausgezeichnet": 7525
- },
- "marketsTime": "2026-12-23T19:17:46.696Z"
+  "ausgezeichnet": 7526
+ }
 }

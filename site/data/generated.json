@@ -6273,5 +6273,345 @@
   "q": "Die Republik Armenien wurde erst 1995 nach der Unabhängigkeit benannt.",
   "c": false,
   "why": "Die Umbenennung erfolgte bereits am 23. August 1991, kurz vor der Unabhängigkeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Keeling-Kurve",
+  "title": "Steigende CO2‑Messwerte",
+  "text": "Seit 1958 steigt die CO2‑Konzentration am Mauna Loa jedes Jahr leicht an, trotz saisonaler Schwankungen durch Pflanzenwachstum."
+ },
+ {
+  "t": "tf",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Keeling-Kurve",
+  "q": "Die Keeling‑Kurve zeigt jedes Jahr einen Konzentrationsabfall im Sommer.",
+  "c": true,
+  "why": "Im Frühling und Sommer nehmen Pflanzen CO2 auf, wodurch die gemessenen Werte kurzzeitig sinken."
+ },
+ {
+  "t": "fact",
+  "cat": "Kulturgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Die_Archive_des_Planeten",
+  "title": "Umfangreiches Fotoprojekt",
+  "text": "Das Projekt „Archive des Planeten“ sammelte 183 000 Meter Film und 72 000 Farbfotos aus 50 Ländern zwischen 1908 und 1931."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kulturgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Die_Archive_des_Planeten",
+  "q": "Wer finanzierte das Projekt „Archive des Planeten“?",
+  "a": [
+   "Albert Kahn",
+   "Henry Ford",
+   "Andrew Carnegie",
+   "John D. Rockefeller"
+  ],
+  "why": "Der französische Bankier Albert Kahn stellte das Geld für das weltweite Fotoprojekt bereit."
+ },
+ {
+  "t": "fact",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Grumman_F4F",
+  "title": "Ursprung der Katzen‑Namen",
+  "text": "Die Grumman F4F Wildcat war das erste Modell, das die Tradition von Grumman begründete, Flugzeuge nach Katzen zu benennen."
+ },
+ {
+  "t": "tf",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Grumman_F4F",
+  "q": "Die britische Royal Navy nannte die F4F Wildcat \"Martlet\".",
+  "c": true,
+  "why": "Im britischen Fleet Air Arm wurde die Wildcat unter dem Namen Martlet eingesetzt."
+ },
+ {
+  "t": "fact",
+  "cat": "Tourismus",
+  "url": "https://de.wikipedia.org/wiki/National_Scenic_Byway",
+  "title": "Besondere US‑Straßen",
+  "text": "National Scenic Byways verbinden landschaftlich reizvolle Strecken mit kulturellen, historischen oder erholungswerten Attraktionen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tourismus",
+  "url": "https://de.wikipedia.org/wiki/National_Scenic_Byway",
+  "q": "Was zeichnet eine National Scenic Byway aus?",
+  "a": [
+   "Hervorragende Natur‑ und Kulturlandschaften",
+   "Nur hohe Verkehrsdichte",
+   "Nur Bundesstraßen",
+   "Nur Grenzgebiete"
+  ],
+  "why": "Eine Byway wird wegen ihrer herausragenden Natur, Kultur oder historischen Bedeutung ausgewiesen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Massaker_von_Deutsch_Sch%C3%BCtzen",
+  "title": "Massaker von Deutsch Schützen",
+  "text": "Am 29. März 1945 wurden mindestens 57 ungarische Juden von SS‑Soldaten im Burgenland ermordet."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Massaker_von_Deutsch_Sch%C3%BCtzen",
+  "q": "Das Massaker wurde von drei SS‑Soldaten ausgeführt, von denen mindestens zwei der 5. SS‑Panzer‑Division „Wiking“ angehörten.",
+  "c": true,
+  "why": "Die Tat wurde von drei verstreuten Soldaten verübt, mindestens zwei stammten aus der 5. SS‑Panzer‑Division."
+ },
+ {
+  "t": "fact",
+  "cat": "Soziologie",
+  "url": "https://de.wikipedia.org/wiki/Max_Weber",
+  "title": "Max Weber und das Recht",
+  "text": "Obwohl er Jurist studierte, wurde Max Weber zu einem der Begründer der modernen Soziologie."
+ },
+ {
+  "t": "tf",
+  "cat": "Soziologie",
+  "url": "https://de.wikipedia.org/wiki/Max_Weber",
+  "q": "Max Weber war vor allem als Ökonom bekannt.",
+  "c": false,
+  "why": "Er ist vor allem für seine Beiträge zur Soziologie berühmt, nicht nur zur Ökonomie."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Mellissia_begoniifolia",
+  "title": "Einzigartige Pflanze",
+  "text": "Mellissia begoniifolia ist die einzige Art ihrer Gattung und kommt nur auf St. Helena vor."
+ },
+ {
+  "t": "quiz",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Mellissia_begoniifolia",
+  "q": "Welches Jahr markierte die Wiederentdeckung von Mellissia begoniifolia?",
+  "a": [
+   "1998",
+   "1850",
+   "2005",
+   "1972"
+  ],
+  "why": "1998 wurde die Art nach langer Annahme des Aussterbens wiedergefunden."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Prairie_Grove",
+  "title": "Strategische Bedeutung",
+  "text": "Der Sieg bei Prairie Grove ermöglichte der Union, Nordarkansas zu sichern und später Little Rock zu erobern."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schlacht_bei_Prairie_Grove",
+  "q": "Die Schlacht bei Prairie Grove fand im Süden der USA statt.",
+  "c": false,
+  "why": "Sie geschah im Nordwesten von Arkansas, nicht im Süden der USA."
+ },
+ {
+  "t": "fact",
+  "cat": "Zoologie",
+  "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fschwanzspinnen",
+  "title": "Spinnenfresser",
+  "text": "Weißschwanzspinnen jagen ausschließlich andere Spinnen, besonders Hauskräuselspinnen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Zoologie",
+  "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fschwanzspinnen",
+  "q": "Woher stammen die meisten Arten der Gattung Lampona?",
+  "a": [
+   "Australien",
+   "Afrika",
+   "Südamerika",
+   "Europa"
+  ],
+  "why": "Die meisten Lampona-Arten sind in Australien beheimatet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Erster_Opiumkrieg",
+  "title": "Opiumkriegsmotiv",
+  "text": "Der Erste Opiumkrieg diente Großbritannien, den illegalen Opiumhandel zur Ausbalancierung des Handelsdefizits mit China zu sichern."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Erster_Opiumkrieg",
+  "q": "Der Erste Opiumkrieg endete 1845 mit dem Vertrag von Nanjing.",
+  "c": false,
+  "why": "Der Krieg endete 1842; der Vertrag von Nanjing wurde 1842 unterzeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Silberberg_(Bad_Saarow)",
+  "title": "Silberbergs Lage",
+  "text": "Silberberg liegt etwa 1,5 km westlich des Scharmützelsees im hügelligen Oder-Spree-Kreis."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Silberberg_(Bad_Saarow)",
+  "q": "Silberberg ist ein ehemaliger Gutsbezirk, der heute ein Thermal- und Moorheilbad beherbergt.",
+  "c": true,
+  "why": "Der Ort ist Teil des Thermalsole‑ und Moorheilbads Bad Saarow."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Georg_Heinrich_Sieveking",
+  "title": "Freiheitsfest 1790",
+  "text": "Sieveking initiierte 1790 in Harvestehude ein Freiheitsfest zum Bastille‑Sturmtag, das über Hamburg hinaus bekannt wurde."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Georg_Heinrich_Sieveking",
+  "q": "Welches Handelsembargo hob Sieveking 1796 für Hamburg auf?",
+  "a": [
+   "Das 1793 verhängte Embargo gegen Hamburg",
+   "Ein Embargo gegen Frankreich",
+   "Ein Embargo gegen England",
+   "Ein Embargo gegen die Niederlande"
+  ],
+  "why": "In Paris verhandelte er 1796 die Aufhebung des 1793 gegen Hamburg verhängten Handelsembargos."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Thomas_Jonathan_Jackson",
+  "title": "Stonewall Jacksons Ruf",
+  "text": "Jackson gilt als General Robert E. Lees fähigster Untergebener dank seiner Erfolge in Shenandoah und Chancellorsville."
+ },
+ {
+  "t": "tf",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Thomas_Jonathan_Jackson",
+  "q": "Thomas J. Jackson war Lehrer am Virginia Military Institute, bevor er zum Konföderierten‑General aufstieg.",
+  "c": true,
+  "why": "Er lehrte am VMI in Lexington, Virginia, bevor er im Bürgerkrieg diente."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Kapsegler",
+  "title": "Dunkelstes Gefieder",
+  "text": "Der Kapsegler besitzt das dunkelste Gefieder aller großen Apus‑Arten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Kapsegler",
+  "q": "In welchem Kontinent ist das Hauptverbreitungsgebiet des Kapseglers?",
+  "a": [
+   "Afrika",
+   "Südamerika",
+   "Asien",
+   "Australien"
+  ],
+  "why": "Er kommt vor allem in Ost‑ und Südafrika sowie auf Madagaskar vor."
+ },
+ {
+  "t": "fact",
+  "cat": "Anthropologie",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Washingtons",
+  "title": "Urgeschichte Washingtons",
+  "text": "Die Besiedlung des heutigen Washington‑Staates reicht etwa 14 000 Jahre zurück."
+ },
+ {
+  "t": "tf",
+  "cat": "Anthropologie",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Washingtons",
+  "q": "Heute erkennt das Innenministerium 29 indigene Stämme und Reservatsgruppen im Bundesstaat Washington an.",
+  "c": true,
+  "why": "Die Behörde listet 29 Stämme und Reservatsgruppen als offizielle Gruppen auf."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Mount_Everest",
+  "title": "Namensgeber",
+  "text": "Der höchste Berg der Erde trägt seit 1856 den Namen des britischen Landvermessers George Everest, obwohl er ihn nie bestiegen hat."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Mount_Everest",
+  "q": "Der Mount Everest gehört zu den Seven Summits.",
+  "c": true,
+  "why": "Die Seven Summits sind die höchsten Gipfel jedes Kontinents, und der Everest ist der höchste Aspekt Asiens."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Wildschwein",
+  "title": "Weltweite Verbreitung",
+  "text": "Das Wildschwein, ursprünglich aus Europa bis Südostasien, wurde von Menschen weltweit ausgesetzt und ist heute fast überall zu finden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Wildschwein",
+  "q": "Welcher andere Name wird für das Wildschwein verwendet?",
+  "a": [
+   "Schwarzwild",
+   "Bauernschwein",
+   "Hausrat",
+   "Kuhschwein"
+  ],
+  "why": "Jägersprachlich wird das Wildschwein als Schwarzwild bezeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Atlanta-Klasse",
+  "title": "Kleinste Kreuzer",
+  "text": "Die Atlanta‑Klasse war die kleinste und am leichtesten bewaffnete gepanzerte Kreuzerklasse der US‑Marine im Zweiten Weltkrieg."
+ },
+ {
+  "t": "tf",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Atlanta-Klasse",
+  "q": "Die San Diego der Atlanta‑Klasse erhielt die meisten Battle Stars im Pazifik.",
+  "c": true,
+  "why": "Mit 18 Battle Stars war sie das am häufigsten ausgezeichnete Pazifikschiff."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Spanische_Eroberung_Mexikos",
+  "title": "Krankheiten als Waffe",
+  "text": "Die Spanier nutzten heimlich Krankheiten wie Pocken, die den Azteken unbekannt waren, als entscheidenden Faktor für die Eroberung."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Spanische_Eroberung_Mexikos",
+  "q": "Welcher spanische Konquistador führte die Eroberung Mexikos an?",
+  "a": [
+   "Hernán Cortés",
+   "Francisco Pizarro",
+   "Pedro de Alvarado",
+   "Diego de Almagro"
+  ],
+  "why": "Cortés leitete die Expedition von 1519 bis 1521, die das Aztekenreich stürzte."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Pl%C3%B6tzlich_im_letzten_Sommer",
+  "title": "Bühnenstück als Vorlage",
+  "text": "Der 1959er Film \"Plötzlich im letzten Sommer\" basiert auf Tennessee Williams' Bühnenstück \"Plötzlich letzten Sommer\"."
+ },
+ {
+  "t": "tf",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Pl%C3%B6tzlich_im_letzten_Sommer",
+  "q": "Joseph L. Mankiewicz war Regisseur des Films \"Plötzlich im letzten Sommer\".",
+  "c": true,
+  "why": "Mankiewicz inszenierte das Drama, das 1959 erschien."
  }
 ]
