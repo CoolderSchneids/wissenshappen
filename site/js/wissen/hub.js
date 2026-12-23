@@ -18,9 +18,7 @@ const SECTIONS = [
   { title: 'Informatik', items: TABLES.filter(t => t.cat === 'info') },
   { title: 'Mathematik', items: TABLES.filter(t => t.cat === 'mathe') },
   { title: 'Wirtschaft', items: [
-    { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen, tagesaktuell', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') },
-    { icon: '🇺🇸', name: 'Top 50 USA', desc: 'Größte Unternehmen nach Börsenwert', kw: 'usa amerika aktien nvidia apple microsoft börsenwert marktkapitalisierung größte unternehmen', open: lazy('./markets.js', 'openMarkets', 'usa') },
-    { icon: '🇨🇳', name: 'Top 50 China', desc: 'Größte Unternehmen nach Börsenwert', kw: 'china tencent alibaba moutai aktien börsenwert marktkapitalisierung größte unternehmen', open: lazy('./markets.js', 'openMarkets', 'china') }
+    { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen mit Kursen von heute', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') }
   ] },
   { title: 'Welt und Alltag', items: TABLES.filter(t => t.cat === 'welt') },
   { title: 'Rechner', items: [

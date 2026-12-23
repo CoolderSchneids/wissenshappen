@@ -3,7 +3,7 @@ import { el } from '../util.js';
 import { openOverlay } from '../overlay.js';
 
 const VIEWS = [
-  { id: 'dax', label: '🇩🇪 DAX', title: 'DAX-Unternehmen', hint: 'Alle 40 DAX-Unternehmen nach Börsenwert. Tipp auf eine Überschrift sortiert um.' },
+  { id: 'dax', label: '🇩🇪 DAX', title: 'DAX-Unternehmen', hint: 'Alle 40 DAX-Unternehmen mit Kurs und Veränderung zum Vortag. Tipp auf eine Überschrift sortiert um.' },
   { id: 'usa', label: '🇺🇸 USA 50', title: 'Größte US-Unternehmen', hint: 'Die 50 börsenwertesten US-Unternehmen, Börsenwert in US-Dollar.' },
   { id: 'china', label: '🇨🇳 China 50', title: 'Größte chinesische Unternehmen', hint: 'Die 50 börsenwertesten Unternehmen Chinas (Shanghai, Shenzhen, Hongkong, US-Notierungen), in US-Dollar umgerechnet. Bei Doppelnotierungen kann die Zahl je nach Börsenplatz abweichen.' }
 ];
@@ -33,7 +33,7 @@ async function load() {
 export function openMarkets(start = 'dax') {
   openOverlay('Wirtschaft', body => {
     let view = VIEWS.find(v => v.id === start) ?? VIEWS[0];
-    let sortKey = 'rank', dir = 1, q = '';
+    let sortKey = 'n', dir = 1, q = '';
     const tabs = el('div', { class: 'tabs' });
     const info = el('p', { class: 'intro' });
     const stamp = el('p', { class: 'stamp' });
@@ -43,9 +43,7 @@ export function openMarkets(start = 'dax') {
     const note = el('p', { class: 'hubnote', text: 'Kurse von Yahoo Finance bzw. CNBC, je nach Börse bis zu 15 Minuten oder mehr verzögert, außerhalb der Handelszeiten gilt der letzte Schlusskurs. Die Tabellen werden werktags mehrmals aktualisiert. Keine Anlageberatung, ohne Gewähr.' });
     let data = null;
 
-    const COLS = [
-      ['rank', '#', 'num'], ['n', 'Unternehmen', ''], ['c', 'Heute', 'num'], ['cap', 'Wert', 'num']
-    ];
+    const ALLCOLS = [['rank', '#', 'num'], ['n', 'Unternehmen', ''], ['c', 'Heute', 'num'], ['cap', 'Wert', 'num']];
     const val = (r, k, i) => (k === 'rank' ? i : k === 'cap' ? (r.usd ?? r.m ?? -1) : k === 'n' ? r.n.toLowerCase() : (r[k] ?? -1e9));
 
     function render() {
@@ -58,16 +56,19 @@ export function openMarkets(start = 'dax') {
         return;
       }
       const rows = set.rows.map((r, i) => ({ ...r, i: i + 1 }));
+      const hasCap = rows.some(r => (r.usd ?? r.m) > 0);
+      const COLS = ALLCOLS.filter(c => hasCap || (c[0] !== 'rank' && c[0] !== 'cap'));
+      if (!hasCap && (sortKey === 'rank' || sortKey === 'cap')) { sortKey = 'n'; dir = 1; }
       stamp.textContent = `Stand der Kurse: ${when(set.asOf)}`;
       const up = rows.filter(r => r.c > 0).length, down = rows.filter(r => r.c < 0).length;
       const total = rows.reduce((n, r) => n + (r.usd ?? r.m ?? 0), 0);
       const cur = view.id === 'dax' ? 'EUR' : 'USD';
-      sum.replaceChildren(
+      sum.replaceChildren(...[
         el('span', {}, el('b', { text: String(rows.length) }), ' Unternehmen'),
         el('span', {}, el('b', { class: 'up', text: String(up) }), ' im Plus'),
         el('span', {}, el('b', { class: 'down', text: String(down) }), ' im Minus'),
-        el('span', {}, 'zusammen ', el('b', { text: cap(total, cur) }))
-      );
+        hasCap ? el('span', {}, 'zusammen ', el('b', { text: cap(total, cur) })) : null
+      ].filter(Boolean));
       const shown = rows.filter(r => !q || r.n.toLowerCase().includes(q) || r.s.toLowerCase().includes(q));
       shown.sort((a, b) => {
         const x = val(a, sortKey, a.i), y = val(b, sortKey, b.i);
@@ -76,17 +77,21 @@ export function openMarkets(start = 'dax') {
       const head = el('tr', {}, COLS.map(([k, t, c]) => el('th', { class: c + (k === sortKey ? ' sorted' : ''), onclick: () => { if (sortKey === k) dir = -dir; else { sortKey = k; dir = k === 'n' || k === 'rank' ? 1 : -1; } render(); } },
         t + (k === sortKey ? (dir > 0 ? ' ▲' : ' ▼') : ''))));
       const trs = shown.map(r => el('tr', {},
-        el('td', { class: 'num dim', text: String(r.i) }),
+        hasCap ? el('td', { class: 'num dim', text: String(r.i) }) : null,
         el('td', {}, el('div', { class: 'cn', text: r.n }), el('div', { class: 'cs', text: money(r.p, r.cur) + ' · ' + r.s.replace(/\.(DE|HK|SS|SZ)$/, '') + (/\.(HK|SS|SZ)$/.test(r.s) ? ' ' + ({ HK: 'HK', SS: 'SH', SZ: 'SZ' })[r.s.split('.').pop()] : '') })),
         el('td', { class: 'num ' + (r.c > 0 ? 'up' : r.c < 0 ? 'down' : ''), text: r.c == null ? '–' : `${r.c > 0 ? '+' : r.c < 0 ? '−' : ''}${de(Math.abs(r.c), { minimumFractionDigits: 2, maximumFractionDigits: 2 })} %` }),
-        el('td', { class: 'num', text: cap(r.usd ?? r.m, cur) })));
-      wrap.replaceChildren(el('table', { class: 'tbl mk' }, el('thead', {}, head), el('tbody', {}, trs.length ? trs : el('tr', {}, el('td', { colspan: '4', class: 'dim', text: 'Nichts gefunden.' })))));
+        hasCap ? el('td', { class: 'num', text: cap(r.usd ?? r.m, cur) }) : null));
+      wrap.replaceChildren(el('table', { class: 'tbl mk' }, el('thead', {}, head), el('tbody', {}, trs.length ? trs : el('tr', {}, el('td', { colspan: String(COLS.length), class: 'dim', text: 'Nichts gefunden.' })))));
     }
 
-    for (const v of VIEWS) tabs.append(el('button', { class: 'chip', 'data-id': v.id, text: v.label, onclick: () => { view = v; sortKey = 'rank'; dir = 1; render(); } }));
+    const buildTabs = () => {
+      const have = VIEWS.filter(v => data?.[v.id]?.rows?.length);
+      tabs.replaceChildren(...have.map(v => el('button', { class: 'chip', 'data-id': v.id, text: v.label, onclick: () => { view = v; sortKey = data[v.id].rows.some(r => (r.usd ?? r.m) > 0) ? 'rank' : 'n'; dir = 1; render(); } })));
+      tabs.hidden = have.length < 2;
+    };
     search.addEventListener('input', () => { q = search.value.trim().toLowerCase(); render(); });
     body.append(el('div', { class: 'tpage' }, tabs, info, sum, stamp, search, wrap, note));
     wrap.replaceChildren(el('div', { class: 'empty', text: 'Lädt …' }));
-    load().then(d => { data = d; render(); }).catch(() => { data = null; render(); });
+    load().then(d => { data = d; buildTabs(); const first = VIEWS.find(v => d?.[v.id]?.rows?.length); if (first && !d?.[view.id]?.rows?.length) view = first; if (data?.[view.id]?.rows?.some(r => (r.usd ?? r.m) > 0)) sortKey = 'rank'; render(); }).catch(() => { data = null; render(); });
   });
 }

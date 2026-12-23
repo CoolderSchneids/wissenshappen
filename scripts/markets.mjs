@@ -1,5 +1,5 @@
 // Wirtschaftstabellen: DAX-Unternehmen, größte Unternehmen der USA und Chinas.
-// Quellen: Yahoo Finance (Kurs, Veränderung, Börsenwert), ersatzweise CNBC. Index-Zusammensetzung: Wikipedia.
+// Quellen: Yahoo Finance (Kurs, Veränderung), Zusammensetzung des DAX: Wikipedia.
 // Fehlt eine Quelle, bleibt der alte Stand stehen. Die Kurse sind je nach Börse bis zu 15 Minuten verzögert.
 
 const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
@@ -76,64 +76,13 @@ async function fetchText(url, headers = {}, ms = 25000) {
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r.text();
 }
-async function yahooSession() {
-  const r = await fetch('https://fc.yahoo.com', { redirect: 'manual', headers: { 'user-agent': BROWSER_UA }, signal: AbortSignal.timeout(20000) });
-  const cookie = (r.headers.getSetCookie?.() ?? []).map(c => c.split(';')[0]).join('; ');
-  const crumb = await fetchText('https://query1.finance.yahoo.com/v1/test/getcrumb', { cookie });
-  if (!crumb || crumb.length > 40 || /</.test(crumb)) throw new Error('kein Crumb');
-  return { cookie, crumb };
-}
-async function yahooQuotes(symbols, out, status) {
-  let session;
-  try { session = await yahooSession(); } catch (e) { status.yahooSession = String(e.message); return; }
-  for (let i = 0; i < symbols.length; i += 40) {
-    const part = symbols.slice(i, i + 40);
-    try {
-      const url = `https://query1.finance.yahoo.com/v7/finance/quote?symbols=${encodeURIComponent(part.join(','))}&crumb=${encodeURIComponent(session.crumb)}`;
-      const json = JSON.parse(await fetchText(url, { cookie: session.cookie }));
-      for (const q of json?.quoteResponse?.result ?? []) {
-        if (!(q.regularMarketPrice > 0)) continue;
-        out.set(q.symbol, { price: q.regularMarketPrice, change: q.regularMarketChangePercent ?? null, cap: q.marketCap ?? null, cur: q.currency ?? FALLBACK_CUR(q.symbol), time: q.regularMarketTime ? new Date(q.regularMarketTime * 1000).toISOString() : null, src: 'yahoo' });
-      }
-    } catch (e) { status.yahooQuote = String(e.message); }
-    await sleep(500);
-  }
-}
-const cnbcSym = s => (s.endsWith('.DE') ? s.replace('.DE', '-DE') : s.endsWith('.HK') ? s.replace(/^0+/, '').replace('.HK', '-HK') : s.replace('-B', '.B'));
-const cnbcUrl = sym => `https://quote.cnbc.com/quote-webservice/restQuote/symbolType/symbol?symbols=${encodeURIComponent(sym)}&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json`;
-async function cnbcOne(sym) {
-  const json = JSON.parse(await fetchText(cnbcUrl(sym)));
-  const q = [json?.FormattedQuoteResult?.FormattedQuote ?? []].flat()[0];
-  if (!q || q.code) throw new Error(q?.code ? `${q.code} ${q.message ?? ''}`.trim() : 'leer');
-  return q;
-}
-async function cnbcQuotes(symbols, out, status, diag) {
-  let next = 0;
-  const errs = [];
-  const worker = async () => {
-    while (next < symbols.length) {
-      const sym = symbols[next++];
-      try {
-        const q = await cnbcOne(cnbcSym(sym));
-        if (diag && !diag.sample) diag.sample = Object.fromEntries(Object.entries(q).filter(([, v]) => typeof v !== 'object').slice(0, 60));
-        const price = parseFloat(String(q.last).replace(/,/g, '')), change = q.change_pct === 'UNCH' ? 0 : parseFloat(String(q.change_pct).replace(/,/g, ''));
-        if (!(price > 0) || out.has(sym)) continue;
-        const t = Date.parse(String(q.last_time).replace(/([+-]\d\d)(\d\d)$/, '$1:$2'));
-        out.set(sym, { price, change: Number.isFinite(change) ? change : null, cap: parseCap(q.mktcapView), cur: q.currencyCode || FALLBACK_CUR(sym), time: Number.isFinite(t) ? new Date(t).toISOString() : null, src: 'cnbc' });
-      } catch (e) { errs.push(`${sym}: ${e.message}`); }
-      await sleep(120);
-    }
-  };
-  await Promise.all(Array.from({ length: 6 }, worker));
-  if (errs.length) status.cnbcFehler = `${errs.length}× z. B. ${errs.slice(0, 6).join(' | ')}`;
-}
-// Ersatz für Kurs und Veränderung (ohne Börsenwert)
+// Kurs und Veränderung zum Vortag aus dem Tageschart (ohne Börsenwert)
 async function yahooChart(symbol) {
   const json = JSON.parse(await fetchText(`https://query2.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=10d&interval=1d`, { 'user-agent': 'Mozilla/5.0' }));
   const r = json.chart.result[0];
   const days = r.timestamp.map((t, i) => [t, r.indicators.quote[0].close[i]]).filter(d => d[1] != null);
   const [prev, last] = days.slice(-2);
-  return { price: last[1], change: prev ? (last[1] / prev[1] - 1) * 100 : null, cap: null, cur: r.meta.currency ?? FALLBACK_CUR(symbol), time: new Date(last[0] * 1000).toISOString(), src: 'yahoo-chart' };
+  return { price: last[1], change: prev ? (last[1] / prev[1] - 1) * 100 : null, cap: null, cur: r.meta.currency ?? FALLBACK_CUR(symbol), time: new Date(last[0] * 1000).toISOString(), src: 'yahoo' };
 }
 async function daxMembers(status) {
   try {
@@ -153,51 +102,33 @@ const row = (s, n, q, usd) => ({ s, n, p: q.price, c: q.change == null ? null : 
 export async function buildMarkets(old, status) {
   const st = (status.markets = {});
   const members = await daxMembers(st);
-  const symbols = [...new Set([...members, ...US.map(x => x[0]), ...CN.map(x => x[0]), 'HKD=X', 'CNY=X', 'EUR=X'])];
+  // Nur der DAX wird derzeit geladen. USA/China brauchen eine Quelle für Börsenwerte (siehe country()).
+  const symbols = [...members, 'HKD=X', 'CNY=X', 'EUR=X'];
   const q = new Map();
-  const diag = {};
-  await cnbcQuotes(symbols.filter(x => !x.endsWith('=X')), q, st, diag);
-  st.probe = {};
-  for (const v of ['SAP-DE', 'BRK.B', 'BRK-B', 'BABA', '700-HK', '0700-HK', '600519-CN', '600519-SH', '600519.SS', '300750-CN', '601398-CN']) {
-    try { const x = await cnbcOne(v); st.probe[v] = `ok last=${x.last} cap=${x.mktcapView} cur=${x.currencyCode}`; } catch (e) { st.probe[v] = String(e.message); }
-    await sleep(150);
-  }
-  st.cnbcFelder = diag.sample ?? null;
-  let missing = symbols.filter(s => !q.has(s));
-  if (missing.length) { await yahooQuotes(missing, q, st); missing = symbols.filter(s => !q.has(s)); }
   let blocked = false;
-  for (const s of missing) {
+  for (const s of symbols) {
     if (blocked) break;
-    try { q.set(s, await yahooChart(s)); await sleep(350); } catch (e) { blocked = /429/.test(e.message); st.yahooChart = String(e.message); }
+    try { q.set(s, await yahooChart(s)); await sleep(300); } catch (e) { blocked = /429/.test(e.message); st.yahoo = `${s}: ${e.message}`; }
   }
-  // Börsenwert fehlt trotz Kurs: später aus anderer Quelle
-  st.ohneBoersenwert = [...q.entries()].filter(([s, v]) => !s.endsWith('=X') && !v.cap).length;
-  st.geladen = `${[...q.keys()].filter(s => !s.endsWith('=X')).length} von ${symbols.length - 3}`;
-  st.quellen = Object.fromEntries([...new Set([...q.values()].map(v => v.src))].map(s => [s, [...q.values()].filter(v => v.src === s).length]));
-
+  st.geladen = `${[...q.keys()].filter(s => !s.endsWith('=X')).length} von ${members.length}`;
   const fx = { HKD: q.get('HKD=X')?.price, CNY: q.get('CNY=X')?.price, EUR: q.get('EUR=X')?.price };
-  st.fx = fx;
   const result = { updated: new Date().toISOString(), fx, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null };
 
   const daxRows = members.map(s => ({ s, q: q.get(s) })).filter(x => x.q && fresh(x.q.time)).map(x => row(x.s, nameOf(DAX_POOL, x.s), x.q, null));
-  daxRows.sort((a, b) => (b.m ?? 0) - (a.m ?? 0));
+  daxRows.sort((a, b) => (b.m ?? 0) - (a.m ?? 0) || a.n.localeCompare(b.n, 'de'));
   if (daxRows.length >= 30) result.dax = { asOf: latest(daxRows), rows: daxRows };
   else st.dax = `nur ${daxRows.length} Kurse, alter Stand bleibt`;
-
-  const country = (list, key, hint) => {
-    const rows = [];
-    for (const [s, n] of list) {
-      const x = q.get(s);
-      if (!x || !x.cap || !fresh(x.time)) continue;
-      const usd = toUsd(x.cap, x.cur, { ...fx, USD: 1 });
-      if (usd) rows.push(row(s, n, x, usd));
-    }
-    const top = pickTop(rows, 50);
-    if (top.length >= 40) result[key] = { asOf: latest(top), rows: top };
-    else st[key] = `nur ${top.length} Unternehmen mit Börsenwert (${rows.length} berechnet), alter Stand bleibt`;
-  };
-  country(US, 'usa');
-  country(CN, 'china');
   return result;
+}
+// Für USA und China: Zeilen mit Börsenwert in US-Dollar sammeln, die 50 größten nehmen (sobald eine Quelle für Börsenwerte vorhanden ist).
+export function country(list, quotes, fx, n = 50) {
+  const rows = [];
+  for (const [s, name] of list) {
+    const x = quotes.get(s);
+    if (!x || !x.cap || !fresh(x.time)) continue;
+    const usd = toUsd(x.cap, x.cur, { ...fx, USD: 1 });
+    if (usd) rows.push(row(s, name, x, usd));
+  }
+  return pickTop(rows, n);
 }
 const latest = rows => rows.map(r => r.t).filter(Boolean).sort().at(-1) ?? new Date().toISOString();
