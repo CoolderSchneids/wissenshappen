@@ -1,5 +1,5 @@
 {
- "time": "2026-12-22T22:05:07.896Z",
+ "time": "2026-12-23T10:17:04.953Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -9,20 +9,19 @@
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
   "https://rss.dw.com/xml/rss-de-all": 79,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 19,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 18,
   "https://rss.dw.com/xml/rss-de-eco": 7,
-  "https://www.heise.de/rss/heise-atom.xml": 153,
+  "https://www.heise.de/rss/heise-atom.xml": 154,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 38,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22Mercedes-Benz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 52,
-  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 33,
-  "https://news.google.com/rss/search?q=%22Allianz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 35,
-  "https://news.google.com/rss/search?q=%22M%C3%BCnchener%20R%C3%BCck%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 40,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 33,
-  "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 71,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 33
+  "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
+  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 89,
+  "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 27,
+  "https://news.google.com/rss/search?q=%22Deutsche%20Bank%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 56,
+  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 79,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 42,
+  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 82
  },
  "stocks": {
   "cnbc": "HTTP 404",
@@ -31,7 +30,18 @@
  "errors": [
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 40,
+ "cardsAdded": 10,
+ "markets": {
+  "daxListe": "Wikipedia",
+  "yahooSession": "HTTP 429",
+  "cnbc": "HTTP 404",
+  "geladen": "0 von 186",
+  "quellen": {},
+  "fx": {},
+  "dax": "nur 0 Kurse, alter Stand bleibt",
+  "usa": "nur 0 Unternehmen mit Börsenwert (0 berechnet), alter Stand bleibt",
+  "china": "nur 0 Unternehmen mit Börsenwert (0 berechnet), alter Stand bleibt"
+ },
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7525

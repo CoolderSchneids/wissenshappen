@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:05:07.896Z",
+ "updated": "2026-12-23T10:17:04.953Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Kosten für Pflege bleiben bei Kommunen",
-     "text": "Ein 2020 beschlossenes Bundesgesetz entlastet Angehörige finanziell, die Kosten werden jedoch von den Kommunen getragen, was zu Klagen vor dem Bundesverfassungsgericht führte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-     "source": "tagesschau"
-    },
-    {
      "title": "AfD‑Verbotsverfahren abgelehnt",
-     "text": "Bundeskanzler Merz weist die vom Bundesrat geforderte Prüfung eines AfD‑Verbots ab und erhält dafür scharfe Kritik aus mehreren Parteien.",
+     "text": "Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung eines AfD‑Verbots ab und wird dafür von mehreren Parteien kritisiert.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Wirtschaftsministerin Reiche setzt auf Marktwirtschaft in der Energiepolitik",
-     "text": "Reiche fordert mehr marktwirtschaftliche Ansätze und weniger staatliche Förderung, was innerhalb der schwarz‑roten Koalition mehrfach zu Spannungen führt.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/reiche-wirtschaftsministerin-bilanz-100.html",
+     "title": "Bund‑Länder‑Arbeitsgruppe zu AfD‑Verbot gestoppt",
+     "text": "Merz und Innenminister Dobrindt verhindern die Einrichtung einer Arbeitsgruppe zur Untersuchung eines AfD‑Verbots und diskutieren das weitere Vorgehen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Syrische Mutter am Münchner Flughafen festgehalten",
+     "text": "Eine syrische Frau und ihr Kind sollen erstmals seit dem Sturz des Assad‑Regimes nach Syrien abgeschoben werden, was zu ihrer Festhaltung am Flughafen führt.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Hundert Jahre Haft für Istanbul‑Oberbürgermeister gefordert",
-     "text": "Die Staatsanwaltschaft fordert im Prozess gegen den ehemaligen Istanbuler Oberbürgermeister Ekrem İmamoğlu im Höchstfall über 377 Jahre Haft.",
-     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
+     "title": "Russische Raketeneinschläge in Kiew und Saporischschja",
+     "text": "Kurz vor der geplanten Weihnachtswaffenruhe trafen russische Raketen Kiew und Saporischschja, wobei mindestens elf Menschen starben und teilweise Strom ausfiel.",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Spanien erreicht Rekordtourismuszahlen 2026",
-     "text": "Im Jahr 2026 verzeichnet Spanien rund 100 Millionen ausländische Besucher und könnte damit Frankreich als meistbesuchtes Land ablösen.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+     "title": "Hundertjahreshaft für Istanbul‑Oberbürgermeister gefordert",
+     "text": "Die türkische Staatsanwaltschaft fordert im Prozess gegen den ehemaligen Istanbuler Oberbürgermeister Ekrem İmamoğlu eine Höchststrafe von über 377 Jahren Haft.",
+     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,14 +49,14 @@
    "title": "USA",
    "items": [
     {
-     "title": "Rotes Kreuz‑Zentralgebäude könnte an Trump‑Stiftung verkauft werden",
-     "text": "Der seit 1913 in Washington ansässige Komplex des Roten Kreuzes soll nun an eine Stiftung von Präsident Trump veräußert werden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/zentrale-rotes-kreuz-usa-an-trump-stiftung-100.html",
+     "title": "Trump empfängt israelischen Premier Eisenkot",
+     "text": "US‑Präsident Trump empfängt den neuen israelischen Premier Eisenkot in Florida und betont, dass keine unmittelbaren Pläne für einen weiteren Angriff gegen den Iran bestehen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "US‑Kongress verbietet Wetten auf Todesfälle und Kriege",
-     "text": "Der Kongress beschließt ein Verbot von Prediction‑Market‑Wetten auf Terrorismus, Attentate, Krieg und militärische Operationen der USA; die Umsetzung bedarf noch der Zustimmung des Präsidenten.",
+     "title": "US‑Kongress verbietet Wetten auf Krieg und Terrorismus",
+     "text": "Der US‑Kongress verbietet Prediction‑Market‑Wetten auf Terroranschläge, Kriege und militärische Operationen der USA; die Umsetzung wartet noch auf die Unterschrift von Präsident Trump.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
      "source": "tagesschau"
     }
@@ -68,13 +68,13 @@
    "items": [
     {
      "title": "Iran schließt Schulen und Behörden wegen Energiekrise",
-     "text": "Um Brennstoff zu sparen, werden im Iran alle Schulen und Behörden für einen Tag geschlossen, da das Land trotz eigener Gasförderung unter Engpässen leidet.",
+     "text": "Um Brennstoff zu sparen, werden im Iran alle Schulen und Behörden für einen Tag geschlossen, da das Land trotz eigener Gasproduktion unter anhaltenden Engpässen leidet.",
      "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Iran meldet erneuten Angriff auf US‑Stützpunkt in Kuwait",
-     "text": "Iran berichtet von einem neuen Angriff auf einen US‑Militärstützpunkt in Kuwait, nachdem zuvor drei Iraner im Irak getötet wurden.",
+     "title": "Iran meldet neue Angriffe auf US‑Ziel in Kuwait",
+     "text": "Iran berichtet von einem erneuten Angriff auf einen US‑Stützpunkt in Kuwait, während die Spannungen im Nahen Osten nach dem Tod von drei Iranern im Irak weiter steigen.",
      "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
      "source": "tagesschau"
     }
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Sorge um Polens TNT‑Fabrik nach serbischer Explosion",
-     "text": "Nach einer Explosion in Serbien wächst die Befürchtung, dass die polnische TNT‑Produktionsstätte Nitro‑Chem Ziel russischer Sabotage sein könnte.",
-     "url": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Clint Eastwood stirbt im Alter von 96 Jahren",
+     "text": "Die Hollywood‑Legende Clint Eastwood, bekannt als Schauspieler und Regisseur, ist im Alter von 96 Jahren verstorben.",
+     "url": "https://www.dw.com/de/schauspieler-regisseur-hollywood-legende-clint-eastwood-ist-tot/a-80283101?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Australien klärt Cyberangriffe als kriminell",
-     "text": "Untersuchungen zeigen, dass die jüngsten Cyberangriffe auf australische Behörden, Unternehmen und Organisationen von kriminellen Gruppen und nicht von staatlichen Akteuren ausgeführt wurden.",
-     "url": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Iran‑USA‑Konflikt ohne Aussicht auf Lösung",
+     "text": "Die USA und Israel wollen den Iran‑Krieg zunächst ruhen lassen, doch es gibt keine absehbare Lösung, und Teheran bereitet sich auf eine längere Konfrontation vor.",
+     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Weihnachtsrally am Aktienmarkt",
-     "text": "Der DAX legte kurz vor Heiligabend zum vierten Mal in Folge zu, doch die Stimmung wurde durch neue US-Exportkontrollen für Halbleiterprodukte getrübt.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+     "title": "DAX erreicht fünften Gewinntag",
+     "text": "Der Leitindex DAX klettert weiter und steuert auf den fünften Gewinntag in Folge zu, wobei wichtige US-Inflationsdaten noch als Hürde gelten.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "US-Exportkontrollen treffen Europa",
-     "text": "Der US‑Kongress verschärft die Exportkontrollen für Computerchips, was insbesondere dem niederländischen Anlagenbauer ASML und dessen deutschen Zulieferern wirtschaftliche Einbußen bringen könnte.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
+     "title": "Nvidia richtet Übergangsteam ein",
+     "text": "Nach dem kurzzeitigen Rücktritt von CEO Huang plant Nvidia ein Übergangsteam, um bei einem möglichen erneuten Führungswechsel sofort handlungsfähig zu sein.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Steigende Mieten und Hauspreise",
-     "text": "Wirtschaftsforscher erwarten in den kommenden Jahren moderate Anstiege bei Mieten und Kaufpreisen, während knapper Wohnraum und fehlende bezahlbare Angebote weiterhin ein großes Problem darstellen.",
+     "title": "Mieten und Hauspreise steigen moderat",
+     "text": "Wirtschaftsforscher erwarten, dass Mieten und Kaufpreise in den kommenden Jahren weiter, wenn auch moderat, steigen, während knapper Wohnraum das Hauptproblem bleibt.",
      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Commerzbank‑Übernahme: Vorstände bieten Rücktritt an",
-     "text": "Im Kampf um die Übernahme durch UniCredit haben vier Vorstände der Commerzbank ihre Aufhebungsverträge angeboten, um eine weitere Eskalation auf der Hauptversammlung zu verhindern.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-     "source": "tagesschau"
+     "title": "US-Kongress blockiert Chip-Exportnachfrage nach China",
+     "text": "Ein führender Demokrat im US-Repräsentantenhaus betont die nationale Sicherheit und verhindert damit die Lockerung von Chip-Exportbeschränkungen nach China, was außenpolitisch Unmut auslöst.",
+     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
     },
     {
-     "title": "Frühstartrente für Kinder",
-     "text": "Ab Januar erhalten Kinder zehn Euro monatlich in ein Altersvorsorge‑Depot, wobei Verbraucherschützer empfehlen, die anfallenden Kosten genau zu prüfen, da sie entscheidend für den Erfolg sind.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
+     "title": "Commerzbank-Übernahmekampf: Vorstände bieten Rücktritt an",
+     "text": "Im Kampf um die Übernahme durch UniCredit haben vier Vorstände der Commerzbank ihre Aufhebungsverträge angeboten, um eine Eskalation auf der Hauptversammlung zu vermeiden.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,28 +139,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Österreich reguliert KI",
-     "text": "Österreich führt eine umfassende KI‑Regulierung ein, um Vertrauen zu schaffen und wettbewerbsfähig zu bleiben, wobei zahlreiche Behörden eingebunden werden.",
-     "url": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Starface‑Telefonanlagen sichern",
+     "text": "Admins von Starface‑Telefonanlagen sollen sofort ihre Systeme absichern; temporär kostenlose Zusatzsoftware steht zur Verfügung.",
+     "url": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "BSI warnt vor digitaler Brieftasche",
-     "text": "Das Bundesamt für Sicherheit in der Informationstechnik sieht Optimierungsbedarf, bevor die deutsche digitale Brieftasche am 2. Januar starten kann.",
-     "url": "https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html",
+     "title": "Nvidia ohne designierten Nachfolger",
+     "text": "Jensen Huang will keinen festen Nachfolger benennen; ein neues Führungsteam soll im Ernstfall den Betrieb weiterführen.",
+     "url": "https://www.golem.de/news/nvidia-jensen-huang-will-keinen-designierten-nachfolger-benennen-2612-216687.html",
      "source": "Golem"
     },
     {
-     "title": "Intel sichert KI‑Chips für China",
-     "text": "Intel hat Zusagen für über 2 Millionen Crescent‑Island‑Chips von großen chinesischen Cloud‑Anbietern erhalten, obwohl der US‑Kongress das Geschäft noch blockieren könnte.",
-     "url": "https://www.golem.de/news/ki-chips-intel-sichert-sich-milliarden-zusagen-fuer-crescent-island-in-china-2612-216679.html",
+     "title": "Datenklau über Digicert‑Shop",
+     "text": "Cyberkriminelle haben über den offiziellen Digicert‑Onlineshop Bezahlkartendaten abgegriffen.",
+     "url": "https://www.golem.de/news/skimmer-eingeschleust-datenklau-ueber-offiziellen-digicert-shop-2612-216685.html",
      "source": "Golem"
     },
     {
-     "title": "EZB rät zu Bargeldvorrat bei Cyberangriffen",
-     "text": "Aufgrund zunehmender Cyberangriffe auf Banken empfiehlt die EZB‑Aufseherin Anneli Tuominen, ausreichend Bargeld vorrätig zu halten.",
-     "url": "https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html",
-     "source": "Golem"
+     "title": "openHAB 5.3 erweitert Sicherheit",
+     "text": "Die Smart‑Home‑Plattform openHAB 5.3 fügt Sprachsteuerung und lokale LLM‑Anbindung hinzu und schließt 27 Sicherheitslücken.",
+     "url": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     }
    ]
   },
@@ -169,22 +169,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "SpaceX erreicht Wiederverwendung von Starship‑Stufen",
-     "text": "SpaceX gelang es erstmals, beide Stufen einer schweren Starship‑Rakete wieder zur Erde zurückfliegen zu lassen – ein Meilenstein in der Raumfahrt.",
+     "title": "Voyager 1 sendet wieder Daten",
+     "text": "Seit dem 17. Dezember 2026 übermittelt die NASA‑Sonde Voyager 1 erneut wissenschaftliche Daten aus dem interstellaren Raum.",
+     "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+     "source": "Spektrum"
+    },
+    {
+     "title": "Starship‑Test mit Auffangung beider Stufen",
+     "text": "Am 22. Dezember 2026 wurde beim Starship‑Test sowohl die Rakete als auch der Booster erfolgreich eingefangen.",
+     "url": "https://www.spektrum.de/news/starship-erstmals-beide-raketenstufen-aufgefangen/2360161",
+     "source": "Spektrum"
+    },
+    {
+     "title": "SpaceX erreicht Wiederverwendung beider Stufen",
+     "text": "SpaceX gelang erstmals, beide Stufen einer schweren Starship‑Rakete zur Erde zurückfliegen zu lassen, ein Meilenstein für die Wiederverwendbarkeit.",
      "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
      "source": "tagesschau"
-    },
-    {
-     "title": "Durchbruch bei Supraleitung bei Raumtemperatur",
-     "text": "Ein Material leitet Strom nahe dem Gefrierpunkt von Wasser ohne Widerstand, ein Ergebnis, das von zwei weiteren Laboren bestätigt wurde.",
-     "url": "https://www.spektrum.de/news/hochtemperatur-supraleiter-durchbruch-in-der-supraleitungsforschung/2359362",
-     "source": "Spektrum"
-    },
-    {
-     "title": "Problematik von Solarmodul‑Müll in Deutschland",
-     "text": "Mit rund 5 Millionen installierten Photovoltaikanlagen entsteht in den kommenden Jahren ein großer Abfallstrom, der sowohl als Umweltproblem als auch als Rohstoffquelle diskutiert wird.",
-     "url": "https://www.spektrum.de/video/doktor-whatson-ersticken-wir-bald-in-solarmodul-muell/2359817",
-     "source": "Spektrum"
     }
    ]
   }
@@ -193,102 +193,93 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 0.5931638350853863,
-    "date": "2026-12-22T08:00:00.000Z"
+    "change": 1.9111592586766202,
+    "date": "2026-12-23T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 0.20729677021913417,
-    "date": "2026-12-22T08:00:00.000Z"
+    "change": 1.215539180857128,
+    "date": "2026-12-23T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": -0.4230460538379943,
-    "date": "2026-12-22T14:30:00.000Z"
+    "change": 0.6550871911447986,
+    "date": "2026-12-21T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": -1.0844457740809887,
-    "date": "2026-12-22T14:30:00.000Z"
+    "change": 0.5187185683967144,
+    "date": "2026-12-21T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.12489836579276936,
-    "date": "2026-12-21T01:30:00.000Z"
+    "change": -1.2591333106500069,
+    "date": "2026-12-23T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "Mercedes-Benz",
-    "change": 2.5630874097143153,
-    "date": "2026-12-22T08:00:00.000Z",
-    "reason": "Mehr Neuwagen und wachsender Markt",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU3dZZFNFampwbkFCLTFNdTFRcW04eGZRZE1VVk42U1ZiaGZTbFdFa0RUNF9qTmRiZkhxZEV3SXlydkVvbkFnR1lVSFpLdWplOG5wLW9mc0x1eHpTdmJZQnRoLTNpWTc5SVZZcEhzbVc5QmRMcGdOTzZFRG55RXZyaUNHdVcteWlUaGJ2WGdRdU9OOTg?oc=5",
-    "source": "Finanztrends"
-   },
-   {
-    "name": "BMW",
-    "change": 2.1666653951009085,
-    "date": "2026-12-22T08:00:00.000Z",
-    "reason": "Zoll‑Erleichterung beflügelt",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUXhsNnZTdnFsVWpCdnBQYkZJQ3h1UEZjZ1R1aE9UckFUQ1M5MVhvVHpRVGw0cTc4Q2FkYkRvNkxJbHEzekZEUThqNGdQRDZqWllDRFo5aFlQaENSTV9OaG1PbFZCU3NNUHM1TWkyLUJzTVo1MWVqS3o1dldiSjlmU3JjRjZSQUhpNU1FYy1QbXAtZUVPT3FsX0tMOHdnSlplZ3g0bXNYOHZSX3Q3?oc=5",
-    "source": "AktienCheck.de"
-   },
-   {
-    "name": "Allianz",
-    "change": 1.6691672403814861,
-    "date": "2026-12-22T08:00:00.000Z",
-    "reason": "Will für britischen Pannenhelfer AA bieten",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbEVDRHFtVlZlNWN0Rms5dFJXeEl4ZXRBbmJtb2JlX091SWNoaTF2VjA1SGVvRXJ1bnc0Q1g5cTVRRFloWDBXR21ZR1ZnSXRVbUtWbnFhOG43ODBWcm04SkFMZkpuOEhRSTZFSnloeGo2d2dBbmY5aGVBaHpLYXl6UWc3Zl85ZldLb09lNFAxMXRoMTdXQUFlNU1raGctRzlfLW9pOG9XMk9oeFIxUjQxSzlYTE5DNkx3MXVTZ25SS2NlZEN1QXU5OA?oc=5",
-    "source": "AD HOC NEWS"
-   },
-   {
-    "name": "Münchener Rück",
-    "change": 1.5490533562822817,
-    "date": "2026-12-22T08:00:00.000Z",
-    "reason": "DZ Bank gibt Kaufempfehlung",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXNtV0tRN0NqTjE0cEo1QWhMX0VBellBbS1zQm56Tlc5b20yVmg2Um5fQWRfbFdvMmpQLW5sTy1DN3IwZGdINDdwbFcwSTdKWlQtRXVpZHlQdnlMMWQ3cDN2bE03cXpzWFRabFQyVnFNWDdzOTFKckdSVTdQTzJFS1luRFdLZ2hRTTROY3pocWtmR0dYaWhYOUhSUFdjZ2J4UzM1bDJmNWlCSHJIVHc?oc=5",
-    "source": "Börse Express"
-   },
-   {
-    "name": "AMD",
-    "change": -5.802667178536469,
-    "date": "2026-12-22T14:30:00.000Z",
-    "reason": "US‑Chipgesetz und Moonshot AI belasten",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQblJsTzhFLVpsc3B6Y3ppbzN2RFY2MGRnQlcxcDYzVnZtNGxOWldabFpwMFJiQTR5SGpURVFySEJsNV9HbVF6VVE3MWNZS0JDSnJ6MXBvSVBrUzlNUWNESWVhVmVNenN4RHl6UEU1RTFmVEVfSGkweTlWX043Z0dlWlUwNkM1cVpORGN3RzZMcWZpSzNSdHlfdXkxM1J3enhWSENZalVKY08tdVpJcGljN3A3c0tRMzBsbEVOdjBTRnJWWDQ2SEtJeHpHSXRySzhlbHc5aXVGSTJtQTZORW9XVXotWXJxT0FyYk1ldTFmM1hrVUNqVUZGMFU4dzFhU1l6Ny1VZjB3?oc=5",
-    "source": "Finanzen.net"
-   },
-   {
-    "name": "Nvidia",
-    "change": -4.602665196023226,
-    "date": "2026-12-22T14:30:00.000Z",
+    "name": "Siemens Energy",
+    "change": 2.78824192413909,
+    "date": "2026-12-23T08:00:00.000Z",
     "reason": "",
-    "headline": "Schwacher Handel in New York: NASDAQ 100 fällt zum Ende des Dienstagshandels - Finanzen.net",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMzFvRUlpUU1tTVBnZDgxNVc3S05jS3FKSVN5WnA1ZEM4ZkZ6WDZ3QU0zdFVXYW5RYkQyNGRxaWhsTFYyZ2pEeTRCSURxOHZSNWlxWlY1b1VBb2YxTzItS3NtTUlqNEFlY2EtN1JJMnI0WFhiWXJsdExDS2ZtOFRZM3FBR1U4VDhXbUR6UXZ4WmtRQzRuSnVMd2QzQ1lfM0FiY3lUQVBFVmtzaWM5cW9MazY2SUhXNHc5T2RVOTlfd2stclVmQUE?oc=5",
-    "source": "Finanzen.net"
+    "headline": "Siemens Energy Aktie: Erholung auf höchstem Stand seit Ende Oktober - Börse Global",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHNGRmE2REpfWDFlNFI1UjVlTUJGYm9WbENvQUc1eGI1TE1qUFhseUZXdjZvQlpxQ09UNW9vNVpEMGlnSl9FNDZvR3Q0OHBJTDJuQ0xEQVlCejU3WTJyQWpTbWJmWFo3QWplZG5RZW1hbmxYWHlPbUFwY0VicmFKZFRma3BEbUtsS1haTGVoTjBHLUNnQWtyMHVfSFJodURReV9NV0tR?oc=5",
+    "source": "Börse Global"
+   },
+   {
+    "name": "Alphabet (Google)",
+    "change": 2.7151452061613846,
+    "date": "2026-12-21T14:30:00.000Z",
+    "reason": "Alphabet steht vor dem größten Investitionsquartal seiner Geschichte, was als positiver Anlass für den Kursanstieg gilt.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWDh2UzlGSmtyWnFKOUdmbS1nZmZidkloZFpRUlZISVlNRVVKR0NvTFZDQ2tFTkZodGotZ0ZfZ2VFMjUwekU3dGhXVkhFZkdEd3R4UVVpMjRBTGZmZzdKLUcyeUw3SkdOOFA3MjhmOVprUV9TSHVqY1dDeENPWktiS3Bob0ZldUFHQkFMd2w1VVRjRHg1ZnJJcnZoSnBxV0VNRUxZNmN3Y3NBeUMwVUtVTHlTNm81SnZIMGtxMnk2SUhUR3Fu?oc=5",
+    "source": "Zürcher Börsenbriefe"
+   },
+   {
+    "name": "Netflix",
+    "change": 2.5028456786602593,
+    "date": "2026-12-21T14:30:00.000Z",
+    "reason": "",
+    "headline": "Netflix Aktie: Billig, aber mit Haken - Kapitalmarktexperten",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHMjRuQ2VDWkdqazlXRlNpaHluTGRNVl9vTUpXdV9hX1hIdVl4b214ZFc5R3E1SjQ1MEVDTUlnVXd3OHM5RUFwSGNnMURjSF9Jam9xdUxsSGRXXzNlSHRnOFpKeUVSMGRxSi1EUHhfOVpBV0xJQlFraU9Sbjg?oc=5",
+    "source": "Kapitalmarktexperten"
+   },
+   {
+    "name": "Deutsche Bank",
+    "change": 2.3758104964322513,
+    "date": "2026-12-23T08:00:00.000Z",
+    "reason": "",
+    "headline": "Deutsche Bank-Aktie: Mit deutlichem Plus - WELT",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXM1NHNoZFJSY2FkSHpHQ3k1ZmJNREh4R3JpclRxV2xhdGxVaVRHbWFlRUl5ZTduS2xaVWdHaFlsdHI4V3RpX3RyNk53Sl9jWTZLRHBXZUFIR0RfdWdveHVvdXRSNExmY1F3dkJaelFxLXlrdmJlZnNLaGxkaUx4VDBMTkFGQ2w5TkI1eUowdGROTng1UG14dEFmbzY0VkpxdmVySHoydlRZTnlDaG0zaVFR?oc=5",
+    "source": "WELT"
    },
    {
     "name": "ASML",
-    "change": -4.157441369749904,
-    "date": "2026-12-22T14:30:00.000Z",
-    "reason": "Washingtons Gesetz trifft Europa",
+    "change": -1.8035034228584768,
+    "date": "2026-12-21T14:30:00.000Z",
+    "reason": "Washington greift knallhart durch, wodurch die ASML-Aktie aufgrund regulatorischer Risiken fällt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSDMzdlI5d2Z6U3gtbElBb1ctNDZzVWJ5a1RTaHRISGZpZzJjVE5Ea043SVBfUUxfRzVQRHR5OG1nM0UwWHhIOWx1WDBRSzVYZFZqeHV2SzI5NVF0cUQ0N1NyTE53M2VzOEhtak1jc3JWX0xNR3FEbF9aMGpXVC0zOWRBWFNqZk5HYlE?oc=5",
-    "source": "AktienCheck.de"
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWmdPQjR0c05vM2htaERac182S0RGcG9zS1dLMUoxZ2ZrNGdoOEdUcFJXb3pEYm5OU2hOX2lTT1RtMDA2UE9JZXRURFNTWVBqNjd0SExjVFE0bXUwZkJTajlDaTc0TXU2clQtVXlodnhFREdmTkJLM2ZudmJGZVIwcXFqRWNDZkx3YkQ1OUVRY3BQYlZfMXRyMFRHb0pyNmlQT3lkWVc0cEJKVUdZakZVakphNk1DUUF2XzhXYzFFQmNFRjFvZ29DVm9nbkFXZUY4cW1uSVRXNFM?oc=5",
+    "source": "Börse Online"
    },
    {
-    "name": "Intel",
-    "change": -3.9358138530858344,
-    "date": "2026-12-22T14:30:00.000Z",
-    "reason": "China‑Deal in Sicht, aber ein Haken könnte alles kippen",
+    "name": "AMD",
+    "change": -1.5404461431184124,
+    "date": "2026-12-21T14:30:00.000Z",
+    "reason": "Das Repräsentantenhaus hat das Chip-Gesetz verabschiedet, was als negativer Faktor für AMD wirkt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVTlfeEN2MnhtT0NXaDNkV0l1ZkNhcm1USmI1emtwSVQteDA0MzA3YWIxUmEzX3ktbTU5QlFhRm9FMFRyWDhuYWk2UXlYeHJtWjVpbktaWUEwd1RXOFVvU01NNFF4VmZGdDdPU1Q1M3pOQzd0QllPVVFLaVIycEJlWXRMc1J4MExQWk5nbG9SYU9wOHFzRWhnZzlXbklGTzRiMk1abE5hOWxJRUJBYWRENlNuNGlXRVQxS1JVME1HckVZQQ?oc=5",
-    "source": "finanzen.ch"
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNEdEMDRhaXZpZ3Y0clVFVXZRUFh2OEpoUHFNMGtQWWxvR3B1Q2hqRUN3clVuT3MwTGlJSjBOTzZ1aW03cExJUnZrVFpETmZ1YlVoNDg3TDJ1VlZWQTEwRTUyMkRDeFRZUXpUaDJseWRFeHk2X3Y0bERtc28xMWVlRzdaNDN3d3lBa0J0OVpsOE5WT1E?oc=5",
+    "source": "Börse Global"
+   },
+   {
+    "name": "Tesla",
+    "change": -0.4550830316658039,
+    "date": "2026-12-21T14:30:00.000Z",
+    "reason": "",
+    "headline": "Tesla-Aktie: Kartellamt gibt Emag-Übernahme frei Schwäbische Maschinen für Musks Roboter - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUnR1TEFmcE5PaFdhMXpoYnJkQ0k5MnpOTE90bWIxS0Zhajl5WGNBRkltaVQ1bFZNamE4VWlFa3ZnLWtrcWZNM0lMVVp4MXNLOEVmaGZ5RV85ZEZyTk8wVDdvQWRCbzkwV3VCSzhEa1JhYVk5YVQtUjFFb1pBVkRDNXp1RWo2NzlmTmtKeklGcVJGWUxpTVBXR1U2dXh4YjNvVEZneEl6SlVvVUE?oc=5",
+    "source": "AktienCheck.de"
    }
   ]
  }

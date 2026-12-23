@@ -5693,5 +5693,90 @@
   "q": "Jeanbon St. André war nie Generalkommissar für die linksrheinischen Départements.",
   "c": false,
   "why": "Er war seit 1801 Generalkommissar für die vier linksrheinischen Départements."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Echinococcus_shiquicus",
+  "title": "Einzigartiger Endwirt",
+  "text": "Der Tibetfuchs ist der einzige bekannte Endwirt des Bandwurms Echinococcus shiquicus."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Echinococcus_shiquicus",
+  "q": "Echinococcus shiquicus befällt häufig Menschen.",
+  "c": false,
+  "why": "Für den Menschen ist dieser Bandwurm wahrscheinlich nicht pathogen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rudi_Dutschke",
+  "title": "Schwerer Anschlag",
+  "text": "1968 wurde Rudi Dutschke bei einem Attentat schwer am Kopf verletzt, was 1979 zu seinem Tod führte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rudi_Dutschke",
+  "q": "Welcher Beruf war Rudi Dutschke?",
+  "a": [
+   "Soziologe",
+   "Ingenieur",
+   "Arzt",
+   "Musiker"
+  ],
+  "why": "Er war ein marxistischer Soziologe und politischer Aktivist."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Volksentscheid_gegen_den_Young-Plan",
+  "title": "Freiheitsgesetz",
+  "text": "Das 1929 gestartete Volksbegehren forderte die Revision des Versailler Vertrags und bezeichnete die Regierung als Landesverräter."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Volksentscheid_gegen_den_Young-Plan",
+  "q": "Der Volksentscheid gegen den Young-Plan wurde 1930 erfolgreich umgesetzt.",
+  "c": false,
+  "why": "Er blieb ein gescheitertes Vorhaben der Weimarer Republik."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Enztalbahn",
+  "title": "Elektrifizierung 2002",
+  "text": "2002 wurde die einst nicht elektrifizierte Enztalbahn von der AVG modernisiert und elektrifiziert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Enztalbahn",
+  "q": "Wie lang ist die Enztalbahn?",
+  "a": [
+   "19,76 km",
+   "12,5 km",
+   "25,3 km",
+   "8,9 km"
+  ],
+  "why": "Die Strecke misst exakt 19,76 Kilometer."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Philosophie_der_Antike",
+  "title": "Lange Epoche",
+  "text": "Die antike Philosophie erstreckte sich über mehr als 1100 Jahre, von Thales bis zur Schließung der Akademie."
+ },
+ {
+  "t": "tf",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Philosophie_der_Antike",
+  "q": "Die antike Philosophie begann erst nach dem römischen Reich.",
+  "c": false,
+  "why": "Sie entstand bereits im 6. Jahrhundert v. Chr. im griechischen Mittelmeerraum."
  }
 ]
