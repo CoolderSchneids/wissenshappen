@@ -6613,5 +6613,90 @@
   "q": "Joseph L. Mankiewicz war Regisseur des Films \"Plötzlich im letzten Sommer\".",
   "c": true,
   "why": "Mankiewicz inszenierte das Drama, das 1959 erschien."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Zweite_Schlacht_von_El_Alamein",
+  "title": "Materialüberlegenheit entscheidend",
+  "text": "Die Alliierten gewannen die zweite Schlacht von El Alamein dank überlegener Ausrüstung, während die Achsenmächte an Nachschub und Benzin mangelten."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Zweite_Schlacht_von_El_Alamein",
+  "q": "Rommel drängte die britische 8th Army bis 100 km vor Alexandria zurück.",
+  "c": true,
+  "why": "Rommel erreichte mit seiner Panzerarmee eine Position nahe Alexandria, bevor die Briten die Gegenoffensive starteten."
+ },
+ {
+  "t": "fact",
+  "cat": "Sprache",
+  "url": "https://de.wikipedia.org/wiki/Ahoi",
+  "title": "Ursprung des Ahois",
+  "text": "„Ahoi“ stammt aus der deutschen Seemannssprache und wurde früher kaum benutzt, kehrt aber durch den modernen Segelsport zurück."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sprache",
+  "url": "https://de.wikipedia.org/wiki/Ahoi",
+  "q": "Welcher Kontext nutzt das Wort „ahoi“ heute besonders häufig?",
+  "a": [
+   "Segelsport",
+   "Flughafenansagen",
+   "Bergsteiger‑Jargon",
+   "Kochrezepte"
+  ],
+  "why": "Im Segelsport wird \"ahoi\" wieder häufig als Ruf und Gruß verwendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Gr%C3%BCnspecht",
+  "title": "Einzige Mitteleuropäische Picus-Arten",
+  "text": "Der Grünspecht und sein Verwandter, der Grauspecht, bilden die einzigen Picus-Arten, die in Mitteleuropa vorkommen."
+ },
+ {
+  "t": "tf",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Gr%C3%BCnspecht",
+  "q": "Der Grünspecht wird auch Grasspecht genannt.",
+  "c": true,
+  "why": "Der Grünspecht trägt neben seinem Hauptnamen weitere Bezeichnungen wie Grasspecht oder Erdspecht."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Stuttgarter_Kickers",
+  "title": "Kurzzeitige Bundesliga‑Teilnahme",
+  "text": "Die Stuttgarter Kickers spielten nur in den Saisons 1988/89 und 1991/92 in der 1. Bundesliga, aber 23 Jahre in der 2. Liga."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Stuttgarter_Kickers",
+  "q": "Wie hieß der Verein bei seiner Gründung 1899?",
+  "a": [
+   "FC Stuttgarter Kickers",
+   "FC Stuttgarter Cickers",
+   "SV Stuttgart",
+   "Stuttgarter Fußballclub"
+  ],
+  "why": "Der Verein wurde am 21. September 1899 als FC Stuttgarter Kickers gegründet."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Namibische_Cricket-Nationalmannschaft",
+  "title": "Eagles seit 1992",
+  "text": "Namibia ist seit 1992 assoziiertes ICC‑Mitglied und die Cricket‑Spieler tragen den Spitznamen „Eagles“."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Namibische_Cricket-Nationalmannschaft",
+  "q": "Namibia erreichte 2003 den zweiten Platz im ICC Intercontinental Cup.",
+  "c": false,
+  "why": "Der zweite Platz im ICC Intercontinental Cup war 2007/08; 2003 nahm Namibia am Cricket World Cup teil."
  }
 ]

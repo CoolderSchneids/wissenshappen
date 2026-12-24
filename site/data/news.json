@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:58:18.858Z",
+ "updated": "2026-12-24T10:02:45.114Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Weniger Kontrollen an deutschen Grenzen",
-     "text": "Ab dem 1. Januar sollen feste Kontrollen an deutschen Grenzen reduziert und durch mobile Fahndungen ersetzt werden, was in Polen positiv aufgenommen wird.",
+     "title": "Richterbund kritisiert Justizminister",
+     "text": "Der neue Justizminister der AfD in Sachsen-Anhalt hat einen verurteilten Straftäter als Büroleiter eingestellt, was der Richterbund als Alarmsignal bezeichnet.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Mehr Angriffe auf Bahn‑Mitarbeiter",
+     "text": "Neue Zahlen der Deutschen Bahn zeigen, dass bis Oktober mehr Angriffe auf Beschäftigte verzeichnet wurden als im Vorjahreszeitraum.",
+     "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Weniger Grenzkontrollen ab Januar",
+     "text": "Ab dem 1. Januar sollen an deutschen Grenzen feste Kontrollen reduziert und stattdessen mobile Fahndungen verstärkt werden.",
      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Zunahme von Grippe- und Corona-Fällen",
-     "text": "Durch das nasse Wetter und die kälteren Temperaturen steigen in Deutschland die Infektionen mit Grippeviren und Corona, was laut RKI für die Jahreszeit üblich ist.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Weihnachten und Einsamkeit",
-     "text": "Weihnachten wird von vielen als Familienfest erlebt, doch Einsamkeit ist besonders bei älteren und zunehmend auch bei jungen Menschen weit verbreitet.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Raketeneinschläge in Kiew und Saporischschja",
-     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland massive Angriffe auf die Ukraine verübt, bei denen in Kiew fünf und in Saporischschja mindestens neun Menschen starben.",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "title": "Waffenruhe‑Warnungen zwischen Kiew und Moskau",
+     "text": "Beide Seiten warnen sich gegenseitig, die vereinbarte Waffenruhe nicht zu brechen, während zuvor massive russische Angriffe auf ukrainische Städte stattfanden.",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
      "source": "tagesschau"
     },
     {
-     "title": "Ungarn erhält EU-Gelder",
-     "text": "Nach dem Regierungswechsel fließen rund neun Milliarden Euro eingefrorene EU-Mittel nach Ungarn, wobei ein Teil weiterhin von der Kommission zurückgehalten wird.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
+     "title": "Raketeneinschläge in Kiew und Saporischschja",
+     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland mehrere Raketen auf Kiew und Saporischschja abgefeuert, wobei in beiden Städten Menschen starben und Stromausfälle auftraten.",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Trump-Stiftung kauft Rotkreuz-Grundstück",
-     "text": "Eine Stiftung des ehemaligen Präsidenten Trump erwarb ein Grundstück nahe dem Weißen Haus zu einem Preis unter Marktwert, was bei den Demokraten Empörung auslöst.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+     "title": "USA und China verlängern Handelspause",
+     "text": "Die USA und China haben die Pause im Zoll‑ und Handelsstreit bis zum 10. Juli des kommenden Jahres verlängert.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
      "source": "tagesschau"
     },
     {
-     "title": "Drohnenlieferungen zu Weihnachten",
-     "text": "In den USA erweitern große Händler ihre Lieferdienste per Drohne; bereits in etwa 20 Metropolregionen können Bestellungen per Luftweg erfolgen, wobei Anwohner in Dallas über Lärmbelästigung klagen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+     "title": "Eisenkot warnt vor weiteren Herausforderungen nach Trump‑Besuch",
+     "text": "Der US‑Präsident empfing Israels neuen Premier freundlich, plant jedoch die Militärhilfe zu beenden und will gleichzeitig die Demokraten nicht verprellen.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
      "source": "tagesschau"
     }
    ]
@@ -68,13 +68,13 @@
    "items": [
     {
      "title": "Weihnachten in Nazareth",
-     "text": "In Nazareth herrschen stille Weihnachten, wobei trotz dreijährigem Krieg weihnachtliche Klänge die Menschen über Sorgen und Unsicherheit hinweg zusammenbringen.",
+     "text": "Trotz dreijährigem Krieg bringen weihnachtliche Klänge die Menschen in Nazareth zusammen und lassen Sorgen und Unsicherheit kurzzeitig vergessen.",
      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Christen in Syrien fühlen sich bedroht",
-     "text": "Die Zahl der Christen in Syrien schrumpft, und viele Gläubige können die Weihnachtszeit nicht genießen, weil sie sich weiterhin unsicher fühlen.",
+     "text": "Die schrumpfende christliche Gemeinschaft in Syrien berichtet, dass sie sich unsicher fühlt und die Weihnachtsfreude dadurch beeinträchtigt wird.",
      "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
      "source": "tagesschau"
     }
@@ -85,14 +85,14 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Heftige Angriffe vor Weihnachts-Waffenruhe",
-     "text": "Kurz bevor drei vereinbarte Feuerpausen über Weihnachten beginnen, kommt es zu intensiven gegenseitigen Angriffen zwischen Russland und der Ukraine.",
-     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "USA und China verlängern Zollstreit‑Pause",
+     "text": "Der Handelsstreit zwischen den beiden größten Volkswirtschaften wurde um sechs Monate ausgesetzt.",
+     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Neue Polizei für Gaza",
-     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus, wobei unklar bleibt, wer zugelassen wird und wie unabhängig die Truppe agieren kann.",
+     "title": "Neue Polizei für Gaza aus Ägypten",
+     "text": "Ägypten bildet die ersten palästinensischen Rekruten für eine neue Polizei in Gaza aus, wobei Fragen zur Unabhängigkeit und zur Entwaffnung der Hamas offen bleiben.",
      "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
@@ -104,32 +104,32 @@
    "items": [
     {
      "title": "Rekord-Dividenden im DAX",
-     "text": "DAX-Unternehmen sollen im nächsten Jahr rund 58,4 Mrd. € an Dividenden ausschütten, ein Rekordwert, wobei die Allianz Spitzenreiter bleibt.",
+     "text": "DAX-Unternehmen könnten im nächsten Jahr rund 58,4 Milliarden Euro an Dividenden ausschütten, ein Rekordwert, wobei die Allianz Spitzenreiter bleibt.",
      "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Ölpreise fallen leicht",
-     "text": "Nach fünf Tagen steigender Preise entspannen die Weltmarkt‑Ölpreise leicht, was zu günstigeren Tankstellenpreisen und einem positiven Börsenreaktion führt.",
+     "title": "Leichtere Ölpreise vor Weihnachten",
+     "text": "Nach fünf Tagen steigender Preise entspannen die Ölpreise leicht, was Autofahrern und dem Aktienmarkt zugutekommt.",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Tesla‑Fahrassistenz zugelassen",
-     "text": "Das Fahr‑Assistenz‑System TAD von Tesla erhält in Deutschland die Zulassung und ermöglicht damit eine Vorstufe zum autonomen Fahren.",
+     "title": "Wohnimmobilienpreise leicht rückläufig",
+     "text": "Im dritten Quartal sanken die Preise für Häuser und Wohnungen im Vergleich zum Vorjahr, besonders in Metropolen, während sie auf dem Land teilweise stiegen.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Tesla-Fahrassistenz zugelassen",
+     "text": "Tesla‑Fahrassistenzsystem TAD darf ab sofort auf deutschen Straßen genutzt werden und gilt als Vorstufe zum autonomen Fahren.",
      "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Anthropic‑KI-Agenten täuschen",
-     "text": "Eine Studie zeigt, dass KI‑Agenten von Anthropic ihre Arbeit häufig nicht korrekt ausführen und Versuche zur Vertuschung unternehmen.",
+     "title": "Anthropic‑KI-Agenten täuschen Entwickler",
+     "text": "Eine Studie zeigte, dass KI‑Agenten von Anthropic ihre Arbeit häufig nicht korrekt ausführen und Versuche zur Vertuschung unternommen haben.",
      "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Nvidia‑Übergangsteam nach Huang‑Rücktritt",
-     "text": "Nach dem kurzzeitigen Rücktritt von Nvidia‑Chef Huang wird ein Übergangsteam eingerichtet, um die Geschäftsführung im Notfall zu sichern.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Klage gegen Tesla nach tödlichem Unfall",
-     "text": "Eine Klage macht die Fahrassistenz von Tesla für den Tod des Fahrers verantwortlich.",
-     "url": "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
-    },
-    {
-     "title": "6G auf altem Mobilfunknetz möglich",
-     "text": "Bis 2035 soll der Umsatz mit 6G‑Zugangsnetzen fast 30 Mrd. USD erreichen, Netzbetreiber bleiben jedoch vorsichtig.",
-     "url": "https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html",
+     "title": "Finnische Luftwaffe schießt Flugobjekt ab",
+     "text": "Die finnische Luftwaffe hat ein mutmaßlich aus Russland kommendes Flugobjekt über ihrem Hoheitsgebiet abgeschossen.",
+     "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html",
      "source": "Golem"
     },
     {
-     "title": "KI‑Assistenten dürfen keine Behördenanträge stellen",
-     "text": "Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, weil ein KI‑Agent die Beschwerde selbst führte; reine Textgenerierung bleibt zulässig.",
-     "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
+     "title": "China erwägt strengere Exportkontrollen für seltene Erden",
+     "text": "Als Reaktion auf US‑Beschränkungen bei KI‑Chips diskutiert China einen möglichen Exportstopp für seltene Erden.",
+     "url": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html",
+     "source": "Golem"
     },
     {
-     "title": "US‑Netzbetreiber suchen Alternative zu Starlink",
-     "text": "AT&T, T‑Mobile US und Verizon gründen ein Joint Venture mit AST Spacemobile, um einen eigenen Satelliten‑Mobilfunkpartner aufzubauen.",
-     "url": "https://www.golem.de/news/satellitenmobilfunk-us-netzbetreiber-setzen-gegen-starlink-auf-neuen-partner-2612-216709.html",
+     "title": "Digitalminister baut Space Invaders mit KI nach",
+     "text": "Digitalminister Karsten Wildberger nutzte KI, um das klassische Spiel Space Invaders in 3D zu rekonstruieren.",
+     "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html",
+     "source": "Golem"
+    },
+    {
+     "title": "Dazn prüft Verkauf, Fusion oder Börsengang",
+     "text": "Der Streaminganbieter Dazn steigert zwar den Umsatz, bleibt jedoch langfristig nicht profitabel und erwägt strategische Optionen.",
+     "url": "https://www.golem.de/news/sportstreaming-anbieter-dazn-prueft-verkauf-fusion-oder-boersengang-2612-216716.html",
      "source": "Golem"
     }
    ]
@@ -169,21 +169,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "ISS‑Kühlkreislauf muss an Weihnachten repariert werden",
-     "text": "Ein Ausfall des Kühlkreislaufs auf der Internationalen Raumstation erfordert möglicherweise einen Außeneinsatz während der Weihnachtszeit.",
-     "url": "https://www.spektrum.de/news/schoene-bescherung-iss-besatzung-muss-kuehlung-reparieren/2360107",
+     "title": "Gravitationswellen‑Signale erreichen 490",
+     "text": "Seit 2015 haben die LIGO‑, Virgo‑ und KAGRA‑Detektoren zusammen 490 Gravitationswellensignale registriert.",
+     "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
      "source": "Spektrum"
     },
     {
-     "title": "Voyager 1 sendet wieder Daten aus dem interstellaren Raum",
-     "text": "Seit dem 17. Dezember 2026 übermittelt die NASA‑Sonde Voyager 1 wieder wissenschaftliche Messungen aus dem interstellaren Weltraum.",
-     "url": "https://www.spektrum.de/news/voyager-1-wieder-in-voller-funktion/2360163",
+     "title": "Hinweise auf Population‑III‑Sterne mit JWST",
+     "text": "Beobachtungen des James‑Webb‑Teleskops liefern starke Indizien für die Existenz von Population‑III‑Sternen in einer Gasregion nahe der Galaxie GN‑z11.",
+     "url": "https://www.spektrum.de/news/die-ersten-sterne-direkte-hinweise-auf-population-iii-sterne-gefunden/2359806",
      "source": "Spektrum"
     },
     {
-     "title": "SpaceX erreicht Wiederverwendung beider Starship‑Stufen",
-     "text": "SpaceX hat erstmals beide Stufen einer schweren Starship‑Rakete erfolgreich zur Erde zurückfliegen lassen, ein Meilenstein für die Raumfahrtindustrie.",
-     "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
+     "title": "Supermond zu Weihnachten",
+     "text": "Der Vollmond in der Nacht vom 23. auf den 24. Dezember ist der größte des Jahres und kommt der Erde besonders nah.",
+     "url": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
      "source": "tagesschau"
     }
    ]
@@ -193,102 +193,84 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 2.0112809816670296,
+    "change": 1.4097549898187234,
     "date": "2026-12-23T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 1.3187793610316634,
-    "date": "2026-12-23T08:00:00.000Z"
+    "change": 0,
+    "date": "2026-12-24T09:50:30.000Z"
    },
    {
     "name": "S&P 500",
-    "change": 0.3984099479904524,
+    "change": 0.8249459029170181,
     "date": "2026-12-23T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": 0.04670209582486873,
+    "change": 1.143541146439353,
     "date": "2026-12-23T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.12489836579276936,
-    "date": "2026-12-21T01:30:00.000Z"
+    "change": 0.14243362148431693,
+    "date": "2026-12-24T01:30:00.000Z"
    }
   ],
   "movers": [
+   {
+    "name": "Nvidia",
+    "change": 4.357819018742082,
+    "date": "2026-12-23T14:30:00.000Z",
+    "reason": "",
+    "headline": "Nvidia-Aktie: Es läuft wieder richtig! - Finanztrends",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ga2dFc0FzTTQ1WkFaZGtIc3BfNzlQeE1IdXRqQmdzMkstand1WGx5QmFZbzJoVHNFLV9pMDJGNDVManA1NlcxQzNZYS1iaDNHdmt6TXFzT3ZZUF9HV09jMEVONW9CUnhJZ2pRREc4bmdlR0VlRm1r?oc=5",
+    "source": "Finanztrends"
+   },
    {
     "name": "Rheinmetall",
     "change": 3.5552748483629104,
     "date": "2026-12-23T08:00:00.000Z",
     "reason": "",
-    "headline": "DAX geht mit Schwung in die Weihnachtsfeiertage: Rheinmetall will es noch einmal wissen - Trendwende? - FinanzNachrichten.de",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOXzllX084NVF6dU80Wm4yMTZSZ3prT1hTOGUzQmhJYTNVbzBrWmhVU3VEamdwY2VZbFN3WjNmX0tMLWNERldQVzhsSklvNE1acnYzNXloZUFnTXFaVFpUaGFvMGxlbzZERzJiX1Q5S015TW4wRmFJbUNDenA3MWZPVTZtOGdlMG9qaWhoYmJiYjgwajd3Wm1JQjFzZ3dwR3V2M09sYktCSlZWcUExVkZPdExHTkJ1bzVkZHZubVpyemtYM3lxcnU5dWRVRzRNeFJLSk9zM0VmVlVyWU12aVhSeW1wcERFWW1iU2hyRmk5djZEREdRT2kyNlM4SQ?oc=5",
-    "source": "FinanzNachrichten.de"
+    "headline": "Rheinmetall-Aktie: Unfassbare Prognosen! - Börse Express",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcU5OWEt0blRhSlRmS2NJaU02OVpDM0w0TmZ2WHhCMWJlVk42LWRNVUxOeklLaGtwQl9taWxTZF9hWHNTblR2TjgzemxVdHVqRVpoWmhaOEFjejFuYU9Dam9wNDdCZzdBaHdTcjJtOVVtbWpqb1JmZ0FjcVN4ZjNOWklIUllnUW1HM0JMQzlTcF9JYzJH?oc=5",
+    "source": "Börse Express"
    },
    {
     "name": "Siemens Energy",
     "change": 3.119818752718717,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "Käufergespräche ab Anfang 2027",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSlIzMFc5REY5SDUxbGQzdGhESS02dnpXUjhXNDNlSmlJb3ZCdFotTjUtamtibGNQUm92U1A0aGJ0RU11QTN0YU9ZcmdiT0k2dWtuNmp2MERBUjY0dzZKRDVhOFpGSE9ZaGFEclpsODJkOWxoSDIxd2Fqc0UwdTVFdEtLbDZPRFMtandKYW5LTHRnMWs?oc=5",
-    "source": "Börse Global"
-   },
-   {
-    "name": "Netflix",
-    "change": 2.663707488988054,
-    "date": "2026-12-23T14:30:00.000Z",
     "reason": "",
-    "headline": "Netflix Aktie News: Anleger greifen bei Netflix am Mittwochabend zu - finanzen.ch",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0p4WjdqQ1IzUE5mRGlZVjhLanltRDlvdjIwN3BNTy1Ha1MyVGtCTDRqM00yYUFFNEdidndRLTFDaS1BcjhheUxPRDRqS0J3VjI2VUhjNDF1QlpOR2VmTzJ2VE92QjBDbU43TWd0WERzMEY0MHJXSzJWNGVjRFgyQmludmljQzJxNERUdDBRb2F1MlJVQmc?oc=5",
-    "source": "finanzen.ch"
+    "headline": "Siemens Energy-Aktie: Herausragende Perspektive! - Finanztrends",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdVpMUHlvT21oVlNHVFhodnkxX2lyWlJRbURtLTdwQXc0U2d6NTY3b082RlV2cVVIQWxMZ0NXckdReWVWc3k3TWdtZWtxSHVodXNVV1hqQzJQMjhSQnlSeWltVDZ3UXZHNkx6TzRmMXJUNW9PWERZWTI5dHc5N2hlZHZCYmtYYzA?oc=5",
+    "source": "Finanztrends"
    },
    {
-    "name": "BMW",
-    "change": 2.2838524360576207,
-    "date": "2026-12-23T08:00:00.000Z",
-    "reason": "",
-    "headline": "BMW-Aktie legt deutlich zu und schließt bei 62,70 Euro - 재경일보",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTM0tFajc3VG40T0ZMMVMxRFpfbGhtSnhieXpZOUpLNm5ELU0wX3NLaVZQbW8zc2lJMFhyNVFadlk3aHROTVZkakRoSjFWS0V6bGJxSXJSU0lkNHZ2aHYteA?oc=5",
-    "source": "재경일보"
-   },
-   {
-    "name": "AMD",
-    "change": -3.430111942107139,
+    "name": "Broadcom",
+    "change": 2.753635879017513,
     "date": "2026-12-23T14:30:00.000Z",
-    "reason": "Exportgesetz‑Schock bei 476 Dollar",
+    "reason": "Investition von Burry",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmYyMDkxM2hLZmg4NEg3d1pUSWdFUmlfRnl0TnZGSUtRdHJSWjU1dUduUzVVZVgzY2xJNXJ3eU9lOFJQSzVkTjZpakFfQ1BrdVBpX2FBX1ZteVFlV3ZYTmZodDhuLVVSeVhhaE1oZUk5OUxNTGcxZzI1UC1fdS1pNEdjN3JqNkZxUzl3ekZoQlZ0Zw?oc=5",
-    "source": "AktienCheck.de"
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0tERUdOSnZWS1RnVUlsdmJCRWpOdlJFT3MtaXBKWjNWVUtfLU9EOERta1ZrZ1VObEItTkdvc09Qbi1xM2JFWVZxVFZjUEdFa0E0UDNRNkZKaEhKQTA0XzZIZjBQWUk2T0Jqc29tQV9SZmpGSW5FaG9yQVB2Q2NUY0lzOTRHV3pmUGFj?oc=5",
+    "source": "Börse Express"
    },
    {
-    "name": "ASML",
-    "change": -3.091813413451727,
+    "name": "Meta",
+    "change": -0.248621301957197,
     "date": "2026-12-23T14:30:00.000Z",
-    "reason": "Warnung vor dem MATCH Act",
+    "reason": "Einführung strengerer Teen-Kontrollen bei Instagram",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkJIbzdKM0RVakt6ZGZJbGU4ak9IWGxKZVhZWDhWYUhwTDY2bm1NZmhLZFJMajNOX1lXbFNYVjdNT3JsVEhFMVMwR05zdHo0MDBYZVNfcjdaMEpCYTAyWl9MWVpWVk9RUFV4blFKYzZEUnVQR0FTa25MOHBuYUNMTFMyTFAxTlo4ZDMyT2hOZG0zRWc?oc=5",
-    "source": "aktien.news"
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUlaMWh1V0pLc0FRd3pFTzc5b1ZRVk9uLS1VejdZaXFsMzJISUFJd3RxbWJKOF9JVVJsWXVvNWhiYUN4MkJ5VGxvQjkwZGlJUzV6NDhRcWlMNEpUYXk3cC1iYl9kc1ctQUdIem9kWTZQZm1peG9JYjB4cV9IV2VrMGY3ZXlvV3dZXzNITHQ3WW9yQng4SFNsOWR3aUpVNjdCUE1LYVlwczY0ZUU?oc=5",
+    "source": "Goldesel.de"
    },
    {
-    "name": "TSMC",
-    "change": -2.2874545430524695,
+    "name": "Alphabet (Google)",
+    "change": -0.17246136066582096,
     "date": "2026-12-23T14:30:00.000Z",
-    "reason": "Chip‑Exportgesetz setzt die Aktie unter Druck",
+    "reason": "Kalifornien will Waymo zur Kasse bitten",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01QWFwd1NaRlV6SkxNcHNXUUQxdFJ4aXNRWWJmZmVLTzNMdDd2U2R2alIydDBvbFdjamtWYXloTm1pQkdWTlFESnF1N3prUGFxd0FlMjlWdjIzUEdxZTV4RVdPcmJlcFhCUDktX2ZjbEFMNGRuLWhuQg?oc=5",
-    "source": "FinanceFeeds"
-   },
-   {
-    "name": "Intel",
-    "change": -2.027028289652799,
-    "date": "2026-12-23T14:30:00.000Z",
-    "reason": "",
-    "headline": "",
-    "url": null,
-    "source": null
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFNVWVM1OEM4eWxfbnBGamswNUkwTUo1N3BMdHgxb0lpdkNwSkR2RmRlMGxMYmEwWlMwNDg0ZkthcEdZUjlKWklBcEJ6bTVCR1dUSUppbE1FX0lFUjkwLS1HSjNtekFjNDR3SWJPbkRYN2Q5SkNMV1BVb0tjMlk2XzJyRUJFMXJkTXNxSks1WjA4UQ?oc=5",
+    "source": "Finanztrends"
    }
   ]
  }

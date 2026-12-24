@@ -1,5 +1,5 @@
 {
- "time": "2026-12-23T21:58:18.858Z",
+ "time": "2026-12-24T10:02:45.114Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -9,20 +9,18 @@
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
   "https://rss.dw.com/xml/rss-de-all": 76,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-eco": 8,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 22,
+  "https://rss.dw.com/xml/rss-de-eco": 9,
   "https://www.heise.de/rss/heise-atom.xml": 150,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
+  "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 29,
-  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 39,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 58,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 86,
-  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": "HTTP 429"
+  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 54,
+  "https://news.google.com/rss/search?q=%22Meta%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 64,
+  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 90
  },
  "stocks": {
   "cnbc": "HTTP 404",
@@ -31,14 +29,13 @@
  "errors": [
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 40,
+ "cardsAdded": 10,
  "markets": {
   "daxListe": "Wikipedia",
-  "geladen": "140 von 140"
+  "geladen": "141 von 141"
  },
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7526
- },
- "marketsTime": "2026-12-24T02:55:19.094Z"
+ }
 }
