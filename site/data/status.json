@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T10:11:36.828Z",
+ "time": "2026-12-24T11:37:28.599Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,8 +8,8 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 76,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 22,
+  "https://rss.dw.com/xml/rss-de-all": 77,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 23,
   "https://rss.dw.com/xml/rss-de-eco": 9,
   "https://www.heise.de/rss/heise-atom.xml": 150,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
@@ -18,8 +18,8 @@
   "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 54,
-  "https://news.google.com/rss/search?q=%22Meta%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 64,
+  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 52,
+  "https://news.google.com/rss/search?q=%22Meta%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 63,
   "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 89
  },
  "stocks": {
@@ -29,7 +29,7 @@
  "errors": [
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 10,
+ "cardsAdded": 40,
  "markets": {
   "daxListe": "Wikipedia",
   "geladen": "144 von 144"

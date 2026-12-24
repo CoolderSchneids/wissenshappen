@@ -6798,5 +6798,325 @@
    "1972"
   ],
   "why": "Der Sketch erschien im März 1976 in der ersten Folge von Loriot."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Eishockey_in_Lettland",
+  "title": "Lettlands Eishockey‑Bevölkerung",
+  "text": "Nur 0,35 % der lettischen Bevölkerung spielt Eishockey, aber das Team steht bei den Weltmeisterschaften auf Platz 10."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Eishockey_in_Lettland",
+  "q": "Lettland hat mehr weibliche als männliche Eishockeyspieler.",
+  "c": false,
+  "why": "Es gibt etwa 7.000 männliche und nur 74 weibliche Spieler."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Nelkengew%C3%A4chse",
+  "title": "Nelkengewächse weltweit",
+  "text": "Die Familie der Nelkengewächse umfasst rund 2.200 Arten, die auf allen Kontinenten vorkommen."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Nelkengew%C3%A4chse",
+  "q": "Nelkengewächse besitzen ausschließlich gezackte Blätter.",
+  "c": false,
+  "why": "Ihre Blätter sind ganzrandig und gegenständig."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Zgorzelec",
+  "title": "Grenzstadt Zgorzelec",
+  "text": "Zgorzelec ist die viertgrößte Stadt der Oberlausitz und liegt direkt an der Lausitzer Neiße."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Zgorzelec",
+  "q": "Zgorzelec gehört zur polnischen Woiwodschaft Masowien.",
+  "c": false,
+  "why": "Es liegt in der Woiwodschaft Niederschlesien."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/T-80_(leichter_Panzer)",
+  "title": "Seltene T‑80‑Panzer",
+  "text": "Nur 75‑85 Exemplare des sowjetischen Leichtpanzers T‑80 wurden zwischen 1942 und 1943 gebaut."
+ },
+ {
+  "t": "tf",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/T-80_(leichter_Panzer)",
+  "q": "Der T‑80 war ein schwerer Panzer der Sowjetunion.",
+  "c": false,
+  "why": "Er war ein leichter Panzer des Zweiten Weltkriegs."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Gerokreuz",
+  "title": "Altes Gerokreuz",
+  "text": "Das 2,88 m hohe Gerokreuz aus dem 10. Jahrhundert ist eines der ältesten erhaltenen Großkruzifixe nördlich der Alpen."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Gerokreuz",
+  "q": "Das Gerokreuz zeigt Christus in heroischer, siegreicher Pose.",
+  "c": false,
+  "why": "Es stellt Christus leidend und menschlich dar, eine neue Ikonografie."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/%C3%96sterreich-Ungarn",
+  "title": "Lange Lebensdauer",
+  "text": "Die Doppelmonarchie Österreich-Ungarn bestand über 50 Jahre, von 1867 bis zum Ende des Ersten Weltkriegs 1918."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/%C3%96sterreich-Ungarn",
+  "q": "Österreich-Ungarn war eine konstitutionelle Monarchie mit einem gemeinsamen Parlament für beide Teile.",
+  "c": false,
+  "why": "Es gab getrennte Parlamente; nur der Ausgleich regelte die gemeinsame Außen‑ und Militärpolitik."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/L-Gulonolactonoxidase",
+  "title": "Fast überall vorhanden",
+  "text": "L‑Gulonolactonoxidase kommt bei fast allen Wirbeltieren und vielen wirbellosen Arten vor."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/L-Gulonolactonoxidase",
+  "q": "Welche wichtige Substanz wird durch L‑Gulonolactonoxidase hergestellt?",
+  "a": [
+   "Vitamin C",
+   "Insulin",
+   "Hämoglobin",
+   "Kollagen"
+  ],
+  "why": "Das Enzym katalysiert den letzten Schritt zur Synthese von Ascorbinsäure, also Vitamin C."
+ },
+ {
+  "t": "fact",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/N%C3%B6rdlinger_Ries",
+  "title": "Asteroideneinschlag",
+  "text": "Das Nördlinger Ries entstand vor etwa 14,6 Millionen Jahren durch den Einschlag eines Asteroiden."
+ },
+ {
+  "t": "tf",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/N%C3%B6rdlinger_Ries",
+  "q": "Das Ries wurde ursprünglich für einen Vulkan gehalten, weil es vulkanische Gesteine enthält.",
+  "c": true,
+  "why": "Die Präsenz von Suevit führte zu der falschen Annahme einer vulkanischen Herkunft, bis 1960 der Asteroideneinschlag nachgewiesen wurde."
+ },
+ {
+  "t": "fact",
+  "cat": "Biochemie",
+  "url": "https://de.wikipedia.org/wiki/Glykolyse",
+  "title": "Fast universell",
+  "text": "Glykolyse ist einer der wenigen Stoffwechselwege, die fast alle Lebewesen gemeinsam besitzen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biochemie",
+  "url": "https://de.wikipedia.org/wiki/Glykolyse",
+  "q": "Welcher Zucker wird in der Glykolyse zuerst abgebaut?",
+  "a": [
+   "Glucose",
+   "Fructose",
+   "Lactose",
+   "Maltose"
+  ],
+  "why": "Die Glykolyse beginnt mit dem Abbau von D‑Glucose, dem Traubenzucker."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Numerische_lineare_Algebra",
+  "title": "Allgegenwärtig in der Technik",
+  "text": "Numerische lineare Algebra liefert Algorithmen, die in allen Natur‑ und Ingenieurwissenschaften unverzichtbar sind."
+ },
+ {
+  "t": "tf",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Numerische_lineare_Algebra",
+  "q": "Numerische lineare Algebra beschäftigt sich ausschließlich mit exakten, analytischen Lösungen von Gleichungen.",
+  "c": false,
+  "why": "Sie entwickelt approximative Rechenverfahren für große Systeme, weil exakte Lösungen oft nicht praktikabel sind."
+ },
+ {
+  "t": "fact",
+  "cat": "Vögel",
+  "url": "https://de.wikipedia.org/wiki/Star_(Art)",
+  "title": "Weltweite Verbreitung",
+  "text": "Der Star ist dank vieler Einbürgerungen heute einer der häufigsten Vögel weltweit, nicht nur in Eurasien."
+ },
+ {
+  "t": "tf",
+  "cat": "Vögel",
+  "url": "https://de.wikipedia.org/wiki/Star_(Art)",
+  "q": "Im Niederdeutschen werden Stare \"Spreen\" genannt.",
+  "c": true,
+  "why": "So lautet die regionale Bezeichnung für den Star im Niederdeutschen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Wilhelm_II._(Bayern)",
+  "title": "Mehrere Titel",
+  "text": "Wilhelm II. trug gleichzeitig die Titel Graf von Hennegau, Graf von Holland und Herzog von Straubing-Holland."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Wilhelm_II._(Bayern)",
+  "q": "Wilhelm II. war der vierte Herzog von Straubing-Holland.",
+  "c": false,
+  "why": "Er war der dritte Herzog von Straubing-Holland."
+ },
+ {
+  "t": "fact",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Quart%C3%A4rforschung",
+  "title": "Kaltzeitwechsel",
+  "text": "Das Quartär ist durch abwechselnde Kaltzeiten mit großen Vergletscherungen und wärmere Interglaziale gekennzeichnet."
+ },
+ {
+  "t": "tf",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Quart%C3%A4rforschung",
+  "q": "Das aktuelle Interglazial heißt Holozän.",
+  "c": true,
+  "why": "Das gegenwärtige Interglazial wird Holozän genannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/There_Will_Be_Blood",
+  "title": "Lose Romanvorlage",
+  "text": "„There Will Be Blood“ basiert lose auf Upton Sinclairs 1927 erschienenen Roman „Oil!“."
+ },
+ {
+  "t": "tf",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/There_Will_Be_Blood",
+  "q": "Paul Thomas Anderson war sowohl Regisseur als auch Drehbuchautor des Films.",
+  "c": true,
+  "why": "Er führte Regie und schrieb das Drehbuch."
+ },
+ {
+  "t": "fact",
+  "cat": "Umweltrecht",
+  "url": "https://de.wikipedia.org/wiki/CRAMRA",
+  "title": "Nie in Kraft getreten",
+  "text": "Das 1988 in Wellington verabschiedete Antarktis-Abkommen CRAMRA ist nie in Kraft getreten."
+ },
+ {
+  "t": "tf",
+  "cat": "Umweltrecht",
+  "url": "https://de.wikipedia.org/wiki/CRAMRA",
+  "q": "CRAMRA hätte den Abbau von Ressourcen unter strengen Umweltauflagen erlaubt.",
+  "c": true,
+  "why": "Das war das Ziel des geplanten Abkommens."
+ },
+ {
+  "t": "fact",
+  "cat": "Informatik",
+  "url": "https://de.wikipedia.org/wiki/AVL-Baum",
+  "title": "Ältester balancierter Baum",
+  "text": "Der AVL‑Baum, 1962 vorgestellt, ist die älteste bekannte Datenstruktur für balancierte Bäume."
+ },
+ {
+  "t": "tf",
+  "cat": "Informatik",
+  "url": "https://de.wikipedia.org/wiki/AVL-Baum",
+  "q": "Der AVL‑Baum wurde nach sowjetischen Mathematikern benannt.",
+  "c": true,
+  "why": "Er trägt die Namen Adelson‑Welski und Landis, die ihn 1962 entwickelten."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_2008%2F09",
+  "title": "Unerwarteter Titelgewinn",
+  "text": "Red Bull Salzburg wurde bereits zwei Runden vor Saisonende 2008/09 Meister, obwohl sie im Vorjahr Vizemeister waren."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/%C3%96sterreichische_Fu%C3%9Fballmeisterschaft_2008%2F09",
+  "q": "Welches Team gewann die österreichische Bundesliga 2008/09?",
+  "a": [
+   "Red Bull Salzburg",
+   "SK Sturm Graz",
+   "SK Rapid Wien",
+   "FC Admira Wacker"
+  ],
+  "why": "Salzburg sicherte den Titel frühzeitig und holte damit den fünften Gesamtsieg."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Kitty_Hawk_(Schiff)",
+  "title": "Namensgeber des Trägers",
+  "text": "Die USS Kitty Hawk erhielt ihren Namen von der nordkarolinischen Stadt, wo die Wright‑Brüder 1903 flogen."
+ },
+ {
+  "t": "tf",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Kitty_Hawk_(Schiff)",
+  "q": "Die Kitty Hawk nahm am Golfkrieg 1990 aktiv teil.",
+  "c": false,
+  "why": "Im Golfkrieg 1990 befand sie sich in der Werft und kam nicht zum Einsatz."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Greeneville_(U-Boot)",
+  "title": "Tragisches Simulationsmanöver",
+  "text": "Beim simulierten Notauftauchen 2001 rammte die USS Greeneville das japanische Fischereischulschiff Ehime Maru."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Greeneville_(U-Boot)",
+  "q": "Wie viele Menschen starben bei der Kollision der USS Greeneville mit der Ehime Maru?",
+  "a": [
+   "9",
+   "0",
+   "3",
+   "12"
+  ],
+  "why": "Neun japanische Besatzungsmitglieder kamen bei dem Unfall ums Leben."
+ },
+ {
+  "t": "fact",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Beobachtende_Astronomie",
+  "title": "Spektrum der Beobachtung",
+  "text": "Die beobachtende Astronomie nutzt Strahlung von Radiowellen bis Gammastrahlen, um Himmelskörper zu untersuchen."
+ },
+ {
+  "t": "tf",
+  "cat": "Astronomie",
+  "url": "https://de.wikipedia.org/wiki/Beobachtende_Astronomie",
+  "q": "Die beobachtende Astronomie misst nur sichtbares Licht.",
+  "c": false,
+  "why": "Sie erfasst das gesamte elektromagnetische Spektrum, nicht nur das sichtbare Licht."
  }
 ]
