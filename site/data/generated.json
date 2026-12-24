@@ -7203,5 +7203,355 @@
   "q": "Der Tower of London liegt am Nordufer der Themse im Zentrum Londons.",
   "c": true,
   "why": "Der Komplex befindet sich am südöstlichen Ende der City of London, direkt am Nordufer der Themse."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Immunologie",
+  "title": "Immunologie überrascht",
+  "text": "Das Immunsystem erkennt nicht nur Bakterien, sondern auch Umweltgifte und biologische Toxine."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Immunologie",
+  "q": "Immunologie ist ausschließlich Teil der Medizin.",
+  "c": false,
+  "why": "Sie ist eine Teildisziplin der Biologie, nicht nur der Medizin."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Raufu%C3%9Fbussard",
+  "title": "Raufußbussard weltweit",
+  "text": "Der Raufußbussard kommt fast überall rund um den Nordpol vor, fehlt nur auf drei Inseln."
+ },
+ {
+  "t": "tf",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Raufu%C3%9Fbussard",
+  "q": "Der Raufußbussard ist in Südamerika heimisch.",
+  "c": false,
+  "why": "Er ist eine hochnordische Art, nicht südamerikanisch."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Twin_Peaks_%E2%80%93_Der_Film",
+  "title": "Twin Peaks Soundtrack",
+  "text": "Trotz schlechter Kritiken wurde der Soundtrack von Twin Peaks – Der Film in Europa besonders gelobt."
+ },
+ {
+  "t": "tf",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Twin_Peaks_%E2%80%93_Der_Film",
+  "q": "Twin Peaks – Der Film war ein finanzieller Erfolg.",
+  "c": false,
+  "why": "Der Film war ein finanzieller Misserfolg."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Niedernhausen",
+  "title": "Niedernhausens Lage",
+  "text": "Niedernhausen liegt im Naturpark Rhein-Taunus und grenzt direkt an die hessische Landeshauptstadt Wiesbaden."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Niedernhausen",
+  "q": "Niedernhausen hat über 50.000 Einwohner.",
+  "c": false,
+  "why": "Die Gemeinde hat knapp 15.000 Einwohner."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Central_London_Railway",
+  "title": "Twopenny Tube",
+  "text": "Die Central London Railway wurde wegen ihres einheitlichen Fahrpreises \"Twopenny Tube\" genannt."
+ },
+ {
+  "t": "tf",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Central_London_Railway",
+  "q": "Die Central London Railway war ursprünglich oberirdisch.",
+  "c": false,
+  "why": "Sie war überwiegend unterirdisch und bildete den Kern der heutigen Central Line."
+ },
+ {
+  "t": "fact",
+  "cat": "IT",
+  "url": "https://de.wikipedia.org/wiki/Computerwurm",
+  "title": "Selbstvermehrung ohne Anstecken",
+  "text": "Ein Computerwurm verbreitet sich eigenständig, ohne andere Dateien zu infizieren – im Gegensatz zu einem Virus, das Code in bestehende Programme einschleust."
+ },
+ {
+  "t": "tf",
+  "cat": "IT",
+  "url": "https://de.wikipedia.org/wiki/Computerwurm",
+  "q": "Ein Computerwurm benötigt immer eine Datei, um sich zu verbreiten.",
+  "c": false,
+  "why": "Würmer replizieren sich eigenständig, ohne fremde Dateien zu infizieren."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/SSV_Ettlingen",
+  "title": "Vereinsfusion 1973",
+  "text": "1973 wurden mehrere Ettlinger Sportvereine zu einem Großverein zusammengeführt, wodurch über 1700 Mitglieder in sieben Sportarten vereint wurden."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/SSV_Ettlingen",
+  "q": "Der SSV Ettlingen entstand 1847 als reiner Turnverein.",
+  "c": false,
+  "why": "Er entstand nach Aufhebung der Turnsperre, aber erst später entwickelte er sich zum Mehrspartensportverein."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Freistaat_Preu%C3%9Fen",
+  "title": "Preußen als Demokratie‑Bollwerk",
+  "text": "Während der Weimarer Republik galt Preußen als stabilstes Land und wurde von den Koalitionsparteien regiert, was es zum Bollwerk der Demokratie machte."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Freistaat_Preu%C3%9Fen",
+  "q": "Preußen wurde in der Weimarer Zeit von rechtsgerichteten Parteien dominiert.",
+  "c": false,
+  "why": "Es wurde überwiegend von SPD, DDP, Zentrum und zeitweise DVP regiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Begleitung_(Musik)",
+  "title": "Begleitung reicht von einfach bis opulent",
+  "text": "Musikalische Begleitung kann von simplen Akkorden bei Volksliedern bis zu komplexen Orchestersätzen in Opernarien reichen."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Begleitung_(Musik)",
+  "q": "Eine Begleitung ist ausschließlich rhythmisch, nicht harmonisch.",
+  "c": false,
+  "why": "Sie unterstützt sowohl harmonisch als auch rhythmisch die Melodie."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Portr%C3%A4t_eines_afrikanischen_Mannes",
+  "title": "Unbekannter afrikanischer Soldat",
+  "text": "Das Gemälde zeigt vermutlich einen afrikanischen Soldaten am Hof von Margarete von Österreich, obwohl seine Identität unklar bleibt."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Portr%C3%A4t_eines_afrikanischen_Mannes",
+  "q": "Das Bild ist seit 2005 im Besitz des Rijksmuseum Amsterdam.",
+  "c": true,
+  "why": "Seit 2005 befindet sich das Gemälde im Rijksmuseum."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hannibal_Bridge_(1869)",
+  "title": "Erste Missouri‑Flussbrücke",
+  "text": "Die Hannibal Bridge war 1869 die allererste Brücke über den Missouri River und ermöglichte den Eisenbahnausbau von Kansas City."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Hannibal_Bridge_(1869)",
+  "q": "Welcher Ingenieur leitete den Bau der ersten Missouri‑Flussbrücke?",
+  "a": [
+   "Octave Chanute",
+   "Gustav Eiffel",
+   "John Roebling",
+   "Isambard Kingdom Brunel"
+  ],
+  "why": "Octave Chanute war für den Bau der Hannibal Bridge verantwortlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Fr%C3%BChmittelalter",
+  "title": "Beginn des Frühmittelalters",
+  "text": "Das Frühmittelalter begann etwa zur Mitte des 6. Jahrhunderts, unmittelbar nach der Spätantike, und dauerte bis ca. 1050."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Fr%C3%BChmittelalter",
+  "q": "Welcher Zeitraum wird als Frühmittelalter bezeichnet?",
+  "a": [
+   "ca. 500‑1050",
+   "ca. 300‑500",
+   "ca. 1050‑1300",
+   "ca. 1300‑1500"
+  ],
+  "why": "Das Frühmittelalter umfasst etwa 500 bis 1050 n. Chr."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Alte_Kirche_(Sankt_Bartholom%C3%A4)",
+  "title": "Patron der Alten Kirche",
+  "text": "Die Alte Kirche in Sankt Bartholomä ist dem Apostel Bartholomäus geweiht, der dort als Schutzpatron gilt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Alte_Kirche_(Sankt_Bartholom%C3%A4)",
+  "q": "Um welches Jahr wurde die Alte Kirche in Sankt Bartholomä vermutlich erbaut?",
+  "a": [
+   "1200",
+   "1300",
+   "1400",
+   "1500"
+  ],
+  "why": "Baubeginn wird auf etwa das Jahr 1200 datiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Bewusstsein",
+  "title": "Mehr als nur Denken",
+  "text": "Bewusstsein umfasst nicht nur Denken, sondern auch Sinneseindrücke und emotionale Erlebnisse – ein komplexes Zusammenspiel."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Bewusstsein",
+  "q": "Welche drei Prozesse gehören zum Bewusstsein?",
+  "a": [
+   "Empfindung, Wahrnehmung, Erleben",
+   "Atmung, Kreislauf, Verdauung",
+   "Bewegung, Sprache, Schreiben",
+   "Schlaf, Träumen, Aufwachen"
+  ],
+  "why": "Empfindung, Wahrnehmung und Erleben bilden das Bewusstsein."
+ },
+ {
+  "t": "fact",
+  "cat": "Städtebau",
+  "url": "https://de.wikipedia.org/wiki/Newski-Prospekt",
+  "title": "Längste Prachtstraße Sankt Petersburgs",
+  "text": "Der Newski‑Prospekt erstreckt sich über 4,5 km und verbindet historisch die Admiralität mit dem Alexander‑Newski‑Kloster."
+ },
+ {
+  "t": "quiz",
+  "cat": "Städtebau",
+  "url": "https://de.wikipedia.org/wiki/Newski-Prospekt",
+  "q": "In welchem Zeitraum wurde der Newski‑Prospekt angelegt?",
+  "a": [
+   "1711‑1721",
+   "1700‑1710",
+   "1725‑1735",
+   "1740‑1750"
+  ],
+  "why": "Der Prospekt entstand zwischen 1711 und 1721."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Franziszeischer_Kataster",
+  "title": "Erster österreichischer Liegenschaftskataster",
+  "text": "Der Franziszeische Kataster war das allererste vollständige Grund- und Steuerkataster des Kaisertums Österreich, entstanden zwischen 1810 und 1870."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Franziszeischer_Kataster",
+  "q": "Nach welchem Kaiser wurde das erste österreichische Liegenschaftskataster benannt?",
+  "a": [
+   "Franz I.",
+   "Maria Theresa",
+   "Karl II.",
+   "Joseph II."
+  ],
+  "why": "Der Kataster trägt den Namen des ersten österreichischen Kaisers Franz I."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Ortrun_Enderlein",
+  "title": "Erste Olympiasiegerin im Rennrodeln",
+  "text": "Ortrun Enderlein gewann als erste Frau die Olympiamedaille im Rennrodeln, bevor die Disqualifikation für Aufsehen sorgte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Ortrun_Enderlein",
+  "q": "Für welchen Sport war Ortrun Enderlein die erste Olympiasiegerin?",
+  "a": [
+   "Rennrodeln",
+   "Eiskunstlauf",
+   "Skispringen",
+   "Biathlon"
+  ],
+  "why": "Enderlein gewann die Goldmedaille im Rennrodeln, dem ersten olympischen Erfolg ihrer Sportart."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Schabrackenhy%C3%A4ne",
+  "title": "Einziges Hyänenfell ohne Muster",
+  "text": "Die Schabrackenhyäne ist die einzige Hyänenart, deren Fell kaum Muster oder Streifen aufweist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Schabrackenhy%C3%A4ne",
+  "q": "Wie nennt man die Gruppe, in der Schabrackenhyänen leben?",
+  "a": [
+   "Clans",
+   "Rudel",
+   "Herden",
+   "Schwärme"
+  ],
+  "why": "Schabrackenhyänen bilden soziale Einheiten, die als „Clans“ bezeichnet werden."
+ },
+ {
+  "t": "fact",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Hutterer",
+  "title": "Hutterer sprechen eigenen Dialekt",
+  "text": "Die Hutterer erhalten bis heute das Hutterische, einen bairisch‑österreichischen Dialekt, als Muttersprache."
+ },
+ {
+  "t": "quiz",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Hutterer",
+  "q": "In welchen Ländern leben die meisten Hutterer heute?",
+  "a": [
+   "USA und Kanada",
+   "Deutschland und Österreich",
+   "Frankreich und Schweiz",
+   "Australien und Neuseeland"
+  ],
+  "why": "Die knapp 60 000 Hutterer leben fast ausschließlich in den Vereinigten Staaten und Kanada."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Armand-Jean_du_Plessis%2C_duc_de_Richelieu",
+  "title": "Richelieu als Machtzentrum Frankreichs",
+  "text": "Kardinal Richelieu war von 1624 bis 1642 de facto der mächtigste Politiker Frankreichs unter Ludwig XIII."
+ },
+ {
+  "t": "quiz",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Armand-Jean_du_Plessis%2C_duc_de_Richelieu",
+  "q": "Welcher Titel trug Richelieu neben Kardinal?",
+  "a": [
+   "Duc de Richelieu",
+   "Herzog von Burgund",
+   "Graf von Orléans",
+   "Fürst von Lyon"
+  ],
+  "why": "Neben seiner kirchlichen Würde war er auch Herzog (Duc) von Richelieu."
  }
 ]
