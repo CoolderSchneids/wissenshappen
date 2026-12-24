@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T10:02:45.114Z",
+ "time": "2026-12-24T10:11:36.828Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -20,7 +20,7 @@
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 54,
   "https://news.google.com/rss/search?q=%22Meta%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 64,
-  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 90
+  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 89
  },
  "stocks": {
   "cnbc": "HTTP 404",
@@ -32,7 +32,7 @@
  "cardsAdded": 10,
  "markets": {
   "daxListe": "Wikipedia",
-  "geladen": "141 von 141"
+  "geladen": "144 von 144"
  },
  "pool": {
   "themen": 111,

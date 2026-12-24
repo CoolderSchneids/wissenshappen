@@ -6698,5 +6698,105 @@
   "q": "Namibia erreichte 2003 den zweiten Platz im ICC Intercontinental Cup.",
   "c": false,
   "why": "Der zweite Platz im ICC Intercontinental Cup war 2007/08; 2003 nahm Namibia am Cricket World Cup teil."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Bahnhof_Lambrecht_(Pfalz)",
+  "title": "Drei Gleise an einem kleinen Bahnhof",
+  "text": "Der Bahnhof Lambrecht (Pfalz) verfügt über exakt drei Bahnsteiggleise – ungewöhnlich für einen Ort seiner Größe."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Bahnhof_Lambrecht_(Pfalz)",
+  "q": "In welcher Tarifzone liegt der Bahnhof Lambrecht?",
+  "a": [
+   "121",
+   "101",
+   "150",
+   "200"
+  ],
+  "why": "Der Bahnhof gehört zur Tarifzone 121 des VRN."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Italienische_Sch%C3%B6nschrecke",
+  "title": "Wärmeliebende Gefahr",
+  "text": "Die italienische Schönschrecke liebt Wärme so sehr, dass sie in Mitteleuropa stark bedroht ist, obwohl sie in Südeuropa häufig vorkommt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Italienische_Sch%C3%B6nschrecke",
+  "q": "Wie wird die italienische Schönschrecke in Südeuropa eingestuft?",
+  "a": [
+   "ungefährdet",
+   "stark bedroht",
+   "ausgestorben",
+   "kritisch"
+  ],
+  "why": "In Südeuropa gilt sie als Least Concern, also ungefährdet."
+ },
+ {
+  "t": "fact",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Raub_(Deutschland)",
+  "title": "Raub kombiniert zwei Delikte",
+  "text": "Der deutsche Tatbestand „Raub\" vereint Diebstahl und Nötigung in einem Gesetzesparagraphen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Raub_(Deutschland)",
+  "q": "Welcher Paragraph des StGB definiert Raub?",
+  "a": [
+   "§ 249",
+   "§ 200",
+   "§ 303",
+   "§ 150"
+  ],
+  "why": "Raub ist in § 249 StGB geregelt."
+ },
+ {
+  "t": "fact",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Franz_Exner",
+  "title": "Einflussreicher Kriminologe",
+  "text": "Franz Exner gehörte zu den führenden deutschsprachigen Kriminologen während der Weimarer Republik und des Nationalsozialismus."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Franz_Exner",
+  "q": "Welcher Fachbereich verband Franz Exner?",
+  "a": [
+   "Kriminologie",
+   "Botanik",
+   "Physik",
+   "Archäologie"
+  ],
+  "why": "Er war Kriminologe und Strafrechtler."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Studiointerview",
+  "title": "Loriots Sketch über Atemtechniken",
+  "text": "Im Sketch „Studiointerview“ demonstriert ein Wissenschaftler, dass er durch Atemtechniken seine Körperteile vergrößern kann."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Studiointerview",
+  "q": "In welchem Jahr wurde Loriots Sketch „Studiointerview“ erstmals ausgestrahlt?",
+  "a": [
+   "1976",
+   "1974",
+   "1980",
+   "1972"
+  ],
+  "why": "Der Sketch erschien im März 1976 in der ersten Folge von Loriot."
  }
 ]
