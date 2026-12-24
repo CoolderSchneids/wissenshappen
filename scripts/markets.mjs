@@ -2,7 +2,7 @@
 // Quellen: Yahoo Finance (Kurs, Veränderung), Zusammensetzung des DAX: Wikipedia.
 // Fehlt eine Quelle, bleibt der alte Stand stehen. Die Kurse sind je nach Börse bis zu 15 Minuten verzögert.
 
-import { USA, CHINA, DAX_CAPS, RANK_DATE } from './ranking.mjs';
+import { USA, CHINA, WELT, DAX_CAPS, RANK_DATE } from './ranking.mjs';
 const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const WIKI_UA = 'Wissenshappen/1.0 (https://github.com/CoolderSchneids/wissenshappen)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -71,7 +71,7 @@ const row = (s, n, q, usd) => ({ s, n, p: q.price, c: q.change == null ? null : 
 export async function buildMarkets(old, status) {
   const st = (status.markets = {});
   const members = await daxMembers(st);
-  const symbols = [...members, ...USA.map(x => x[0]), ...CHINA.map(x => x[0]), 'EUR=X'];
+  const symbols = [...new Set([...members, ...USA.map(x => x[0]), ...CHINA.map(x => x[0]), ...WELT.map(x => x[0]), 'EUR=X'])];
   const q = new Map();
   let blocked = false;
   for (const s of symbols) {
@@ -84,7 +84,7 @@ export async function buildMarkets(old, status) {
   const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' });
   // Basis: Börsenwert zum Stand RANK_DATE und Kurs zum Zeitpunkt der Übernahme. Daraus ergibt sich der Wert später als Börsenwert × Kurs / Basiskurs.
   const base = old?.capDate === RANK_DATE && old.base ? old.base : {};
-  const result = { updated: new Date().toISOString(), orderDate: today, capDate: RANK_DATE, fx: { EUR: eur }, base, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null };
+  const result = { updated: new Date().toISOString(), orderDate: today, capDate: RANK_DATE, fx: { EUR: eur }, base, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null, welt: old?.welt ?? null };
   const sameDay = old?.orderDate === today;
 
   // Reihenfolge und Börsenwert werden nur einmal pro Tag berechnet, Kurs und Veränderung laufen live weiter.
@@ -94,9 +94,10 @@ export async function buildMarkets(old, status) {
     for (const [s, n, bn] of items) {
       const x = q.get(s);
       if (!x || !fresh(x.time)) continue;
-      base[s] ??= { cap: bn, ref: x.price };
+      const bk = key === 'welt' ? 'w:' + s : s;
+      base[bk] ??= { cap: bn, ref: x.price };
       let usd = frozen.get(s);
-      if (usd == null && base[s].cap) usd = base[s].cap * 1e9 * (x.price / base[s].ref);
+      if (usd == null && base[bk].cap) usd = base[bk].cap * 1e9 * (x.price / base[bk].ref);
       const r = row(s, n, x, inEur ? null : usd);
       if (inEur) r.m = usd == null ? null : Math.round(usd * eur);
       rows.push(r);
@@ -108,6 +109,7 @@ export async function buildMarkets(old, status) {
   table('dax', members.map(s => [s, nameOf(DAX_POOL, s), DAX_CAPS[s] ?? null]), 30, true);
   table('usa', USA, 35, false);
   table('china', CHINA, 35, false);
+  table('welt', WELT, 15, false);
   return result;
 }
 const latest = rows => rows.map(r => r.t).filter(Boolean).sort().at(-1) ?? new Date().toISOString();

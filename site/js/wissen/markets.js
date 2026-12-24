@@ -4,8 +4,9 @@ import { openOverlay } from '../overlay.js';
 
 const VIEWS = [
   { id: 'dax', label: '🇩🇪 DAX', title: 'DAX-Unternehmen', hint: 'Alle 40 DAX-Unternehmen nach Börsenwert. Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live. Tipp auf eine Überschrift sortiert um.' },
-  { id: 'usa', label: '🇺🇸 USA 50', title: 'Größte US-Unternehmen', hint: 'Die 50 größten US-Unternehmen nach Börsenwert (in US-Dollar). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' },
-  { id: 'china', label: '🇨🇳 China 50', title: 'Größte chinesische Unternehmen', hint: 'Die 50 größten Unternehmen Chinas nach Börsenwert (in US-Dollar; Shanghai, Shenzhen, Hongkong, US-Notierungen). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' }
+  { id: 'usa', label: '🇺🇸 USA', title: 'Größte US-Unternehmen', hint: 'Die 50 größten US-Unternehmen nach Börsenwert (in US-Dollar). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' },
+  { id: 'china', label: '🇨🇳 China', title: 'Größte chinesische Unternehmen', hint: 'Die 50 größten Unternehmen Chinas nach Börsenwert (in US-Dollar; Shanghai, Shenzhen, Hongkong, US-Notierungen). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' },
+  { id: 'welt', label: '🌍 Welt', title: 'Größte Unternehmen der Welt', hint: 'Die 20 weltweit wertvollsten börsennotierten Unternehmen nach Börsenwert (in US-Dollar). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' }
 ];
 const de = (x, o) => new Intl.NumberFormat('de-DE', o).format(x);
 const money = (v, cur) => { try { return de(v, { style: 'currency', currency: cur, maximumFractionDigits: v >= 1000 ? 0 : 2 }); } catch { return `${de(v, { maximumFractionDigits: 2 })} ${cur}`; } };

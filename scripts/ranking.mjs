@@ -117,3 +117,27 @@ export const DAX_CAPS = Object.fromEntries(Object.entries({
   HEI: 32.51, HEN3: 37.51, HOT: 28.08, IFX: 68.63, MBG: 40.24, MRK: 72.06, MTX: 19.03, MUV2: 80.24, QIA: 10.5, RHM: 40.42,
   RWE: 50.43, SAP: 234.03, G24: 7.1, SIE: 215.9, ENR: 122.3, SHL: 55.09, SY1: 14.09, VOW3: 37.26, VNA: 16.26, ZAL: 6.96
 }).map(([k, v]) => [k + '.DE', v]));
+
+// Weltweit größte Unternehmen (Börsenwert in Mrd. US-Dollar), Stand 23.12.2026.
+export const WELT = t(`
+AAPL|Apple 🇺🇸|4966
+GOOG|Alphabet (Google) 🇺🇸|3494
+MSFT|Microsoft 🇺🇸|3398
+NVDA|NVIDIA 🇺🇸|3258
+AMZN|Amazon 🇺🇸|2931
+SPCX|SpaceX 🇺🇸|2134
+ANT|Anthropic 🇺🇸|2014
+AVGO|Broadcom 🇺🇸|1891
+META|Meta Platforms 🇺🇸|1862
+TSM|TSMC 🇹🇼|1786
+2222.SR|Saudi Aramco 🇸🇦|1695
+TSLA|Tesla 🇺🇸|1546
+BRK-B|Berkshire Hathaway 🇺🇸|1249
+LLY|Eli Lilly 🇺🇸|1182
+WMT|Walmart 🇺🇸|976
+005930.KS|Samsung 🇰🇷|879
+MU|Micron Technology 🇺🇸|864
+V|Visa 🇺🇸|822
+JPM|JPMorgan Chase 🇺🇸|818
+AMD|AMD 🇺🇸|785
+`);
