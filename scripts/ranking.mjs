@@ -109,3 +109,11 @@ NTES|NetEase|70
 600150.SS|China State Shipbuilding|41
 601211.SS|Guotai Junan Securities|40
 `);
+
+// DAX: Börsenwert in Mrd. US-Dollar zum Stand RANK_DATE (Airbus, Qiagen, Scout24 grob aus Kurs mal Aktienzahl geschätzt).
+export const DAX_CAPS = Object.fromEntries(Object.entries({
+  ADS: 29.55, AIR: 178, ALV: 192.95, BAS: 46.59, BAYN: 58.79, BEI: 17.28, BMW: 38.06, BNR: 8.5, CBK: 38.88, CON: 16.83,
+  DTG: 39.12, DBK: 59.56, DB1: 61.6, DTE: 150.06, DHL: 69.75, EOAN: 53.81, FRE: 31.48, FME: 11.17, G1A: 12.58, HNR1: 38.58,
+  HEI: 32.51, HEN3: 37.51, HOT: 28.08, IFX: 68.63, MBG: 40.24, MRK: 72.06, MTX: 19.03, MUV2: 80.24, QIA: 10.5, RHM: 40.42,
+  RWE: 50.43, SAP: 234.03, G24: 7.1, SIE: 215.9, ENR: 122.3, SHL: 55.09, SY1: 14.09, VOW3: 37.26, VNA: 16.26, ZAL: 6.96
+}).map(([k, v]) => [k + '.DE', v]));

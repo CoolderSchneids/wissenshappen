@@ -2,7 +2,7 @@
 // Quellen: Yahoo Finance (Kurs, Veränderung), Zusammensetzung des DAX: Wikipedia.
 // Fehlt eine Quelle, bleibt der alte Stand stehen. Die Kurse sind je nach Börse bis zu 15 Minuten verzögert.
 
-import { USA, CHINA, RANK_DATE } from './ranking.mjs';
+import { USA, CHINA, DAX_CAPS, RANK_DATE } from './ranking.mjs';
 const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 const WIKI_UA = 'Wissenshappen/1.0 (https://github.com/CoolderSchneids/wissenshappen)';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -71,7 +71,7 @@ const row = (s, n, q, usd) => ({ s, n, p: q.price, c: q.change == null ? null : 
 export async function buildMarkets(old, status) {
   const st = (status.markets = {});
   const members = await daxMembers(st);
-  const symbols = [...members, ...USA.map(x => x[0]), ...CHINA.map(x => x[0])];
+  const symbols = [...members, ...USA.map(x => x[0]), ...CHINA.map(x => x[0]), 'EUR=X'];
   const q = new Map();
   let blocked = false;
   for (const s of symbols) {
@@ -80,19 +80,34 @@ export async function buildMarkets(old, status) {
     await sleep(250);
   }
   st.geladen = `${q.size} von ${symbols.length}`;
-  const result = { updated: new Date().toISOString(), capDate: RANK_DATE, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null };
+  const eur = q.get('EUR=X')?.price ?? old?.fx?.EUR ?? 0.93; // Euro je US-Dollar
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Berlin' });
+  // Basis: Börsenwert zum Stand RANK_DATE und Kurs zum Zeitpunkt der Übernahme. Daraus ergibt sich der Wert später als Börsenwert × Kurs / Basiskurs.
+  const base = old?.capDate === RANK_DATE && old.base ? old.base : {};
+  const result = { updated: new Date().toISOString(), orderDate: today, capDate: RANK_DATE, fx: { EUR: eur }, base, dax: old?.dax ?? null, usa: old?.usa ?? null, china: old?.china ?? null };
+  const sameDay = old?.orderDate === today;
 
-  const daxRows = members.map(s => ({ s, q: q.get(s) })).filter(x => x.q && fresh(x.q.time)).map(x => row(x.s, nameOf(DAX_POOL, x.s), x.q, null));
-  daxRows.sort((a, b) => a.n.localeCompare(b.n, 'de'));
-  if (daxRows.length >= 30) result.dax = { asOf: latest(daxRows), rows: daxRows };
-  else st.dax = `nur ${daxRows.length} Kurse, alter Stand bleibt`;
-
-  for (const [key, list] of [['usa', USA], ['china', CHINA]]) {
-    // Reihenfolge und Börsenwert stammen aus der festen Liste, Kurs und Veränderung live.
-    const rows = list.filter(([s]) => q.has(s) && fresh(q.get(s).time)).map(([s, n, bn]) => row(s, n, q.get(s), bn * 1e9));
-    if (rows.length >= 35) result[key] = { asOf: latest(rows), rows };
-    else st[key] = `nur ${rows.length} von ${list.length} Kursen, alter Stand bleibt`;
+  // Reihenfolge und Börsenwert werden nur einmal pro Tag berechnet, Kurs und Veränderung laufen live weiter.
+  function table(key, items, min, inEur) {
+    const frozen = new Map(sameDay ? (old?.[key]?.rows ?? []).map(r => [r.s, r.usd ?? r.m]) : []);
+    const rows = [];
+    for (const [s, n, bn] of items) {
+      const x = q.get(s);
+      if (!x || !fresh(x.time)) continue;
+      base[s] ??= { cap: bn, ref: x.price };
+      let usd = frozen.get(s);
+      if (usd == null && base[s].cap) usd = base[s].cap * 1e9 * (x.price / base[s].ref);
+      const r = row(s, n, x, inEur ? null : usd);
+      if (inEur) r.m = usd == null ? null : Math.round(usd * eur);
+      rows.push(r);
+    }
+    rows.sort((a, b) => (b.usd ?? b.m ?? 0) - (a.usd ?? a.m ?? 0) || a.n.localeCompare(b.n, 'de'));
+    if (rows.length >= min) result[key] = { asOf: latest(rows), rows };
+    else st[key] = `nur ${rows.length} Kurse, alter Stand bleibt`;
   }
+  table('dax', members.map(s => [s, nameOf(DAX_POOL, s), DAX_CAPS[s] ?? null]), 30, true);
+  table('usa', USA, 35, false);
+  table('china', CHINA, 35, false);
   return result;
 }
 const latest = rows => rows.map(r => r.t).filter(Boolean).sort().at(-1) ?? new Date().toISOString();
