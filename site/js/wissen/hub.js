@@ -20,7 +20,6 @@ const SECTIONS = [
   { title: 'Wirtschaft', items: [
     { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen nach Börsenwert', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') },
     { icon: '🌍', name: 'Top 20 Welt', desc: 'Wertvollste Unternehmen der Welt', kw: 'welt weltweit aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia aramco tsmc', open: lazy('./markets.js', 'openMarkets', 'welt') },
-    { icon: '🌍', name: 'Top 20 weltweit', desc: 'Wertvollste Unternehmen der Welt', kw: 'welt weltweit global aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia aramco tsmc', open: lazy('./markets.js', 'openMarkets', 'welt') },
     { icon: '🇺🇸', name: 'Top 50 USA', desc: 'Größte US-Unternehmen mit Live-Kursen', kw: 'usa amerika aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia microsoft', open: lazy('./markets.js', 'openMarkets', 'usa') },
     { icon: '🇨🇳', name: 'Top 50 China', desc: 'Größte chinesische Unternehmen mit Live-Kursen', kw: 'china aktien börse unternehmen börsenwert marktkapitalisierung tencent alibaba byd', open: lazy('./markets.js', 'openMarkets', 'china') }
   ] },

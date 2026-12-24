@@ -109,7 +109,6 @@ export async function buildMarkets(old, status) {
   table('dax', members.map(s => [s, nameOf(DAX_POOL, s), DAX_CAPS[s] ?? null]), 30, true);
   table('usa', USA, 35, false);
   table('china', CHINA, 35, false);
-  table('welt', WORLD, 15, false);
   table('welt', WELT, 15, false);
   return result;
 }

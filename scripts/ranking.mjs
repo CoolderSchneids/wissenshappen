@@ -141,7 +141,3 @@ V|Visa 🇺🇸|822
 JPM|JPMorgan Chase 🇺🇸|818
 AMD|AMD 🇺🇸|785
 `);
-
-// Weltweit: die US-Liste plus Unternehmen anderer Länder (Börsenwert in Mrd. US-Dollar, gleicher Stand), davon die 20 größten.
-const EXTRA = [['TSM', 'TSMC (Taiwan)', 1786], ['2222.SR', 'Saudi Aramco', 1695], ['005930.KS', 'Samsung Electronics', 879], ['000660.KS', 'SK Hynix', 620]];
-export const WORLD = [...USA, ...EXTRA].sort((a, b) => b[2] - a[2]).slice(0, 20);
