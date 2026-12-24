@@ -7118,5 +7118,90 @@
   "q": "Die beobachtende Astronomie misst nur sichtbares Licht.",
   "c": false,
   "why": "Sie erfasst das gesamte elektromagnetische Spektrum, nicht nur das sichtbare Licht."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Foto_vom_Torhaus_Auschwitz-Birkenau",
+  "title": "Letztes Bild vom Torhaus",
+  "text": "Das Schwarzweiß‑Foto vom Torhaus Auschwitz‑Birkenau wurde erst 1945 von Stanisław Mucha nach der Befreiung aufgenommen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Foto_vom_Torhaus_Auschwitz-Birkenau",
+  "q": "Das Foto zeigt das Eingangsgebäude und die Gleisanlage des Lagers.",
+  "c": true,
+  "why": "Die Aufnahme umfasst das Torhaus und die von dort ausgehende Gleisanlage."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Effet_de_neige_%C3%A0_Petit-Montrouge",
+  "title": "Manets Winterbild",
+  "text": "Manet malte 1870 das seltene Landschaftsgemälde „Effet de neige à Petit‑Montrouge“ während der Belagerung von Paris."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Effet_de_neige_%C3%A0_Petit-Montrouge",
+  "q": "Welcher Künstler schuf das winterliche Bild von Petit‑Montrouge?",
+  "a": [
+   "Édouard Manet",
+   "Claude Monet",
+   "Vincent van Gogh",
+   "Pablo Picasso"
+  ],
+  "why": "Manet war 1870 als Nationalgardist im Deutsch‑Französischen Krieg tätig und malte das Werk."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Ammen-Dornfinger",
+  "title": "Spinne des Jahres 2023",
+  "text": "Der Ammen‑Dornfinger, eine seltene europäische Spinne, wurde 2023 zur Spinne des Jahres gekürt."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Ammen-Dornfinger",
+  "q": "Weibliche Ammen‑Dornfinger bauen im Hochsommer bis zu hühnereigroße Gespinste für ihre Eier.",
+  "c": true,
+  "why": "Die auffälligen Gespinste dienen als Eikokon für die schlüpfenden Jungspinnen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Herzogtum_Braunschweig-L%C3%BCneburg",
+  "title": "Erste Teilung 1269",
+  "text": "Das Herzogtum Braunschweig‑Lüneburg wurde 1269 erstmals zwischen den Brüdern Albrecht und Johann geteilt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Herzogtum_Braunschweig-L%C3%BCneburg",
+  "q": "Welcher Herrscher erhielt das neu gegründete Herzogtum 1235?",
+  "a": [
+   "Otto das Kind",
+   "Karl V",
+   "Friedrich I Barbarossa",
+   "Heinrich VII"
+  ],
+  "why": "Auf dem Mainzer Hoftag 1235 wurde Otto das Kind mit dem Herzogtum belehnt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Tower_of_London",
+  "title": "Vielseitiger Turm",
+  "text": "Der Tower of London diente über Jahrhunderte als Residenz, Gefängnis, Zoo, Münzstätte und Hinrichtungsort."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Tower_of_London",
+  "q": "Der Tower of London liegt am Nordufer der Themse im Zentrum Londons.",
+  "c": true,
+  "why": "Der Komplex befindet sich am südöstlichen Ende der City of London, direkt am Nordufer der Themse."
  }
 ]

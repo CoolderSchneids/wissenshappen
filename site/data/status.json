@@ -1,5 +1,5 @@
 {
- "time": "2026-12-24T11:37:28.599Z",
+ "time": "2026-12-24T15:07:41.546Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,19 +8,20 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 77,
+  "https://rss.dw.com/xml/rss-de-all": 78,
   "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 23,
-  "https://rss.dw.com/xml/rss-de-eco": 9,
+  "https://rss.dw.com/xml/rss-de-eco": 8,
   "https://www.heise.de/rss/heise-atom.xml": 150,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
   "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100,
-  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 52,
-  "https://news.google.com/rss/search?q=%22Meta%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 63,
-  "https://news.google.com/rss/search?q=%22Alphabet%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 89
+  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 34,
+  "https://news.google.com/rss/search?q=%22Mercedes-Benz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 65,
+  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 81,
+  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 43,
+  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 55
  },
  "stocks": {
   "cnbc": "HTTP 404",
@@ -29,7 +30,7 @@
  "errors": [
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 40,
+ "cardsAdded": 10,
  "markets": {
   "daxListe": "Wikipedia",
   "geladen": "144 von 144"

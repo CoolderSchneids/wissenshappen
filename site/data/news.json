@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:37:28.599Z",
+ "updated": "2026-12-24T15:07:41.546Z",
  "ai": true,
  "sections": [
   {
@@ -7,20 +7,20 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Richterbund kritisiert Justizminister",
-     "text": "Der neue Justizminister der AfD in Sachsen-Anhalt, Brämer, hat laut MDR einen verurteilten Straftäter als Büroleiter eingestellt, was der Richterbund als Alarmsignal bezeichnet und mögliche Schritte der Bundesregierung fordert.",
+     "title": "Richterbund kritisiert Personalie von AfD-Justizminister",
+     "text": "Der neue sachsen-anhaltische Justizminister Brämer von der AfD hat einen verurteilten Straftäter als Büroleiter eingestellt, was der Richterbund als Alarmsignal bezeichnet.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Zunahme von Angriffen auf Bahn‑Mitarbeiter",
-     "text": "Neue Zahlen der Deutschen Bahn zeigen, dass bis Oktober mehr Angriffe auf Beschäftigte verzeichnet wurden als im Vorjahreszeitraum, nachdem im Februar ein Zugbegleiter gewaltsam getötet wurde.",
+     "text": "Neue Zahlen der Deutschen Bahn zeigen, dass bis Oktober mehr Angriffe auf Beschäftigte verzeichnet wurden als im Vorjahreszeitraum.",
      "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Weniger Grenzkontrollen ab Januar",
-     "text": "Ab dem 1. Januar sollen an deutschen Grenzen feste Kontrollen reduziert und stattdessen mobile Fahndungen verstärkt werden, ein Kurswechsel, der in Polen positiv aufgenommen wird.",
+     "title": "Weniger Kontrollen an deutschen Grenzen ab Januar",
+     "text": "Ab dem 1. Januar sollen feste Grenzkontrollen reduziert und stattdessen mobile Fahndungen verstärkt werden.",
      "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
      "source": "tagesschau"
     }
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "EU‑Staatschefs fordern längere Waffenruhe",
-     "text": "Mehrere EU‑Staatschefs, darunter Kanzler Merz, halten die zweitägige Waffenruhe in der Ukraine für zu kurz und fordern eine Unterbrechung der Kämpfe von mindestens zwei Wochen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+     "title": "Waffenruhe im Ukraine‑Krieg weitgehend eingehalten",
+     "text": "Die zwischen Russland und der Ukraine vereinbarte Waffenruhe wird größtenteils befolgt, obwohl beide Seiten Verstöße melden.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
      "source": "tagesschau"
     },
     {
-     "title": "Russische Raketeneinschläge vor Weihnachtswaffenruhe",
-     "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland massive Angriffe auf die Ukraine durchgeführt, bei denen in Saporischschja mindestens neun und in Kiew fünf Menschen starben und teilweise Stromausfälle entstanden.",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "title": "EU‑Staatschefs fordern längere Waffenruhe in der Ukraine",
+     "text": "Mehrere EU‑Regierungschefs, darunter Kanzler Merz, halten die zweitägige Feuerpause für zu kurz und verlangen eine Ausdehnung auf mindestens zwei Wochen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,14 +49,14 @@
    "title": "USA",
    "items": [
     {
-     "title": "Unwetter erschweren Weihnachtsreisen",
-     "text": "Starke Schneestürme und Unwetter führen in den USA kurz vor Weihnachten zu gestrichenen Flügen und gesperrten Straßen; in New Jersey wurde Notstand ausgerufen und die Bevölkerung aufgefordert, zu Hause zu bleiben.",
+     "title": "Unwetter erschweren Reisen zu Weihnachten in den USA",
+     "text": "Starke Schneestürme und Unwetter führen zu Flugausfällen und gesperrten Straßen; in New Jersey wurde Notstand ausgerufen.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "USA und China verlängern Handelsfrieden",
-     "text": "Die USA und China haben die Pause im Zoll‑ und Handelsstreit bis zum 10. Juli des kommenden Jahres verlängert, nachdem US‑Präsident Trump die Verlängerung angekündigt hatte.",
+     "title": "USA und China verlängern Pause im Zollstreit",
+     "text": "Beide Länder haben die aktuelle Unterbrechung des Handelsstreits bis zum 10. Juli des kommenden Jahres verlängert.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
      "source": "tagesschau"
     }
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Weihnachten in Nazareth",
-     "text": "In Nazareth wird trotz dreijährigem Krieg stille Weihnachten gefeiert, wobei weihnachtliche Klänge die Menschen über Sorgen, Religion und Unsicherheit hinweg zusammenbringen.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
+     "title": "Weihnachten in Bethlehem wieder gefeiert",
+     "text": "Nach mehreren Kriegsjahren wird in Bethlehem erneut Weihnachten gefeiert, wobei die christlichen Gemeinden weiter schrumpfen.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Christen in Syrien fühlen sich bedroht",
-     "text": "Die Zahl der Christen in Syrien schrumpft, und viele Gläubige berichten, dass sie die Weihnachtszeit nicht genießen können, weil sie sich weiterhin unsicher fühlen.",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+     "title": "Weihnachten in Nazareth – zwischen Flucht und Hoffnung",
+     "text": "Trotz der Spuren des Krieges bringen weihnachtliche Klänge die Menschen in Nazareth zusammen und vermitteln Hoffnung.",
+     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "USA‑China‑Handelsstreit pausiert weiter",
-     "text": "Die USA und China haben die Pause im Zollstreit um sechs Monate verlängert, nachdem der Konflikt im April 2025 eskaliert war.",
-     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Forderungen nach Ausweitung der Waffenruhe im Ukraine‑Krieg",
+     "text": "Politische Führer, darunter Kanzler Merz, drängen auf eine Verlängerung der kurzen Feuerpausen über die Weihnachtszeit hinaus.",
+     "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Steinmeier betont Stärke der Demokratie",
-     "text": "In seiner letzten Weihnachtsansprache hebt Bundespräsident Steinmeier hervor, dass Hass und Wut das gesellschaftliche Klima vergiften, die Demokratie jedoch stärker sei, als manche glauben.",
-     "url": "https://www.dw.com/de/steinmeier-demokratie-ist-stärker-als-manche-glauben/a-80286670?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
+     "text": "Der Handelsstreit zwischen den beiden größten Volkswirtschaften wird um ein halbes Jahr bis Juli 2027 ausgesetzt.",
+     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Spritpreisdeckel und mögliche Folgen",
-     "text": "Die Wirtschaftsweise Schnitzer erwartet einen kräftigen Anstieg der Spritpreise, weil der aktuelle Preisdeckel im nächsten Jahr durch einen \"Tankrabatt\" und die 12‑Uhr‑Regel ersetzt wird. Er bezweifelt, dass diese Maßnahmen den gewünschten Effekt erzielen.",
-     "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
+     "title": "Spritpreisdeckel und Tankrabatt",
+     "text": "Die Wirtschaftsweise Schnitzer erwartet einen kräftigen Anstieg der Spritpreise, weil der aktuelle Preisdeckel im nächsten Jahr durch den \"Tankrabatt\" und die 12‑Uhr‑Regel ersetzt wird.",
+     "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Rekord‑Dividenden im DAX",
-     "text": "Laut DekaBank könnten die DAX‑Unternehmen im kommenden Jahr rund 58,4 Milliarden Euro an Dividenden ausschütten – ein Rekord. Die Allianz wird voraussichtlich die höchste Ausschüttung erhalten.",
-     "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
+     "text": "Laut DekaBank könnten die DAX‑Unternehmen im kommenden Jahr rund 58,4 Milliarden Euro an Dividenden ausschütten, ein Rekord, wobei die Allianz Spitzenreiter bleibt.",
+     "url": "https://www.tagesschau.de/video/video-1706374.html",
      "source": "tagesschau"
     },
     {
      "title": "Leichte Entspannung der Ölpreise",
-     "text": "Nach fünf Tagen steigender Ölpreise auf dem Weltmarkt haben sich die Preise zuletzt leicht entspannt, was vor Weihnachten Autofahrern zugutekommt. Der Aktienmarkt reagierte ebenfalls positiv.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+     "text": "Nach fünf Tagen steigender Ölpreise auf dem Weltmarkt haben sich die Preise leicht entspannt, was vor Weihnachten Autofahrern und dem Aktienmarkt zugutekommt.",
+     "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Wohnimmobilienpreise leicht rückläufig",
-     "text": "Im dritten Quartal sind die Preise für Häuser und Wohnungen im Vergleich zum Vorjahr leicht gesunken, besonders in den Metropolen, während sie auf dem Land teilweise gestiegen sind.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
+     "text": "Das Statistische Bundesamt berichtet, dass die Preise für Häuser und Wohnungen im dritten Quartal im Vergleich zum Vorjahr leicht gesunken sind, besonders in den Metropolen.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Tesla‑Fahrassistenz TAD zugelassen",
-     "text": "Tesla‑E‑Autos dürfen ab sofort mit dem Fahr‑Assistenz‑System TAD auf deutschen Straßen fahren, das als Vorstufe zum autonomen Fahren gilt. Deutsche Autobauer haben bereits weiter entwickelte Systeme im Einsatz.",
-     "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+     "text": "Tesla‑E‑Autos dürfen ab sofort mit dem Fahr‑Assistenz‑System TAD auf deutschen Straßen fahren, ein Schritt in Richtung autonomes Fahren.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Trump‑Kryptoprojekte verlieren Marktwert",
-     "text": "Die Krypto‑Projekte der Trumps haben innerhalb kurzer Zeit 8,5 Milliarden US‑Dollar an Marktwert eingebüßt, während ihr privates Vermögen unberührt blieb.",
-     "url": "https://www.golem.de/news/marktwert-stark-gesunken-trump-kryptoprojekte-verlieren-8-5-milliarden-us-dollar-2612-216719.html",
+     "title": "OpenAI fordert US‑Behörde für KI‑Regulierung",
+     "text": "OpenAI verlangt die Einrichtung einer US‑Behörde, die Grenzen für KI‑Entwickler setzt, um unkontrollierbare KI zu verhindern.",
+     "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Anthropic: Programmieren wird bald schneller als Planen",
+     "text": "Boris Cherny von Anthropic prognostiziert, dass das eigentliche Programmieren künftig weniger Zeit beansprucht als die Frage, was überhaupt gebaut werden soll.",
+     "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html",
      "source": "Golem"
     },
     {
-     "title": "Starlink‑Drosselung im Ukraine‑Krieg",
-     "text": "SpaceX erklärte, dass kommerzielle Starlink‑Terminals fälschlicherweise zur Steuerung von Drohnen eingesetzt wurden, was zu einer Drosselung im Kriegsgebiet führte.",
-     "url": "https://www.golem.de/news/satelliteninternet-im-ukraine-krieg-spacex-erklaert-starlink-drosselung-mit-drohnennutzung-2612-216718.html",
-     "source": "Golem"
+     "title": "Niederlande verbieten Verkauf von Meta‑Brillen",
+     "text": "Ein Amsterdamer Gericht stoppt wegen schwerer DSGVO‑Verstöße den Verkauf von Meta‑Smart‑Brillen und das Verarbeiten von Bilddaten.",
+     "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Finnische Luftwaffe schießt Objekt ab",
-     "text": "Die finnische Luftwaffe hat ein mutmaßlich aus Russland kommendes Flugobjekt über ihrem Hoheitsgebiet abgeschossen.",
-     "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html",
-     "source": "Golem"
-    },
-    {
-     "title": "China erwägt Exportstopp für Seltene Erden",
-     "text": "Als Reaktion auf US‑Beschränkungen bei KI‑Chips diskutiert China strengere Exportkontrollen bis hin zu einem vollständigen Verbot des Exports seltener Erden.",
-     "url": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html",
+     "title": "Berlin testet Robotaxis",
+     "text": "In Berlin sollen autonome Fahrzeuge als Testfeld eingesetzt werden, zunächst werden dafür die Straßen kartiert.",
+     "url": "https://www.golem.de/news/verkehr-berlin-wird-testfeld-fuer-robotaxis-2612-216712.html",
      "source": "Golem"
     }
    ]
@@ -169,22 +169,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "490 Gravitationswellensignale entdeckt",
-     "text": "Zwischen 2015 und 2026 haben die LIGO‑, Virgo‑ und KAGRA‑Detektoren zusammen 490 Gravitationswellensignale registriert.",
-     "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
-     "source": "Spektrum"
-    },
-    {
-     "title": "Hinweise auf Population‑III‑Sterne",
-     "text": "Beobachtungen mit dem James‑Webb‑Teleskop liefern starke Indizien für die Existenz von Population‑III‑Sternen in einer Gasregion nahe der Galaxie GN‑z11.",
+     "title": "Hinweise auf Population‑III‑Sterne mit JWST",
+     "text": "Beobachtungen des James‑Webb‑Teleskops liefern starke Hinweise auf Population‑III‑Sterne in einer Gasregion nahe der Galaxie GN‑z11.",
      "url": "https://www.spektrum.de/news/die-ersten-sterne-direkte-hinweise-auf-population-iii-sterne-gefunden/2359806",
      "source": "Spektrum"
     },
     {
-     "title": "Kontroverse um Anthropic‑Mathematiker",
-     "text": "Der Mathematiker Levent Alpöge löste mit KI‑generierten Beweisen eine Debatte aus, die zu einem Boykottaufruf von Fachkollegen führte.",
-     "url": "https://www.spektrum.de/news/alpoege-knackt-jahrhundertprobleme-mathematiker-boykottieren-ihn/2360002",
+     "title": "490 Gravitationswellensignale entdeckt",
+     "text": "Zwischen 2015 und 2026 wurden mit LIGO, Virgo und KAGRA insgesamt 490 Gravitationswellensignale registriert.",
+     "url": "https://www.spektrum.de/news/zaehler-fuer-gravitationswellen-steht-auf-490/2360081",
      "source": "Spektrum"
+    },
+    {
+     "title": "Klimaresistenter Hopfen verändert Biergeschmack",
+     "text": "Durch die Erderwärmung werden hopfenresistente Neuzüchtungen entwickelt, was für Brauereien eine Umstellung bedeutet und potenziell den Biergeschmack beeinflusst.",
+     "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+     "source": "tagesschau"
     }
    ]
   }
@@ -199,17 +199,17 @@
    {
     "name": "Euro Stoxx 50",
     "change": 0,
-    "date": "2026-12-24T11:25:15.000Z"
+    "date": "2026-12-24T14:55:30.000Z"
    },
    {
     "name": "S&P 500",
-    "change": 0.8249459029170181,
-    "date": "2026-12-23T14:30:00.000Z"
+    "change": 0.6414645711133815,
+    "date": "2026-12-24T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": 1.143541146439353,
-    "date": "2026-12-23T14:30:00.000Z"
+    "change": 0.7859098850175661,
+    "date": "2026-12-24T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
@@ -219,19 +219,10 @@
   ],
   "movers": [
    {
-    "name": "Nvidia",
-    "change": 4.357819018742082,
-    "date": "2026-12-23T14:30:00.000Z",
-    "reason": "",
-    "headline": "Magnificent Seven vor dem Reality-Check 2027: Welche US-Tech-Riesen noch Kaufkurse bieten - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDc2w4RWR0bTBFRGNGZW9lOXZSZUk2SUg4Y1JkRE9RTG9FcTkxQ2g2SnV2RXphWm5XYkNBc0h2bTF2TUR0dTlYNjdUWkNkcnBxTkQtZXF6cC1jcU0xZ1JqV1daRmFjVmZ5NFp1WnJ0TEw?oc=5",
-    "source": "AktienCheck.de"
-   },
-   {
     "name": "Rheinmetall",
     "change": 3.5552748483629104,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "Berlin hat Rüstungsaufträge im Wert von 11 Mrd. € vergeben",
+    "reason": "Der Kursanstieg wird durch den Auftrag Berlins über 11 Mrd. € für Rüstungsprodukte erklärt.",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IZHliTDFMZUlaSGJyTFhweTI4Y2xrU2N4SnNqVkh3eDNGelYtMlFXVkVfZUI2SnJqWV90VHRRVGpENVBnYUNPOU1OT19NZWFSSkZJYXhLLVh1cnJBb1kwOGwtY2FyRGE5a29RWU5kSGItS3EwaU5RNlR3?oc=5",
     "source": "AktienCheck.de"
@@ -240,36 +231,54 @@
     "name": "Siemens Energy",
     "change": 3.119818752718717,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "Der globale Energiehunger führt zu einem Rekordjahr für Siemens Energy",
+    "reason": "Der Kursanstieg wird durch den globalen Energiehunger, der ein Rekordjahr für Siemens Energy bedeutet, erklärt.",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdk5OdEZ3LTZrRmF4VG1KbjJmMTlHdEtqTmtHX0dTYWF4Sm83X3FDZXBrY2dlTVVVR2FMSjhOS2oyd0Y4dFd4TzlFWlh0UXRkYkg1RllDN0Y2WUJ5TGxTemZYMTJQV3RGZGZQbjhIeEFtVVlTT3FOaWoyWkVRR3ZudFN0ZV9tZ3hrSS1QMGZaRExaaGdMUDlXalU3a1VROW5aWVRfaXZLYWtPUk5tdm1SXzhEbm5BWTgzRHNHMHI0YjVJZVBiWVVXRERPd2N4bnVTSU1iWnBvLW9jNGlS?oc=5",
     "source": "Investor-Verlag"
    },
    {
-    "name": "Broadcom",
-    "change": 2.753635879017513,
-    "date": "2026-12-23T14:30:00.000Z",
-    "reason": "Burry erhöht seine Beteiligung an Broadcom",
+    "name": "BMW",
+    "change": 2.2838524360576207,
+    "date": "2026-12-23T08:00:00.000Z",
+    "reason": "",
+    "headline": "Noch viel Holz zu Schnitzen - wallstreetONLINE",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sQjYzR3RpSnJ3R2dnM1pyd3V4YTNqSnI3aFRFbEdBdVVvd0p2Sl9za2lRX19xc3lrRVh1V2hjbllQX3h1bDJfdjhYTVJTT1RRemJBLWFrWkpoTTN6NmV1NjIzdjVQVmFJb2JUdkdBTHpRU3hXY1lfYTRn?oc=5",
+    "source": "wallstreetONLINE"
+   },
+   {
+    "name": "Mercedes-Benz",
+    "change": 1.9607827799977162,
+    "date": "2026-12-23T08:00:00.000Z",
+    "reason": "",
+    "headline": "Mercedes-Aktie: Källenius erwartet neues EU-Regelpaket - AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRlI2T3NONGpaR1VHS3I2YncxRWRoOGFSbXhNVkhyVk5OeVFMeVpLTTJVWWd0R1FRZWd2eHRORmo5TmQ5d2I0amNjcThCWlF5SjlHdHNsUXBDU3hlRXBpSTMzeTlRZEgtN2N6aFVCaGlyTm5NNzZDWmMwMzZmZFpibnJuMGlITmZhbm5ndkpfUi1sWVRCSU85Z05FVkxsczNEN2RUaUNjeUl3MkdWM1VMdTVIWTM3T2RE?oc=5",
+    "source": "AD HOC NEWS"
+   },
+   {
+    "name": "ASML",
+    "change": -0.35677358278300986,
+    "date": "2026-12-24T14:30:00.000Z",
+    "reason": "Der Kursrückgang wird durch die Export‑Zollpause, die den Export von ASML-Produkten behindert, erklärt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ0tERUdOSnZWS1RnVUlsdmJCRWpOdlJFT3MtaXBKWjNWVUtfLU9EOERta1ZrZ1VObEItTkdvc09Qbi1xM2JFWVZxVFZjUEdFa0E0UDNRNkZKaEhKQTA0XzZIZjBQWUk2T0Jqc29tQV9SZmpGSW5FaG9yQVB2Q2NUY0lzOTRHV3pmUGFj?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZlpUQUdiRENnNGFEUVNjNkdtQXI5S0kzQkI5SFoyWFJDS0U1ak5KMUVRcEtteTJiZWdwMF9Pc3pwRWZMcFBhNUNIZDBmYXF6ZHkwYXh3ZHpEZWxmeXpnYWZzekVqTjhOR0o3eVV0dWE3RTVEUDhVR1RqQk5jbnBaVUw0Q2o5allYOTNuRmJWNGF2WTBHTUtpeQ?oc=5",
+    "source": "Finanztrends"
+   },
+   {
+    "name": "Intel",
+    "change": -0.1896562247440725,
+    "date": "2026-12-24T14:30:00.000Z",
+    "reason": "Der Kursrückgang wird durch die Aussage, dass Chinas Kunden mehr verlangen, als Intel liefern kann, erklärt.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM002ODR2SGJ5QWIzVXVxMkQxLVF5OGh1YVo5VjluVzVaek00a241OHdfcTR1WVI5MDJ3eW10MGNwVEhYWjJoWVZWeV9RZGloREUwMUVWNzBNOHIwTlZQOGs2MGstcHhLNlpTY3NNUFMwaDI2a3VOYWJLUS1tQi1qUzlKTWN3SFg5QXUxS0pRTTBLTDFrYWtGejk5UGR6WGx5WElNS2lXcV9Rdm5GYXdz?oc=5",
     "source": "Börse Express"
    },
    {
-    "name": "Meta",
-    "change": -0.248621301957197,
-    "date": "2026-12-23T14:30:00.000Z",
-    "reason": "Ein niederländisches Gericht verbietet den Verkauf der Smart Glasses von Meta",
+    "name": "Broadcom",
+    "change": -0.12010020670094601,
+    "date": "2026-12-24T14:30:00.000Z",
+    "reason": "Der Kursrückgang wird durch die Klage aus Virginia, die Broadcom betrifft, erklärt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1FDV0w4QlFOcm80SjZrWmxEU1BzcHdXbVpSYlVuay1rZmlvRmRVaFgwejVnU3Fac3hvY1cwVE5zZFRMM0tTeGtsSENtVmhveUZXTHE1Zmp4WU8yY19qQ1dUVnJtdEVnOUhPOVE2eDVNVmwta09fMlZPRi1HNHRsT1VpbWxBZ3NJTGRjcUotYWo0dmV1aC1KU1lNZTlQbjhCdlNaZ3pRYnFiOXczSXFuVjQ5ekIzZw?oc=5",
-    "source": "Goldesel.de"
-   },
-   {
-    "name": "Alphabet (Google)",
-    "change": -0.17246136066582096,
-    "date": "2026-12-23T14:30:00.000Z",
-    "reason": "Kalifornien plant, Waymo finanziell zu belasten",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbFNVWVM1OEM4eWxfbnBGamswNUkwTUo1N3BMdHgxb0lpdkNwSkR2RmRlMGxMYmEwWlMwNDg0ZkthcEdZUjlKWklBcEJ6bTVCR1dUSUppbE1FX0lFUjkwLS1HSjNtekFjNDR3SWJPbkRYN2Q5SkNMV1BVb0tjMlk2XzJyRUJFMXJkTXNxSks1WjA4UQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSE56b081aVBFTjhHV3ZKcEtNVU53TWdsYm91MEprVEVuZjRQdWFBcWoxOXdubU9WM0tiYWFfbllQLUQ4YTB4Zjh0cTdBWjZKcmwzWHI5cV9QbXVTdEVKS0xLUG84Zy1ScVJYaktDanJseHctWUlWdTN4cmRBT2lnQVBEUUl5b1pyb1Yw?oc=5",
     "source": "Finanztrends"
    }
   ]
