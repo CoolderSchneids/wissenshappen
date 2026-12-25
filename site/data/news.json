@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:37:09.090Z",
+ "updated": "2026-12-25T21:58:23.884Z",
  "ai": true,
  "sections": [
   {
@@ -8,20 +8,20 @@
    "items": [
     {
      "title": "Steinmeiers Weihnachtsansprache",
-     "text": "Bundespräsident Steinmeier betonte in seiner Weihnachtsansprache die Stärke der Demokratie und sah Vielfalt als Bereicherung.",
+     "text": "Bundespräsident Steinmeier betonte in seiner Weihnachtsansprache die Stärke der Demokratie und sah Vielfalt als Stärke, nicht als Last.",
      "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Richterbund kritisiert Justizministerpersonalie",
-     "text": "Der Richterbund warnt nach der Einstellung eines verurteilten Straftäters als Büroleiter im sachsen-anhaltischen Justizministerium vor einem Alarmsignal, das ggf. Bundesmaßnahmen erfordert.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+     "title": "Schwarz-rote Bilanz für 2026",
+     "text": "Die schwarz-rote Koalition hat 2026 Fortschritte in Gesundheit, Pflege und Rente erzielt, steht jedoch weiterhin vor offenen Herausforderungen.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Mehr Angriffe auf Bahn-Mitarbeiter",
-     "text": "Neue Zahlen der Deutschen Bahn zeigen bis Oktober mehr Angriffe auf Beschäftigte als im Vorjahreszeitraum, nach dem gewaltsamen Tod eines Zugbegleiters im Februar.",
-     "url": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+     "title": "Richterbund kritisiert AfD-Justizminister",
+     "text": "Der Richterbund warnt nach der Einstellung eines verurteilten Straftäters als Büroleiter im sachsen-anhaltischen Justizministerium vor einem Alarmsignal, das bundesweite Schritte erfordern könnte.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Meta-Brillen-Verbot in den Niederlanden",
-     "text": "Ein Amsterdamer Gericht untersagte dem US-Konzern Meta den Verkauf von Smart Glasses in den Niederlanden wegen Datenschutzbedenken.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+     "title": "Weihnachts-Waffenruhe im Ukraine-Krieg beendet",
+     "text": "Die befristete Waffenruhe zu Weihnachten im Ukraine-Krieg ist ausgelaufen, wodurch die Kampfhandlungen wieder aufgenommen wurden.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "EU-Staatschefs fordern längere Waffenruhe in der Ukraine",
-     "text": "Mehrere EU‑Regierungschefs, darunter Kanzler Merz, fordern eine Verlängerung der zweitägigen Waffenruhe im Ukraine‑Krieg auf mindestens zwei Wochen.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
+     "title": "EU beobachtet bevorstehende Wahlen 2027",
+     "text": "Die EU bereitet sich auf die Wahlen 2027 in Frankreich, Italien und Polen vor und erwartet, dass EU‑kritische Parteien stärker werden könnten.",
+     "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Unwetter erschweren Weihnachtsreisen",
-     "text": "Starke Schneestürme und Unwetter führen an den Weihnachtstagen zu Flugausfällen und gesperrten Straßen in den USA.",
+     "title": "Weihnachtsstürme behindern Reisen in den USA",
+     "text": "Starke Unwetter und Schneestürme verursachen an den Weihnachtstagen erhebliche Reiseprobleme und führen zu Flugausfällen sowie gesperrten Straßen.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Trump will KI‑Chip‑Exportgesetz unterschreiben",
-     "text": "Präsident Trump plant, ein Gesetz zu unterstützen, das den Export von KI‑Chips einschränkt, obwohl China mit Gegenmaßnahmen droht.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+     "title": "Trump will KI‑Chip‑Exportgesetz verabschieden",
+     "text": "Präsident Trump plant, ein Gesetz zu unterzeichnen, das den Export von KI‑Chips einschränkt, obwohl China mit Gegenmaßnahmen droht.",
+     "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Gaza‑Krieg überschattet Bethlehem‑Messe",
-     "text": "Die Mitternachtsmesse in Bethlehem wurde trotz festlicher Stimmung von den Auswirkungen des Gaza‑Kriegs überschattet.",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
+     "title": "Gaza‑Krieg überschattet Mitternachtsmesse in Bethlehem",
+     "text": "Trotz der Feier der Mitternachtsmesse in Bethlehem wird die Veranstaltung von den Auswirkungen des Gaza‑Kriegs überschattet.",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Weihnachten in Bethlehem – Pfadfinder trommeln wieder",
-     "text": "Nach Jahren des Konflikts feiern Pfadfinder in Bethlehem erneut Weihnachten, was neue Zuversicht, aber schrumpfende christliche Gemeinden signalisiert.",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+     "title": "Hisbollah kündigt Protestpause über Weihnachten an",
+     "text": "Die Hisbollah-Miliz im Libanon kündigt für zwei Tage eine Ruhepause der Proteste rund um Weihnachten an, nachdem sie wochenlang blockierende Aktionen durchgeführt hat.",
+     "url": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Überschwemmungen in Kinshasa mit vielen Toten",
-     "text": "Mindestens 115 Menschen starben bei heftigen Regenfällen in Kinshasa, tausende Haushalte sind betroffen und ein Cholera‑Risiko wird gemeldet.",
-     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "AfD übernimmt Regierung in Sachsen‑Anhalt",
+     "text": "Die AfD hat erstmals in einem deutschen Bundesland die Regierungsverantwortung übernommen, was zu breitem Widerstand von Medien, Kirchen und Initiativen führt.",
+     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-widerstand-gegen-den-rechtsruck/a-80254653?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Gefahr neuer Krieg am Horn von Afrika",
-     "text": "Spannungen zwischen Sudan und Äthiopien drohen das Horn von Afrika in einen größeren regionalen Konflikt zu stürzen.",
-     "url": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "115 Tote bei Überschwemmungen in Kinshasa",
+     "text": "Starke Regenfälle haben in Kinshasa zu schweren Überschwemmungen geführt, bei denen mindestens 115 Menschen ums Leben kamen und Tausende von Haushalten betroffen sind.",
+     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -104,27 +104,15 @@
    "items": [
     {
      "title": "Harry Potter Serie startet",
-     "text": "Eine neue Harry-Potter-Serie beginnt 30 Jahre nach dem ersten Buch, begleitet von Kontroversen um J.K. Rowling.",
-     "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-     "source": "tagesschau"
+     "text": "Eine neue Harry-Potter-Serie beginnt 30 Jahre nach dem ersten Buch, wobei die Kontroverse um Autorin J. K. Rowling thematisiert wird.",
+     "url": "https://www.dw.com/de/ausblick-2027-die-rivalität-zwischen-den-usa-und-china/a-80277840?maca=de-rss-de-eco-1018-xml-mrss",
+     "source": "DW"
     },
     {
-     "title": "Spritpreisanstieg erwartet",
-     "text": "Wirtschaftsweise Schnitzer bezweifelt, dass der kommende Spritpreisdeckel den gewünschten Effekt hat und rechnet mit stark steigenden Preisen.",
+     "title": "USA‑China‑Rivalität 2027",
+     "text": "Nach dem Kongresswechsel planen die USA einen härteren Kurs gegenüber China, während Präsident Trump an Einfluss verliert und Xi seine vierte Amtszeit bis 2032 sichert.",
      "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
      "source": "tagesschau"
-    },
-    {
-     "title": "Tschechische Weihnachtsfilme",
-     "text": "In Tschechien werden jährlich zu Heiligabend neue Weihnachtsfilme veröffentlicht, die Rekordquoten erzielen und landesweit diskutiert werden.",
-     "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "USA‑China Zollpause verlängert",
-     "text": "Die sechsmonatige Pause im Zollstreit zwischen den USA und China wird verlängert, was auf eine beginnende Entspannung des Handelskonflikts hindeutet.",
-     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-eco-1018-xml-mrss",
-     "source": "DW"
     }
    ]
   },
@@ -133,27 +121,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Steam Machine Test",
-     "text": "Der Mini-PC mit SteamOS ist leise, sparsam und liefert Full‑HD‑ bzw. WQHD‑Spiele, kostet jedoch über 1.000 Euro.",
-     "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
+     "title": "US-Cyberstrategie stärkt Offensive",
+     "text": "Das Pentagon setzt künftig stärker auf offensive Cyberoperationen und bindet private Unternehmen stärker ein.",
+     "url": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
      "source": "Golem"
     },
     {
-     "title": "Huawei Watch D3 mit Blutdruckmessung",
-     "text": "Die Huawei Watch D3 nutzt ein Mikropumpensystem, das eine zuverlässige Blutdruckmessung am Handgelenk ohne Oberarmmanschette ermöglicht.",
-     "url": "https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216620.html",
+     "title": "Nvidia‑Chip‑Schmuggel nach China",
+     "text": "US‑Behörden beschuldigen Super‑Micro‑Mitarbeiter, Nvidia‑Chips über Umwege nach China geschleust zu haben.",
+     "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
      "source": "Golem"
     },
     {
-     "title": ".NET 11.0 Supportdauer",
-     "text": ".NET 11.0 bietet einen Standard‑Term‑Support von 24 Monaten, wobei der Support für einige Bibliotheken deutlich kürzer ist.",
-     "url": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "EU‑US‑Datenpakt kritisiert",
+     "text": "Datenschützer warnen, dass das umstrittene Biometrie‑Abkommen zwischen EU und USA zu Rasterfahndung und politisch motivierten Abfragen führen könnte.",
+     "url": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "VR‑Welt geht offline",
-     "text": "Nach rund fünf Jahren wird die millionenschwere VR‑MMO‑Welt von Ramen VR abgeschaltet, während das Studio bereits auf KI‑Lösungen setzt.",
-     "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Datenklau bei KFC Japan",
+     "text": "Angreifer verschafften sich kurz vor Weihnachten Zugriff auf einen Server der KFC‑App und gefährdeten bis zu 17,45 Millionen Kundendaten.",
+     "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     }
    ]
@@ -163,22 +151,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Mathematik und KI",
-     "text": "Eine Kolumne diskutiert, ob KI die Mathematik vollständig lösen kann, und verweist auf Gödel, der zeigt, dass mathematische Rätsel nie enden.",
-     "url": "https://www.spektrum.de/kolumne/fuehrt-ki-zum-ende-der-mathematik-goedel-sagt-nein/2357377",
-     "source": "Spektrum"
-    },
-    {
      "title": "Hyperlokale Windvorhersage",
-     "text": "Eine neue Windkarte ermöglicht straßengenaue Vorhersagen, sodass Windbedingungen von Haus zu Haus stark variieren können.",
+     "text": "Eine neue Windkarte ermöglicht es, Luftbewegungen bis zur Straßenniveau exakt vorherzusagen, sodass benachbarte Häuser unterschiedliche Windbedingungen erleben können.",
      "url": "https://www.spektrum.de/news/exakte-vorhersage-wie-der-wind-vor-der-eigenen-haustuer-weht/2360076",
      "source": "Spektrum"
     },
     {
      "title": "Klimaresistenter Hopfen",
-     "text": "Durch die Erderwärmung wird hitzeresistenter Hopfen gezüchtet, was für Brauereien Umstellungen bedeutet und potenziell den Biergeschmack beeinflusst.",
+     "text": "Durch die Erderwärmung werden hitzeresistente Hopfensorten entwickelt, was für Brauereien eine Umstellung bedeutet und potenziell den Biergeschmack beeinflusst.",
      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
      "source": "tagesschau"
+    },
+    {
+     "title": "Smart Speaker mindern Einsamkeit im Pflegeheim",
+     "text": "Eine Studie zeigt, dass ältere Menschen über 80 Jahre durch den Einsatz von Smart Speakern emotional besser aufgehoben sind und Einsamkeit reduziert wird.",
+     "url": "https://www.spektrum.de/news/smart-speaker-gegen-einsamkeit-bei-hochbetagten/2355399",
+     "source": "Spektrum"
     }
    ]
   }
@@ -207,8 +195,8 @@
    },
    {
     "name": "Shanghai",
-    "change": -0.7251548375379335,
-    "date": "2026-12-25T01:30:00.000Z"
+    "change": 0.14243362148431693,
+    "date": "2026-12-24T01:30:00.000Z"
    }
   ],
   "movers": [
@@ -217,9 +205,9 @@
     "change": 3.5552748483629104,
     "date": "2026-12-23T08:00:00.000Z",
     "reason": "",
-    "headline": "Auftragsbücher voll, Kurs halbiert: Warum Rheinmetall 2026 abstürzte – und was das für Hensoldt, Renk und Airbus 2027 heißt - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnQxdVJVSU9pQ25IVHV4YTVXVy1aVTdVOWp4NE9QRURCMW00WUR0QXdwcWFaQmhPLWFUSHRCSVRJWVhXaFk4ZThHT3R1eHZYSVEwTEQ4ZFZ0TEQwWWRkNzRqeEpVZnlXMmZPV0Ezakd1Rnp0SUc0MnFQTU9jTnYwYW42dHJTaVNDNkUw?oc=5",
-    "source": "AktienCheck.de"
+    "headline": "Rheinmetall gewinnt 3,6 Prozent an Heiligabend, doch für den 25. Dezember liefert keine Quelle einen eigenen Anlass - wallstreetONLINE",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0Jfc1FYYU1fVTN2ZW5FVXZMcjlJdk1vVVNtLWpUZm9HVkE0TDd4MFJzOTRpX1Jab25VNzdSdG9fVWswQlVodHpPSkdqLWlRVWJnUEdCeGtOOFN4OGo2clcxSEhMeVdFelNwLXVFVzVLMHVyT09oVVlMdXhzUGNuOFlfMFJqR2dEU2ZjLWljaml6ZXRfZVFRaXhBLW9wdTI3b0xkMGdfRE5BZnJyVGhPOWl5TXA1TV9rTFRwNGdZZi1HUWxfRjM5TQ?oc=5",
+    "source": "wallstreetONLINE"
    },
    {
     "name": "Siemens Energy",
@@ -234,55 +222,55 @@
     "name": "BMW",
     "change": 2.2838524360576207,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "Die Fertigstellung der i4‑Produktion in München",
+    "reason": "",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2RPMXRzeGhDWjlBS18ySXpZTG9JR0tZTTVhWHd5WER3ekZxdm05dzZZT19WVDdrUTEyaldrQ0tmY1JHT2tnZWd2TFlGOHBtOTB0Ynp0Z3h4TE8tSUdGRzFEQmFiX3RoTzlnMUNobG5vUGNNTlFOMTB2cUdFYXRXOHNsMlduTEJZN3ltTU1LSUhQeThxNU1IYm11YXN4TVRmZV9ZUENHczY4VjN3Ul9B?oc=5",
-    "source": "AD HOC NEWS"
+    "url": null,
+    "source": null
    },
    {
     "name": "Mercedes-Benz",
     "change": 1.9607827799977162,
     "date": "2026-12-23T08:00:00.000Z",
     "reason": "",
-    "headline": "Mercedes-Aktie: Källenius erwartet neues EU-Regelpaket - AD HOC NEWS",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRlI2T3NONGpaR1VHS3I2YncxRWRoOGFSbXhNVkhyVk5OeVFMeVpLTTJVWWd0R1FRZWd2eHRORmo5TmQ5d2I0amNjcThCWlF5SjlHdHNsUXBDU3hlRXBpSTMzeTlRZEgtN2N6aFVCaGlyTm5NNzZDWmMwMzZmZFpibnJuMGlITmZhbm5ndkpfUi1sWVRCSU85Z05FVkxsczNEN2RUaUNjeUl3MkdWM1VMdTVIWTM3T2RE?oc=5",
-    "source": "AD HOC NEWS"
+    "headline": "",
+    "url": null,
+    "source": null
    },
    {
     "name": "Intel",
     "change": -1.6034488020272075,
     "date": "2026-12-24T14:30:00.000Z",
-    "reason": "Trump will die Chip‑Bremse für China, was Intel belastet",
+    "reason": "Chinas Kunden haben noch nicht fest bestellt, was den Kursrückgang erklärt.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMUFuMGVOVFBGeFRMM3R4ZUtQUUs2UG9naDNhMWVPbWV2Q2pqOXVpTF9TMDcxM18xYUZIaG5ZMlExQUxELXNEX1FtWnpScy1hZGRoTHl4NEFENE5WWjAtQmZjdU1GNzRDT05QZkQzZEFnX2dRY3RLeHN5WHFOME1zWGVaeENsRE1PT2RRQUNR?oc=5",
-    "source": "Börse Global"
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmgwVGdScEVnZU4xNDE5QkNmd3B5Ml8wRDJFUWc0UTkwc3puOTMxOTFnb0d3bzRVeTZfYUxwSjVLYVFTaGlQelpEZW0wQVA3VjF6aldOTzB3bFlmRDBRVzdQMnBkX3o2ZDBTT2RUb3Q3aTZpNFUxNmhDWUFOcjhUbDI2N2RsRHprclNNVnNtbkFnWE9vdDBPMWxtT195T1VvcnM4c0RXWmZtdTlo?oc=5",
+    "source": "Börse Express"
    },
    {
     "name": "ASML",
     "change": -1.4996205563825638,
     "date": "2026-12-24T14:30:00.000Z",
     "reason": "",
-    "headline": "ASML-Aktie: Abverkauf gestoppt, hält die Kaufidee jetzt? - sharedeals.de",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbW9NT0lKV253NFNscXRNZno5cUZ6ZW1BNkRKdVJoSHZpRmNyMG1iQjFYSVdySjQ1MXFUNjZpWko0OEpRTFV4SjdXR0VvUmdyM1RWLTEtRGNIYlpBWVdaSGZpbjRsN211UG96OUt4SHRMemhPZEMtcjFjMzhXY2JkNHl4ZVA2eVNu?oc=5",
-    "source": "sharedeals.de"
+    "headline": "NVIDIA-Aktie: Trump unterzeichnet Gesetz trotz chinesischer Warnungen - finanzen.at",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRkdidFNjR1BoT2hhOU13czNyNGZ5T3owS3Y4NGhDZS1Fc0lIS0ZjYmhPa3FQdHhZQ2h6TThWWmRsblhUbWtRc1duVGc1TWEteHdaOHg5V19hbDR2eHVwOENyLVZyLUVHWVZSdm9ia3ZkVFJfUVdBVTduUmlEWFYtRUFyR2o0T2FNWk9EcmRQSkJwZ2ZDczFXRXVkaV9GZDc0Qkd0UGhvOVROcWhkVlZ1MW5RWDVJZ3JmQjRWS20yOA?oc=5",
+    "source": "finanzen.at"
    },
    {
     "name": "AMD",
     "change": -1.337104523801358,
     "date": "2026-12-24T14:30:00.000Z",
-    "reason": "",
-    "headline": "AMD Aktie: Das Wachstum kommt aus den Rechenzentren - Börse Global",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObGtTS3ZaNTlBaXdiWjFwQXAxazdaN0JoeDdTRmtPYU11TFpROENHQVpBTDNLalFpMDFBb1RycUhsaUR6ckttRkJOMHB4TFVFbUFYUDBsWmxhQVctX1dxeFJhNERBbWhRTmM1XzdtX1o1dUNNZ3lYOEMteHNrNTJmRHhJUy1YdVhUYk15RWdzTQ?oc=5",
-    "source": "Börse Global"
+    "reason": "Die Chip‑Bill‑Woche löschte ein Drittel der Rally, was den Kursverlust begründet.",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkE0Y0FiNEotZkNIUkNCTzJvaEtNdjFaRVFYS2txTWU4NVdUVXczYzhwc3d6cDJ2VElGOFJDMVc3ZFRpVk9iTVZxcmhzUGc4OFlUSkh2VnY1QkJRbEFOSDhQOENvelF3S1VEWDJsWGZhdDU1bmFveExoTDZnWlp3MldJOHJnRWM?oc=5",
+    "source": "FinanceFeeds"
    },
    {
     "name": "TSMC",
     "change": -0.4973619327130363,
     "date": "2026-12-24T14:30:00.000Z",
     "reason": "",
-    "headline": "Dr. Jens Ehrhardt: \"KI ist keine Blase. Mein Favorit bleibt TSMC“ - Der Aktionär",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2xZT0xTa2xuSnlkOHNmX1FKNHF5Nk94SkEyOUdoM09naTlJMExFR3ZzOEVldW1DMEhsOGsyZGJEWGM5OF9USG1JSWJOMk9NaWJUbTZ2aEFMSGdGWWVGZk0zNWlqTGJJRFVCaG13clNodzJYQ2hmbTlnTEZxLXB0dXdqM2VENElVdWhURFZJeVpudUtjbGM2X3FKb2s1ZEhHQWpfNW5CaDBrajl5dWx4WGZPbGdpZWxv?oc=5",
-    "source": "Der Aktionär"
+    "headline": "TSMC Aktie: Studie sieht 90 % vom Marktzuwachs! - Finanztrends",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdU91LWVoN0pYQW01UVJveDl3TktNVWhhUzhGMjZBeWVQeUhVS0x5bkZuSV9NQmJsVTM1UnByU2IyaENkYzJaX1NPcV9ORjQ0SmVXSDhFX2liTTMtTlRzQW1WcVhUSHFtODlBMV81akdLZENHQjBmTjk1U2UybU9SOEZzcw?oc=5",
+    "source": "Finanztrends"
    }
   ]
  }

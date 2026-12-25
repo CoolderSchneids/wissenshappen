@@ -7883,5 +7883,335 @@
   "q": "Die PBoC ist seit 1949 in Peking ansässig.",
   "c": true,
   "why": "Seit 1949 hat die Zentralbank ihren Hauptsitz in Peking."
+ },
+ {
+  "t": "fact",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Gletscherdynamik",
+  "title": "Gletscher bewegen sich wie Flüssigkeit",
+  "text": "Durch ihr Eigengewicht verformt sich das Eis innerlich wie eine sehr viskose Flüssigkeit, ein Prozess, der als interne Deformation bezeichnet wird."
+ },
+ {
+  "t": "tf",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Gletscherdynamik",
+  "q": "Gletscher können nur gleiten, aber sich nicht verformen.",
+  "c": false,
+  "why": "Neben dem basalem Gleiten bewirken das Eigengewicht auch eine innere Verformung des Eises."
+ },
+ {
+  "t": "fact",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/M%C3%BChldorf_am_Inn",
+  "title": "Mühldorfs mittelalterliche Bedeutung",
+  "text": "Im Mittelalter war Mühldorf am Inn ein wichtiger Handelsplatz und bis 1802 Exklave des Erzstifts Salzburg."
+ },
+ {
+  "t": "tf",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/M%C3%BChldorf_am_Inn",
+  "q": "Mühldorf liegt am nördlichen Rand einer Innschleife.",
+  "c": true,
+  "why": "Die Stadt befindet sich genau dort, wie die Beschreibung angibt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Operation_Kita",
+  "title": "Rohstofftransport trotz Blockade",
+  "text": "Im Februar 1945 verlegte die japanische Marine zwei Ise‑Klasse‑Träger mit Erdöl in Fässern nach Japan, obwohl alliierte Konvois fast überall abgefangen wurden."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Operation_Kita",
+  "q": "Die Operation Kita wurde von den Alliierten erfolgreich gestoppt.",
+  "c": false,
+  "why": "Die Bewegung wurde entdeckt, aber weder U‑Boote noch Flugzeuge konnten sie aufhalten."
+ },
+ {
+  "t": "fact",
+  "cat": "Verwaltung",
+  "url": "https://de.wikipedia.org/wiki/Beetzseeheide",
+  "title": "Entstehung der Gemeinde Beetzseeheide",
+  "text": "Beetzseeheide entstand 2002 durch freiwilligen Zusammenschluss der Gemeinden Butzow, Gortz und Ketzür."
+ },
+ {
+  "t": "tf",
+  "cat": "Verwaltung",
+  "url": "https://de.wikipedia.org/wiki/Beetzseeheide",
+  "q": "Beetzseeheide hat etwa 650 Einwohner.",
+  "c": true,
+  "why": "Die Angabe entspricht den bereitgestellten Daten."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/U-Bahnhof_Spittelmarkt",
+  "title": "Besondere Architektur des Spittelmarkt‑Bahnhofs",
+  "text": "Der U‑Bahnhof Spittelmarkt besitzt eine Fenstergalerie mit Rundbögen, die Tageslicht vom Spreekanal hereinlässt."
+ },
+ {
+  "t": "tf",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/U-Bahnhof_Spittelmarkt",
+  "q": "Der Bahnhof Spittelmarkt wurde 1908 eröffnet.",
+  "c": true,
+  "why": "Der Betrieb begann am 1. Oktober 1908, wie angegeben."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Georges_V%C3%A9zina",
+  "title": "Vezina Trophy Ursprung",
+  "text": "Der Vezina Trophy, die jährliche Auszeichnung für den besten Torwart der NHL, wurde 1927 zu Ehren von Georges Vézina eingeführt."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Georges_V%C3%A9zina",
+  "q": "Georges Vézina spielte 367 Spiele hintereinander für die Montreal Canadiens.",
+  "c": true,
+  "why": "Er absolvierte 367 aufeinanderfolgende Einsätze, ein Rekord seiner Zeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Immanuel_Kant",
+  "title": "Kritik der reinen Vernunft",
+  "text": "Kants Werk \"Kritik der reinen Vernunft\" markierte einen Wendepunkt in der Philosophie und ist Teil seiner drei berühmten Kritiken."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Immanuel_Kant",
+  "q": "Welcher Philosoph gilt als zentrale Gestalt der modernen Philosophie?",
+  "a": [
+   "Immanuel Kant",
+   "Friedrich Nietzsche",
+   "René Descartes",
+   "David Hume"
+  ],
+  "why": "Kant wird häufig als die zentrale Gestalt der modernen Philosophie bezeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Wayne_Gretzky",
+  "title": "Spitzname \"The Great One\"",
+  "text": "Wayne Gretzky wird wegen seiner herausragenden Karriere oft \"The Great One\" genannt."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Wayne_Gretzky",
+  "q": "Wayne Gretzky spielte ausschließlich für die Edmonton Oilers.",
+  "c": false,
+  "why": "Er spielte für mehrere Teams, darunter die Oilers, Kings, Blues und Rangers."
+ },
+ {
+  "t": "fact",
+  "cat": "Tiermedizin",
+  "url": "https://de.wikipedia.org/wiki/Wobbler-Syndrom",
+  "title": "Namensherkunft",
+  "text": "Der Begriff \"Wobbler\" stammt vom altdeutschen Wort \"wobbeln\" und beschreibt das unsichere Gangbild betroffener Tiere."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tiermedizin",
+  "url": "https://de.wikipedia.org/wiki/Wobbler-Syndrom",
+  "q": "Welches Tier ist am häufigsten vom Wobbler‑Syndrom betroffen?",
+  "a": [
+   "Pferd",
+   "Kuh",
+   "Kaninchen",
+   "Schaf"
+  ],
+  "why": "Pferde zeigen das Wobbler‑Syndrom am häufigsten, gefolgt von Hunden."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Zwei_Menschen._Die_Einsamen",
+  "title": "Zerstörtes Original",
+  "text": "Das 1892 gemalte Original von Munchs \"Zwei Menschen\" wurde 1901 durch eine Explosion zerstört."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Zwei_Menschen._Die_Einsamen",
+  "q": "Munch schuf das Motiv \"Zwei Menschen\" nur einmal.",
+  "c": false,
+  "why": "Er bearbeitete das Motiv mehrfach, u. a. 1905, 1906/07 und 1933–35."
+ },
+ {
+  "t": "fact",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Marienkirche_(M%C3%BChlhausen)",
+  "title": "Höchster Kirchturm Thüringens",
+  "text": "Der 86,7 m hohe Mittelturm der Marienkirche ist der höchste Kirchturm im Freistaat Thüringen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Marienkirche_(M%C3%BChlhausen)",
+  "q": "Thomas Müntzer war Pfarrer der Marienkirche während des Bauernkriegs.",
+  "c": true,
+  "why": "Müntzer wirkte dort 1525, als die Kirche ein Ereignisort des Bauernkriegs war."
+ },
+ {
+  "t": "fact",
+  "cat": "Finanzen",
+  "url": "https://de.wikipedia.org/wiki/Judge_Rotenberg_Educational_Center",
+  "title": "Hoher Umsatz pro Patient",
+  "text": "Im Geschäftsjahr 2010/11 betrug der Umsatz pro Schüler im Judge Rotenberg Center über 200 000 Dollar."
+ },
+ {
+  "t": "tf",
+  "cat": "Organisation",
+  "url": "https://de.wikipedia.org/wiki/Judge_Rotenberg_Educational_Center",
+  "q": "Das JRC hieß bis 1994 Behavior Research Institute.",
+  "c": true,
+  "why": "Erst 1994 wurde der Name in Judge Rotenberg Educational Center geändert."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Sperber_(Art)",
+  "title": "Weibchen fast doppelt so schwer",
+  "text": "Bei Sperbern sind Weibchen fast doppelt so schwer wie die Männchen."
+ },
+ {
+  "t": "tf",
+  "cat": "Jägersprache",
+  "url": "https://de.wikipedia.org/wiki/Sperber_(Art)",
+  "q": "Männliche Sperber werden in der Jägersprache \"Sprinz\" genannt.",
+  "c": true,
+  "why": "Der Begriff \"Sprinz\" bezeichnet das Männchen des Sperbers."
+ },
+ {
+  "t": "fact",
+  "cat": "Lebensraum",
+  "url": "https://de.wikipedia.org/wiki/Samtiges_Mausohr",
+  "title": "Fledermaus am Wasser",
+  "text": "Das Samtige Mausohr jagt Insekten über Wasser und lebt bevorzugt in Wassernähe im Amazonas‑Becken."
+ },
+ {
+  "t": "tf",
+  "cat": "Färbung",
+  "url": "https://de.wikipedia.org/wiki/Samtiges_Mausohr",
+  "q": "Die Fellfarbe des Samtigen Mausohrs reicht von orange‑braun bis schokoladenbraun.",
+  "c": true,
+  "why": "Regionale und saisonale Unterschiede bestimmen das Farbspektrum."
+ },
+ {
+  "t": "fact",
+  "cat": "Kriminalgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Gesche_Gottfried",
+  "title": "Letzte öffentliche Hinrichtung in Bremen",
+  "text": "Gesche Gottfried wurde 1827 als letzte Person öffentlich auf dem Domshof in Bremen hingerichtet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Gesche_Gottfried",
+  "q": "Welcher Künstler verarbeitete den Fall Gesche Gottfried in einem Werk?",
+  "a": [
+   "Rainer Werner Fassbinder",
+   "Johann Wolfgang von Goethe",
+   "Ludwig van Beethoven",
+   "Heinrich Heine"
+  ],
+  "why": "Fassbinder setzte den Fall in Film und Theater um, u.a. im Stück \"Bremer Freiheit\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/1st_Cavalry_Division_(Vereinigte_Staaten)",
+  "title": "Lange Geschichte",
+  "text": "Die 1st Cavalry Division existiert seit dem 19. Jahrhundert und ist damit eine der ältesten noch aktiven US‑Armee‑Einheiten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/1st_Cavalry_Division_(Vereinigte_Staaten)",
+  "q": "Wie viele Soldaten hat die 1st Cavalry Division ungefähr?",
+  "a": [
+   "16.700",
+   "5.000",
+   "30.000",
+   "100.000"
+  ],
+  "why": "Die Division zählt rund 16.700 Soldaten."
+ },
+ {
+  "t": "fact",
+  "cat": "Physiologie",
+  "url": "https://de.wikipedia.org/wiki/Blutversorgung_des_Gehirns",
+  "title": "Hoher Sauerstoffbedarf",
+  "text": "Das menschliche Gehirn verbraucht im Ruhezustand bereits ein Fünftel des gesamten Sauerstoffs des Körpers."
+ },
+ {
+  "t": "tf",
+  "cat": "Physiologie",
+  "url": "https://de.wikipedia.org/wiki/Blutversorgung_des_Gehirns",
+  "q": "Gehirnzellen können ihren Energiebedarf ohne Sauerstoff decken.",
+  "c": false,
+  "why": "Gehirnzellen benötigen Sauerstoff, da sie anaerob kaum Energie erzeugen können."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Sendling",
+  "title": "Grenzen von Sendling",
+  "text": "Sendling grenzt im Westen an die S‑Bahn‑Strecke München‑Lenggries und umschließt im Südosten die Isar mit dem Flaucher."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Sendling",
+  "q": "Welcher Stadtbezirk liegt südwestlich von Ludwigsvorstadt‑Isarvorstadt?",
+  "a": [
+   "Sendling",
+   "Schwabing",
+   "Bogenhausen",
+   "Milbertshofen"
+  ],
+  "why": "Sendling ist der Stadtbezirk 6 von München, südwestlich von Ludwigsvorstadt‑Isarvorstadt."
+ },
+ {
+  "t": "fact",
+  "cat": "Waffentechnik",
+  "url": "https://de.wikipedia.org/wiki/Rheinmetall_120-mm-Glattrohrkanone",
+  "title": "Ursprüngliche Anwendung",
+  "text": "Die Rheinmetall 120‑mm‑Glattrohrkanone wurde zuerst für mittlere und schwere Kampfpanzern entwickelt."
+ },
+ {
+  "t": "tf",
+  "cat": "Waffentechnik",
+  "url": "https://de.wikipedia.org/wiki/Rheinmetall_120-mm-Glattrohrkanone",
+  "q": "Die Rh120 ist ausschließlich für leichte Fahrzeuge konzipiert.",
+  "c": false,
+  "why": "Ursprünglich für schwere Panzer, später wurden leichtere Varianten abgeleitet."
+ },
+ {
+  "t": "fact",
+  "cat": "Genetik",
+  "url": "https://de.wikipedia.org/wiki/Philadelphia-Chromosom",
+  "title": "Chromosomale Fusion",
+  "text": "Das Philadelphia‑Chromosom entsteht durch die Translokation der Chromosomen 9 und 22 (t(9;22)(q34;q11))."
+ },
+ {
+  "t": "quiz",
+  "cat": "Genetik",
+  "url": "https://de.wikipedia.org/wiki/Philadelphia-Chromosom",
+  "q": "Bei welcher Krankheit findet man häufig das Philadelphia‑Chromosom?",
+  "a": [
+   "Chronische myeloische Leukämie",
+   "Diabetes",
+   "Asthma",
+   "Alzheimer"
+  ],
+  "why": "Das verkürzte Chromosom 22 ist charakteristisch für die chronische myeloische Leukämie."
  }
 ]
