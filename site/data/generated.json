@@ -7553,5 +7553,335 @@
    "Fürst von Lyon"
   ],
   "why": "Neben seiner kirchlichen Würde war er auch Herzog (Duc) von Richelieu."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Iva_Ikuko_Toguri_D%E2%80%99Aquino",
+  "title": "Radio-Propaganda im Zweiten Weltkrieg",
+  "text": "Iva Toguri, alias Orphan Ann, moderierte bei Radio Tokyo die Sendung The Zero Hour, die japanische Propaganda in den USA verbreitete."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Iva_Ikuko_Toguri_D%E2%80%99Aquino",
+  "q": "Iva Toguri war während des Pazifikkriegs in den USA aktiv.",
+  "c": false,
+  "why": "Sie wirkte in Japan für die japanische Rundfunkpropaganda."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Konrad_Lorenz",
+  "title": "Tierpsychologie vor dem Krieg",
+  "text": "Konrad Lorenz nannte seine Forschung bis 1949 \"Tierpsychologie\" und prägte damit die moderne Verhaltensforschung."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Konrad_Lorenz",
+  "q": "Welches Institut leitete Lorenz nach dem Krieg?",
+  "a": [
+   "Max-Planck-Institut für Verhaltensphysiologie",
+   "Institut für Tiermedizin",
+   "Institut für Genetik",
+   "Institut für Ökologie"
+  ],
+  "why": "Er war Direktor des Max-Planck-Instituts für Verhaltensphysiologie."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Kiebitz_(Art)",
+  "title": "Balzflug des Kiebitzes",
+  "text": "Der Kiebitz begeistert mit spektakulären Gaukeln – weiten, kreisenden Balzflügen, die wie ein Tänzer wirken."
+ },
+ {
+  "t": "tf",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Kiebitz_(Art)",
+  "q": "Kiebitze brüten ausschließlich in dichten Wäldern.",
+  "c": false,
+  "why": "Sie brüten in Marschwiesen, Vordeich‑Wiesen und anderen Niederungslandschaften."
+ },
+ {
+  "t": "fact",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Kal%C4%81m",
+  "title": "Mutakallimūn im Islam",
+  "text": "Die Gelehrten, die Kalām praktizierten, heißen Mutakallimūn und führen rationale Debatten über Glaubensfragen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Kal%C4%81m",
+  "q": "Was bedeutet Kalām?",
+  "a": [
+   "Wissenschaft der theologischen Argumentation",
+   "Heilige Schrift",
+   "Pilgerfahrt",
+   "Gebetsritual"
+  ],
+  "why": "Kalām ist die islamische Wissenschaft, Glaubenslehren rational zu begründen."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Crowding-in",
+  "title": "Crowding‑in‑Effekt",
+  "text": "Crowding‑in beschreibt, wie staatliche Ausgaben private Investitionen anregen – das Gegenteil von Crowding‑out."
+ },
+ {
+  "t": "tf",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Crowding-in",
+  "q": "Crowding‑in führt immer zu höheren Steuern.",
+  "c": false,
+  "why": "Der Effekt bezieht sich auf Investitionssteigerungen, nicht auf Steuerpolitik."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_von_Hadeln_und_Wursten",
+  "title": "Autonome Marschlande",
+  "text": "Im Mittelalter genossen Hadeln und Wursten als Marschlandgemeinden ein hohes Maß an Selbstverwaltung, obwohl sie von unterschiedlichen Feudal- und Kirchenherren umgeben waren."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_von_Hadeln_und_Wursten",
+  "q": "Hadeln und Wursten lagen im Süden des Elbe‑Weser‑Dreiecks.",
+  "c": false,
+  "why": "Beide Regionen liegen im Norden des Elbe‑Weser‑Dreiecks im Landkreis Cuxhaven."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Long-QT-Syndrom",
+  "title": "Plötzlicher Herztod bei Gesunden",
+  "text": "Das Long‑QT‑Syndrom kann bei ansonsten gesunden Menschen plötzlich zum Herztod führen, oft ausgelöst durch bestimmte Medikamente."
+ },
+ {
+  "t": "quiz",
+  "cat": "Genetik",
+  "url": "https://de.wikipedia.org/wiki/Long-QT-Syndrom",
+  "q": "Welches Long‑QT‑Syndrom ist vererbt?",
+  "a": [
+   "Romano‑Ward‑Syndrom",
+   "Jervell‑und‑Lange‑Nielsen‑Syndrom",
+   "Acquired‑Long‑QT",
+   "Kardiomyopathie"
+  ],
+  "why": "Das Romano‑Ward‑Syndrom ist die häufigste kongenitale Form des Long‑QT‑Syndroms."
+ },
+ {
+  "t": "fact",
+  "cat": "Verfassung",
+  "url": "https://de.wikipedia.org/wiki/Verfassung_der_Niederlande",
+  "title": "Alte Verfassung",
+  "text": "Die niederländische Verfassung stammt aus 1814/15 und gehört zu den ältesten noch geltenden Verfassungen weltweit."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Verfassung_der_Niederlande",
+  "q": "Die niederländische Verfassung basiert auf der französischen Menschenrechtserklärung von 1789.",
+  "c": true,
+  "why": "Sie orientierte sich an der Déclaration des Droits de l’Homme et du Citoyen aus der Französischen Revolution."
+ },
+ {
+  "t": "fact",
+  "cat": "Infektion",
+  "url": "https://de.wikipedia.org/wiki/Listeriose",
+  "title": "Ubiquitärer Erreger",
+  "text": "Listeria monocytogenes kommt weltweit vor, ist hochansteckend, verursacht jedoch beim Menschen meist nur milde Krankheitsverläufe."
+ },
+ {
+  "t": "quiz",
+  "cat": "Mikrobiologie",
+  "url": "https://de.wikipedia.org/wiki/Listeriose",
+  "q": "Welcher Listeria‑Stamm ist beim Menschen selten?",
+  "a": [
+   "Listeria ivanovi",
+   "Listeria monocytogenes",
+   "Listeria innocua",
+   "Listeria welshimeri"
+  ],
+  "why": "Listeria ivanovi und L. seeligeri infizieren Menschen nur selten."
+ },
+ {
+  "t": "fact",
+  "cat": "Therapie",
+  "url": "https://de.wikipedia.org/wiki/Sauerstoff-Langzeittherapie",
+  "title": "Langzeit‑Sauerstoff",
+  "text": "Die Sauerstoff‑Langzeittherapie verbessert bei chronischer Hypoxämie sowohl Überlebensdauer als auch Lebensqualität der Patienten."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Sauerstoff-Langzeittherapie",
+  "q": "Sauerstoff‑Langzeittherapie wird nur bei akuten Atemwegserkrankungen eingesetzt.",
+  "c": false,
+  "why": "Sie wird bei chronischem Sauerstoffmangel, nicht bei akuten Erkrankungen, angewendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Flugzeug",
+  "url": "https://de.wikipedia.org/wiki/Airbus_A330",
+  "title": "Erster Flug des A330",
+  "text": "Der Airbus A330 absolvierte seinen Erstflug am 2. November 1992, fast exakt 25 Jahre bevor die Neo‑Variante startete."
+ },
+ {
+  "t": "tf",
+  "cat": "Flugzeug",
+  "url": "https://de.wikipedia.org/wiki/Airbus_A330",
+  "q": "Das Kürzel „neo“ bei Airbus A330neo bedeutet „new engine option“.",
+  "c": true,
+  "why": "„Neo“ steht für die neue Triebwerksoption, die das Flugzeug effizienter macht."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/George-Washington-Klasse",
+  "title": "Erstes nukleares SSBN",
+  "text": "Die George‑Washington‑Klasse war das weltweit erste nuklearbetriebene ballistische U‑Boot, das 1959 in Dienst gestellt wurde."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/George-Washington-Klasse",
+  "q": "Wie viele Boote der George‑Washington‑Klasse wurden gebaut?",
+  "a": [
+   "Fünf",
+   "Drei",
+   "Sieben",
+   "Zehn"
+  ],
+  "why": "Nur fünf Exemplare wurden zwischen 1959 und den 1980er‑Jahren betrieben."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Macrobius_Ambrosius_Theodosius",
+  "title": "Unbekannte Identität",
+  "text": "Ob Macrobius Ambrosius Theodosius mit einem bekannten Amtsträger identisch war, bleibt seit Jahrzehnten ungeklärt."
+ },
+ {
+  "t": "tf",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Macrobius_Ambrosius_Theodosius",
+  "q": "Macrobius äußerte sich kritisch zum Christentum.",
+  "c": false,
+  "why": "Er äußerte sich zum Christentum nicht, weder positiv noch negativ."
+ },
+ {
+  "t": "fact",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/Bahnstrecke_Neustadt%E2%80%93Wissembourg",
+  "title": "Grenzüberschreitende Strecke",
+  "text": "Die Maxbahn verbindet deutsche Pfalz mit dem französischen Elsass und ist größtenteils nicht elektrifiziert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/Bahnstrecke_Neustadt%E2%80%93Wissembourg",
+  "q": "Welcher Streckenabschnitt der Maxbahn ist als Nebenbahn klassifiziert?",
+  "a": [
+   "Winden bis Wissembourg",
+   "Neustadt bis Landau",
+   "Landau bis Winden",
+   "Neustadt bis Wissembourg"
+  ],
+  "why": "Nur der Teil von Winden nach Wissembourg gilt als Nebenbahn."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Olympische_Winterspiele_1968",
+  "title": "Dezentralisierte Olympiade",
+  "text": "Bei den Winterspielen 1968 in Grenoble lagen Wettkampforte bis zu 65 km vom Stadtzentrum entfernt."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Olympische_Winterspiele_1968",
+  "q": "Grenoble war bereits 1924 Gastgeber der Olympischen Winterspiele.",
+  "c": false,
+  "why": "1924 fanden die Winterspiele in Chamonix statt; Grenoble war 1968 Gastgeber."
+ },
+ {
+  "t": "fact",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Prostitution_in_der_Antike",
+  "title": "Hetären als Elite",
+  "text": "Im antiken Griechenland galten Hetären als gebildete Begleiterinnen, nicht nur als Prostituierte."
+ },
+ {
+  "t": "tf",
+  "cat": "Antike",
+  "url": "https://de.wikipedia.org/wiki/Prostitution_in_der_Antike",
+  "q": "Römische Prostitution war ausschließlich billig.",
+  "c": false,
+  "why": "In Rom gab es kaum hochpreisige Prostitution, aber nicht ausschließlich billig."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Sassanidenreich",
+  "title": "Eigenname Eranschahr",
+  "text": "Das Sassanidenreich nannte sich selbst Eranschahr."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Sassanidenreich",
+  "q": "Alle Sassanidenkönige waren direkte Nachfahren von Papak.",
+  "c": true,
+  "why": "Fast alle Großkönige gehörten zur Familie, mit wenigen Ausnahmen."
+ },
+ {
+  "t": "fact",
+  "cat": "Entdeckung",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Kap_Verdes",
+  "title": "Unklare Antike",
+  "text": "Ob die Kapverdischen Inseln bereits in der Antike bekannt waren, bleibt unsicher."
+ },
+ {
+  "t": "tf",
+  "cat": "Entdeckung",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Kap_Verdes",
+  "q": "Kap Verde wurde im 15. Jahrhundert von Portugiesen besiedelt.",
+  "c": true,
+  "why": "Die Besiedlung begann nach der Entdeckung durch portugiesische Seefahrer."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Echtes_M%C3%A4des%C3%BC%C3%9F",
+  "title": "Leitpflanze",
+  "text": "Echtes Mädesüß ist eine Leitpflanze in nährstoffreichen Feuchtwiesen."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Echtes_M%C3%A4des%C3%BC%C3%9F",
+  "q": "Mädesüß wächst nur in trockenen, sandigen Böden.",
+  "c": false,
+  "why": "Es bevorzugt feuchte, nährstoffreiche Standorte."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Chinesische_Volksbank",
+  "title": "Gründung 1948",
+  "text": "Die Chinesische Volksbank wurde 1948 in Shijiazhuang gegründet."
+ },
+ {
+  "t": "tf",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Chinesische_Volksbank",
+  "q": "Die PBoC ist seit 1949 in Peking ansässig.",
+  "c": true,
+  "why": "Seit 1949 hat die Zentralbank ihren Hauptsitz in Peking."
  }
 ]
