@@ -8583,5 +8583,385 @@
    "1940"
   ],
   "why": "Nach dem Krieg, 1946, erhielt er das Kardinalat."
+ },
+ {
+  "t": "fact",
+  "cat": "TV",
+  "url": "https://de.wikipedia.org/wiki/Victorious",
+  "title": "Entwickler‑Trivia",
+  "text": "Die Serie wurde von Dan Schneider geschaffen, der zuvor iCarly, Zoey 101 und Drake & Josh produzierte."
+ },
+ {
+  "t": "quiz",
+  "cat": "TV",
+  "url": "https://de.wikipedia.org/wiki/Victorious",
+  "q": "Wie heißt die fiktive Schauspielschule in Victorious?",
+  "a": [
+   "Hollywood Arts",
+   "Sunset Academy",
+   "Rockstar School",
+   "Star Academy"
+  ],
+  "why": "Die Hauptfiguren besuchen die Hollywood Arts School."
+ },
+ {
+  "t": "fact",
+  "cat": "Museum",
+  "url": "https://de.wikipedia.org/wiki/Freilichtmuseum_Roscheider_Hof",
+  "title": "Größtes Volkskundemuseum",
+  "text": "Mit 22 Hektar Freigelände gehört Roscheider Hof zu den größten deutschen Volkskundemuseen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Museum",
+  "url": "https://de.wikipedia.org/wiki/Freilichtmuseum_Roscheider_Hof",
+  "q": "In welchem deutschen Bundesland liegt das Freilichtmuseum Roscheider Hof?",
+  "a": [
+   "Rheinland‑Pfalz",
+   "Bayern",
+   "Sachsen",
+   "Niedersachsen"
+  ],
+  "why": "Das Museum befindet sich in Konz, Rheinland‑Pfalz."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Big_Horn_County_(Wyoming)",
+  "title": "Namensursprung",
+  "text": "Der County‑Name stammt von den Bighorn‑Bergen, die nach dem Dickhornschaf benannt sind."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Big_Horn_County_(Wyoming)",
+  "q": "Welcher Ort ist Verwaltungssitz von Big Horn County?",
+  "a": [
+   "Basin",
+   "Cheyenne",
+   "Casper",
+   "Laramie"
+  ],
+  "why": "Basin ist die Kreisstadt von Big Horn County."
+ },
+ {
+  "t": "fact",
+  "cat": "Vogel",
+  "url": "https://de.wikipedia.org/wiki/Affenadler",
+  "title": "Einzige Art",
+  "text": "Der Affenadler ist das einzige Mitglied seiner Gattung Pithecophaga."
+ },
+ {
+  "t": "quiz",
+  "cat": "Vogel",
+  "url": "https://de.wikipedia.org/wiki/Affenadler",
+  "q": "Auf welchem Kontinent lebt der Affenadler?",
+  "a": [
+   "Asien",
+   "Afrika",
+   "Südamerika",
+   "Europa"
+  ],
+  "why": "Er ist endemisch auf den Philippinen, also in Asien."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Bode_Miller",
+  "title": "Allround‑Erfolg",
+  "text": "Bode Miller gewann in allen fünf alpinen Disziplinen mindestens einen Weltcup‑Sieg."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Bode_Miller",
+  "q": "In welchem Jahr wurde Bode Miller Olympiasieger in der Kombination?",
+  "a": [
+   "2010",
+   "2006",
+   "2014",
+   "2002"
+  ],
+  "why": "Er holte die Goldmedaille bei den Olympischen Winterspielen 2010."
+ },
+ {
+  "t": "fact",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Leipzig",
+  "title": "Leipzig – Kreativmetropole",
+  "text": "Leipzig ist nicht nur Sachsens größte Stadt, sondern gilt als Deutschlands wichtigstes Zentrum für Kunst, Musik und Start‑Ups."
+ },
+ {
+  "t": "quiz",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Leipzig",
+  "q": "Wie viele Einwohner hat Leipzig ungefähr?",
+  "a": [
+   "620 000",
+   "500 000",
+   "800 000",
+   "1 Million"
+  ],
+  "why": "Leipzig hat rund 616 000 Einwohner und ist damit die größte Stadt Sachsens."
+ },
+ {
+  "t": "fact",
+  "cat": "Industriegeschichte",
+  "url": "https://de.wikipedia.org/wiki/Chemische_Fabrik_Kalk",
+  "title": "Kalks rauchende Silhouette",
+  "text": "Die Schornsteine der Chemischen Fabrik Kalk prägten jahrzehntelang das Stadtbild des Kölner Stadtteils Kalk."
+ },
+ {
+  "t": "tf",
+  "cat": "Industriegeschichte",
+  "url": "https://de.wikipedia.org/wiki/Chemische_Fabrik_Kalk",
+  "q": "Die Chemische Fabrik Kalk war einst Deutschlands zweitgrößter Sodaproduzent.",
+  "c": true,
+  "why": "Mit bis zu 2 400 Beschäftigten war die CFK ein bedeutender Arbeitgeber und zweitgrößter Sodaproduzent."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stonehenge",
+  "title": "Stonehenge‑Bauzeit",
+  "text": "Stonehenge wurde bereits um 3000 v. Chr. begonnen – lange bevor die Pyramiden in Ägypten entstanden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stonehenge",
+  "q": "Welcher Fluss liegt in der Nähe von Stonehenge?",
+  "a": [
+   "Avon",
+   "Thames",
+   "Seine",
+   "Rhein"
+  ],
+  "why": "Stonehenge steht nahe dem Fluss Avon im Südwesten Englands."
+ },
+ {
+  "t": "fact",
+  "cat": "Stadtplanung",
+  "url": "https://de.wikipedia.org/wiki/Platz_der_Vereinten_Nationen_(Berlin)",
+  "title": "DDR‑Architektur in Berlin",
+  "text": "Der Platz der Vereinten Nationen gilt als einer der architektonischen Höhepunkte des DDR‑Städtebaus."
+ },
+ {
+  "t": "tf",
+  "cat": "Stadtplanung",
+  "url": "https://de.wikipedia.org/wiki/Platz_der_Vereinten_Nationen_(Berlin)",
+  "q": "Der Platz hieß 1950 nach Lenin benannt.",
+  "c": true,
+  "why": "Nach Zerstörungen im Zweiten Weltkrieg wurde der Platz 1950 in Leninplatz umbenannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Stadtentwicklung",
+  "url": "https://de.wikipedia.org/wiki/Rheinuferpromenade",
+  "title": "Rheinuferpromenade Düsseldorf",
+  "text": "Die Düsseldorfer Rheinuferpromenade verbindet Altstadt, Carlstadt und Hafen zu einer begehbaren Flusspromenade."
+ },
+ {
+  "t": "quiz",
+  "cat": "Stadtentwicklung",
+  "url": "https://de.wikipedia.org/wiki/Rheinuferpromenade",
+  "q": "Welche Straße gehört nicht zur Düsseldorfer Rheinuferpromenade?",
+  "a": [
+   "Mannesmannufer",
+   "Königsallee",
+   "Rathausufer",
+   "Schlossufer"
+  ],
+  "why": "Die Mannesmann-, Rathaus- und Schlossufer gehören zur Promenade, die Königsallee nicht."
+ },
+ {
+  "t": "fact",
+  "cat": "Kirche",
+  "url": "https://de.wikipedia.org/wiki/Pfarrkirche_Sankt_Bartholom%C3%A4",
+  "title": "Neuer Name",
+  "text": "Die Pfarrkirche Sankt Bartholomä wird wegen ihrer Neuheit oft einfach \"Neue Kirche\" genannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Patron",
+  "url": "https://de.wikipedia.org/wiki/Pfarrkirche_Sankt_Bartholom%C3%A4",
+  "q": "Welcher Apostel ist Schutzpatron der Kirche Sankt Bartholomä?",
+  "a": [
+   "Bartholomäus",
+   "Petrus",
+   "Paulus",
+   "Jakobus"
+  ],
+  "why": "Der Apostel Bartholomäus ist der Namensgeber und Schutzpatron der Kirche."
+ },
+ {
+  "t": "fact",
+  "cat": "Währung",
+  "url": "https://de.wikipedia.org/wiki/D%C3%A4nische_Krone",
+  "title": "Einheit seit 1875",
+  "text": "Seit dem 1. Januar 1875 ist die dänische Krone die offizielle Währung Dänemarks und seiner autonomen Gebiete."
+ },
+ {
+  "t": "tf",
+  "cat": "Design",
+  "url": "https://de.wikipedia.org/wiki/D%C3%A4nische_Krone",
+  "q": "Färöische Banknoten haben dasselbe Design wie die dänischen.",
+  "c": false,
+  "why": "Die Färöer verwenden ein eigenes, landesspezifisches Design."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gymnasium_Laurentianum_Arnsberg",
+  "title": "Klosterschule gegründet",
+  "text": "Das Laurentianum wurde 1643 als Klosterschule des Klosters Wedinghausen gegründet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Reformation",
+  "url": "https://de.wikipedia.org/wiki/Gymnasium_Laurentianum_Arnsberg",
+  "q": "Welche religiöse Bewegung prägte das Laurentianum im 16. Jahrhundert?",
+  "a": [
+   "Gegenreformation",
+   "Protestantismus",
+   "Erneuerungsbewegung",
+   "Humanismus"
+  ],
+  "why": "Das Gymnasium war ein wichtiger Faktor der Gegenreformation in der Region."
+ },
+ {
+  "t": "fact",
+  "cat": "Park",
+  "url": "https://de.wikipedia.org/wiki/Kurpark_Bad_Hall",
+  "title": "Landschaftsgarten von 1855",
+  "text": "Der Kurpark Bad Hall entstand 1855‑1857 als Landschaftsgarten des Hofgärtners Josef Runkel."
+ },
+ {
+  "t": "tf",
+  "cat": "Einrichtungen",
+  "url": "https://de.wikipedia.org/wiki/Kurpark_Bad_Hall",
+  "q": "Im Kurpark gibt es eine Gustav-Mahler-Gedenkstätte.",
+  "c": true,
+  "why": "Eine Gedenkstätte für den Komponisten befindet sich im Park."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Namibische_Rugby-Union-Nationalmannschaft",
+  "title": "Spitzname Welwitschias",
+  "text": "Namibias Rugbyteam heißt \"Welwitschias\", benannt nach der einheimischen Wüstenpflanze Welwitschie."
+ },
+ {
+  "t": "quiz",
+  "cat": "Rangliste",
+  "url": "https://de.wikipedia.org/wiki/Namibische_Rugby-Union-Nationalmannschaft",
+  "q": "Welches afrikanische Team gilt als das stärkste nach den Springboks?",
+  "a": [
+   "Namibia",
+   "Marokko",
+   "Kenia",
+   "Ägypten"
+  ],
+  "why": "Namibia wird als das zweitbeste afrikanische Rugbyteam nach Südafrika eingestuft."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Viktualienmarkt",
+  "title": "Marktgröße",
+  "text": "Der Viktualienmarkt erstreckt sich über mehr als zwei Hektar und beherbergt über 100 Stände."
+ },
+ {
+  "t": "quiz",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Viktualienmarkt",
+  "q": "An welchen Tagen findet der Münchner Viktualienmarkt nicht statt?",
+  "a": [
+   "Sonntage und Feiertage",
+   "Montage",
+   "Freitage",
+   "Jeden zweiten Mittwoch"
+  ],
+  "why": "Der Markt ist täglich geöffnet, außer an Sonn- und Feiertagen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Pr%C3%A4ventivkriegsthese",
+  "title": "Präventivkriegsthese",
+  "text": "Die Präventivkriegsthese behauptet, der Angriff 1941 habe einen geplanten sowjetischen Angriff verhindert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Pr%C3%A4ventivkriegsthese",
+  "q": "Wie wird die Präventivkriegsthese auch genannt?",
+  "a": [
+   "Präventivschlagthese",
+   "Kriegslegende",
+   "Mauerbau-Theorie",
+   "Alliierte-Strategie"
+  ],
+  "why": "Sie wird als Präventivschlagthese oder Präventivkriegslegende bezeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Johann_Heinrich_Zedler",
+  "title": "Zedlers Enzyklopädie",
+  "text": "Zedlers Universal-Lexikon war im 18. Jahrhundert die umfassendste deutschsprachige Enzyklopädie."
+ },
+ {
+  "t": "quiz",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Johann_Heinrich_Zedler",
+  "q": "Welcher Beruf verband Johann Heinrich Zedler?",
+  "a": [
+   "Buchhändler",
+   "Maler",
+   "Schneider",
+   "Bäcker"
+  ],
+  "why": "Zedler war Buchhändler, Verleger und Herausgeber."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Burmanniaceae",
+  "title": "Lichtlose Pflanzen",
+  "text": "Viele Burmanniaceae-Arten besitzen kein Blattgrün und leben als Pilzparasiten ohne Licht."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Burmanniaceae",
+  "q": "Wie beziehen Burmanniaceae-Arten ihre Energie?",
+  "a": [
+   "Durch Pilzparasitismus",
+   "Durch Photosynthese",
+   "Durch Wurzeln aus Erde",
+   "Durch Luftfeuchtigkeit"
+  ],
+  "why": "Sie sind mykoheterotroph und erhalten Nährstoffe von Pilzen."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Unser_Frauen_(Memmingen)",
+  "title": "Alte Kirche",
+  "text": "Die Frauenkirche in Memmingen wurde erstmals 1258 urkundlich erwähnt, ihr erster Bau stammt vermutlich aus dem 8. Jahrhundert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Unser_Frauen_(Memmingen)",
+  "q": "Wie wird die Kirche in Memmingen umgangssprachlich genannt?",
+  "a": [
+   "Frauenkirche",
+   "St. Peter",
+   "Dom zu Memmingen",
+   "Heiliges Kreuz"
+  ],
+  "why": "Sie wird oft „Frauenkirche“ oder „Zu Unserer lieben Frau“ genannt."
  }
 ]
