@@ -8213,5 +8213,375 @@
    "Alzheimer"
   ],
   "why": "Das verkürzte Chromosom 22 ist charakteristisch für die chronische myeloische Leukämie."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Entlassung_Osttimors_in_die_Unabh%C3%A4ngigkeit_2002",
+  "title": "Unabhängigkeitstag Osttimors",
+  "text": "Der 20. Mai 2002 markiert Osttimors Rückkehr zur Unabhängigkeit nach drei Jahren UN‑Übergangsverwaltung."
+ },
+ {
+  "t": "tf",
+  "cat": "Feiertage",
+  "url": "https://de.wikipedia.org/wiki/Entlassung_Osttimors_in_die_Unabh%C3%A4ngigkeit_2002",
+  "q": "Der 20. Mai ist in Osttimor ein gesetzlicher Feiertag.",
+  "c": true,
+  "why": "Er wird als Tag der Wiederherstellung der Unabhängigkeit gefeiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Elsbeth_Weichmann",
+  "title": "Elsbeth Weichmann im Exil",
+  "text": "Elsbeth Weichmann floh 1933 mit ihrem Mann über Frankreich in die USA, um ihr Leben zu retten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Elsbeth_Weichmann",
+  "q": "Welches Thema setzte Elsbeth Weichmann nach 1949 besonders ein?",
+  "a": [
+   "Verbraucherschutz",
+   "Weltraumforschung",
+   "Kunstgeschichte",
+   "Sport"
+  ],
+  "why": "Sie engagierte sich für Verbraucherschutz, Frauen‑ und Kulturpolitik."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Sulfate",
+  "title": "Sulfat‑Anion",
+  "text": "Durch Abspaltung von Wasserstoff aus Schwefelsäure entsteht das negativ geladene Sulfat‑Ion [SO₄]²⁻."
+ },
+ {
+  "t": "tf",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Sulfate",
+  "q": "Ein Sulfat‑Ester enthält organische Gruppen, die beide Wasserstoff‑Atome der Schwefelsäure ersetzen.",
+  "c": false,
+  "why": "Nur bei Diestern werden beide H‑Atome ausgetauscht; Monoester ersetzen ein H‑Atom."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Star_Trek%3A_Der_erste_Kontakt",
+  "title": "Zeitreise der Enterprise",
+  "text": "Im Film \"Der erste Kontakt\" reist die Enterprise durch einen Zeitwirbel ins 21. Jahrhundert, um die Borg zu stoppen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Star_Trek%3A_Der_erste_Kontakt",
+  "q": "Welches außerirdische Volk jagt die Enterprise im Film \"Der erste Kontakt\"?",
+  "a": [
+   "Borg",
+   "Klingonen",
+   "Romulaner",
+   "Vulkanier"
+  ],
+  "why": "Die Borg versuchen, die Erde zu assimilieren, weshalb die Enterprise eingreift."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Hippias_minor",
+  "title": "Hippias minor vs. maior",
+  "text": "Der Dialog \"Hippias minor\" wird von Platon benannt, um ihn vom längeren \"Hippias maior\" zu unterscheiden."
+ },
+ {
+  "t": "tf",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Hippias_minor",
+  "q": "Der \"Hippias maior\" ist eindeutig Platon zugeschrieben und historisch gesichert.",
+  "c": false,
+  "why": "Seine Echtheit ist umstritten, im Gegensatz zum \"Hippias minor\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Dinosaurier",
+  "url": "https://de.wikipedia.org/wiki/Irritator",
+  "title": "Länge des Irritators",
+  "text": "Der Irritator konnte bis zu acht Meter lang werden – fast so lang wie ein Schulbus."
+ },
+ {
+  "t": "tf",
+  "cat": "Dinosaurier",
+  "url": "https://de.wikipedia.org/wiki/Irritator",
+  "q": "Der Irritator lebte vor etwa 110 Millionen Jahren in Südamerika.",
+  "c": true,
+  "why": "Fossilien belegen sein Vorkommen in der unteren Kreidezeit Südamerikas."
+ },
+ {
+  "t": "fact",
+  "cat": "Mittelalter",
+  "url": "https://de.wikipedia.org/wiki/Blanche_of_Lancaster",
+  "title": "Erbe von Blanche",
+  "text": "Durch Blanches Erbe wurde John of Gaunt zum reichsten Mann Englands seiner Zeit."
+ },
+ {
+  "t": "quiz",
+  "cat": "Mittelalter",
+  "url": "https://de.wikipedia.org/wiki/Blanche_of_Lancaster",
+  "q": "Welcher Sohn von Blanche und John of Gaunt wurde König?",
+  "a": [
+   "Heinrich IV",
+   "Richard III",
+   "Edward I",
+   "Geoffrey Chaucer"
+  ],
+  "why": "Ihr gemeinsamer Sohn Heinrich IV gründete das Haus Lancaster auf dem englischen Thron."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Siebeneck_nach_Archimedes",
+  "title": "Archimedes’ Siebeneck",
+  "text": "Archimedes entwickelte eine Methode, ein regelmäßiges Siebeneck zu konstruieren, die jedoch Zirkel und Lineal allein nicht zulässt."
+ },
+ {
+  "t": "tf",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Siebeneck_nach_Archimedes",
+  "q": "Archimedes' Siebeneck kann exakt mit Zirkel und unmarkiertem Lineal gebaut werden.",
+  "c": false,
+  "why": "Die Konstruktion erfordert zusätzliche Hilfsmittel wie das Neusis‑Verfahren."
+ },
+ {
+  "t": "fact",
+  "cat": "Stadtgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Paul_Hegelmaier",
+  "title": "Hegelmaier und der Schwäbische Gruß",
+  "text": "Beim Verlassen seines Amtes 1904 empfahl Paul Hegelmaier Heilbronn den bekannten Schwäbischen Gruß."
+ },
+ {
+  "t": "quiz",
+  "cat": "Stadtgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Paul_Hegelmaier",
+  "q": "Welche Position hatte Paul Hegelmaier von 1884 bis 1904?",
+  "a": [
+   "Oberbürgermeister von Heilbronn",
+   "Stadtkämmerer von Berlin",
+   "Bürgermeister von München",
+   "Landrat von Stuttgart"
+  ],
+  "why": "Er war von 1884 bis 1904 Oberbürgermeister der Stadt Heilbronn."
+ },
+ {
+  "t": "fact",
+  "cat": "Transportgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Wiener_Neust%C3%A4dter_Kanal",
+  "title": "Länge des Wiener Neustädter Kanals",
+  "text": "Der Wiener Neustädter Kanal erstreckte sich über 63 km von Wien bis nach Wiener Neustadt."
+ },
+ {
+  "t": "tf",
+  "cat": "Transportgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Wiener_Neust%C3%A4dter_Kanal",
+  "q": "Der Kanal blieb nach 1879 als Hauptverkehrsweg erhalten.",
+  "c": false,
+  "why": "Nach 1879 wurde die Kanalschifffahrt stark reduziert und endete vor dem Ersten Weltkrieg."
+ },
+ {
+  "t": "fact",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Krefeld",
+  "title": "Samt- und Seidenstadt",
+  "text": "Krefeld verdankt seinen Beinamen der Seidenstoffproduktion im 18. und 19. Jahrhundert, obwohl heute kaum noch Textilien dort hergestellt werden."
+ },
+ {
+  "t": "quiz",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Krefeld",
+  "q": "Welcher Rang belegte Krefeld 2024 unter den Großstädten Nordrhein‑Westfalens?",
+  "a": [
+   "14",
+   "1",
+   "7",
+   "22"
+  ],
+  "why": "Mit 231.406 Einwohnern stand Krefeld im Jahr 2024 auf Platz 14."
+ },
+ {
+  "t": "fact",
+  "cat": "Tiermedizin",
+  "url": "https://de.wikipedia.org/wiki/Magendrehung",
+  "title": "Unerwartete Gefahr",
+  "text": "Bei einer Magendrehung kann ein Hund nicht erbrechen, weil der Magen physisch blockiert ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tiermedizin",
+  "url": "https://de.wikipedia.org/wiki/Magendrehung",
+  "q": "Welche Tierart ist am häufigsten von einer Magendrehung betroffen?",
+  "a": [
+   "große Hunde",
+   "Katzen",
+   "Meerschweinchen",
+   "kleine Hunde"
+  ],
+  "why": "Magendrehung tritt vor allem bei älteren großen Hunden auf."
+ },
+ {
+  "t": "fact",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Angus_Campbell_(Sozialpsychologe)",
+  "title": "Pionier der Wahlforschung",
+  "text": "Angus Campbell arbeitete fast vier Jahrzehnte am Survey Research Center der University of Michigan und prägte die moderne Wahlforschung."
+ },
+ {
+  "t": "quiz",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Angus_Campbell_(Sozialpsychologe)",
+  "q": "An welcher Universität wirkte Angus Campbell bis zu seinem Tod?",
+  "a": [
+   "University of Michigan",
+   "Harvard University",
+   "Stanford University",
+   "University of Chicago"
+  ],
+  "why": "Seine gesamte akademische Laufbahn war am Survey Research Center der University of Michigan."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/B%C3%BCro_f%C3%BCr_ungew%C3%B6hnliche_Ma%C3%9Fnahmen",
+  "title": "Politische Spaßguerilla",
+  "text": "Das Büro für ungewöhnliche Maßnahmen nutzte Collagen und Performance, um politische Botschaften im öffentlichen Raum zu verbreiten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/B%C3%BCro_f%C3%BCr_ungew%C3%B6hnliche_Ma%C3%9Fnahmen",
+  "q": "In welchem Jahr wurde das Büro für ungewöhnliche Maßnahmen gegründet?",
+  "a": [
+   "1987",
+   "1975",
+   "1992",
+   "2001"
+  ],
+  "why": "Die Künstlergruppe entstand 1987 in West‑Berlin."
+ },
+ {
+  "t": "fact",
+  "cat": "Markt",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fmarkthalle_M%C3%BCnchen",
+  "title": "Über ein Jahrhundert Markt",
+  "text": "Die Großmarkthalle München existiert seit 1912 und ist damit über 110 Jahre alt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Markt",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fmarkthalle_M%C3%BCnchen",
+  "q": "Welches Jahr markiert den Beginn der kommunalen Führung der Märkte München?",
+  "a": [
+   "2007",
+   "1999",
+   "2014",
+   "1987"
+  ],
+  "why": "Seit dem 1. Januar 2007 werden die Märkte München als kommunaler Betrieb geführt."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Protagoras_(Platon)",
+  "title": "Protagoras' Lehrversprechen",
+  "text": "Protagoras behauptet, er könne jedem das erfolgreiche Auftreten lehren – ein ungewöhnliches Versprechen für einen Sophisten im antiken Athen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Protagoras_(Platon)",
+  "q": "Welcher Athener war Gastgeber des Sophisten Protagoras?",
+  "a": [
+   "Kallias",
+   "Sokrates",
+   "Alkibiades",
+   "Kritias"
+  ],
+  "why": "Kallias, ein reicher Athener, lud Protagoras zu einem Gespräch ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Universität",
+  "url": "https://de.wikipedia.org/wiki/University_of_Virginia",
+  "title": "Jeffersons Campusdesign",
+  "text": "Thomas Jefferson entwarf das zentrale „akademische Dorf“ der University of Virginia im klassizistischen Stil, das heute UNESCO-Weltkulturerbe ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Universität",
+  "url": "https://de.wikipedia.org/wiki/University_of_Virginia",
+  "q": "In welchem Jahr wurde die University of Virginia gegründet?",
+  "a": [
+   "1819",
+   "1801",
+   "1825",
+   "1799"
+  ],
+  "why": "Jefferson gründete die Universität 1819."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Pietro_Bembo",
+  "title": "Bembos Sprachrevolution",
+  "text": "Pietro Bembo setzte sich für das Toskanische als Standard der italienischen Literatursprache ein und beendete damit den jahrhundertelangen „Sprachenstreit“. "
+ },
+ {
+  "t": "quiz",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Pietro_Bembo",
+  "q": "Welches Sprachvarietät favorisierte Bembo für die italienische Literatur?",
+  "a": [
+   "Toskanisch",
+   "Sizilianisch",
+   "Neapolitanisch",
+   "Lombardisch"
+  ],
+  "why": "Bembo wählte das Toskanische als Vorbild für die Literatursprache."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Wiesen-Schaumkraut",
+  "title": "Frühling im Feld",
+  "text": "Das Wiesen‑Schaumkraut blüht von Ende April bis Mitte Mai und prägt mit weißen bis violetten Blüten feuchte Wiesen in der Nordhalbkugel. "
+ },
+ {
+  "t": "quiz",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Wiesen-Schaumkraut",
+  "q": "Zu welcher Pflanzenfamilie gehört das Wiesen‑Schaumkraut?",
+  "a": [
+   "Kreuzblütler",
+   "Rosengewächse",
+   "Liliengewächse",
+   "Kakteen"
+  ],
+  "why": "Es ist Teil der Familie Brassicaceae, den Kreuzblütlern."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Clemens_August_Graf_von_Galen",
+  "title": "Galen gegen das NS‑Regime",
+  "text": "Kardinal Clemens August Graf von Galen wurde berühmt, weil er öffentlich gegen die NS‑Euthanasie‑Politik protestierte. "
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Clemens_August_Graf_von_Galen",
+  "q": "In welchem Jahr wurde Galen zum Kardinal erhoben?",
+  "a": [
+   "1946",
+   "1933",
+   "1950",
+   "1940"
+  ],
+  "why": "Nach dem Krieg, 1946, erhielt er das Kardinalat."
  }
 ]

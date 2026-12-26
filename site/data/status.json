@@ -1,5 +1,5 @@
 {
- "time": "2026-12-25T21:58:23.884Z",
+ "time": "2026-12-26T11:02:05.646Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,27 +8,28 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 78,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 24,
-  "https://rss.dw.com/xml/rss-de-eco": 8,
+  "https://rss.dw.com/xml/rss-de-all": 79,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 25,
+  "https://rss.dw.com/xml/rss-de-eco": 7,
   "https://www.heise.de/rss/heise-atom.xml": 150,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 80,
-  "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 73,
-  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": "HTTP 429",
-  "https://news.google.com/rss/search?q=%22Mercedes-Benz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": "HTTP 429",
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 54,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 43,
-  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 22
+  "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 57,
+  "https://news.google.com/rss/search?q=%22Siemens%20Energy%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 62,
+  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 31,
+  "https://news.google.com/rss/search?q=%22Mercedes-Benz%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 44,
+  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 24,
+  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 52,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 36,
+  "https://news.google.com/rss/search?q=%22TSMC%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21
  },
  "stocks": {
   "cnbc": "HTTP 404",
   "geladen": 30
  },
  "errors": [
+  "groq Versuch 1: HTTP 400 {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.\",\"type\":\"invalid_request_error\",\"code\":\"json_validate_failed\",\"failed_genera",
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
  "cardsAdded": 40,
@@ -39,6 +40,5 @@
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7528
- },
- "marketsTime": "2026-12-25T23:12:26.428Z"
+ }
 }
