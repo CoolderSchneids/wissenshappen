@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:56:58.989Z",
+ "updated": "2026-12-27T11:13:04.816Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "KI-Entwicklung in Gefahr",
-     "text": "Digitalminister Wildberger warnt, dass zu viel Regulierung die europäische KI-Entwicklung bremsen und damit Arbeitsplätze gefährden könnte.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+     "title": "Ärztepräsident fordert Böllerverbote auf Landesebene",
+     "text": "Der Ärztepräsident drängt auf ein Böllerverbot in den Bundesländern, während bundesweit vorerst kein generelles Verbot beschlossen wird. Eine Änderung im Sprengstoffrecht wäre dafür nötig.",
+     "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Syrerin muss nach Damaskus zurück",
-     "text": "Nach wochenlangem Kampf wurde eine syrische Mutter mit ihrer Tochter von der Bundespolizei nach Damaskus geflogen, weil die Einreise nach Deutschland nicht gelang.",
+     "title": "Krankenkassengarantie für Facharzttermine kritisiert",
+     "text": "Gesundheitsminister Linnemann will Facharzttermine innerhalb von sieben Werktagen ermöglichen, doch der Spitzenverband der gesetzlichen Krankenkassen hält das unzureichend und macht neue Vorschläge.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "KI-Entwicklung: Warnung vor Abhängigkeit von USA und China",
+     "text": "Digitalminister Wildberger warnt, dass zu viel Regulierung die europäische KI-Entwicklung bremsen könnte, was zu einem Anschlussverlust an die USA und China führen würde.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Steinmeiers Weihnachtsansprache",
-     "text": "Bundespräsident Steinmeier betonte in seiner Weihnachtsansprache die Stärke der Demokratie und sah Vielfalt als Stärke, nicht als Last.",
-     "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Selenskyj warnt vor neuen Angriffen",
-     "text": "Der ukrainische Präsident Selenskyj meldete nach dem Ende der Waffenruhe erneute russische Angriffe und warnte vor weiteren massiven Attacken zum Jahresende.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+     "title": "OSZE einigt sich auf Vorsitzstaaten",
+     "text": "Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden vier Jahren rotierend den Vorsitz übernehmen, ein Durchbruch kurz vor Jahresende.",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
      "source": "tagesschau"
     },
     {
-     "title": "Finnland meldet Luftraumverletzung",
-     "text": "Nach dem Abschuss eines russischen Marschflugkörpers meldete Finnland, dass ein russisches Flugzeug in den NATO-Luftraum eingedrungen sei; der Vorfall wird untersucht.",
-     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+     "title": "Selenskyj warnt vor neuen russischen Angriffen",
+     "text": "Nach Ablauf der Waffenruhe warnt Präsident Selenskyj vor weiteren massiven russischen Angriffen, da Russland derzeit Raketen sammelt.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "US-Drohnen nahe Kuba beobachtet",
-     "text": "Vor der kubanischen Küste wurde ein US-Marine-Schiff gesichtet, was Spekulationen über mögliche Militäreinsätze von Präsident Trump auslöste.",
-     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+     "title": "US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+     "text": "Die US-Regierung hat Tankflugzeuge und ein Kriegsschiff in die Nähe Kubas verlegt, was Spekulationen über einen möglichen Militäreinsatz auslöst.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Erdrutsche in Ecuador fordern mindestens 17 Tote",
-     "text": "Starke Regenfälle in Ecuador lösten Erdrutsche aus, bei denen mindestens 17 Menschen ums Leben kamen.",
-     "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+     "title": "Sorgen vor US-Militärschlag in Kuba",
+     "text": "Präsident Trump hat wiederholt einen Militärschlag gegen Kuba angedeutet, und ein US-Marine-Schiff wurde vor der Küste gesichtet, was die Befürchtungen verstärkt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Proteste in Israel erneut",
-     "text": "Am dritten Samstag in Folge kam es in Israel zu Protesten gegen die Regierung, begleitet von Ausschreitungen und Polizeieinsätzen.",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
+     "title": "Hisbollah bestätigt Tod eines Kommandeurs durch Israel",
+     "text": "Die Hisbollah bestätigte, dass ihr Generalstabschef Abu Issa bei einem israelischen Angriff getötet wurde, dem ersten Angriff seit Monaten.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
      "source": "tagesschau"
     },
     {
      "title": "Drohnung gegen US-Botschaft im Irak",
-     "text": "Die irakische Miliz Kataib Hisbollah drohte mit einem Angriff auf die US-Botschaft, während die irakische Regierung versucht, Milizen zu entwaffnen.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html",
+     "text": "Die irakische Miliz Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft, während die irakische Regierung versucht, zahlreiche Milizen zu entwaffnen.",
+     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "AfD und rechte Welle in Europa",
-     "text": "Die AfD in Deutschland ist Teil einer breiteren rechten Bewegung, die in vielen europäischen Ländern an Einfluss gewinnt oder bereits regiert.",
-     "url": "https://www.dw.com/de/proteste-vor-rückkehr-von-ex-regierungschefin-hasina-nach-bangladesch/a-80298168?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Krawalle bei Protesten gegen israelische Regierung",
+     "text": "Bei Kundgebungen gegen Premier Eisenkot kam es erneut zu Ausschreitungen, wobei Ex‑Ministerpräsident Netanjahu die Fortsetzung der Proteste bis zum Regierungssturz betonte.",
+     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "US-Kriegsschiff vor Kubas Küste gesichtet",
-     "text": "Ein US-Kriegsschiff wurde vor der kubanischen Küste gesichtet, während Präsident Trump über mögliche Militäreinsätze gegen Kuba nachdenkt.",
-     "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Israel tötet ranghohen Hisbollah‑Kommandeur im Libanon",
+     "text": "Israel führte einen Luftangriff im Libanon durch, bei dem ein ranghoher Hisbollah‑Kommandeur getötet wurde, kurz nach einem weiteren Angriff auf Beirut.",
+     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,8 +103,8 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Winzer in Japan setzen auf klimaresistente Trauben",
-     "text": "Japanische Winzer entwickeln Weine aus besonders klimaresistenten Trauben, um den Herausforderungen des Klimawandels zu begegnen.",
+     "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+     "text": "",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
      "source": "tagesschau"
     }
@@ -115,28 +115,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "CleverReach gehackt",
-     "text": "Der Newsletter-Anbieter CleverReach wurde Opfer eines Hackerangriffs, bei dem personenbezogene Daten abgeflossen sind.",
-     "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
+     "title": "Hackintosh 2.0 auf Raspberry Pi 5",
+     "text": "Entwickler bringen macOS 27 mithilfe von KI auf den Raspberry Pi 5 und weitere ARM‑Plattformen.",
+     "url": "https://www.golem.de/news/hackintosh-2-0-projekt-bringt-macos-27-auf-raspberry-pi-5-und-ampere-cpu-2612-216742.html",
      "source": "Golem"
     },
     {
-     "title": "Datenleck bei Yotpo",
-     "text": "Ein Sicherheitsvorfall beim Dienstleister Yotpo führte zum Abfluss von Kundendaten mehrerer großer Marken und betraf Millionen Nutzer weltweit.",
-     "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "KI belastet Giftnotruf",
+     "text": "Durch vermehrte KI‑Abfragen zu Pflanzen, Nahrung und Chemikalien steigt die Arbeitsbelastung der Giftnotruf‑Experten.",
+     "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Speicherkrise durch längere Verträge",
-     "text": "Samsung und SK Hynix haben ihre Langzeitverträge für DRAM und SSDs von vier auf sieben Jahre ausgedehnt, was die Preise für Speicher weiter steigen lassen könnte.",
-     "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
+     "title": "Luxusyachten im Visier von Hackern",
+     "text": "Auch auf See sind Luxusyachten Ziel von Erpressung, Schadsoftware und manipulierten Navigationssystemen.",
+     "url": "https://www.golem.de/news/versicherungsschutz-fehlt-oft-luxusyachten-im-visier-von-hackern-2612-216738.html",
+     "source": "Golem"
     },
     {
-     "title": "Ruby 4.1 verbessert Parallelität",
-     "text": "Ruby 4.1 ermöglicht deutlich schnellere Programme durch bessere Nutzung mehrerer Kerne und macht den JIT‑Compiler ZJIT produktionsreif.",
-     "url": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
+     "title": "VW prüft Import chinesischer Modelle nach Deutschland",
+     "text": "Volkswagen erwägt, in China entwickelte Elektroautos in Europa zu verkaufen, was zu zwei technischen VW‑Welten im Land führen könnte.",
+     "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
+     "source": "Golem"
     }
    ]
   },
@@ -145,20 +145,20 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "KI verbessert Teleskope",
-     "text": "Ein neuer Algorithmus nutzt verschränkte Photonen, um verlorene Informationen zu retten und so die Auflösung von Fern-Teleskopen zu erhöhen.",
+     "title": "Erste Karte des menschlichen Vagusnervs",
+     "text": "Forscher haben den Verlauf des Vagusnervs detailliert kartiert, was präzisere medizinische Behandlungen ermöglichen kann.",
+     "url": "https://www.spektrum.de/news/vagusnerv-erste-umfassende-karte-des-wichtigen-nervs/2339050",
+     "source": "Spektrum"
+    },
+    {
+     "title": "KI entdeckt Quanten‑Trick für Teleskope",
+     "text": "Ein Algorithmus nutzt verschränkte Photonen, um bei Fernverbindungen von Teleskopen verlorene Informationen zu retten.",
      "url": "https://www.spektrum.de/news/ki-findet-quanten-trick-fuer-bessere-teleskope/2360187",
      "source": "Spektrum"
     },
     {
-     "title": "Jahresrückblick 2026",
-     "text": "Die Redaktion von »Spektrum« präsentiert die eindrucksvollsten wissenschaftlichen Entdeckungen und Entwicklungen des Jahres 2026.",
-     "url": "https://www.spektrum.de/news/jahresrueckblick-die-eindrucksvollste-forschung-aus-2026/2354209",
-     "source": "Spektrum"
-    },
-    {
-     "title": "Klimaresistenter Hopfen",
-     "text": "Aufgrund der Erderwärmung werden hitzeresistente Hopfensorten entwickelt, was die Brauereien zur Umstellung zwingt und potenziell den Biergeschmack beeinflusst.",
+     "title": "Klimaresistenter Hopfen verändert Biergeschmack?",
+     "text": "Durch die Erderwärmung werden hitzeresistente Hopfensorten entwickelt, was für Brauereien eine Umstellung bedeutet und potenziell den Biergeschmack beeinflusst.",
      "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
      "source": "tagesschau"
     }
@@ -198,43 +198,43 @@
     "name": "Rheinmetall",
     "change": 3.5552748483629104,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "",
+    "reason": "Gesenkte Prognosen und verschobene Bundeswehr‑Aufträge haben den Kurs von Rheinmetall nach unten getrieben.",
     "headline": "",
-    "url": null,
-    "source": null
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVmNnWWkzUzk2Nm9LS0lVLVE2b0hvOFkyU2taX25URzRHdEozUUtWamEtUTF3alhpN0hGaUt2MEJqRjNyc0Z4QXFlNEZRSEczZEZiLXRWVjFyM3RyUUJ2WGFFbk1DYkN0U2JGX0JwSGg4dVowdldUOGhLZnFlNF9fOFduMGdQWG9aa0V3TURXb0tZNXg5S2xKX1BrNWItcEFLX1pMZEJNR29VNVpOd01MUFBLSy00N1BFSUxz?oc=5",
+    "source": "Nacionale"
    },
    {
     "name": "Siemens Energy",
     "change": 3.119818752718717,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "Margenziel wurde um ein Jahr vorgezogen",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMjQyWGtCaU5RVlVsWno0eUQyVEs5MkhGTVpsaVhMSmJEWmdkcmNBdU1BRnFDbEdKcFRDSU5uZWhVTndzTEhqaENJbHdWTTBQSDhCYmtXYXZxeG9ZSTZLdE0tMVliSTBQSG80SThsMkV0VHZGNDRIVWxVdWo2ZWhINmhLZFpnWENVZXA5ajNHdTctbVJwR056b1c5ZmhRZFNaRFlSS3BYdGRtVWRR?oc=5",
-    "source": "Börse Express"
+    "reason": "",
+    "headline": "Omterra (Siemens Energy): 5 Fakten zur Dividende - Der Aktionär",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLS0teWpEczFKSE1JeUd0ZFdGNjZzMnQ1YWk4dGpSa3cxQ2hHcjZKM2xGMUhrZkJSSzBRc0hZUUowb0RPaG15UHhNVFVqN3BUY2JzTE9CQURxZnlNdl9FSGtHS3NsWmxncDFnWVZHako4RlNDSWNWRVdVdHU4bE9rMXBNZVZ2OFhVQlNVRGV6UXNVVDJhdkxkLWtySEdQZWRFLTdHNg?oc=5",
+    "source": "Der Aktionär"
    },
    {
     "name": "BMW",
     "change": 2.2838524360576207,
     "date": "2026-12-23T08:00:00.000Z",
     "reason": "",
-    "headline": "E-Auto-Rabatte schrumpfen: Was Aktien-Anleger bei VW, BMW, Tesla & Co. jetzt wissen müssen - finanzen.at",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDRHY1lwVFR4djJUWHpqeFNDZUlIZVkxNU9WSjRKenlfa2pjeEtfMTFyaUhGWTVtWEVFeUJBUnRIZEpSMnVrMjIxcEpRaTF4YTdyNVNlYXEyZWZCNy1XQVgySld3Wms0Wk45LWgyNlBLdFdiQ1ByZVRNZ2dMa2ZYWGhCRWpoLS1wX2VJMU5oOS1taS1qYTd3UE1DNXIzSVAzMTIyQVlmYVRyUG5fb1psN0VlQ1V3b05ZS2xnanJWLUZicmJpV0NTWUhqUHl2TUYwc0szbjJMZkM?oc=5",
-    "source": "finanzen.at"
+    "headline": "BMW, VW und Mercedes-Benz: \"Die Party ist endgültig vorbei\" - Der Aktionär",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDFSSUpDb2U2YWlseXhyTmdLT014U181WHp3dnZ0cFdsYWpiWHNTM3NVbkp0Q081SUFhdUE2cUZqazZ2ZUR6ZUVOWlk4WFBvREpaN2ZuMHpHS2ljZXo4S25CVy1fLTlnWEZXSE5tUjdBSXAwbGNCT05rSTI5MV9ZWjlGdVdKbWluTEV4NDI5WVVFOUx6Yml2QjgwRXk4SkNIeTYyV3EyWDAxT01yZVFCczl1WQ?oc=5",
+    "source": "Der Aktionär"
    },
    {
     "name": "Mercedes-Benz",
     "change": 1.9607827799977162,
     "date": "2026-12-23T08:00:00.000Z",
-    "reason": "",
+    "reason": "Scope hat das glatte A gestrichen, was den Kurs von Mercedes‑Benz belastet.",
     "headline": "",
-    "url": null,
-    "source": null
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd0sxOHNCX0ItTUhVdE1fWVZXdm5OQ1Y1UXVhTjVNY1pkMUdsaVROSUdRNU9vejhMSklsVGhER0xBTjhjZEl5TGVHQmZXYXhxZnZvODMzdW93VEN2d1pEMUxUTDZrVjgtRmtDcG4zalhzYW1qUGtJVXNSaVBUbUdqOENZRDVOTm5KSENN?oc=5",
+    "source": "Börse Global"
    },
    {
     "name": "Intel",
     "change": -1.6034488020272075,
     "date": "2026-12-24T14:30:00.000Z",
-    "reason": "Kunden in China haben noch keine festen Bestellungen",
+    "reason": "Chinas Kunden haben noch keine festen Bestellungen, was den Intel‑Kurs drückt.",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmgwVGdScEVnZU4xNDE5QkNmd3B5Ml8wRDJFUWc0UTkwc3puOTMxOTFnb0d3bzRVeTZfYUxwSjVLYVFTaGlQelpEZW0wQVA3VjF6aldOTzB3bFlmRDBRVzdQMnBkX3o2ZDBTT2RUb3Q3aTZpNFUxNmhDWUFOcjhUbDI2N2RsRHprclNNVnNtbkFnWE9vdDBPMWxtT195T1VvcnM4c0RXWmZtdTlo?oc=5",
     "source": "Börse Express"
@@ -243,16 +243,16 @@
     "name": "ASML",
     "change": -1.4996205563825638,
     "date": "2026-12-24T14:30:00.000Z",
-    "reason": "Exportgesetz belastet die Aktie",
+    "reason": "",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM3k5R2U0TVNqekRRd2UzVWpoQl91azRma1pfMzJHTjBIdERwQU1ZYVhMN2lGYWw5bGRLYm9WMnJwcU53MUs4WEJDSVhoLTZ0YTN2WVFEOU9zeVpqZVA1MjlpVEFTSl9XanVxdHZpdllhemt3RHBERmdrV09JRUJUQkx2LUg5WC13RGtOcWNVSXNMNVRFN3c0amtMVV9hNVI3TXI0SmhPRDVGMmwxRzBMTUFFWFlYeC1PQTh2MFlWX3Q1X00zTmMw?oc=5",
-    "source": "AD HOC NEWS"
+    "url": null,
+    "source": null
    },
    {
     "name": "AMD",
     "change": -1.337104523801358,
     "date": "2026-12-24T14:30:00.000Z",
-    "reason": "China‑Geschäft steht unter Exportdruck",
+    "reason": "Exportdruck auf das China‑Geschäft belastet die AMD‑Aktie.",
     "headline": "",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWxYRHhDbkF0UFhoM2Nrc3ozN0pHT2t5Q2ZLR2R2LW5zSlc2UzR4dFhMUWRNV0xSemRsR1B6Yk9tVW5FdGYwVWtMM2d5aWt5QXl0c0NqZ1Jrak9EM3NkUWtuWDZEWU1Kay1seExSQVZ1ZGZ5dTh2b1dodkp2alFmZFYwLU1KSkttWTBSTEFaWQ?oc=5",
     "source": "Börse Global"
@@ -262,9 +262,9 @@
     "change": -0.4973619327130363,
     "date": "2026-12-24T14:30:00.000Z",
     "reason": "",
-    "headline": "Dr. Jens Ehrhardt: \"KI ist keine Blase. Mein Favorit bleibt TSMC“ - Der Aktionär",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa2xZT0xTa2xuSnlkOHNmX1FKNHF5Nk94SkEyOUdoM09naTlJMExFR3ZzOEVldW1DMEhsOGsyZGJEWGM5OF9USG1JSWJOMk9NaWJUbTZ2aEFMSGdGWWVGZk0zNWlqTGJJRFVCaG13clNodzJYQ2hmbTlnTEZxLXB0dXdqM2VENElVdWhURFZJeVpudUtjbGM2X3FKb2s1ZEhHQWpfNW5CaDBrajl5dWx4WGZPbGdpZWxv?oc=5",
-    "source": "Der Aktionär"
+    "headline": "Taiwan Semiconductor Manufacturing-Aktie: TSMC plant Green Bonds - AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0dHbURucG5WVlByVkdFdzRORmt1aldKUzExcDlMUE9iTTlMcjVnLXQtaXRzaXktblR6NTNMREF3Y0ltdEFLM1UtcnhDelJNU1pYVUZ2WE5QS0VfTFBNMzdBU1pfYkFsZWM1dVZyVjdGbDgydWt6YkxudFVkOVp4V3B5alJGRVVOcnlwZkhucnhWMlZYbFpETnpCZ0lDcGZEdEc4bk5CTG1wSWc3NEt4YkdzRDVkUlFuamM4OEZHQVJtSUpU?oc=5",
+    "source": "AD HOC NEWS"
    }
   ]
  }

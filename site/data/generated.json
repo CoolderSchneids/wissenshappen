@@ -8963,5 +8963,330 @@
    "Heiliges Kreuz"
   ],
   "why": "Sie wird oft „Frauenkirche“ oder „Zu Unserer lieben Frau“ genannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gotthard_Neumann",
+  "title": "Neumanns Einfluss",
+  "text": "Neumann prägte die Ur- und Frühgeschichtsforschung in Thüringen maßgeblich."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gotthard_Neumann",
+  "q": "Neumann war von 1934 bis 1967 ununterbrochen Professor in Jena.",
+  "c": false,
+  "why": "Seine Professur war von 1934‑1941 und 1953‑1967, daunter war er nicht tätig."
+ },
+ {
+  "t": "fact",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Kraft",
+  "title": "Kraft und Arbeit",
+  "text": "Kraft ist die einzige Größe, die Arbeit verrichten kann."
+ },
+ {
+  "t": "tf",
+  "cat": "Physik",
+  "url": "https://de.wikipedia.org/wiki/Kraft",
+  "q": "Kraft kann die Richtung eines Körpers nicht ändern.",
+  "c": false,
+  "why": "Kraft kann Geschwindigkeit, also Richtung, verändern."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Acetabuloplastik",
+  "title": "Acetabuloplastik‑Vielfalt",
+  "text": "Unter Acetabuloplastik fallen mehrere unterschiedliche Hüftoperationen für Kinder."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Acetabuloplastik",
+  "q": "Die Salter‑Osteotomie ist identisch zu allen anderen Acetabuloplastiken.",
+  "c": false,
+  "why": "Sie gehört zur Gruppe, unterscheidet sich jedoch stark in der Vorgehensweise."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Wangerooge",
+  "title": "Wangerooges Besonderheit",
+  "text": "Wangerooge war nie Teil der Grafschaft Ostfriesland, sondern gehörte zu Oldenburg."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Wangerooge",
+  "q": "Wangerooge ist die größte bewohnte Ostfriesische Insel.",
+  "c": false,
+  "why": "Mit 7,94 km² ist sie das zweitkleinste bewohnte Eiland der Gruppe."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Pferdeeisenbahn_Budweis%E2%80%93Linz%E2%80%93Gmunden",
+  "title": "Erste Pferdebahn",
+  "text": "Die Budweis‑Linz‑Gmunden‑Strecke war die zweite öffentliche Bahn auf dem europäischen Festland."
+ },
+ {
+  "t": "tf",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Pferdeeisenbahn_Budweis%E2%80%93Linz%E2%80%93Gmunden",
+  "q": "Die gesamte Strecke wurde 1855 komplett auf Dampfbetrieb umgerüstet.",
+  "c": false,
+  "why": "Nur der Abschnitt Linz‑Gmunden wurde umgerüstet; der Rest blieb Pferdebahn."
+ },
+ {
+  "t": "fact",
+  "cat": "Dinosaurier",
+  "url": "https://de.wikipedia.org/wiki/Sauroposeidon",
+  "title": "Riesige Halslänge",
+  "text": "Sauroposeidon hatte mit über 12 Metern den längsten Hals aller bekannten Dinosaurier – länger als ein Schulbus!"
+ },
+ {
+  "t": "tf",
+  "cat": "Dinosaurier",
+  "url": "https://de.wikipedia.org/wiki/Sauroposeidon",
+  "q": "Sauroposeidon lebte im Jura.",
+  "c": false,
+  "why": "Er stammt aus der Unterkreide, nicht aus dem Jura."
+ },
+ {
+  "t": "fact",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Brot_und_Wein_im_Abendmahlsgottesdienst",
+  "title": "Luthers Wortschöpfung",
+  "text": "Der Begriff „Abendmahl“ wurde von Martin Luther erfunden, um den Mahlcharakter der Eucharistie zu betonen."
+ },
+ {
+  "t": "tf",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Brot_und_Wein_im_Abendmahlsgottesdienst",
+  "q": "Im Reformationsabendmahl wird nur Brot gereicht.",
+  "c": false,
+  "why": "Sowohl Brot als auch Wein werden gereicht."
+ },
+ {
+  "t": "fact",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/Kentucky_and_Indiana_Terminal_Bridge",
+  "title": "Frühe Ohio‑Brücke",
+  "text": "Die Kentucky & Indiana Terminal Bridge war 1886 eine der ersten zweigleisigen Eisenbahnbrücken über den Ohio."
+ },
+ {
+  "t": "tf",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/Kentucky_and_Indiana_Terminal_Bridge",
+  "q": "Die K&I Bridge liegt hinter den McAlpine Locks.",
+  "c": true,
+  "why": "Sie befindet sich hinter den Schleusen des McAlpine Locks and Dam."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Lucio_Amelio",
+  "title": "Museum aus Erdbeben‑Trauma",
+  "text": "Lucio Amelio gründete 1980 ein Museum in Neapel, inspiriert vom verheerenden Erdbeben vom 23. November 1980."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Lucio_Amelio",
+  "q": "Amelio sammelte ausschließlich antike Kunst.",
+  "c": false,
+  "why": "Er war ein Galerist zeitgenössischer Kunst."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Verlorener_Zug",
+  "title": "Letzter Zug nach Theresienstadt",
+  "text": "Der „Verlorene Zug“ 1945 transportierte rund 6 800 Häftlinge aus Bergen‑Belsen zum Ghetto Theresienstadt, kurz vor der Befreiung."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Verlorener_Zug",
+  "q": "Der Zug fuhr nach Auschwitz.",
+  "c": false,
+  "why": "Sein Ziel war das Ghetto Theresienstadt, nicht Auschwitz."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Vicke_Schorler",
+  "title": "Vicke Schorler und seine Chroniken",
+  "text": "Vicke Schorler schrieb die einzige umfassende Chronik Rostocks von 1583 bis 1625, die bis heute als Hauptquelle gilt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Vicke_Schorler",
+  "q": "Welches Werk von Vicke Schorler entstand zwischen 1578 und 1586?",
+  "a": [
+   "Wahrhaftige Abcontrafactur der hochloblichen und weitberuhmten alten See- und Hensestadt Rostock",
+   "Rostocker Chronik",
+   "Rostocker Handelsregister",
+   "Rostocker Stadtplan"
+  ],
+  "why": "Die Abcontrafactur wurde 1578‑1586 erstellt und beschreibt die Stadt im Detail."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Plutonium(VI)-fluorid",
+  "title": "PuF6 – ein flüchtiger Feststoff",
+  "text": "Plutoniumhexafluorid ist ein rotbrauner Feststoff, der bei Raumtemperatur leicht verdampft und stark radioaktiv ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Plutonium(VI)-fluorid",
+  "q": "Wie wird Plutonium(VI)-fluorid hauptsächlich hergestellt?",
+  "a": [
+   "Durch Reaktion von PuF4 mit elementarem Fluor",
+   "Durch Elektrolyse von Plutoniumoxid",
+   "Durch Erhitzen von PuF2",
+   "Durch Lösung in Wasser"
+  ],
+  "why": "PuF4 reagiert mit F2 zu dem flüchtigen PuF6."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Metallurgie",
+  "title": "Metallurge – ein anderer Name",
+  "text": "Ein Experte für Metallurgie wird auch Metallurge oder Metallurg genannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Metallurgie",
+  "q": "Was umfasst Metallurgie?",
+  "a": [
+   "Gewinnung und Verarbeitung von Metallen",
+   "Nur das Schmelzen von Metallen",
+   "Nur das Recycling von Metallen",
+   "Nur das Gießen von Metallen"
+  ],
+  "why": "Metallurgie beinhaltet sämtliche Verfahren von der Rohstoffgewinnung bis zur Endbearbeitung."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Fettkr%C3%A4uter",
+  "title": "Fettkräuter – fleischfressende Pflanzen",
+  "text": "Die Gattung Pinguicula, genannt Fettkräuter, fängt Insekten mit klebrigen Blättern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Fettkr%C3%A4uter",
+  "q": "Wie viele Arten der Gattung Pinguicula sind weltweit bekannt?",
+  "a": [
+   "etwa 129",
+   "rund 50",
+   "über 200",
+   "nur 10"
+  ],
+  "why": "Wissenschaftliche Schätzungen führen zu etwa 129 beschriebenen Arten."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/John_Vanbrugh",
+  "title": "Vanbrugh – Architekt und Dramatiker",
+  "text": "John Vanbrugh entwarf das imposante Blenheim Palace und schrieb erfolgreiche Bühnenkomödien."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/John_Vanbrugh",
+  "q": "Welches Bauwerk gilt als Vanbrugh‑s berühmtestes Werk?",
+  "a": [
+   "Blenheim Palace",
+   "St. Paul’s Cathedral",
+   "Buckingham Palace",
+   "Westminster Abbey"
+  ],
+  "why": "Blenheim Palace ist das bekannteste Bauwerk von Sir John Vanbrugh."
+ },
+ {
+  "t": "fact",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Star_Wars",
+  "title": "Ursprung des Namens",
+  "text": "Der ursprüngliche Titel des ersten Films lautete \"Krieg der Sterne\" und wurde erst später zu \"Star Wars\" geändert."
+ },
+ {
+  "t": "tf",
+  "cat": "Allgemein",
+  "url": "https://de.wikipedia.org/wiki/Star_Wars",
+  "q": "George Lucas verkaufte 2012 Lucasfilm an Disney.",
+  "c": true,
+  "why": "Im Jahr 2012 übergab Lucas die Firma samt Star‑Wars‑Rechten an die Walt Disney Company."
+ },
+ {
+  "t": "fact",
+  "cat": "Bauwerke",
+  "url": "https://de.wikipedia.org/wiki/Calandbrug",
+  "title": "Brücke mit doppelter Funktion",
+  "text": "Die Calandbrug kombiniert eine Fachwerk- mit einer Hubbrücke und trägt gleichzeitig Straße, Radweg und Fußweg."
+ },
+ {
+  "t": "tf",
+  "cat": "Bauwerke",
+  "url": "https://de.wikipedia.org/wiki/Calandbrug",
+  "q": "Die Calandbrug war bis 2021 Teil einer Eisenbahnstrecke.",
+  "c": true,
+  "why": "Bis 2021 führte die Brücke zwei Gleise der Havenspoorlijn Rotterdam."
+ },
+ {
+  "t": "fact",
+  "cat": "Flugzeuge",
+  "url": "https://de.wikipedia.org/wiki/Piaggio_P.149",
+  "title": "Metall statt Holz",
+  "text": "Die Piaggio P.149 war eines der ersten Leichtflugzeuge, das komplett aus Metall gebaut wurde."
+ },
+ {
+  "t": "tf",
+  "cat": "Flugzeuge",
+  "url": "https://de.wikipedia.org/wiki/Piaggio_P.149",
+  "q": "Die P.149 wurde ausschließlich für militärische Zwecke entwickelt.",
+  "c": false,
+  "why": "Sie wurde sowohl zivil als auch militärisch als Schul‑ und Verbindungsflugzeug eingesetzt."
+ },
+ {
+  "t": "fact",
+  "cat": "Kirchen",
+  "url": "https://de.wikipedia.org/wiki/Maria_Regina_Martyrum_(Berlin)",
+  "title": "Gedenkstätte für Märtyrer",
+  "text": "Maria Regina Martyrum wurde als Gedächtniskirche für die Blutzeugen der Jahre 1933‑1945 errichtet."
+ },
+ {
+  "t": "tf",
+  "cat": "Kirchen",
+  "url": "https://de.wikipedia.org/wiki/Maria_Regina_Martyrum_(Berlin)",
+  "q": "Die Kirche steht im Berliner Stadtteil Charlottenburg‑Nord.",
+  "c": true,
+  "why": "Sie befindet sich am Heckerdamm 230/232 in Charlottenburg‑Nord."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Spanische_Grippe",
+  "title": "Todesopferzahl",
+  "text": "Die Spanische Grippe forderte weltweit bis zu 100 Millionen Todesopfer, mehr als der Erste Weltkrieg."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Spanische_Grippe",
+  "q": "Die Pandemie dauerte von 1918 bis 1920 in drei Wellen.",
+  "c": true,
+  "why": "Zwischen 1918 und 1920 breitete sich das Virus in drei Wellen aus."
  }
 ]
