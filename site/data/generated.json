@@ -9288,5 +9288,355 @@
   "q": "Die Pandemie dauerte von 1918 bis 1920 in drei Wellen.",
   "c": true,
   "why": "Zwischen 1918 und 1920 breitete sich das Virus in drei Wellen aus."
+ },
+ {
+  "t": "fact",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Koran%C3%BCbersetzung",
+  "title": "Übersetzung ist Interpretation",
+  "text": "Jede Koranübersetzung ist zugleich eine Interpretation, weil die arabische Originalsprache unvergleichlich ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Koran%C3%BCbersetzung",
+  "q": "Warum empfehlen Theologen das Studium des Korans im Arabischen?",
+  "a": [
+   "Weil Übersetzungen immer Interpretationen sind",
+   "Weil Arabisch einfacher zu lesen ist",
+   "Weil Übersetzungen teuer sind",
+   "Weil Arabisch die einzige Sprache ist"
+  ],
+  "why": "Übersetzungen können nie alle Nuancen des Originals wiedergeben."
+ },
+ {
+  "t": "fact",
+  "cat": "Filmgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Katsud%C5%8D_Shashin",
+  "title": "Dreisekunden‑Anime",
+  "text": "Der älteste japanische Trickfilm zeigt einen Jungen, der schreibt und den Zuschauer grüßt – nur drei Sekunden lang."
+ },
+ {
+  "t": "tf",
+  "cat": "Filmgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Katsud%C5%8D_Shashin",
+  "q": "Das Werk ist auch als Matsumoto‑Fragment bekannt, obwohl es ein kompletter Film ist.",
+  "c": true,
+  "why": "Der Name stammt vom Finder, aber das Fragment ist ein vollständiger Kurzfilm."
+ },
+ {
+  "t": "fact",
+  "cat": "Bibliotheken",
+  "url": "https://de.wikipedia.org/wiki/Elektronische_Zeitschriftenbibliothek",
+  "title": "12 Millionen Zugriffe 2023",
+  "text": "Im Jahr 2023 verzeichnete die EZB über zwölf Millionen Titelzugriffe – ein Rekord für kostenlose Fachdatenbanken."
+ },
+ {
+  "t": "quiz",
+  "cat": "Bibliotheken",
+  "url": "https://de.wikipedia.org/wiki/Elektronische_Zeitschriftenbibliothek",
+  "q": "Wer nutzt die Elektronische Zeitschriftenbibliothek am häufigsten?",
+  "a": [
+   "Große Bibliotheken im deutschen Sprachraum",
+   "Einzelpersonen weltweit",
+   "Nur Universitäten in den USA",
+   "Nur Schulen in Österreich"
+  ],
+  "why": "Fast alle großen Bibliotheken im deutschsprachigen Raum greifen darauf zu."
+ },
+ {
+  "t": "fact",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Thermalb%C3%A4der_Baden",
+  "title": "Mineralreichstes Wasser der Schweiz",
+  "text": "Das Thermalwasser in Baden enthält mit 4450 mg/l die höchste Mineralisation aller Schweizer Quellen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Thermalb%C3%A4der_Baden",
+  "q": "Das Thermalwasser hat eine durchschnittliche Temperatur von 46,6 °C.",
+  "c": true,
+  "why": "Die Quellen erreichen etwa 46,6 °C, was sie besonders beliebt macht."
+ },
+ {
+  "t": "fact",
+  "cat": "Filmindustrie",
+  "url": "https://de.wikipedia.org/wiki/New_Line_Cinema",
+  "title": "New Line vor Warner‑Bros.",
+  "text": "New Line Cinema war bis 2008 ein unabhängiges US‑Filmstudio, bevor es zu Warner Bros. kam."
+ },
+ {
+  "t": "quiz",
+  "cat": "Filmindustrie",
+  "url": "https://de.wikipedia.org/wiki/New_Line_Cinema",
+  "q": "Welches Franchise brachte New Line in den späten 80er‑ und frühen 90er‑Jahren großen Erfolg?",
+  "a": [
+   "Nightmare",
+   "Harry Potter",
+   "Star Wars",
+   "James Bond"
+  ],
+  "why": "Die „Nightmare‑on‑Elm‑Street“-Reihe war ein wichtiger Hit für New Line."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Kritias_(Platon)",
+  "title": "Kritias‑Dialog",
+  "text": "Der Dialog \"Kritias\" ist das einzige erhaltene Werk Platons, das nur als Fragment überliefert ist."
+ },
+ {
+  "t": "tf",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Kritias_(Platon)",
+  "q": "Im Kritias‑Dialog diskutieren Sokrates und ein Politiker aus Syrakus.",
+  "c": true,
+  "why": "Der Gast Hermokrates stammt aus Syrakus und nimmt am Gespräch teil."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Fermium",
+  "title": "Entdeckung nach der Wasserstoffbombe",
+  "text": "Fermium wurde 1952 erstmals in den Trümmern einer US‑Wasserstoffbombenexplosion nachgewiesen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Fermium",
+  "q": "Welcher Physiker gab seinem Namen das Element 100?",
+  "a": [
+   "Enrico Fermi",
+   "Albert Einstein",
+   "Niels Bohr",
+   "Erwin Schrödinger"
+  ],
+  "why": "Das Element wurde zu Ehren von Enrico Fermi benannt, obwohl er nicht an der Entdeckung beteiligt war."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Befreiungskriege",
+  "title": "Ende der napoleonischen Vorherrschaft",
+  "text": "Die Befreiungskriege 1813‑1815 beendeten Napoleons Kontrolle über Mitteleuropa."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Befreiungskriege",
+  "q": "Die Befreiungskriege waren Teil des Sechsten Koalitionskrieges.",
+  "c": true,
+  "why": "Sie bilden den Abschluss der Koalitionskriege gegen Napoleon."
+ },
+ {
+  "t": "fact",
+  "cat": "Philatelie",
+  "url": "https://de.wikipedia.org/wiki/Automatenmarke_(Deutschland)",
+  "title": "Automaten‑Postwertzeichen",
+  "text": "Die Automatenmarke wurde 1981 eingeführt und 2026 endgültig eingestellt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philatelie",
+  "url": "https://de.wikipedia.org/wiki/Automatenmarke_(Deutschland)",
+  "q": "Wie heißt die offizielle Bezeichnung der Briefmarken, die über Automaten verkauft wurden?",
+  "a": [
+   "Automaten‑Postwertzeichen",
+   "Briefmarken‑Automaten‑Stempel",
+   "Post‑Automaten‑Briefmarke",
+   "Automaten‑Briefmarken‑Code"
+  ],
+  "why": "Die offizielle Bezeichnung lautet Automaten‑Postwertzeichen (APWz)."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Attikos",
+  "title": "Attikos im Mittelplatonismus",
+  "text": "Attikos war ein bedeutender Vertreter des Mittelplatonismus im 2. Jahrhundert n. Chr."
+ },
+ {
+  "t": "tf",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Attikos",
+  "q": "Attikos lebte in der ersten Hälfte des 2. Jahrhunderts.",
+  "c": false,
+  "why": "Er wirkte in der zweiten Hälfte des 2. Jahrhunderts."
+ },
+ {
+  "t": "fact",
+  "cat": "Vogelwelt",
+  "url": "https://de.wikipedia.org/wiki/Laufh%C3%BChnchen",
+  "title": "Dominante Weibchen",
+  "text": "Bei Laufhühnchen, den Kampfwachteln, sind die Weibchen die dominanten Tiere – ein ungewöhnliches Rollenbild in der Vogelwelt."
+ },
+ {
+  "t": "tf",
+  "cat": "Vogelwelt",
+  "url": "https://de.wikipedia.org/wiki/Laufh%C3%BChnchen",
+  "q": "Laufhühnchen gehören zur Familie der Regenpfeiferartigen.",
+  "c": true,
+  "why": "Sie sind Teil der Ordnung der Regenpfeiferartigen (Turnicidae)."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Neandertal",
+  "title": "Zerstörte Schlucht",
+  "text": "Die einst berühmte ein Kilometer lange Schlucht im Neandertal wurde im 19. Jahrhundert vollständig durch Kalksteinabbau weggeschliffen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Neandertal",
+  "q": "Welcher Fluss fließt durch das Neandertal?",
+  "a": [
+   "Düssel",
+   "Rhein",
+   "Mosel",
+   "Elbe"
+  ],
+  "why": "Das Neandertal ist ein Talabschnitt der Düssel."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rosehaugh_House",
+  "title": "Hexenprozesse",
+  "text": "Im 17. Jahrhundert war Rosehaugh House Sitz von George Mackenzie, einem Juristen, der für seine Rolle in Hexenprozessen berühmt war."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rosehaugh_House",
+  "q": "Rosehaugh House wurde im 14. Jahrhundert erstmals belegt.",
+  "c": true,
+  "why": "Das Gut ist seit dem 14. Jahrhundert dokumentiert."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/St._James%E2%80%99s_Day_Fight",
+  "title": "Julianischer Kalender",
+  "text": "Die Schlacht erhielt ihren Namen, weil sie nach dem julianischen Kalender am 25. Juli, dem Namenstag des Heiligen Jakobus, stattfand."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/St._James%E2%80%99s_Day_Fight",
+  "q": "Wer führte die englische Flotte im St. James’s Day Fight?",
+  "a": [
+   "Prince Rupert",
+   "Michiel de Ruyter",
+   "James Fletcher",
+   "George Mackenzie"
+  ],
+  "why": "Prince Rupert kommandierte die englische Flotte."
+ },
+ {
+  "t": "fact",
+  "cat": "Ortsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Bad_Gr%C3%B6nenbachs",
+  "title": "Älteste reformierte Gemeinde",
+  "text": "Bad Grönenbach beherbergt seit dem 16. Jahrhundert eine der ältesten reformierten Gemeinden Deutschlands."
+ },
+ {
+  "t": "tf",
+  "cat": "Ortsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Bad_Gr%C3%B6nenbachs",
+  "q": "Bad Grönenbach wurde 1954 als Kneippkurort anerkannt.",
+  "c": true,
+  "why": "Seit 1954 gilt es als Kneippkurort, 1996 wurde es Kneippheilbad."
+ },
+ {
+  "t": "fact",
+  "cat": "Weinbau",
+  "url": "https://de.wikipedia.org/wiki/Weinbau_auf_Korsika",
+  "title": "Korsische Exoten",
+  "text": "Korsische Weine gelten als französische Exoten, weil dort Trauben wachsen, die sonst in Frankreich kaum vorkommen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Weinbau",
+  "url": "https://de.wikipedia.org/wiki/Weinbau_auf_Korsika",
+  "q": "Wer förderte den Weinbau auf Korsika im Mittelalter besonders?",
+  "a": [
+   "Genuesen",
+   "Römer",
+   "Spanier",
+   "Italiener"
+  ],
+  "why": "Die Genuesen setzten im Mittelalter Gesetze, um den Weinbau aus wirtschaftlichen Gründen zu stärken."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/H%C3%BCftgelenksarthrose",
+  "title": "Häufigste Arthrose",
+  "text": "Die Hüftgelenksarthrose ist die häufigste Form von Arthrose beim Menschen."
+ },
+ {
+  "t": "tf",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/H%C3%BCftgelenksarthrose",
+  "q": "Hüftgelenksarthrose betrifft vor allem junge Menschen.",
+  "c": false,
+  "why": "Sie tritt überwiegend im höheren Alter auf."
+ },
+ {
+  "t": "fact",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Chemnitz",
+  "title": "Sächsisches Manchester",
+  "text": "Chemnitz erhielt den Beinamen \"Sächsisches Manchester\" wegen seiner einstigen Textil- und Maschinenbauindustrie."
+ },
+ {
+  "t": "quiz",
+  "cat": "Städte",
+  "url": "https://de.wikipedia.org/wiki/Chemnitz",
+  "q": "Welche Stadt ist nach Leipzig und Dresden die drittgrößte in Sachsen?",
+  "a": [
+   "Chemnitz",
+   "Dresden",
+   "Leipzig",
+   "Erfurt"
+  ],
+  "why": "Chemnitz ist die drittgrößte kreisfreie Stadt im Freistaat Sachsen."
+ },
+ {
+  "t": "fact",
+  "cat": "Prominenz",
+  "url": "https://de.wikipedia.org/wiki/Humphrey_(Kater)",
+  "title": "Chief Mouser",
+  "text": "Humphrey war von 1989 bis 1997 der offizielle \"Chief Mouser\" im 10. Downing Street."
+ },
+ {
+  "t": "tf",
+  "cat": "Prominenz",
+  "url": "https://de.wikipedia.org/wiki/Humphrey_(Kater)",
+  "q": "Humphrey diente als Mäusefänger für das britische Parlament.",
+  "c": true,
+  "why": "Er war für die Mäusebekämpfung im Amtssitz des Premierministers zuständig."
+ },
+ {
+  "t": "fact",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Ben_B._Lindsey",
+  "title": "Jugendgerichtspionier",
+  "text": "Ben B. Lindsey gründete das erste Jugendgericht in Colorado und prägte die Jugendgerichtsbewegung in den USA."
+ },
+ {
+  "t": "quiz",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Ben_B._Lindsey",
+  "q": "Welcher Beruf war Ben B. Lindsey?",
+  "a": [
+   "Richter",
+   "Polizist",
+   "Lehrer",
+   "Arzt"
+  ],
+  "why": "Lindsey war ein amerikanischer Jurist und Richter, der Jugendgerichte etablierte."
  }
 ]
