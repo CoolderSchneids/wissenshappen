@@ -9638,5 +9638,325 @@
    "Arzt"
   ],
   "why": "Lindsey war ein amerikanischer Jurist und Richter, der Jugendgerichte etablierte."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizingeschichte",
+  "url": "https://de.wikipedia.org/wiki/Werner_For%C3%9Fmann",
+  "title": "Selbstversuch zum Herzkatheter",
+  "text": "Werner Forßmann führte 1929 an sich selbst den ersten dokumentierten Herzkatheter durch – ein mutiger Selbstversuch, der die Kardiologie revolutionierte."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizingeschichte",
+  "url": "https://de.wikipedia.org/wiki/Werner_For%C3%9Fmann",
+  "q": "Forßmann war der erste, der ein Kontrastmittel im menschlichen Herzen sicher anwendete.",
+  "c": true,
+  "why": "Er bewies, dass Kontrastmittel gefahrlos im Herzen eingesetzt werden können."
+ },
+ {
+  "t": "fact",
+  "cat": "Antike Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Mark_Aurel",
+  "title": "Letzter Adoptivkaiser",
+  "text": "Mark Aurel war der letzte römische Kaiser, der durch Adoption an die Macht kam – danach folgte sein leiblicher Sohn Commodus."
+ },
+ {
+  "t": "quiz",
+  "cat": "Antike Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Mark_Aurel",
+  "q": "Wie nannte sich Mark Aurel offiziell?",
+  "a": [
+   "Marcus Aurelius Antoninus Augustus",
+   "Markus Aurelius",
+   "Kaiser Commodus",
+   "Antoninus Pius"
+  ],
+  "why": "Sein voller Titel lautete Marcus Aurelius Antoninus Augustus."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehrsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Julius_Dorpm%C3%BCller",
+  "title": "Doppelfunktion bei der Reichsbahn",
+  "text": "Julius Dorpmüller leitete gleichzeitig die Deutsche Reichsbahn und war ab 1937 Reichsverkehrsminister – seltene Doppelrolle im deutschen Verkehrswesen."
+ },
+ {
+  "t": "tf",
+  "cat": "Verkehrsgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Julius_Dorpm%C3%BCller",
+  "q": "Dorpmüller war im Mai 1945 kurzzeitig Reichspostminister.",
+  "c": true,
+  "why": "Im letzten Kriegsmonat übernahm er kurzzeitig das Amt des Reichspostministers."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Gemeiner_Vampir",
+  "title": "Blutige Ernährung",
+  "text": "Der gemeine Vampir ist eine Fledermaus, die sich ausschließlich vom Blut anderer Tiere ernährt – die einzige Säugetiergruppe mit dieser Nahrung."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Gemeiner_Vampir",
+  "q": "Welches Enzym liefert der Speichel des gemeinen Vampirs für die Forschung?",
+  "a": [
+   "ein gerinnungshemmendes Enzym",
+   "ein blutgerinnendes Enzym",
+   "ein Antibiotikum",
+   "ein Verdauungsenzym"
+  ],
+  "why": "Sein Speichel enthält ein gerinnungshemmendes Enzym, das medizinisch interessant ist."
+ },
+ {
+  "t": "fact",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Gau%C3%9Fsches_Eliminationsverfahren",
+  "title": "Lösungsraum bleibt gleich",
+  "text": "Beim gaußschen Eliminationsverfahren ändern Äquivalenzumformungen das Gleichungssystem, aber nicht den Lösungsraum – das ist der Kern des Verfahrens."
+ },
+ {
+  "t": "tf",
+  "cat": "Mathematik",
+  "url": "https://de.wikipedia.org/wiki/Gau%C3%9Fsches_Eliminationsverfahren",
+  "q": "Das Gauß-Verfahren kann jedes lineare Gleichungssystem in Stufenform bringen.",
+  "c": true,
+  "why": "Durch sukzessive Elimination lässt sich jedes eindeutig lösbare System in Stufenform überführen."
+ },
+ {
+  "t": "fact",
+  "cat": "Alltag im Alten Ägypten",
+  "url": "https://de.wikipedia.org/wiki/Keramik_im_Alten_%C3%84gypten",
+  "title": "Keramik als Alltagshelfer",
+  "text": "Ägyptische Keramik war nicht nur dekorativ, sondern diente als tragbare Bierkrüge, Brotbackformen und Lampen – unverzichtbar für Küche und Haushalt."
+ },
+ {
+  "t": "tf",
+  "cat": "Alltag im Alten Ägypten",
+  "url": "https://de.wikipedia.org/wiki/Keramik_im_Alten_%C3%84gypten",
+  "q": "Keramikgefäße wurden im alten Ägypten ausschließlich für rituelle Zwecke verwendet.",
+  "c": false,
+  "why": "Die meisten Gefäße dienten dem täglichen Leben: Lagerung, Zubereitung und Verzehr von Nahrung."
+ },
+ {
+  "t": "fact",
+  "cat": "Namensgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Sander_(Name)",
+  "title": "Sander als Kurzform",
+  "text": "Der Familienname Sander entstand im 12./13. Jahrhundert als Kurzform von Alexander, ähnlich wie Hans zu Johannes."
+ },
+ {
+  "t": "tf",
+  "cat": "Namensgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Sander_(Name)",
+  "q": "Der Name Sander leitet sich von dem lateinischen Wort für \"König\" ab.",
+  "c": false,
+  "why": "Sander ist eine Kurzform von Alexander, nicht von einem Wort für \"König\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Atlash%C3%B6rnchen",
+  "title": "Einzigartige Gattung",
+  "text": "Das Atlashörnchen ist die einzige heute lebende Art der Gattung Atlantoxerus, obwohl fossile Verwandte seit dem Miozän bekannt sind."
+ },
+ {
+  "t": "tf",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Atlash%C3%B6rnchen",
+  "q": "Atlashörnchen leben ausschließlich in Bäumen und meiden den Boden.",
+  "c": false,
+  "why": "Sie sind bodenlebend und ernähren sich von Samen und Früchten."
+ },
+ {
+  "t": "fact",
+  "cat": "Deutsche Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Zabern-Aff%C3%A4re",
+  "title": "Erste Ministerkritik",
+  "text": "Die Zabern‑Affäre 1913 führte zum ersten Misstrauensvotum gegen einen Reichskanzler in der deutschen Geschichte."
+ },
+ {
+  "t": "tf",
+  "cat": "Deutsche Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Zabern-Aff%C3%A4re",
+  "q": "Die Zabern‑Affäre wurde durch einen erfolgreichen Militärputsch beendet.",
+  "c": false,
+  "why": "Sie endete mit einer Reichstagsdebatte, nicht mit einem Putsch."
+ },
+ {
+  "t": "fact",
+  "cat": "Kriegsverbrechen",
+  "url": "https://de.wikipedia.org/wiki/Massaker_von_Srebrenica",
+  "title": "Verlorene Blauhelme",
+  "text": "Während des Massakers von Srebrenica standen etwa 400‑450 niederländische Blauhelm‑Soldaten den Angreifern völlig unterlegen."
+ },
+ {
+  "t": "tf",
+  "cat": "Kriegsverbrechen",
+  "url": "https://de.wikipedia.org/wiki/Massaker_von_Srebrenica",
+  "q": "Im Massaker von Srebrenica wurden weniger als 1 000 Menschen getötet.",
+  "c": false,
+  "why": "Mehr als 8 000 Bosniaken wurden ermordet."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Independence-Klasse_(1943)",
+  "title": "Schneller Ersatz für verlorene Flottenträger",
+  "text": "Die Independence‑Klasse wurde 1943 aus unvollendeten Kreuzern gebaut, um die 1942 versenkten Flottenträger rasch zu ersetzen."
+ },
+ {
+  "t": "tf",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Independence-Klasse_(1943)",
+  "q": "Ein Schiff der Independence‑Klasse diente 22 Jahre als spanisches Kriegsschiff Dédalo.",
+  "c": true,
+  "why": "Die Cabot wurde 1967 an Spanien verliehen und hieß dort Dédalo bis 1989."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stadt_auf_dem_Magdalensberg",
+  "title": "Kurze Siedlungsdauer am Magdalensberg",
+  "text": "Die norische Stadt am Magdalensberg existierte nur etwa 90 Jahre, von ca. 1. Jh. v. Chr. bis Mitte 1. Jh. n. Chr."
+ },
+ {
+  "t": "tf",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Stadt_auf_dem_Magdalensberg",
+  "q": "Der bedeutendste Fund der Magdalensberg‑Siedlung ist ein bronzener Helm.",
+  "c": false,
+  "why": "Der wichtigste Fund ist der Jüngling vom Magdalensberg, eine bronzene Statue."
+ },
+ {
+  "t": "fact",
+  "cat": "Filmgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Im_Netz_der_Leidenschaften",
+  "title": "Früher Erotikthriller",
+  "text": "„Im Netz der Leidenschaften“ (1946) gilt als Vorreiter des Erotikthrillers im Film‑Noir‑Genre."
+ },
+ {
+  "t": "quiz",
+  "cat": "Filmgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Im_Netz_der_Leidenschaften",
+  "q": "Welcher Alternativtitel wurde für den Film \"Im Netz der Leidenschaften\" verwendet?",
+  "a": [
+   "Die Rechnung ohne den Wirt",
+   "Der dunkle Pfad",
+   "Nächte der Verführung",
+   "Der letzte Schuss"
+  ],
+  "why": "Der Film wurde auch unter dem Titel \"Die Rechnung ohne den Wirt\" veröffentlicht."
+ },
+ {
+  "t": "fact",
+  "cat": "Politikgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Robert_Blum",
+  "title": "Selbstgebildeter Revolutionär",
+  "text": "Robert Blum, ein Politiker von 1848, bildete sich größtenteils autodidaktisch weiter und stammte aus der Unterschicht."
+ },
+ {
+  "t": "tf",
+  "cat": "Politikgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Robert_Blum",
+  "q": "Robert Blum war ein führender Vertreter des deutschen Liberalismus und des Deutschkatholizismus.",
+  "c": true,
+  "why": "Blum war zentrale Figur der liberal‑nationalen Bewegung und des Deutschkatholizismus."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Korkeiche",
+  "title": "Korkproduktion pro Baum",
+  "text": "Ein einzelner Korkeichenbaum kann im Laufe seines Lebens 100 bis 200 Kilogramm Kork liefern."
+ },
+ {
+  "t": "quiz",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Korkeiche",
+  "q": "Welches Merkmal gab der Korkeiche ihren deutschen Namen?",
+  "a": [
+   "Dicke Korkschichten am Stamm",
+   "Rote Blätter im Herbst",
+   "Hohe Wuchshöhe",
+   "Blüten in Traubenform"
+  ],
+  "why": "Die dicken Korkschichten des Stammes sind charakteristisch und geben der Korkeiche ihren Namen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Massenricht",
+  "title": "Erste urkundliche Erwähnung",
+  "text": "Massenricht wurde erstmals 1366‑1368 im Böhmischen Salbüchlein erwähnt, lange bevor es 1818 eigenständige Gemeinde wurde."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Massenricht",
+  "q": "Massenricht hat heute etwa 180 Einwohner.",
+  "c": true,
+  "why": "Die aktuelle Einwohnerzahl liegt bei rund 180, die ehemaligen Ortsteile zusammen etwas über 350."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Cindy_Sherman",
+  "title": "Selbstporträts als Rollenstudie",
+  "text": "Cindy Sherman inszeniert in ihren Fotos eigene Identitäten, indem sie sich in unzählige Rollen verwandelt."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Cindy_Sherman",
+  "q": "Cindy Sherman arbeitet ausschließlich mit Malerei.",
+  "c": false,
+  "why": "Sie ist vor allem für ihre fotografischen Selbstporträts bekannt, nicht für Malerei."
+ },
+ {
+  "t": "fact",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Simultankirche_Bechtolsheim",
+  "title": "Dreischiffige Hallenkirche",
+  "text": "Die Simultankirche Bechtolsheim besitzt drei Kirchenschiffe und einen freistehenden Glockenturm."
+ },
+ {
+  "t": "tf",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Simultankirche_Bechtolsheim",
+  "q": "Die Kirche enthält eine Stumm‑Orgel aus dem 12. Jahrhundert.",
+  "c": false,
+  "why": "Die Stumm‑Orgel ist Teil der Ausstattung, ihr Alter wird nicht als 12. Jahrhundert angegeben."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Rotfigurige_Vasenmalerei",
+  "title": "Farbwechsel in der Vasenmalerei",
+  "text": "Um 530 v. Chr. wechselte Athen von Schwarzfiguriger zu Rotfiguriger Vasenmalerei, die rote Figuren auf schwarzem Grund zeigte."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Rotfigurige_Vasenmalerei",
+  "q": "Rotfigurige Vasen wurden ausschließlich in Athen produziert.",
+  "c": false,
+  "why": "Neben Athen entstanden sie auch in anderen griechischen Regionen und in Etrurien."
+ },
+ {
+  "t": "fact",
+  "cat": "Mikrobiologie",
+  "url": "https://de.wikipedia.org/wiki/Kauffmann-White-Schema",
+  "title": "Umfangreiches Klassifizierungssystem",
+  "text": "Das Kauffmann‑White‑Schema ordnet über 2500 Salmonella‑Serovare serologisch ein."
+ },
+ {
+  "t": "tf",
+  "cat": "Mikrobiologie",
+  "url": "https://de.wikipedia.org/wiki/Kauffmann-White-Schema",
+  "q": "Salmonellen können nur Menschen, nicht Tiere infizieren.",
+  "c": false,
+  "why": "Salmonellen infizieren sowohl Tiere als auch Menschen und werden als Zoonosen übertragen."
  }
 ]
