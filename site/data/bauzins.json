@@ -1,0 +1,8 @@
+{
+  "stand": "2026-12-07",
+  "quelle": "Interhyp, Zins-Charts (Beispielwerte, Effektivzins)",
+  "jahre": [5, 10, 15, 20],
+  "unter70": [4.08, 3.89, 4.07, 4.14],
+  "bei80": [4.11, 3.98, 4.19, 4.30],
+  "ueber90": [4.40, 4.28, 4.48, 4.56]
+}

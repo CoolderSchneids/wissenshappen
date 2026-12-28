@@ -1,9 +1,10 @@
 // Wirtschaftstabellen: DAX, größte Unternehmen der USA und Chinas. Daten: data/markets.json (vom Update-Skript).
 import { el } from '../util.js';
 import { openOverlay } from '../overlay.js';
+import { FIRMEN } from './firmen.js';
 
 const VIEWS = [
-  { id: 'dax', label: '🇩🇪 DAX', title: 'DAX-Unternehmen', hint: 'Alle 40 DAX-Unternehmen nach Börsenwert. Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live. Tipp auf eine Überschrift sortiert um.' },
+  { id: 'dax', label: '🇩🇪 DAX', title: 'DAX-Unternehmen', hint: 'Alle 40 DAX-Unternehmen nach Börsenwert. Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live. Tipp auf eine Überschrift sortiert um, Tipp auf ein Unternehmen zeigt eine Kurzbeschreibung.' },
   { id: 'usa', label: '🇺🇸 USA', title: 'Größte US-Unternehmen', hint: 'Die 50 größten US-Unternehmen nach Börsenwert (in US-Dollar). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' },
   { id: 'china', label: '🇨🇳 China', title: 'Größte chinesische Unternehmen', hint: 'Die 50 größten Unternehmen Chinas nach Börsenwert (in US-Dollar; Shanghai, Shenzhen, Hongkong, US-Notierungen). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' },
   { id: 'welt', label: '🌍 Welt', title: 'Größte Unternehmen der Welt', hint: 'Die 20 weltweit wertvollsten börsennotierten Unternehmen nach Börsenwert (in US-Dollar). Die Reihenfolge wird einmal am Tag neu berechnet, Kurs und Veränderung laufen live.' }
@@ -34,7 +35,7 @@ async function load() {
 export function openMarkets(start = 'dax') {
   openOverlay('Wirtschaft', body => {
     let view = VIEWS.find(v => v.id === start) ?? VIEWS[0];
-    let sortKey = 'n', dir = 1, q = '';
+    let sortKey = 'n', dir = 1, q = '', openSym = null;
     const tabs = el('div', { class: 'tabs' });
     const info = el('p', { class: 'intro' });
     const stamp = el('p', { class: 'stamp' });
@@ -49,7 +50,7 @@ export function openMarkets(start = 'dax') {
 
     function render() {
       for (const b of tabs.children) b.classList.toggle('on', b.dataset.id === view.id);
-      info.textContent = view.hint;
+      info.textContent = view.hint.replace(' Tipp auf eine Überschrift sortiert um, Tipp auf ein Unternehmen zeigt eine Kurzbeschreibung.', '') + ' Tipp auf ein Unternehmen zeigt eine Kurzbeschreibung.';
       const set = data?.[view.id];
       if (!set?.rows?.length) {
         sum.replaceChildren(); stamp.textContent = '';
@@ -77,11 +78,27 @@ export function openMarkets(start = 'dax') {
       });
       const head = el('tr', {}, COLS.map(([k, t, c]) => el('th', { class: c + (k === sortKey ? ' sorted' : ''), onclick: () => { if (sortKey === k) dir = -dir; else { sortKey = k; dir = k === 'n' || k === 'rank' ? 1 : -1; } render(); } },
         t + (k === sortKey ? (dir > 0 ? ' ▲' : ' ▼') : ''))));
-      const trs = shown.map(r => el('tr', {},
+      const detail = (r, ncols) => {
+        const f = FIRMEN[r.s];
+        const facts = [`Kurs ${money(r.p, r.cur)}`, hasCap ? `Börsenwert ${cap(r.usd ?? r.m, cur)}` : null, `Symbol ${r.s}`].filter(Boolean).join(' · ');
+        return el('tr', { class: 'detail' }, el('td', { colspan: String(ncols) },
+          f ? el('div', { class: 'dbr', text: f.branche }) : null,
+          el('div', { class: 'dtx', text: f ? f.text : 'Für dieses Unternehmen gibt es noch keine Beschreibung.' }),
+          el('div', { class: 'dfa', text: facts })));
+      };
+      const toggle = (tr, r) => {
+        const tb = tr.parentNode, next = tr.nextSibling;
+        const was = next?.classList?.contains('detail');
+        for (const d of tb.querySelectorAll('tr.detail')) { d.previousSibling?.classList.remove('openrow'); d.remove(); }
+        if (was) { openSym = null; return; }
+        openSym = r.s; tr.classList.add('openrow'); tr.after(detail(r, COLS.length));
+      };
+      const trs = shown.map(r => { const tr = el('tr', { class: 'clickable' + (openSym === r.s ? ' openrow' : ''), onclick: () => toggle(tr, r) },
         hasCap ? el('td', { class: 'num dim', text: String(r.i) }) : null,
         el('td', {}, el('div', { class: 'cn', text: r.n }), el('div', { class: 'cs', text: money(r.p, r.cur) + ' · ' + r.s.replace(/\.(DE|HK|SS|SZ)$/, '') + (/\.(HK|SS|SZ)$/.test(r.s) ? ' ' + ({ HK: 'HK', SS: 'SH', SZ: 'SZ' })[r.s.split('.').pop()] : '') })),
         el('td', { class: 'num ' + (r.c > 0 ? 'up' : r.c < 0 ? 'down' : ''), text: r.c == null ? '–' : `${r.c > 0 ? '+' : r.c < 0 ? '−' : ''}${de(Math.abs(r.c), { minimumFractionDigits: 2, maximumFractionDigits: 2 })} %` }),
-        hasCap ? el('td', { class: 'num', text: cap(r.usd ?? r.m, cur) }) : null));
+        hasCap ? el('td', { class: 'num', text: cap(r.usd ?? r.m, cur) }) : null);
+        return openSym === r.s ? [tr, detail(r, COLS.length)] : tr; }).flat();
       wrap.replaceChildren(el('table', { class: 'tbl mk' }, el('thead', {}, head), el('tbody', {}, trs.length ? trs : el('tr', {}, el('td', { colspan: String(COLS.length), class: 'dim', text: 'Nichts gefunden.' })))));
     }
 

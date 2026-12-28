@@ -5,6 +5,14 @@ import { TABLES } from './catalog.js';
 const lazy = (path, fn, ...args) => async () => { const m = await import(path); m[fn](...args); };
 
 const SECTIONS = [
+  { title: 'Wirtschaft', items: [
+    { icon: '🏠', name: 'Bauzinsen', desc: 'Zins nach 5, 10, 15, 20 Jahren Bindung', kw: 'bauzinsen baufinanzierung hypothek kredit immobilie zinsbindung zins diagramm graph', open: lazy('./charts.js', 'openBauzins') },
+    { icon: '📉', name: 'EZB-Zins und Inflation', desc: 'Leitzins gegen Teuerung, seit 2019', kw: 'ezb leitzins zins inflation teuerung preise euro diagramm graph', open: lazy('./charts.js', 'openZinsInflation') },
+    { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen nach Börsenwert', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') },
+    { icon: '🌍', name: 'Top 20 Welt', desc: 'Wertvollste Unternehmen der Welt', kw: 'welt weltweit aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia aramco tsmc', open: lazy('./markets.js', 'openMarkets', 'welt') },
+    { icon: '🇺🇸', name: 'Top 50 USA', desc: 'Größte US-Unternehmen mit Live-Kursen', kw: 'usa amerika aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia microsoft', open: lazy('./markets.js', 'openMarkets', 'usa') },
+    { icon: '🇨🇳', name: 'Top 50 China', desc: 'Größte chinesische Unternehmen mit Live-Kursen', kw: 'china aktien börse unternehmen börsenwert marktkapitalisierung tencent alibaba byd', open: lazy('./markets.js', 'openMarkets', 'china') }
+  ] },
   { title: '3D-Modelle', model: true, items: [
     { icon: '🪐', name: 'Sonnensystem', desc: 'Planeten, Monde, Größenvergleich', kw: 'planet sonne mond erde mars jupiter saturn astronomie weltraum', open: lazy('./solar.js', 'openSolar') },
     { icon: '🚗', name: 'Auto', desc: 'Verbrenner, Elektro, Motor', kw: 'motor getriebe bremse antrieb elektroauto viertakt kfz', open: lazy('./car.js', 'openCar') },
@@ -17,12 +25,6 @@ const SECTIONS = [
   ] },
   { title: 'Informatik', items: TABLES.filter(t => t.cat === 'info') },
   { title: 'Mathematik', items: TABLES.filter(t => t.cat === 'mathe') },
-  { title: 'Wirtschaft', items: [
-    { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen nach Börsenwert', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') },
-    { icon: '🌍', name: 'Top 20 Welt', desc: 'Wertvollste Unternehmen der Welt', kw: 'welt weltweit aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia aramco tsmc', open: lazy('./markets.js', 'openMarkets', 'welt') },
-    { icon: '🇺🇸', name: 'Top 50 USA', desc: 'Größte US-Unternehmen mit Live-Kursen', kw: 'usa amerika aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia microsoft', open: lazy('./markets.js', 'openMarkets', 'usa') },
-    { icon: '🇨🇳', name: 'Top 50 China', desc: 'Größte chinesische Unternehmen mit Live-Kursen', kw: 'china aktien börse unternehmen börsenwert marktkapitalisierung tencent alibaba byd', open: lazy('./markets.js', 'openMarkets', 'china') }
-  ] },
   { title: 'Welt und Alltag', items: TABLES.filter(t => t.cat === 'welt') },
   { title: 'Rechner', items: [
     { icon: '🔄', name: 'Einheiten-Rechner', desc: 'Länge, Masse, Energie …', kw: 'umrechnen einheit meter kilometer pfund celsius fahrenheit', open: lazy('./tools.js', 'openUnits') },
