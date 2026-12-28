@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:16:52.038Z",
+ "updated": "2026-12-28T21:45:12.266Z",
  "ai": true,
  "sections": [
   {
@@ -7,20 +7,20 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Rekordhafte Rüstungsexporte 2026",
-     "text": "Die Bundesregierung genehmigte 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro, ein Rekord. Hauptabnehmer ist die Ukraine, Exporte nach Israel sorgen für Kontroversen.",
+     "title": "Rüstungsexporte 2026 Rekordsumme",
+     "text": "Die Bundesregierung genehmigte 2026 Rüstungsexporte im Wert von 20,71 Milliarden Euro, ein Rekord. Hauptabnehmer ist die Ukraine, Exporte nach Israel sind umstritten.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Kritik an Krankenhausreform",
-     "text": "Krankenkassen beurteilen die geplante Krankenhausreform als wirkungslos und behaupten, sie ändere nichts. Die Reform sollte die Versorgung verbessern und effizienter machen, bleibt jedoch umstritten.",
+     "title": "Krankenhausreform wirkt nicht",
+     "text": "Die geplante Reform soll die Versorgung und Effizienz in Krankenhäusern verbessern, doch Krankenkassen beurteilen sie als wirkungslos.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Verunsicherung über Syrien‑Schutzstatus",
-     "text": "Der geplante Widerruf des Schutzstatus für syrische Geflüchtete sorgt für Unsicherheit in der Community. Ähnliche Ankündigungen gab es bereits zuvor.",
+     "title": "Ärztepräsident fordert Böllerverbote",
+     "text": "Die Bundesärztekammer fordert, dass Bundesländer eigenständig Böllerverbote für Silvester erlassen können, da ein bundesweites Verbot fehlt.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
      "source": "tagesschau"
     }
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Saicic gewinnt serbische Präsidentschaft",
-     "text": "Der Kandidat der Studentenliste Saicic wurde nach dem Parlamentswahlsieg zum Präsidenten Serbiens gewählt. Viele Bürger hoffen nach Jahren unter Vucic auf einen Neuanfang.",
+     "title": "Russischer Marschflugkörper in Finnland",
+     "text": "Ein russischer Marschflugkörper drang in den finnischen Luftraum ein; Präsident Putin äußerte Bedauern im Telefonat mit Finnland.",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
      "source": "tagesschau"
     },
     {
      "title": "Tote bei russischen Angriffen in der Ukraine",
-     "text": "Erneute russische Angriffe forderten mindestens zwölf Todesopfer in der Ukraine. Die Ukraine setzte erstmals eine selbst entwickelte ballistische Rakete auf russischem Gebiet ein.",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
+     "text": "Bei erneuten russischen Angriffen in der Ukraine starben mindestens zwölf Menschen, während die Ukraine erstmals eine eigene ballistische Rakete auf russischem Gebiet einsetzte.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Trump fordert Militärschlag gegen Kuba",
-     "text": "Präsident Trump begründete einen geplanten Militärschlag auf Kuba mit dessen Raketen‑ und Drohnenarsenal. Weitere Streitpunkte zwischen Washington und Havanna werden genannt.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
+     "title": "US-Militär greift Kuba an",
+     "text": "Die USA haben militärische Anlagen im Hafen von Havanna angegriffen, was von der kubanischen Regierung als Völkerrechtsbruch bezeichnet wird.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
      "source": "tagesschau"
     },
     {
-     "title": "US‑Militär greift kubanische Ziele an",
-     "text": "Das US‑Militär hat militärische Anlagen im Hafen von Havanna getroffen. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+     "title": "Trump bezeichnet Kuba-Angriff als vollen Erfolg",
+     "text": "Präsident Trump rechtfertigte den Angriff auf Kuba mit einer angeblichen Bedrohung durch kubanische Drohnen und kündigte Gespräche mit Havanna an.",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-kuba-reaktionen-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Sheikh Hasina wird Einreise verweigert",
-     "text": "Bangladeschs Ex‑Premierministerin Sheikh Hasina wurde an der Grenze die Einreise verwehrt. Sie plant, im Januar einen weiteren Versuch zu unternehmen.",
-     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
+     "title": "Kommission zu Ausschreitungen in Israel",
+     "text": "Ein Premierminister will eine Kommission einsetzen, um die jüngsten gewaltsamen Proteste gegen die israelische Regierung zu untersuchen.",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Hisbollah bestätigt Tod eines Kommandeurs",
-     "text": "Die Hisbollah bestätigte, dass ihr Generalstabschef Abu Issa bei einem israelischen Angriff getötet wurde. Es war der erste israelische Angriff seit Monaten und der erste unter Premierminister Eisenkot.",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "title": "Slowakischer Regierungschef trifft Putin",
+     "text": "Der slowakische Regierungschef Fico traf erneut den russischen Präsidenten Putin in Moskau, um engere EU‑Beziehungen zu fördern und Sanktionen zu kritisieren.",
+     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "US‑Angriffe auf Kuba – aktuelle Fakten",
-     "text": "Die USA haben am frühen Montagmorgen Ziele auf Kuba angegriffen, das Ausmaß ist noch unklar. Kritiker bezeichnen den Militäreinsatz als völkerrechtswidrig.",
+     "title": "Hausinsturz in Leverkusen",
+     "text": "In Leverkusen stürzte ein Wohnhaus ein, wobei mindestens zwei Personen starben und mehrere vermisst werden.",
      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Deutschlands überlastetes Stromnetz hemmt Wirtschaft",
-     "text": "Das deutsche Stromnetz ist vielfach überlastet, wodurch Unternehmen lange auf neue Anschlüsse warten. Dies gefährdet Investitionen und die Energiewende, für den Netzausbau werden Hunderte Milliarden Euro benötigt.",
-     "url": "https://www.dw.com/de/deutschlands-stromnetz-bremst-wirtschaft-und-energiewende/a-80270286?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Kuba bricht diplomatische Beziehungen zu den USA ab",
+     "text": "Nach dem US-Angriff auf Kuba hat die karibische Nation die diplomatischen Beziehungen zu den USA beendet, wie Außenminister Rodríguez Parrilla mitteilte.",
+     "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "US-Angriff auf Kuba belastet Finanzmärkte",
-     "text": "Der US-Angriff auf Kuba verschärft die geopolitische Lage und setzt Kryptowährungen unter Druck, während der DAX relativ robust bleibt.",
+     "title": "DAX-Rally trotz Kuba-Angriff",
+     "text": "Trotz des US-Angriffs auf Kuba und Spannungen im Chipstreit bleibt der DAX robust und erreicht den höchsten Stand seit Mitte November.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Lufthansa-Tarifstreit",
+     "text": "Der von der Kabinengewerkschaft UFO abgelehnte Tarifkompromiss führt zu neuen Verhandlungen und drohenden Auseinandersetzungen.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Deutschlands leichtes Wachstum",
+     "text": "Nach Jahren der Stagnation verzeichnet die deutsche Wirtschaft ein geringes Wachstum, jedoch fehlt bislang das Gefühl von Aufbruch und Zuversicht.",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Arbeitsmarkt 2027 angespannt",
+     "text": "Der Arbeitsmarkt bleibt wegen Industrieabbau und fehlender Ausbildungsplätze bis 2027 angespannt, mit rund drei Millionen Arbeitssuchenden.",
      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Arbeitsmarkt 2027 bleibt angespannt",
-     "text": "Die Bundesagentur für Arbeit rechnet mit drei Millionen Arbeitssuchenden, weil Industrieabbau und fehlende Ausbildungsplätze den Arbeitsmarkt bis 2027 belasten.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "DAX nähert Rekordhoch trotz Kuba-Krise",
-     "text": "Trotz der US-Angriffe auf Kuba startet der Deutsche Aktienindex mit leichten Gewinnen und setzt die Jahresendrally fort.",
+     "title": "IW-Umfrage: Produktion steigt, Jobs sinken",
+     "text": "Eine IW-Umfrage zeigt optimistische Produktionserwartungen, gleichzeitig rechnen Verbände jedoch mit weniger Investitionen und Arbeitsplätzen.",
      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "IW-Umfrage: Positive Aussichten, aber weniger Jobs",
-     "text": "Das Forschungsinstitut IW sieht eine positive Wirtschaftsentwicklung, erwartet jedoch geringere Investitionen und weniger Arbeitsplätze.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Bahnstrecken im Ausbau – Geduldsprobe für Fahrgäste",
-     "text": "Durch anhaltende Bauarbeiten auf wichtigen Bahnstrecken müssen Fahrgäste mit längeren Fahrzeiten rechnen, während Fortschritte vom InfraGO-Chef gelobt werden.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Hintertür in Debian und Ubuntu entdeckt",
-     "text": "Google hat eine ein Jahr alte Sicherheitslücke im Anacron-Quellcode gefunden, die von einem Unbekannten als Hintertür eingeschleust wurde.",
-     "url": "https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html",
-     "source": "Golem"
-    },
-    {
-     "title": "40C3: Kritische Schwachstellen bei eID‑Wallets und Routern",
-     "text": "Forscher zeigten auf dem 40C3 gravierende Lücken in digitalen Identitäten, Router‑Chipsätzen und Datenschutz‑Risiken auf.",
-     "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Geheimdienstreform kritisiert",
+     "text": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und kündigen Klagen an.",
+     "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Mistral AI erleidet Hackerangriff",
-     "text": "Bei Mistral AI kam es zu einem Sicherheitsvorfall, bei dem unklar ist, welche Daten aus den Kundensandboxes kopiert wurden.",
-     "url": "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
+     "title": "Datenleck beim 40C3",
+     "text": "Durch eine Sicherheitslücke in der webbasierten Archivsoftware wurden E‑Mail‑Verteiler‑Archive des 40C3 öffentlich zugänglich.",
+     "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
+    },
+    {
+     "title": "Starlink-Terminals gehackt",
+     "text": "Zwei Wiener Studenten nutzten eine komplexe Exploit‑Kette, um sich Zugang zu Starlink‑Terminals zu verschaffen und erhielten dafür eine Prämie von 100 000 US‑Dollar.",
+     "url": "https://www.golem.de/news/starlink-terminals-gehackt-wiener-studenten-kassieren-100-000-us-dollar-praemie-2612-216783.html",
      "source": "Golem"
     },
     {
-     "title": "Singapur verklagt Nvidia‑Kunden wegen KI‑Chip‑Export",
-     "text": "Ein Unternehmen wird in Singapur wegen möglicher Verstöße gegen US‑Exportkontrollen beschuldigt, leistungsstarke KI‑Chips nach China weitergeleitet zu haben.",
-     "url": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Google schützt KI vor Kryptografie‑Missbrauch",
+     "text": "Google plant technische Vorkehrungen, damit seine Gemini‑Modelle nicht zum Knacken von Verschlüsselungen eingesetzt werden können.",
+     "url": "https://www.heise.de/news/Google-Massnahmen-sollen-Gemini-Modelle-am-Knacken-von-Verschluesselung-hindern-11572674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     }
    ]
@@ -169,21 +169,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Kühlkreislauf‑Reparatur auf der ISS zu Weihnachten",
-     "text": "Zwei Astronauten führten an Weihnachten einen Außenbordeinsatz zur Reparatur des defekten Kühlsystems der Internationalen Raumstation durch.",
-     "url": "https://www.spektrum.de/news/weihnachtseinsatz-auf-der-iss/2360542",
+     "title": "KI entdeckt neue Mathematik?",
+     "text": "Eine von KI entwickelte Theorie taucht in Beweisen zu bedeutenden Problemen der Zahlentheorie auf und wirft Fragen nach ihrer Verständlichkeit auf.",
+     "url": "https://www.spektrum.de/news/arithmetic-tensor-geometry-ki-entwickelt-neue-mathematik/2360526",
      "source": "Spektrum"
     },
     {
-     "title": "Neutrino‑Metamorphosen beeinflussen Supernovae",
-     "text": "Neutrinos können zwischen drei Teilchenvarianten wechseln, was unter Sternkollaps‑Bedingungen die Explosion von Supernovae fördern oder hemmen kann.",
+     "title": "Jahresbilanz Artenschutz 2026",
+     "text": "Im Schwarzwald wurden nach langer Zeit wieder Luchsjungtiere gesichtet; während einige Arten Erfolge verzeichnen, verschärft sich die Lage für andere.",
+     "url": "https://www.spektrum.de/news/artenschutz-gewinner-und-verlierer-im-tierreich-2026/2360510",
+     "source": "Spektrum"
+    },
+    {
+     "title": "Neutrinos und Sternexplosionen",
+     "text": "Neutrinos können zwischen drei Teilchenvarianten wechseln, was unter Sternkollaps‑Bedingungen die Supernova‑Explosion fördern oder hemmen kann.",
      "url": "https://www.spektrum.de/news/astroteilchenphysik-von-neutrino-metamorphosen-und-sternexplosionen/2326339",
-     "source": "Spektrum"
-    },
-    {
-     "title": "KI‑gestützter Beweis zum Dreikörperproblem",
-     "text": "Ein KI‑basiertes Ergebnis zeigt, dass es keine schnelle Methode gibt, die Bewegung von drei Himmelskörpern exakt vorherzusagen.",
-     "url": "https://www.spektrum.de/news/ki-beweist-das-dreikoerperproblem-ist-noch-schwerer-als-gedacht/2360212",
      "source": "Spektrum"
     }
    ]
@@ -193,102 +193,102 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 0.17825326501281769,
+    "change": 0.5662704105297234,
     "date": "2026-12-28T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 0.22398430615637732,
-    "date": "2026-12-28T13:04:45.000Z"
+    "change": 0.7873129330890016,
+    "date": "2026-12-28T17:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": 0.7114001711992834,
-    "date": "2026-12-24T14:30:00.000Z"
+    "change": -0.16094836924291922,
+    "date": "2026-12-28T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": 0.6320256502857502,
-    "date": "2026-12-24T14:30:00.000Z"
+    "change": -0.38320941334405445,
+    "date": "2026-12-28T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": -0.11432499769600257,
-    "date": "2026-12-28T01:30:00.000Z"
+    "change": -0.725141212570346,
+    "date": "2026-12-25T01:30:00.000Z"
    }
   ],
   "movers": [
    {
+    "name": "ASML",
+    "change": 4.281757672996034,
+    "date": "2026-12-28T14:30:00.000Z",
+    "reason": "ASML nähert sich einem Rekordkurs, was positiv wirkt",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS05sY3BhbmlHZjZnbzJobnRaWU95UnJKQUtSaHFwUEdXT3lQQUdqN1M0N0hsaEtKOV9iRGNxMk9oT0psSk8tNHlDbzhoSVkxNGZ1YjlScGU2U04tUVhldlV4UUhFMlE1QUpyemRWTmtnOV9VNEgzUU9rRFQ1ZFlIb0t6UGhqYUJFTFdWbEdpZ29ZSUU0R2c?oc=5",
+    "source": "AktienCheck.de"
+   },
+   {
     "name": "Rheinmetall",
-    "change": 2.6810672022773874,
-    "date": "2026-12-28T13:04:28.000Z",
-    "reason": "",
-    "headline": "Rheinmetall: Ist das die Wende? - Der Aktionär",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWRiUmNGcWd0WExHZ2pSZnQtX18xTF9NQnhTREpLbHVxX0hhT1JIYWYtX1dDNDdYZ1gxYTh5TDM2alVsemIyZEtKbm4tQ25BbHlpdENTamZ0ZzVJT21lNlVfbjZFdDZOUS13SnlvX3p4NlowV25TVzBsb1d3eUctckI3ZnROX0twbzA4eVdwYw?oc=5",
-    "source": "Der Aktionär"
-   },
-   {
-    "name": "Microsoft",
-    "change": 1.3950182627360475,
-    "date": "2026-12-24T14:30:00.000Z",
-    "reason": "",
-    "headline": "Centiel Aktie: Aktienkurs, News & Analyse - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkYzR5UWFWWFBHOU4xZm9xdnloMjR1Qk8tVlZMN2dyVXc4UURYT1JtVUgtdGlVbW5KREdMVHdzdFpxaHN1MTZTMERzSEIwTks0Z3B2TnBkZ0l1bXE5WUhqZTF6ZG9nSks1bWx5OHFNRF9adUU?oc=5",
-    "source": "AktienCheck.de"
-   },
-   {
-    "name": "Netflix",
-    "change": 1.2972916415299185,
-    "date": "2026-12-24T14:30:00.000Z",
-    "reason": "",
-    "headline": "Trading Idee: Netflix holt die Weltmeisterschaft und zielt auf 70 Dollar - Finanzen.net",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOekFzY2FRaTFmN3FWMnl1MFN5N2hDNlNFNXU0WHhEOHFvc2d6WHZwOF91WjJrVmswSkVKcE14TjA2aWtRSTlxTTFrcElzUlcwNFNvYTdiRnVwcXJyUjFGNlh2MUpaMHEwdjhMemxvbEZnV1BmRkU3b1h2d01GaUVLeEktVXZ1TXRoaGVyVXo0ZkdIaVU5Y05vM0t4QXBMSlc0V1RlTWRLSm5WMWJMMHhVRmZxdFE2czdBQ0pjRnEzbVhwMlRhSmtHLTIteENqWVNtNzNOek8ybw?oc=5",
-    "source": "Finanzen.net"
-   },
-   {
-    "name": "Alphabet (Google)",
-    "change": 1.2058565657023568,
-    "date": "2026-12-24T14:30:00.000Z",
-    "reason": "",
-    "headline": "Alphabet Aktie Prognose: 61 Analysten, kein einziges Verkaufsurteil – warum liegt die Aktie 28 Prozent unter dem Rekord? - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQekpaZkZfX1FjNFotQ0pNMDB1VzZyNS1fZGl2N2dUcTZzMXJnakFWMmhKdjZjazQtQzBjQWJBbV9acTVBTXZDRGtJcUFuNlhzVFctaEp5TDU0dEpPLTZwWk1WcUM1bEdNWDBQZktXaUhCRnJ0clI3SXRrZWRjU0FET1htZFRXU3ZiOGx0d09GRlp5MGJEX3BJM3l6TzcyQUU?oc=5",
-    "source": "AktienCheck.de"
+    "change": 3.190584518069195,
+    "date": "2026-12-28T16:35:25.000Z",
+    "reason": "Rheinmetall-Aktie legt deutlich zu und steigt über 850 Euro",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lN0U1WUVLQjlwanVqaENIZ0lGMk1nOGJTU2g3aVEzdnhITGZtaXdDVDAybzVOUWVBNUt1WmJFR0QtbTlZT3Bkd2wwWURRQ2FMYnVxUFBNY3A5QnhQcVlMMw?oc=5",
+    "source": "재경일보"
    },
    {
     "name": "Intel",
-    "change": -1.6034488020272075,
-    "date": "2026-12-24T14:30:00.000Z",
-    "reason": "Breite Verluste im Chipsektor",
+    "change": 2.4005588561603064,
+    "date": "2026-12-28T14:30:00.000Z",
+    "reason": "Exportgesetz wirft Fragen auf und belastet Intel",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM3pEMHJBbWcweTdxN2FZUVM1TktHc0FtY3dPTFNBSXluS05kYndyR1ZfbkppMGp2b0Q2UXpod0ZyNEI3UFdCOUo2ODA4ZnF5MVdWUFZ2cjNZamNHYlJXc1ppMzZDREUwQXYwUFVoOXlQbzJiU2VZRHBYekpVQnlwQjZlbVh0YmVkZ3lpVWcycWpfbHdJYU5KVzFmeTdORUlHWVd1eTJmWGRQdXdM?oc=5",
-    "source": "wallstreetONLINE"
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNME9sMkg1MGpSQmJDTTViMENLa21aSGJodk9NcWZTR3RhNE1UUlRPUWJiUTZlOUdLOEFmVFZhVUVBWnhnWWhMS2ZMdFBSTG5mLXVzQU5qTUVwZVMxRkpMVlBpMG5UV3FRQ1o2UVJWRjF6QWgyT2MzVDdMdUk0aEwxSUpCZ09saFdkcGwtWWNQX1I5OGJ3V3BxNA?oc=5",
+    "source": "Börse Express"
    },
    {
-    "name": "ASML",
-    "change": -1.4996205563825638,
-    "date": "2026-12-24T14:30:00.000Z",
-    "reason": "Wartung in China, aber keine Ersatzteile",
+    "name": "Adidas",
+    "change": 1.44482397276402,
+    "date": "2026-12-28T16:37:24.000Z",
+    "reason": "Positive Stimmung im Sportartikel‑Sektor stärkt adidas",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVg0WE9UNkxoR2FpcTEzME9CMjVSWWZaeURublp6enVIeFczTlJhT2xYcXRZWkZkMV83bXZRRTVFVENBWlpjWjNiYnhseVZwS0xiXzRTWlFEZXZJUGp1QTUxbFE5NldBemxxOTRvMmx3WDNwUWVlbnN4WWZuWmRWeVNDUFQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTBuZDBEcmlibktrVUZ3ZnZyaHZqQ0FnOXcyRU9aa3ZJMFMzMm5pUi1nR1Q2cmZGb2IyRFlNUDJhaUhVbURJZHNOSlpXVG9mX1dsZy1RVGxWbFByd2JQVzFudEV1ZDdBZVBkVlRuVmVtRENqQmJmdHNYSVJCaU52TDNPbmJyVzVfX1F1RFRuZjBkVlhhbjVsSWdPZmwyaDFTTDdhTkZJOXNmRnlS?oc=5",
     "source": "AktienCheck.de"
    },
    {
-    "name": "AMD",
-    "change": -1.337104523801358,
-    "date": "2026-12-24T14:30:00.000Z",
+    "name": "Alibaba",
+    "change": -2.380113445311627,
+    "date": "2026-12-28T14:30:00.000Z",
+    "reason": "Entwurf des chinesischen KI‑Gesetzes belastet Alibaba",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOHpidTZQTWZfMGV2ZVhzcERKc1p6MDhldG5hVmRUbzNwTEdfWGpvUzJ6eFpfQ004U19MLVRkTXBmNTJLZTR3aGdRWGpQbWlmWk1BeVdvQ2dqQkFISUM0dmhvODhsaEgtZnBRMGx0TnlzRDA0VHVMRzNMSERWYjVrbFBQMA?oc=5",
+    "source": "AktienCheck.de"
+   },
+   {
+    "name": "Tesla",
+    "change": -1.9541580240131307,
+    "date": "2026-12-28T14:30:00.000Z",
+    "reason": "Assistenzsystem startet nicht planmäßig, belastet Tesla",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOTNBZ2dsejJyYUxzTE4zZHFKSDNuNWFTWVZfYW9SUHdsV2pWcVJmdmhPeFBEM1dJZE9idXIwNzZyeHZ4Z190d0JLQjdnblRVWXI3X29lTkwzTUY3eWI0Qkd2bHcyNGE2M29hR3YwZW1weVlQWlBJU212ZUVEbmdPN2h3dDB0SlNvZThqZjNxTkFEaGlFYlBxbHJFSk4tT0ZXSXhRZlQ5RWVQMVZod0pfN05YdVNXNnRSVnNKaGYtaDBtUDVQVE0yalRIcTd2SnozckU0b3RndjVMbFBIbWE5cktmMjZhUQ?oc=5",
+    "source": "AD HOC NEWS"
+   },
+   {
+    "name": "Netflix",
+    "change": -1.509373256661728,
+    "date": "2026-12-28T14:30:00.000Z",
     "reason": "",
-    "headline": "Centiel Aktie: Aktienkurs, News & Analyse - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkYzR5UWFWWFBHOU4xZm9xdnloMjR1Qk8tVlZMN2dyVXc4UURYT1JtVUgtdGlVbW5KREdMVHdzdFpxaHN1MTZTMERzSEIwTks0Z3B2TnBkZ0l1bXE5WUhqZTF6ZG9nSks1bWx5OHFNRF9adUU?oc=5",
-    "source": "AktienCheck.de"
+    "headline": "Netflix Aktie News: Anleger schicken Netflix am Montagabend auf rotes Terrain - finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHA0Y2JYdGVnbTZUakExczZHR290TVVGaXlIM1hFbUkwa21ibUF0X1c3ejV0a0t6bFZMZm5SVFpYenVycTdNNG9WMHZnc0xuV0lncjVLNFNKSWx5N2dNT01KUUFGVnlGYm85d2hVU1c1bXY3eGo3SXpYdlF3RGh0VDJDMnBoSWN1TXF2cjk0cXV5RE1LaFE?oc=5",
+    "source": "finanzen.ch"
    },
    {
     "name": "BMW",
-    "change": -1.1483272917736542,
-    "date": "2026-12-28T12:58:08.000Z",
-    "reason": "Rückruf wegen defektem Starter, Brandgefahr",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFhrLXBwbUI4eEFUZG1xR3ROMGtKa3pVd1NaT2FaRjNHck5yWkF4eGoyNzhJNzJ6Wk81cWg5cHJubzI5aHFDU1VwcUM5Z1JXOUNSRkxKVnhnRjhUaVFaa1BEWUhzblZYdXcyOGVKRnM2bVROZUZMMlFFNERsX3VQWEdMSFp1VFZpV0JNcXFKMTd1MFdZ?oc=5",
-    "source": "aktien.news"
+    "change": -1.2121246044381029,
+    "date": "2026-12-28T16:35:16.000Z",
+    "reason": "",
+    "headline": "BMW-Aktie verliert am Handelstag 1,21 Prozent - 재경일보",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaTmhxVmxnVzlEU0Z2bnBuSVRKRVJjaHoyV0hrUXYxeVcwazFYbkF1dFZ2YVVud0dBcGtURW5fWHNHbWswclYzeWUtQ2d1S1NTRGtxbTNMWmZYTlhCSEg5Ng?oc=5",
+    "source": "재경일보"
    }
   ]
  }

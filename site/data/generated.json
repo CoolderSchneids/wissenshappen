@@ -9958,5 +9958,90 @@
   "q": "Salmonellen können nur Menschen, nicht Tiere infizieren.",
   "c": false,
   "why": "Salmonellen infizieren sowohl Tiere als auch Menschen und werden als Zoonosen übertragen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Niedernberg",
+  "title": "Römisches Kastell bei Niedernberg",
+  "text": "In Niedernberg befindet sich ein römisches Kastell am Mainlimes, dessen Reste zum UNESCO‑Welterbe zählen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Niedernberg",
+  "q": "Niedernberg liegt sieben Kilometer südlich von Aschaffenburg.",
+  "c": true,
+  "why": "Die Gemeinde liegt etwa sieben Kilometer südlich von Aschaffenburg am linken Mainufer."
+ },
+ {
+  "t": "fact",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Pegel_W%C3%BCrzburg",
+  "title": "Wichtiger Messpunkt am Main",
+  "text": "Der Pegel Würzburg ist einer von 16 Messpegeln, die den Wasserstand des Mains für Schifffahrt und Hochwasserwarnungen messen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Pegel_W%C3%BCrzburg",
+  "q": "Wie viele Messpegel gibt es insgesamt am Main?",
+  "a": [
+   "16",
+   "8",
+   "12",
+   "20"
+  ],
+  "why": "Der Main verfügt über 16 Messpegel, darunter der Pegel Würzburg."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Thiomargarita_namibiensis",
+  "title": "Sichtbare Bakterien",
+  "text": "Thiomargarita namibiensis kann mit bloßem Auge gesehen werden, weil sie bis zu 0,75 mm groß ist."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Thiomargarita_namibiensis",
+  "q": "Thiomargarita namibiensis lebt ausschließlich am Meeresboden.",
+  "c": true,
+  "why": "Diese Bakterien kommen nur am Meeresboden vor, z. B. an der namibischen Küste."
+ },
+ {
+  "t": "fact",
+  "cat": "Archäologie",
+  "url": "https://de.wikipedia.org/wiki/Minoische_Eruption",
+  "title": "Thera‑Ausbruch und Akrotiri",
+  "text": "Der Ausbruch der Insel Thera zerstörte die minoische Siedlung Akrotiri auf Santorin im 17./16. Jahrhundert v. Chr."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Minoische_Eruption",
+  "q": "Welcher Ort wurde durch die Minoische Eruption zerstört?",
+  "a": [
+   "Akrotiri",
+   "Knossos",
+   "Gordion",
+   "Pompeji"
+  ],
+  "why": "Akrotiri auf Santorin wurde durch den Ausbruch der Theraisland-Vulkanik vernichtet."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kr%C3%B6nung_der_russischen_Zaren_und_Kaiser",
+  "title": "Zeremonielles Krönungsritual",
+  "text": "Die Krönung der russischen Zaren war ein aufwändiges Zeremoniell mit vielen vor- und nachgelagerten Ritualen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Kr%C3%B6nung_der_russischen_Zaren_und_Kaiser",
+  "q": "Die Krönung war ausschließlich eine religiöse Handlung.",
+  "c": false,
+  "why": "Sie diente vor allem der feierlichen Amtseinführung des Monarchen, nicht nur religiösen Zwecken."
  }
 ]
