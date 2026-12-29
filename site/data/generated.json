@@ -10043,5 +10043,350 @@
   "q": "Die Krönung war ausschließlich eine religiöse Handlung.",
   "c": false,
   "why": "Sie diente vor allem der feierlichen Amtseinführung des Monarchen, nicht nur religiösen Zwecken."
+ },
+ {
+  "t": "fact",
+  "cat": "Stadtplatz",
+  "url": "https://de.wikipedia.org/wiki/Hermannplatz",
+  "title": "Namensursprung",
+  "text": "Der Hermannplatz wurde 1885 nach Hermann dem Cherusker benannt, obwohl manche früher an den Gemeindevorsteher Hermann Boddin dachten."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Hermannplatz",
+  "q": "Der Hermannplatz liegt vollständig im Bezirk Neukölln.",
+  "c": false,
+  "why": "Nur die Platzfläche gehört zu Neukölln; die Galeria Berlin am Platz liegt in Friedrichshain‑Kreuzberg."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Kleine_Haubennetzspinne",
+  "title": "Lebensraum",
+  "text": "Die Kleine Haubennetzspinne bevorzugt sonnige, trockene Standorte und lebt häufig in Ginster- und Heidekrautbeständen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Kleine_Haubennetzspinne",
+  "q": "Welche Pflanzenart ist ein typischer Lebensraum der Kleinen Haubennetzspinne?",
+  "a": [
+   "Ginster",
+   "Eiche",
+   "Bambus",
+   "Kaktus"
+  ],
+  "why": "Ginster (Genista) bietet die offenen, trockenen Bedingungen, die die Spinne bevorzugt."
+ },
+ {
+  "t": "fact",
+  "cat": "Region",
+  "url": "https://de.wikipedia.org/wiki/P%C3%A9rigord",
+  "title": "Grenzen seit Jahrtausenden",
+  "text": "Die Grenzen des Périgord haben sich in über 2000 Jahren kaum verändert und umfassen einen Kreis von etwa 100 km Durchmesser um Périgueux."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/P%C3%A9rigord",
+  "q": "Ein Bewohner des Périgord wird Périgourianer genannt.",
+  "c": false,
+  "why": "Einwohner heißen Périgourdins."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemiegeschichte",
+  "url": "https://de.wikipedia.org/wiki/Paraffinoxidation",
+  "title": "Temperaturbereich",
+  "text": "Bei der Paraffinoxidation wurden Paraffine bei nur 100‑120 °C und Normaldruck mit Luftsauerstoff oxidiert."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verfahren",
+  "url": "https://de.wikipedia.org/wiki/Paraffinoxidation",
+  "q": "Welches Nebenprodukt entstand bei der Paraffinoxidation?",
+  "a": [
+   "Alkohole",
+   "Kohlenstoffdioxid",
+   "Wasserstoff",
+   "Methan"
+  ],
+  "why": "Die Oxidation erzeugte neben Fettsäuren auch Alkohole, Aldehyde, Ester und Ketone."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Presidio_(San_Francisco)",
+  "title": "Längste Nutzung",
+  "text": "Das Presidio ist der am längsten genutzte Militärstützpunkt der USA, von 1776 bis 1994 ununterbrochen besetzt."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Presidio_(San_Francisco)",
+  "q": "Das Presidio liegt am östlichen Ufer der Bucht von San Francisco.",
+  "c": false,
+  "why": "Es liegt an der Westspitze der Halbinsel, direkt am Golden Gate, also am westlichen Ufer."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Lindentunnel",
+  "title": "Verborgener Untergrund",
+  "text": "Der Lindentunnel wurde 1914 gebaut und diente bis 1951 der Berliner Straßenbahn, später als Lager für Opernrequisiten und Polizeifahrzeuge genutzt."
+ },
+ {
+  "t": "tf",
+  "cat": "Zukunft",
+  "url": "https://de.wikipedia.org/wiki/Lindentunnel",
+  "q": "Der Lindentunnel soll mittelfristig vollständig abgerissen werden.",
+  "c": true,
+  "why": "Planungen sehen den Abriss des teilweise erhaltenen Tunnels vor."
+ },
+ {
+  "t": "fact",
+  "cat": "Musikgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_des_Metals",
+  "title": "Metal‑Zeitreise",
+  "text": "Die Metal‑Szene wird kulturell meist ab den frühen 1980er‑Jahren betrachtet, während die musikalische Entwicklung erst ab Ende der 1960er‑Jahre beginnt."
+ },
+ {
+  "t": "tf",
+  "cat": "Entwicklung",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_des_Metals",
+  "q": "Metal‑Kultur und Metal‑Musik entwickelten sich völlig unabhängig voneinander.",
+  "c": false,
+  "why": "Beide Entwicklungen sind eng miteinander verflochten."
+ },
+ {
+  "t": "fact",
+  "cat": "Territorium",
+  "url": "https://de.wikipedia.org/wiki/Markgrafschaft_Baden-Baden",
+  "title": "Erbteilung 1535",
+  "text": "Die Markgrafschaft Baden‑Baden entstand 1535 durch Teilung der Markgrafschaft Baden und umfasste neben dem Oberrhein‑Kern auch Gebiete an Mosel und Nahe."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Markgrafschaft_Baden-Baden",
+  "q": "Baden‑Baden lag ausschließlich am Oberrhein ohne weitere Besitzungen.",
+  "c": false,
+  "why": "Zusätzlich gehörten Herrschaften an Mosel und Nahe zum Territorium."
+ },
+ {
+  "t": "fact",
+  "cat": "Paläontologie",
+  "url": "https://de.wikipedia.org/wiki/Miocorvus_larteti",
+  "title": "Einzigartiger Rabenvogel",
+  "text": "Miocorvus larteti ist die einzige Art ihrer Gattung, lebte im mittleren Miozän und war etwa so groß wie ein Garrulus‑Häher."
+ },
+ {
+  "t": "tf",
+  "cat": "Lebensraum",
+  "url": "https://de.wikipedia.org/wiki/Miocorvus_larteti",
+  "q": "Miocorvus larteti bewohnte trockene Wüstenlandschaften Europas.",
+  "c": false,
+  "why": "Die Art lebte in feuchtwarmem Sumpf‑Auwald im heutigen Südfrankreich."
+ },
+ {
+  "t": "fact",
+  "cat": "Sozialforschung",
+  "url": "https://de.wikipedia.org/wiki/Die_Lage_der_arbeitenden_Klasse_in_England",
+  "title": "Engels' Pionierwerk",
+  "text": "Engels' 1845er Studie gilt als erstes empirisches Werk zur Arbeiterklasse in England und wird von der UNESCO als Meisterstück ökologischer Analyse bezeichnet."
+ },
+ {
+  "t": "tf",
+  "cat": "Interpretation",
+  "url": "https://de.wikipedia.org/wiki/Die_Lage_der_arbeitenden_Klasse_in_England",
+  "q": "Engels beschuldigte die englische Bourgeoisie nicht, sondern lobte deren Wirtschaftspolitik.",
+  "c": false,
+  "why": "Er kritisierte die Bourgeoisie wegen Profitgier und deren Folgen für die Arbeiter."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Bonnie_Blair",
+  "title": "Bonnie Blair's Goldlauf",
+  "text": "Bonnie Blair gewann fünf olympische Goldmedaillen nur in den Sprint‑Disziplinen 500 m und 1000 m."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Bonnie_Blair",
+  "q": "Wie viele olympische Goldmedaillen gewann Bonnie Blair?",
+  "a": [
+   "fünf",
+   "drei",
+   "sieben",
+   "neun"
+  ],
+  "why": "Sie holte fünf Goldmedaillen zwischen 1988 und 1994."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kapellenkreuzweg_Kloster_Altstadt",
+  "title": "Erster Vorbild‑Kreuzweg",
+  "text": "Der 1733 erbaute Kapellenkreuzweg diente als Vorbild für zahlreiche weitere Kreuzwege in Deutschland."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kapellenkreuzweg_Kloster_Altstadt",
+  "q": "Wie lang ist der Kapellenkreuzweg am Kloster Altstadt?",
+  "a": [
+   "etwa ein Kilometer",
+   "fünf Kilometer",
+   "zehn Meter",
+   "drei Kilometer"
+  ],
+  "why": "Der Rundweg misst rund einen Kilometer und endet am Vorplatz des Klosters."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Montreal",
+  "title": "Namensgeber Mont Royal",
+  "text": "Der Name Montreal stammt vom 233 m hohen Vulkanhügel Mont Royal, der das Stadtbild prägt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Montreal",
+  "q": "Auf welcher Insel liegt die kanadische Stadt Montreal?",
+  "a": [
+   "Île de Montréal",
+   "Vancouver Island",
+   "Prince Edward Island",
+   "Baffin Island"
+  ],
+  "why": "Montreal liegt auf der größten Insel des Hochelaga‑Archipels, der Île de Montréal."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Fourteenth_Street_Bridge",
+  "title": "Einzige Bahnbrücke am Ohio",
+  "text": "Die Fourteenth Street Bridge ist die einzige eingleisige Eisenbahnbrücke über den Ohio zwischen Kentucky und Indiana."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Fourteenth_Street_Bridge",
+  "q": "Welcher Fluss wird von der Fourteenth Street Bridge überquert?",
+  "a": [
+   "Ohio River",
+   "Mississippi River",
+   "Colorado River",
+   "Hudson River"
+  ],
+  "why": "Die Brücke führt über die Stromschnellen \"Falls of the Ohio\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Peter_Ebdon",
+  "title": "Snooker‑Weltmeister 2002",
+  "text": "Peter Ebdon gewann 2002 die Snooker‑Weltmeisterschaft, blieb aber beim Masters ohne Titel."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Peter_Ebdon",
+  "q": "Welches Turnier gewann Peter Ebdon 2006?",
+  "a": [
+   "UK Championship",
+   "World Championship",
+   "Masters",
+   "German Open"
+  ],
+  "why": "2006 holte er die UK Championship, jedoch nie den Masters."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Christianisierung_des_R%C3%B6mischen_Reiches",
+  "title": "Ursprung des Christentums",
+  "text": "Das Christentum begann als jüdische Sekte im östlichen Mittelmeer und wurde erst nach Jahrhunderten zur Staatsreligion Roms."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Christianisierung_des_R%C3%B6mischen_Reiches",
+  "q": "Das Römische Reich war von Anfang an christlich.",
+  "c": false,
+  "why": "Erst im 4. Jahrhundert wurde das Christentum zur offiziellen Religion."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Pachydiplax_longipennis",
+  "title": "Einzigartige Libelle",
+  "text": "Pachydiplax longipennis ist die einzige Art ihrer Gattung und heißt wegen der blauen Farbe der Männchen \"Blue Dasher\"."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Pachydiplax_longipennis",
+  "q": "Wie heißt die männliche Form von Pachydiplax longipennis?",
+  "a": [
+   "Blue Dasher",
+   "Red Skimmer",
+   "Green Glider",
+   "Yellow Darter"
+  ],
+  "why": "Der Name bezieht sich auf die auffällige blaue Färbung der Männchen."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Kobralilie",
+  "title": "Kobralilie als Falle",
+  "text": "Die Kobralilie fängt Beute mit einem trichterförmigen Blatt, das an eine Schlange erinnert – daher ihr Name."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Kobralilie",
+  "q": "Die Kobralilie ist die einzige Art ihrer Gattung Darlingtonia.",
+  "c": true,
+  "why": "Darlingtonia ist monotypisch, die Kobralilie ist die einzige Art."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Uruguay",
+  "title": "Kleinste spanischsprachige Nation",
+  "text": "Uruguay ist das kleinste Land Südamerikas, in dem Spanisch die Amtssprache ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Uruguay",
+  "q": "Welcher Ozean grenzt im Osten an Uruguay?",
+  "a": [
+   "Atlantischer Ozean",
+   "Pazifischer Ozean",
+   "Indischer Ozean",
+   "Arktischer Ozean"
+  ],
+  "why": "Uruguay liegt am Atlantik, nicht an anderen Ozeanen."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/HIV",
+  "title": "Zwei HIV-Arten",
+  "text": "HIV umfasst zwei Arten – HIV‑1 und HIV‑2 – die zu unterschiedlichen Virenspezies der Gattung Lentivirus gehören."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/HIV",
+  "q": "HIV‑2 ist seltener und weniger ansteckend als HIV‑1.",
+  "c": true,
+  "why": "HIV‑2 verbreitet sich langsamer und ist weniger häufig."
  }
 ]

@@ -1,5 +1,5 @@
 {
- "time": "2026-12-28T21:45:12.266Z",
+ "time": "2026-12-29T01:07:55.175Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -15,23 +15,24 @@
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 36,
-  "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 93,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 26,
-  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 16,
-  "https://news.google.com/rss/search?q=%22Alibaba%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 20,
-  "https://news.google.com/rss/search?q=%22Tesla%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 37,
-  "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 36,
-  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 41
+  "https://news.google.com/rss/search?q=%22Rheinmetall%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 94,
+  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 15,
+  "https://news.google.com/rss/search?q=%22Microsoft%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 59,
+  "https://news.google.com/rss/search?q=%22Netflix%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 41,
+  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 28,
+  "https://news.google.com/rss/search?q=%22ASML%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 34,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 26,
+  "https://news.google.com/rss/search?q=%22BMW%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 40
  },
  "stocks": {
   "cnbc": "HTTP 404",
+  "^GDAXI": "kein aktueller Kurs",
   "geladen": 30
  },
  "errors": [
   "wikipedia Finanzkrise 2007–2008: HTTP 404"
  ],
- "cardsAdded": 10,
+ "cardsAdded": 40,
  "markets": {
   "daxListe": "Wikipedia",
   "geladen": "144 von 144"
@@ -39,7 +40,7 @@
  "macro": {
   "mro": 22,
   "dfr": 22,
-  "euro": 84,
+  "euro": "The operation was aborted due to timeout",
   "de": 84
  },
  "pool": {
