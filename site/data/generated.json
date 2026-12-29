@@ -10388,5 +10388,365 @@
   "q": "HIV‑2 ist seltener und weniger ansteckend als HIV‑1.",
   "c": true,
   "why": "HIV‑2 verbreitet sich langsamer und ist weniger häufig."
+ },
+ {
+  "t": "fact",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Tierhortung",
+  "title": "Tierhortung",
+  "text": "Tierhortung ist ein krankhaftes Sammelverhalten, bei dem Betroffene viele Tiere halten, ohne deren Grundbedürfnisse zu sichern."
+ },
+ {
+  "t": "tf",
+  "cat": "Psychologie",
+  "url": "https://de.wikipedia.org/wiki/Tierhortung",
+  "q": "Tierhortende Menschen können die schlechten Haltungsbedingungen ihrer Tiere nicht mehr wahrnehmen.",
+  "c": true,
+  "why": "Sie verlieren die Fähigkeit, die Folgen ihrer Haltung zu erkennen."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Rennrodelbahn_Oberhof",
+  "title": "Rennrodelbahn Oberhof",
+  "text": "Oberhof war 1970 die weltweit zweite künstlich vereisbare Rodelbahn."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Rennrodelbahn_Oberhof",
+  "q": "Warum gibt es auf der Oberhofer Bahn keine Bob‑Weltcups?",
+  "a": [
+   "Fehlende Anschubstrecke",
+   "Zu kurze Strecke",
+   "Zu wenig Kurven",
+   "Zu wenig Zuschauer"
+  ],
+  "why": "Bob‑Rennen benötigen eine spezielle Anschubstrecke, die dort nicht vorhanden ist."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Einsatzgruppen-Prozess",
+  "title": "Einsatzgruppen‑Prozess",
+  "text": "Der Prozess war der neunte von zwölf Nürnberger Nachfolgeprozessen und fand 1947‑1948 statt."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Einsatzgruppen-Prozess",
+  "q": "Der Einsatzgruppen‑Prozess wurde vor einem rein amerikanischen Militärgericht verhandelt.",
+  "c": true,
+  "why": "Im Gegensatz zum Hauptkriegsverbrecherprozess gab es keine Viermächte‑Kontrolle."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Pythagoras_in_der_Schmiede",
+  "title": "Pythagoras in der Schmiede",
+  "text": "Pythagoras bemerkte, dass Hämmer, deren Gewichte im ganzzahligen Verhältnis standen, wohlklingende Töne erzeugten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Pythagoras_in_der_Schmiede",
+  "q": "Welches Instrument entwickelte Pythagoras nach seiner Beobachtung in der Schmiede?",
+  "a": [
+   "Monochord",
+   "Violine",
+   "Flöte",
+   "Trompete"
+  ],
+  "why": "Er nutzte das Monochord, um die mathematischen Beziehungen von Intervallen zu erforschen."
+ },
+ {
+  "t": "fact",
+  "cat": "Mythologie",
+  "url": "https://de.wikipedia.org/wiki/Mimir",
+  "title": "Mimir",
+  "text": "Mimir bewacht eine Quelle unter Yggdrasil und ist für sein umfassendes Wissen berühmt."
+ },
+ {
+  "t": "tf",
+  "cat": "Mythologie",
+  "url": "https://de.wikipedia.org/wiki/Mimir",
+  "q": "Odin opfert sein Auge, um von Mimir zu trinken.",
+  "c": true,
+  "why": "Odin gab sein Auge, um Zugang zu Mimirs Wissensquelle zu erhalten."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Wiesentalbr%C3%BCcke",
+  "title": "Erdbebensichere Brücke",
+  "text": "Die Wiesentalbrücke wurde extra erdbebensicher gebaut, weil Lörrach in der höchsten deutschen Erdbebenzone liegt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Wiesentalbr%C3%BCcke",
+  "q": "Wie viele Fahrzeuge nutzten die Wiesentalbrücke täglich im Jahr 2020?",
+  "a": [
+   "ca. 23.000",
+   "ca. 5.000",
+   "ca. 50.000",
+   "ca. 100.000"
+  ],
+  "why": "Im Jahr 2020 fuhren rund 23.000 Fahrzeuge pro Tag über die Brücke."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Bonnetiaceae",
+  "title": "Wenig Arten, große Verbreitung",
+  "text": "Die Bonnetiaceae umfassen nur etwa 33 Arten, doch sie kommen in Südamerika, Südostasien und Malaysia vor."
+ },
+ {
+  "t": "quiz",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Bonnetiaceae",
+  "q": "Wie viele Gattungen gehören zur Familie Bonnetiaceae?",
+  "a": [
+   "drei",
+   "fünf",
+   "zehn",
+   "zwölf"
+  ],
+  "why": "Bonnetiaceae besteht aus den drei Gattungen Bonnetia, Archytaea und Ploiarium."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Bilateraler_Wechselkurs",
+  "title": "Nur zwei Währungen",
+  "text": "Ein bilateraler Wechselkurs bezieht sich immer nur auf das Preisverhältnis zweier Währungen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Bilateraler_Wechselkurs",
+  "q": "Wie nennt man den Wechselkurs, der das Preisverhältnis zu mehreren Handelspartnern misst?",
+  "a": [
+   "multilateral",
+   "bilateral",
+   "nominal",
+   "real"
+  ],
+  "why": "Ein multilateraler Wechselkurs bezieht sich auf mehrere Währungen, nicht nur auf zwei."
+ },
+ {
+  "t": "fact",
+  "cat": "Sprachen",
+  "url": "https://de.wikipedia.org/wiki/Zaza-Sprache",
+  "title": "Zaza in Europa",
+  "text": "Durch Migration wird Zazaki heute nicht nur in der Türkei, sondern auch in vielen europäischen Ländern gesprochen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sprachen",
+  "url": "https://de.wikipedia.org/wiki/Zaza-Sprache",
+  "q": "Zu welchem Sprachzweig gehört Zazaki?",
+  "a": [
+   "westiranisch",
+   "ostslawisch",
+   "nordgermanisch",
+   "südafrikanisch"
+  ],
+  "why": "Zazaki ist Teil des westiranischen Zweigs der indogermanischen Sprachen."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Pjotr_Iljitsch_Tschaikowski",
+  "title": "Russischer Romantiker",
+  "text": "Tschaikowski gilt in Russland als der bedeutendste Komponist des 19. Jahrhunderts, obwohl er nicht zu den \"Fünf\" gehörte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Pjotr_Iljitsch_Tschaikowski",
+  "q": "Welche Schule prägte Tschaikowskis Kompositionen?",
+  "a": [
+   "Rubinsteins westlich geprägte Schule",
+   "Die Gruppe der Fünf",
+   "Die französische Impressionisten",
+   "Die italienische Operntradition"
+  ],
+  "why": "Er folgte der von Anton Rubinstein geprägten westlich orientierten Schule."
+ },
+ {
+  "t": "fact",
+  "cat": "Methodik",
+  "url": "https://de.wikipedia.org/wiki/Triangulation_(Sozialwissenschaften)",
+  "title": "Triangulation in der Forschung",
+  "text": "Triangulation kombiniert unterschiedliche Methoden, um Schwächen einzelner Ansätze auszugleichen und so robustere Ergebnisse zu erzielen."
+ },
+ {
+  "t": "tf",
+  "cat": "Methodik",
+  "url": "https://de.wikipedia.org/wiki/Triangulation_(Sozialwissenschaften)",
+  "q": "Triangulation wird ausschließlich in quantitativen Studien eingesetzt.",
+  "c": false,
+  "why": "Sie wird sowohl in quantitativen als auch qualitativen Sozialforschungen verwendet."
+ },
+ {
+  "t": "fact",
+  "cat": "Gartenkunst",
+  "url": "https://de.wikipedia.org/wiki/Esbekieh-Garten",
+  "title": "Entstehung des Esbekieh-Gartens",
+  "text": "Der Esbekieh-Garten wurde 1868‑1872 von einem belgischen Kunstgärtner und einem französischen Landschaftsarchitekten in Kairo angelegt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Gartenkunst",
+  "url": "https://de.wikipedia.org/wiki/Esbekieh-Garten",
+  "q": "Wer war einer der Gestalter des Esbekieh-Gartens?",
+  "a": [
+   "Gustave Delchevalerie",
+   "Leonardo da Vinci",
+   "John Nash",
+   "Peter Behrens"
+  ],
+  "why": "Gustave Delchevalerie, ein belgischer Kunstgärtner, wirkte zusammen mit Jean‑Pierre Barillet‑Deschamps."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Dark_Passion_Play",
+  "title": "Neues Sängerinnen-Debüt",
+  "text": "„Dark Passion Play“ war 2007 Nightwish' erstes Album mit Sängerin Anette Olzon nach dem Weggang von Tarja Turunen."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Dark_Passion_Play",
+  "q": "„Dark Passion Play“ erschien zuerst in Deutschland, bevor es in Finnland veröffentlicht wurde.",
+  "c": false,
+  "why": "Das Album kam zuerst in Finnland, dann zwei Tage später im deutschsprachigen Raum."
+ },
+ {
+  "t": "fact",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/St._Nikolai_(Potsdam)",
+  "title": "St. Nikolai in Potsdam",
+  "text": "Die 77 m hohe Nikolaikirche besitzt eine auffällige Tambourkuppel, die 1843‑1850 errichtet wurde."
+ },
+ {
+  "t": "quiz",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/St._Nikolai_(Potsdam)",
+  "q": "Welcher Architekt entwarf die St. Nikolai Kirche?",
+  "a": [
+   "Karl Friedrich Schinkel",
+   "Gottfried Semper",
+   "Friedrich Schiller",
+   "Johann Wolfgang von Goethe"
+  ],
+  "why": "Schinkel plante den Bau zwischen 1830 und 1837; die Ausführung erfolgte später."
+ },
+ {
+  "t": "fact",
+  "cat": "Antike Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Diadochen",
+  "title": "Die Diadochen",
+  "text": "Nach Alexander dem Großen teilten seine Feldherren und Söhne das Reich und führten sechs Kriege um die Vorherrschaft."
+ },
+ {
+  "t": "tf",
+  "cat": "Antike Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Diadochen",
+  "q": "Das Diadochenreich bestand bis zum Aufstieg des Römischen Reiches im 2. Jahrhundert v. Chr.",
+  "c": true,
+  "why": "Das von den Diadochen geschaffene Staatensystem hielt bis zum römischen Einfluss im östlichen Mittelmeerraum."
+ },
+ {
+  "t": "fact",
+  "cat": "Wanderweg",
+  "url": "https://de.wikipedia.org/wiki/Pacific_Crest_Trail",
+  "title": "Länge des Pacific Crest Trail",
+  "text": "Der Pacific Crest Trail erstreckt sich über rund 4 265 km von Mexiko bis nach Kanada."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Pacific_Crest_Trail",
+  "q": "Durch welche US-Bundesstaaten führt der Pacific Crest Trail?",
+  "a": [
+   "Kalifornien, Oregon, Washington",
+   "Nevada, Utah, Idaho",
+   "Arizona, New Mexico, Texas",
+   "Colorado, Wyoming, Montana"
+  ],
+  "why": "Der Trail verläuft ausschließlich durch Kalifornien, Oregon und Washington."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Prostatavergr%C3%B6%C3%9Ferung",
+  "title": "Ursache der Prostatavergrößerung",
+  "text": "Eine gutartige Prostatavergrößerung entsteht durch die Vermehrung sonst unauffälliger Zellen."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Prostatavergr%C3%B6%C3%9Ferung",
+  "q": "Die Prostatahyperplasie ist immer bösartig.",
+  "c": false,
+  "why": "Sie ist per Definition gutartig, nicht krebsartig."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Pr%C3%A4sidentschaftswahl_in_der_Ukraine_2004",
+  "title": "Orange Revolution",
+  "text": "Die Proteste nach der umstrittenen Stichwahl 2004 wurden als Orange Revolution bekannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wahlgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Pr%C3%A4sidentschaftswahl_in_der_Ukraine_2004",
+  "q": "Wer gewann die wiederholte Stichwahl nach der Orange Revolution?",
+  "a": [
+   "Wiktor Juschtschenko",
+   "Wiktor Janukowytsch",
+   "Leonid Kutschma",
+   "Viktor Yushchenko"
+  ],
+  "why": "Juschtschenko, ein prowestlicher Kandidat, gewann die zweite Stichwahl."
+ },
+ {
+  "t": "fact",
+  "cat": "Entdeckung",
+  "url": "https://de.wikipedia.org/wiki/Robert_Falcon_Scott",
+  "title": "Südpol‑Erfolg",
+  "text": "Robert Falcon Scott gehörte zu den ersten zehn Menschen, die den geografischen Südpol erreichten."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Robert_Falcon_Scott",
+  "q": "Scott erreichte den Südpol als Erster der Welt.",
+  "c": false,
+  "why": "Der Norweger Roald Amundsen erreichte den Südpol zuerst."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Villa_Wigman",
+  "title": "Mary Wigmans Wohnort",
+  "text": "Die Villa Wigman in Dresden war von 1920 bis 1942 das Zuhause und die Schule der Tänzerin Mary Wigman."
+ },
+ {
+  "t": "quiz",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Villa_Wigman",
+  "q": "In welchem Jahr wurde die straßenseitige Villa der Villa Wigman erbaut?",
+  "a": [
+   "1856",
+   "1901",
+   "1920",
+   "1945"
+  ],
+  "why": "Der ursprüngliche Bau der Villa stammt aus dem Jahr 1856."
  }
 ]
