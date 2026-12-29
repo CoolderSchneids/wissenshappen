@@ -10748,5 +10748,355 @@
    "1945"
   ],
   "why": "Der ursprüngliche Bau der Villa stammt aus dem Jahr 1856."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Holocaustleugnung",
+  "title": "Auschwitz‑Lüge",
+  "text": "Der Ausdruck „Auschwitz‑Lüge“ wurde von Holocaustleugner erfunden und steht heute synonym für die Leugnung des Völkermords."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Holocaustleugnung",
+  "q": "Wie nennt man das Verbreiten der Aussage, dass Auschwitz nicht existierte?",
+  "a": [
+   "Auschwitz‑Lüge",
+   "Auschwitz‑Mythos",
+   "Auschwitz‑Erzählung",
+   "Auschwitz‑Erinnerung"
+  ],
+  "why": "Der Begriff „Auschwitz‑Lüge“ wurde von Leugnern geprägt und bezeichnet das Leugnen des Holocausts."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kurs%C3%A4chsische_Postmeilens%C3%A4ule",
+  "title": "Präzise Wegangaben",
+  "text": "Kursächsische Postmeilensäulen geben Entfernungen bis auf ein Achtel einer Stunde exakt an."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kurs%C3%A4chsische_Postmeilens%C3%A4ule",
+  "q": "Postmeilensäulen wurden nach römischen Vorbildern benannt, weil sie echte römische Säulen sind.",
+  "c": false,
+  "why": "Der Name stammt von römischen Meilensäulen, aber die sächsischen Säulen sind eigenständige Steine, nicht römische Originale."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Elasmotherium",
+  "title": "Einsames Horn",
+  "text": "Elasmotherium trug meist nur ein einziges Horn, ähnlich wie das heutige Nashorn."
+ },
+ {
+  "t": "quiz",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Elasmotherium",
+  "q": "In welchem Zeitraum lebte das Elasmotherium zuletzt?",
+  "a": [
+   "Jungpleistozän",
+   "Mittelpaläolithikum",
+   "Altsteinzeit",
+   "Eozän"
+  ],
+  "why": "Die Gattung überlebte bis zum Beginn des Jungpleistozäns, bevor sie in der letzten Kaltzeit ausstarb."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Arnis",
+  "title": "Kleinste Stadt Deutschlands",
+  "text": "Arnis ist mit weniger als 300 Einwohnern und 0,45 km² die kleinste Stadt Deutschlands nach Einwohnerzahl und Fläche."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Arnis",
+  "q": "Arnis liegt auf einer Insel in der Nordsee.",
+  "c": false,
+  "why": "Arnis liegt auf einer Halbinsel in der Schlei, nicht auf einer Nordsee‑Insel."
+ },
+ {
+  "t": "fact",
+  "cat": "Burggeschichte",
+  "url": "https://de.wikipedia.org/wiki/Rudelsburg",
+  "title": "Burg über der Saale",
+  "text": "Die Rudelsburg thront etwa 85 Meter über dem Südufer der Saale und bewacht einst die Handelsroute Via Regia."
+ },
+ {
+  "t": "quiz",
+  "cat": "Burggeschichte",
+  "url": "https://de.wikipedia.org/wiki/Rudelsburg",
+  "q": "Welcher Bischof baute die Rudelsburg im Hochmittelalter?",
+  "a": [
+   "Bischof von Naumburg",
+   "Bischof von Mainz",
+   "Bischof von Köln",
+   "Bischof von Würzburg"
+  ],
+  "why": "Die Burg wurde von den Bischöfen von Naumburg errichtet, um die Handelswege zu sichern."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Grasfrosch",
+  "title": "Grasfrosch‑Auszeichnung",
+  "text": "Der Grasfrosch wurde 2018 in Deutschland und Österreich zum Lurch des Jahres gekürt – ein seltenes Highlight für Amphibien."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Grasfrosch",
+  "q": "Der Grasfrosch gehört zu den Braunfröschen.",
+  "c": true,
+  "why": "Er wird zusammen mit Spring- und Moorfrosch unter dem Sammelbegriff Braunfrösche geführt."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Diamantschildkr%C3%B6te",
+  "title": "Salztoleranz der Diamantschildkröte",
+  "text": "Die Diamantschildkröte lebt nicht nur im Süß‑ sondern auch im Salzwasser und verträgt stark schwankende Salzgehalte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Diamantschildkr%C3%B6te",
+  "q": "In welchem Lebensraum ist die Diamantschildkröte besonders häufig zu finden?",
+  "a": [
+   "Brackwasser",
+   "Rein‑Süßwasser",
+   "Offenes Meer",
+   "Hochgebirgsseen"
+  ],
+  "why": "Sie bevorzugt Brackwasser, kommt aber auch in Süß‑ und Meeresgewässern vor."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Manga",
+  "title": "Manga‑Begriff außerhalb Japans",
+  "text": "Außerhalb Japans wird Manga meist nur für Comics aus Japan verwendet, obwohl der Begriff technisch jede Comic‑Form umfassen könnte."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Manga",
+  "q": "Manga und Anime sind exakt dasselbe Medium.",
+  "c": false,
+  "why": "Manga sind Comics, Anime sind animierte Filme; sie teilen Stil‑Elemente, sind aber unterschiedliche Medien."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+  "title": "UNESCO‑Anerkennung für Königrufen",
+  "text": "Seit 2024 ist das österreichische Kartenspiel Königrufen von der UNESCO als immaterielles Kulturerbe anerkannt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/K%C3%B6nigrufen",
+  "q": "Welches Kartenspiel ist nach Schnapsen und Rommé das beliebteste in Österreich?",
+  "a": [
+   "Königrufen",
+   "Skat",
+   "Bridge",
+   "Doppelkopf"
+  ],
+  "why": "Königrufen ist die am weitesten verbreitete Tarock‑Variante in Österreich."
+ },
+ {
+  "t": "fact",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Important_Bird_Areas_in_Ruanda",
+  "title": "Vogelschutz in Ruanda",
+  "text": "In Ruanda gibt es acht ausgewiesene Important Bird Areas, die zusammen fast 3 000 km² umfassen."
+ },
+ {
+  "t": "tf",
+  "cat": "Umwelt",
+  "url": "https://de.wikipedia.org/wiki/Important_Bird_Areas_in_Ruanda",
+  "q": "Der Südafrika‑Kronenkranich ist in Ruanda stark gefährdet.",
+  "c": true,
+  "why": "Vogelschutzprojekte in Ruanda konzentrieren sich u. a. auf den bedrohten Südafrika‑Kronenkranich."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Franziska_Christine_von_Pfalz-Sulzbach",
+  "title": "Längste Amtszeit",
+  "text": "Franziska Christine regierte fast fünfzig Jahre – die längste Amtszeit einer Essener Äbtissin."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Franziska_Christine_von_Pfalz-Sulzbach",
+  "q": "Die von ihr gegründete Stiftung betreibt noch ein Waisenhaus in Essen-Steele.",
+  "c": true,
+  "why": "Die Fürstin‑Franziska‑Christine‑Stiftung unterhält das von ihr gegründete Waisenhaus."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Kleiner_Klappertopf",
+  "title": "Klappernde Früchte",
+  "text": "Der Kleine Klappertopf heißt so, weil die reifen Früchte beim Bewegen klappern."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Kleiner_Klappertopf",
+  "q": "Rhinanthus minor kommt nur in Europa vor.",
+  "c": false,
+  "why": "Er ist auf der Nordhalbkugel in Eurasien und Nordamerika verbreitet."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Bermudische_Cricket-Nationalmannschaft",
+  "title": "Nationaler Spitzname",
+  "text": "Das bermudische Cricketteam heißt auch Gombey Warriors."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Bermudische_Cricket-Nationalmannschaft",
+  "q": "Bermuda hat seit 2019 vollen T20I‑Status im Cricket.",
+  "c": true,
+  "why": "Alle ICC‑Mitglieder erhielten 2019 diesen Status."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Hammerhai",
+  "title": "Größter Hammerhai",
+  "text": "Mit bis zu 6,1 m ist er der größte Vertreter seiner Hai-Familie."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Hammerhai",
+  "q": "Der Große Hammerhai jagt hauptsächlich kleine Fische, nicht Rochen.",
+  "c": false,
+  "why": "Seine Hauptbeute sind Rochen, besonders Stechrochen."
+ },
+ {
+  "t": "fact",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Futterallergie",
+  "title": "Hautsymptom",
+  "text": "Futterallergien zeigen sich meist als juckende Hautveränderungen bei Hunden und Katzen."
+ },
+ {
+  "t": "tf",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Futterallergie",
+  "q": "Eine Ausschlussdiät ist die schnellste Methode zur Diagnose.",
+  "c": false,
+  "why": "Die Diät ist wirksam, aber zeitaufwändig."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Rockwell_B-1",
+  "title": "Schwenkflügel‑Design",
+  "text": "Die B‑1B Lancer besitzt einzigartige Schwenkflügel, die im Flugwinkel angepasst werden können."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Rockwell_B-1",
+  "q": "Welches Merkmal macht die B‑1B besonders auffällig?",
+  "a": [
+   "Schwenkflügel",
+   "Doppeldeckerflügel",
+   "Raketentriebwerke",
+   "Kuppel‑Cockpit"
+  ],
+  "why": "Die Schwenkflügel ermöglichen variablen Auftrieb und Geschwindigkeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/La_Chaux-de-Fonds",
+  "title": "Höhenlage",
+  "text": "La Chaux‑de‑Fonds liegt auf etwa 1000 m über dem Meeresspiegel – eine der höchstgelegenen Städte Europas."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/La_Chaux-de-Fonds",
+  "q": "In welchem Land liegt La Chaux‑de‑Fonds?",
+  "a": [
+   "Schweiz",
+   "Frankreich",
+   "Österreich",
+   "Italien"
+  ],
+  "why": "Die Stadt gehört zum Kanton Neuenburg in der Schweiz."
+ },
+ {
+  "t": "fact",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Heilung_der_Schwiegermutter_des_Simon_Petrus",
+  "title": "Mehrfach erwähnte Quelle",
+  "text": "Die Heilung der Schwiegermutter wird in drei Evangelien – Markus, Lukas und Matthäus – beschrieben."
+ },
+ {
+  "t": "quiz",
+  "cat": "Religion",
+  "url": "https://de.wikipedia.org/wiki/Heilung_der_Schwiegermutter_des_Simon_Petrus",
+  "q": "Wer heilte die Schwiegermutter des Simon Petrus?",
+  "a": [
+   "Jesus von Nazaret",
+   "Moses",
+   "Elija",
+   "Paulus"
+  ],
+  "why": "Das Wunder wird im Neuen Testament Jesus zugeschrieben."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Burg_Vischering",
+  "title": "Fast unverändert seit dem 16. Jahrhundert",
+  "text": "Trotz umfangreicher Umbauten im 16. Jahrhundert behielt Burg Vischering ihren wehrhaften Charakter."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Burg_Vischering",
+  "q": "In welchem deutschen Bundesland steht Burg Vischering?",
+  "a": [
+   "Nordrhein‑Westfalen",
+   "Bayern",
+   "Sachsen",
+   "Hessen"
+  ],
+  "why": "Die Burg liegt am Rand der Stadt Lüdinghausen in NRW."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stadtbahn_Hannover",
+  "title": "Straßenbahn‑U‑Bahn‑Hybrid",
+  "text": "Die Stadtbahn Hannover kombiniert Merkmale von Straßenbahn und U‑Bahn in einem einzigen Netz."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stadtbahn_Hannover",
+  "q": "Welches Unternehmen betreibt die Stadtbahn Hannover?",
+  "a": [
+   "ÜSTRA",
+   "Deutsche Bahn",
+   "S-Bahn Berlin",
+   "MVV"
+  ],
+  "why": "ÜSTRA ist das Verkehrsunternehmen, das den Betrieb übernimmt."
  }
 ]

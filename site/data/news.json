@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:42:07.316Z",
+ "updated": "2026-12-29T22:44:01.120Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
+     "title": "Weidel und Höcke nähern sich an",
+     "text": "Alice Weidel, einst Gegnerin von Björn Höcke, sucht nun demonstrativ seine Nähe, wodurch aus früheren Rivalen Verbündete wurden.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
+     "source": "tagesschau"
+    },
+    {
      "title": "SPD will geheime Kanzlerwahl abschaffen",
-     "text": "Die SPD plant einen Antrag, um die bisher geheime Wahl des Kanzlers im Bundestag zu beenden. Bisher wurde der Kanzler in einer verdeckten Abstimmung gewählt, zuletzt bei Friedrich Merz.",
+     "text": "Die SPD bereitet einen Antrag vor, um die bisherige geheime Abstimmung im Bundestag zur Wahl des Kanzlers zu ändern.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Arbeitsminister hält an abschlagsfreier Frührente fest",
-     "text": "Arbeitsminister Schweitzer will die abschlagsfreie Frührente weitgehend beibehalten, trotz Kritik von der CDU. Er zeigte sich kompromissbereit, basierend auf seinem Gesetzentwurf.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Verkauf von Feuerwerk zu Silvester gestartet",
-     "text": "In Deutschland hat der Verkauf von Feuerwerk für Silvester begonnen, wobei viele Fans bereits Vorräte anlegen. Forderungen nach einem generellen Böllerverbot bleiben aktuell.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
+     "title": "Schutz von Frauen: Rekordzahlen und Reformen",
+     "text": "Gewalt gegen Frauen steigt weiter, Beratungsstellen kämpfen um ausreichende Unterstützung, doch es gibt auch Anzeichen von Hoffnung.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Russischer Marschflugkörper in Finnland",
-     "text": "Ein russischer Marschflugkörper drang in den finnischen Luftraum ein, worauf Präsident Putin Bedauern äußerte. Das Ereignis löste diplomatische Gespräche zwischen Finnland und Russland aus.",
-     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+     "title": "Spanischer König beauftragt Feijóo mit Regierungsbildung",
+     "text": "König Felipe VI. hat den konservativen Politiker Feijóo beauftragt, eine Regierung zu bilden, wobei unklar bleibt, welche Rolle die Partei Vox spielt.",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Saicic gewinnt serbische Präsidentenwahl",
-     "text": "Der Kandidat der Studentenliste Saicic wurde zum Präsidenten Serbiens gewählt, nachdem die Liste bereits die Parlamentswahl gewonnen hatte. Viele Serben hoffen nach Jahren unter Vucic auf einen Neuanfang.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+     "title": "Russischer Marschflugkörper in Finnland",
+     "text": "Ein russischer Marschflugkörper drang in den finnischen Luftraum ein; Präsident Putin äußerte Bedauern über das Ereignis.",
+     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Zweifel an US-Bedrohung durch Kuba",
-     "text": "Experten sehen keine unmittelbare Bedrohung der USA durch Kuba, obwohl die Trump‑Regierung Angriffe damit rechtfertigt. Auch Demokraten äußern starke Zweifel an der Gefahr.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
+     "title": "USA kritisiert UN-Sicherheitsrat wegen Kuba-Angriff",
+     "text": "Die USA verteidigen ihren Angriff auf Kuba im UN-Sicherheitsrat, während China und Russland scharfe Kritik an der US-Darstellung üben.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
      "source": "tagesschau"
     },
     {
-     "title": "Trump bezeichnet Kuba-Angriff als vollen Erfolg",
-     "text": "US‑Präsident Trump bezeichnete den jüngsten Militärschlag auf Kuba als vollen Erfolg und begründete ihn mit einer angeblichen Bedrohung durch kubanische Drohnen. Er kündigte Gespräche mit Havanna an.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html",
+     "title": "Zweifel an Bedrohung der USA durch Kuba",
+     "text": "Experten und Demokraten sehen keine unmittelbare Gefahr von Kuba, obwohl die Trump‑Regierung den Angriff damit rechtfertigt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
      "source": "tagesschau"
     }
    ]
@@ -68,13 +68,13 @@
    "items": [
     {
      "title": "Gefangenenaustausch zwischen Ukraine und Russland",
-     "text": "Ukraine und Russland haben einen weiteren Austausch von Kriegsgefangenen vereinbart, wobei bis zu 1.400 Soldaten bis Neujahr zurückkehren sollen. Der Austausch wird von den USA vermittelt.",
+     "text": "Russland und die Ukraine planen, nach einem bisherigen Austausch von je 1.000 Gefangenen, weitere 1.400 Soldaten bis Neujahr zurückzuholen, vermittelt von den USA.",
      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "source": "tagesschau"
     },
     {
      "title": "Slowakischer Regierungschef Fico trifft Putin",
-     "text": "Der slowakische Regierungschef Fico traf erneut den russischen Präsidenten Putin in Moskau, um engere Beziehungen zur EU zu fördern. Er kritisierte gleichzeitig die bestehenden Sanktionen gegen Russland.",
+     "text": "Der slowakische Regierungschef Fico traf erneut Präsident Putin, um engere Beziehungen zur EU zu fördern und kritisierte die Sanktionen.",
      "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
      "source": "tagesschau"
     }
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Drei Tote bei russischer Attacke auf Saporischschja",
-     "text": "Bei einer russischen Attacke auf die ukrainische Stadt Saporischschja starben drei Menschen. Die Angriffe setzen die Gewalt im Ukraine‑Krieg trotz einer kurzen Feuerpause fort.",
-     "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Trumps Ziel beim Angriff auf Kuba",
+     "text": "Der US‑Militärschlag auf Kuba markiert eine neue Phase im Konflikt, wobei Trumps strategische Ziele und Verhandlungsperspektiven analysiert werden.",
+     "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "UNICEF: Über 200 Millionen Kinder benötigen 2027 Hilfe",
-     "text": "UNICEF schätzt, dass mehr als 200 Millionen Kinder im Jahr 2027 humanitäre Hilfe benötigen, vor allem wegen Hunger, Kriegen und Klimawandel. Das entspricht etwa jedem zwölften Kind weltweit.",
-     "url": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "US‑Angriffe auf Kuba verschärfen Wirtschaftskrise",
+     "text": "Die US‑Luftangriffe treffen Kuba mitten in der schwersten Wirtschaftskrise seit Jahrzehnten, die durch Blockade und eigene Wirtschaftspolitik verschärft wird.",
+     "url": "https://www.dw.com/de/us-angriffe-auf-kuba-eine-wirtschaft-am-abgrund/a-80312419?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,34 +103,34 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "KI-Boom stärkt US-Konzerne, Europa verliert Anschluss",
-     "text": "US-Unternehmen wie Apple, Alphabet und Microsoft dominieren die Börsen, während europäische Firmen, darunter Deutschland, an Wert verlieren.",
+     "title": "Altersarmut trotz Arbeit",
+     "text": "Mehr als 773.000 Senioren in Deutschland sind auf Sozialhilfe angewiesen, ein Höchststand der Altersarmut. Der Artikel diskutiert Fehlentwicklungen im Rentensystem.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Insolvenzverfahren Galeria",
+     "text": "Das Insolvenzverfahren der Warenhauskette Galeria beginnt am 1. Januar, wobei erste Übernahmeangebote von Investoren geprüft werden. Die Entscheidung über die Zukunft der Standorte soll im Januar fallen.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "KI‑Boom und Europas Rückstand",
+     "text": "US‑Konzerne wie Apple, Alphabet und Microsoft dominieren die Börsen, während europäische Unternehmen an Wert verlieren. Auch Deutschland fällt im internationalen Vergleich zurück.",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Singapur verklagt Megaspeed wegen Nvidia-Chip-Schmuggel",
-     "text": "Singapur erhebt als erstes Land Anklage gegen den Cloud-Anbieter Megaspeed wegen mutmaßlicher Unterstützung beim Schmuggel moderner Nvidia-Chips nach China.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+     "title": "Staatliche Förderung des Aktiensparens ab 2027",
+     "text": "Ab Januar 2027 fördert der Staat Wertpapiersparpläne als neue Säule der Altersvorsorge und soll die Riester‑Rente ersetzen. Der Beitrag erklärt, für wen das Angebot interessant ist.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "US-Angriffe auf Kuba sorgen für Kritik",
-     "text": "Die USA haben am Montagmorgen Ziele auf Kuba angegriffen, wobei das Ausmaß unklar bleibt und Kritiker den Militäreinsatz als völkerrechtswidrig bezeichnen.",
-     "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-eco-1018-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Trump lässt KI‑Chip‑Exportbeschränkungen fallen",
-     "text": "US-Präsident Trump verzichtet nach Drohungen aus China auf die Unterzeichnung eines Gesetzes zu strengeren Exportkontrollen für KI‑Chips.",
-     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-eco-1018-xml-mrss",
-     "source": "DW"
-    },
-    {
-     "title": "Deutschlands Stromnetz bremst Wirtschaft und Energiewende",
-     "text": "Überlastete Stromnetze verhindern neue Anschlüsse, gefährden Investitionen und erfordern Hunderte Milliarden Euro für den Netzausbau.",
-     "url": "https://www.dw.com/de/deutschlands-stromnetz-bremst-wirtschaft-und-energiewende/a-80270286?maca=de-rss-de-eco-1018-xml-mrss",
-     "source": "DW"
+     "title": "Nvidia‑Skandal in Singapur",
+     "text": "Singapur erhebt als erstes Land Anklage gegen den Cloud‑Anbieter Megaspeed wegen mutmaßlichen Schmuggels von Nvidia‑Chips nach China. Der Vorwurf betrifft den illegalen Export moderner Halbleiter.",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+     "source": "tagesschau"
     }
    ]
   },
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Pflichtskills für Entwickler bei KI‑Code",
-     "text": "Entwickler müssen neue Fähigkeiten erlernen, um KI‑generierten Code zu steuern, von besseren Prompts bis zum Code‑Review, und erhalten konkrete Trainingsbeispiele.",
-     "url": "https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html",
-     "source": "Golem"
+     "title": "Balkonkraftwerke legal in USA",
+     "text": "Ab dem Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal, doch unterschiedliche Vorschriften erschweren die Umsetzung.",
+     "url": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Bund macht iPhones zu sicheren Diensthandys",
-     "text": "Der Bund plant, bis zu 300 000 Apple‑Geräte für Verschlusssachen zu nutzen; die Sicherheitsprofile sind öffentlich einsehbar.",
-     "url": "https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html",
-     "source": "Golem"
+     "title": "Spritpreisdeckel ab 6. Januar",
+     "text": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel, während das Bundeskartellamt bereits steigende Preise zum Jahreswechsel erwartet.",
+     "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Cyberangriff auf Citrix Endpoint Management",
-     "text": "Unbekannte Angreifer erbeuteten Anmeldedaten und Zertifikate von Citrix‑Kunden über eine bekannte Sicherheitslücke.",
-     "url": "https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html",
-     "source": "Golem"
+     "title": "Kampagne gegen EU Kids Act",
+     "text": "Der CCC und weitere Bürgerrechtler starten die Kampagne „Digital Curfew“, um vor Altersprüfungen und Zensur im Netz durch den EU Kids Act zu warnen.",
+     "url": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Drahtloses Heimkinosystem mit 27 Kanälen",
-     "text": "Auro‑3D und Nakamichi präsentierten ein kabelloses Heimkinosystem, das bis zu 27 diskrete Audiokanäle ohne Deckenlautsprecher ermöglicht.",
-     "url": "https://www.heise.de/news/Bis-zu-27-diskrete-Kanaele-Auro-3D-und-Nakamichi-mit-drahtlosem-Heimkinosystem-11572882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Claude‑Update nach Spyware‑Vorwürfen",
+     "text": "Anthropic hat nach Entdeckung einer mutmaßlichen Überwachungsfunktion im Claude‑Desktop‑Code den Fehler eingeräumt und die Funktion per Update entfernt.",
+     "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     }
    ]
@@ -169,22 +169,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Wissenschaftliche Highlights 2026",
-     "text": "Astronauten flogen erstmals seit über 50 Jahren wieder zum Mond, KI löste komplexe mathematische Probleme und deutsche Forscher trugen zu Durchbrüchen bei.",
-     "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html",
+     "title": "UNICEF: Kinder durch Krieg, Konflikt und Klima bedroht",
+     "text": "UNICEF warnt, dass Krieg, Konflikte und Klimawandel das Leben von über 200 Millionen Kindern und Jugendlichen weltweit gefährden.",
+     "url": "https://www.tagesschau.de/video/video-1708334.html",
      "source": "tagesschau"
     },
     {
-     "title": "Nacktmulle atmen durch die Haut",
-     "text": "Eine neue Studie zeigt, dass Nacktmulle zusätzlich zur Lunge über die Haut atmen können, was ihre bereits ungewöhnlichen Eigenschaften erweitert.",
-     "url": "https://www.spektrum.de/news/hautatmung-nacktmulle-sind-noch-seltsamer-als-gedacht/2360569",
+     "title": "Urtümliche Galaxie und Sternentstehung",
+     "text": "Eine metallarme Galaxie könnte Aufschluss über die Anfänge der Sternentstehung im jungen Universum geben.",
+     "url": "https://www.spektrum.de/news/eine-urtuemliche-galaxie-mit-sternentstehung/2359347",
      "source": "Spektrum"
     },
     {
-     "title": "Planetenlauf 2027: Venus im Fokus",
-     "text": "Im Januar 2027 erreicht die Venus ihren Höhepunkt an Morgensichtbarkeit, während Merkur wieder am Abendhimmel erscheint und Jupiter samt seiner Monde beobachtet werden kann.",
-     "url": "https://www.spektrum.de/news/planetenlauf-im-januar-2027/2346965",
-     "source": "Spektrum"
+     "title": "Wissenschaftliche Highlights 2026",
+     "text": "2026 standen Astronauten wieder um den Mond, KI löste mathematische Probleme und bedeutende Fortschritte im Kampf gegen Krebs wurden erzielt.",
+     "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html",
+     "source": "tagesschau"
     }
    ]
   }
@@ -193,102 +193,102 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 0.0694808207906572,
+    "change": 0.14765135851579902,
     "date": "2026-12-29T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 0.0855220247157007,
+    "change": 0.09919095605752659,
     "date": "2026-12-29T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": -0.16094836924291922,
-    "date": "2026-12-28T14:30:00.000Z"
+    "change": -0.344661209837982,
+    "date": "2026-12-29T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": -0.38320941334405445,
-    "date": "2026-12-28T14:30:00.000Z"
+    "change": -0.6149659169185306,
+    "date": "2026-12-29T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.24852581425782727,
-    "date": "2026-12-29T01:30:00.000Z"
+    "change": -0.11431813545124125,
+    "date": "2026-12-28T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "ASML",
-    "change": 4.281757672996034,
-    "date": "2026-12-28T14:30:00.000Z",
-    "reason": "Der Kurs steigt, weil das Trump‑Chip‑Exportgesetz nicht unterzeichnet wurde.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjRyaDdxSXdtTi1wTkZMbW1VZ1lKb256U1hxaWpYaHpVLXRSWm83NjdVdmxreW9JQ3VIMms3OHFXTzRrVmlWTlZMYndWbFViUUFSY0tHLWR6MHZPRFgzckNJRFVfRUNJOVBvNG9US1FlSzhocWtGeFFSaThHak9rdVpxbjhVWE9tNFF1ODdHc3oxZlhfbTZrZjBuamJVS1U?oc=5",
-    "source": "aktien.news"
-   },
-   {
-    "name": "Intel",
-    "change": 2.4005588561603064,
-    "date": "2026-12-28T14:30:00.000Z",
-    "reason": "Der Kurs steigt, weil Trump das Unternehmen lobt.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TQ1ZFUnlzUTF1RjY0OWQ5MUVieExhUkxTLV9OWFY1cUl5WXdwMm03WjItZUYyLXN6ajIzZzFadTBoZUtQZDJ4aWxpSDNHamRldmZURVZuTWV5a0F3Z3FPN1lpeTFCeU5oYnJRRHR6UnZrN1psVHZVN1RWVQ?oc=5",
-    "source": "AktienCheck.de"
-   },
-   {
     "name": "Siemens Energy",
-    "change": 1.5529748492419504,
+    "change": 1.8432461755307772,
     "date": "2026-12-29T08:00:00.000Z",
-    "reason": "Der Kurs steigt, weil die Aktie am zweiten Tag Gewinne verzeichnet.",
+    "reason": "",
+    "headline": "Siemens Energy Aktie News: Siemens Energy am Dienstagmittag mit Aufschlag - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEFYb0RmRXBJM08xSUNTaGR3NzU4UzJ1VUhyLTZoY3hXd2NvaEtjTmtNZ3p1Qy1ZdkFXUDhtRFFQTUc3dlBsMnBaTUJOZHl2WlJqdXJoamVVN1dxRUhfWWwxT0VqUW9UaEpESEVEMGtGQVNsZGlUaU9Ja3NDZjdHWjlwNTRNUEVPeHdMS0Y5VHJvTlhKSnVXa3BOOA?oc=5",
+    "source": "Finanzen.net"
+   },
+   {
+    "name": "Volkswagen",
+    "change": 1.3399331777971035,
+    "date": "2026-12-29T08:00:00.000Z",
+    "reason": "Die Ankündigung des Elektro‑Kleinwagens ID. Up für 2027 wirkt sich positiv auf die Volkswagen‑Aktie aus.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFVhOU42S250cnpxQ1hzRzJvRWhHWEhWdTNyZ2ltbEZueDVLdWVUZGRuUld5a0dyMEtYM243N1lSaEFuYV85d0c4ZlF3Tll5SGl0am01WXgwbXNDVTVkZDNwWHY3QVZKZUo4M2w0Z2tZSFRhMTdULXZKcG9Zc3M5S1VUdXl0dWU2djlXZld1Y3dpQmNuVXQ2VmlUTDVtYTF6MVNjR0ItVHBGMS1kWlF5X292UllYSDlBVFE?oc=5",
-    "source": "WELT"
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjVPQ3R5UGV4S0pHYmJ0OEs2WXVJbnBicGlEcjY5ckdfbkZlaUg5TjhhbDB1YUJUY2Y3T0RBbUU3X3RNVnlBZGt0TWlhVTBpMnlhdDNicWhqWEpUVHQwU1JXenk2RmRsbXRfNHNKc2MwQTl5X3ZUbmdjWGQ0RUlMTVhrSDh6XzFNWUVGWVkzcDZiVnBHM0JyY3lxcmFQdjFnb0V0dHlxU1dQU2dBaU5HNFVoM3QxNUFIMVpMWlR2aw?oc=5",
+    "source": "AD HOC NEWS"
    },
    {
     "name": "Rheinmetall",
-    "change": 1.4577974100599578,
+    "change": 1.32847979690347,
     "date": "2026-12-29T08:00:00.000Z",
-    "reason": "Der Kurs steigt, weil die Aktie am zweiten Tag in Folge große Gewinne zeigt.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmNzei1ySDBabWE4THlIQ0I1Q1cxYjhnakcwOEF0ZDdRVFZhVnFHenpNWmpwVmVHZTkxQlhGczZ1WXNlZW1feUJlNFNGTHhnNl9ORDd2OUJuSFkwMlhzSy1GOS1UV2U1U3lkLVd1ZVU0M2NrTC1mZFFkSW9hQzhDeUsyNHBCYkNBenloV0xNeTFreV9MaWxfLTlFTjNMdEdyS1kwX0NzaDU1UHp4c25Sam1oSnBOYlhuRWNEZHEwT2x6NlF4?oc=5",
-    "source": "WELT"
-   },
-   {
-    "name": "Alibaba",
-    "change": -2.380113445311627,
-    "date": "2026-12-28T14:30:00.000Z",
-    "reason": "Der Kurs fällt, weil das Kursziel auf 96 Dollar gesenkt wurde.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcWZ1SE5mWVZNN1RMTkgwNDFwVmp2ZmlmaW5qWXZrTFlGcUtoaDhYZjcyRWRvbUdZTVZwNENrSnBvejZxUGpaV3pqRlBJcHBJU0J3bzhCYlJOV05ZY3FqV0RxV3E5ZTJQdy14V2QxTW1Qank4ZkxQcEhzMmhpX29DcERnOEpQYURpT2N4U25hZ1cwTS1NTDMwd2VxYnpJNEw0aEJB?oc=5",
-    "source": "Börse Express"
-   },
-   {
-    "name": "Tesla",
-    "change": -1.9541580240131307,
-    "date": "2026-12-28T14:30:00.000Z",
-    "reason": "Der Kurs fällt, weil eine Türgriff‑Prüfung 3,7 Millionen Fahrzeuge betrifft.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45RjFHMWhMLW9yVzdXc2pQZ3VHUHY0WWRJbWt3V2o5RE9WTFZxTEVxREhPc0tmajM3R0pENUl1REVhX1RRSXZSeUVlVENrY29zQ043TGRqWGppMFFxZFV4clpLS3VBZDQ0Z2h0U1FqRDVrVDV1ZWI4Z3FNbFg?oc=5",
+    "reason": "",
+    "headline": "Kuba-Krise und „Shield of the Americas“: Trump trifft Verbündete nach Mitternacht – Was Rüstungsaktien jetzt zeigen - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUVxZ0hRTklxbUdWVTRCMVNNbDhzT1JyNmM1emVZQ1Z2aXpoeUFkWEVxc1ZvRlc3dnV5MGJ1MnNPbVVGMEpHZ1pYMEZKQkhWRDFjWVlocnlseVZwc1E0NEVwZHdVNlRfc2VGbDZQbFRLRkJUUnlLcHlwLUhMMFJGM2cwa1lrSzZaN1lCMTVjNjVYZnZjTVp3dmJMYUhobWtscTNoN2NSWnU1WGxIWklz?oc=5",
     "source": "AktienCheck.de"
    },
    {
-    "name": "Netflix",
-    "change": -1.509373256661728,
-    "date": "2026-12-28T14:30:00.000Z",
-    "reason": "Der Kurs fällt, weil Michael Burry vor einem teuren NBCUniversal‑Kauf warnt.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdVR4NUp4NUdFWDkwMnFkSDczam80b25aVTRkTHNmSVpjanRBQjAyYXpWcFQ1Z3ZBdjNvUVJCaDVJdVNVaG1BbXFmQWZXTlRodFhtM1YxSVNoaVZnRkJGUDJYMTFKUUFhSVFTdDhuY2V4WmEySGRYcFdZLW9DWHJ4dVByNDJMbnh3b3RLY1RKcUhLeEVTc0dGS0R3?oc=5",
-    "source": "Goldesel.de"
+    "name": "BMW",
+    "change": 1.1947072891081767,
+    "date": "2026-12-29T08:00:00.000Z",
+    "reason": "",
+    "headline": "BMW, VW und Mercedes-Benz: \"Die Party ist endgültig vorbei\" - Der Aktionär",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDFSSUpDb2U2YWlseXhyTmdLT014U181WHp3dnZ0cFdsYWpiWHNTM3NVbkp0Q081SUFhdUE2cUZqazZ2ZUR6ZUVOWlk4WFBvREpaN2ZuMHpHS2ljZXo4S25CVy1fLTlnWEZXSE5tUjdBSXAwbGNCT05rSTI5MV9ZWjlGdVdKbWluTEV4NDI5WVVFOUx6Yml2QjgwRXk4SkNIeTYyV3EyWDAxT01yZVFCczl1WQ?oc=5",
+    "source": "Der Aktionär"
    },
    {
-    "name": "Meta",
-    "change": -1.0557924713617939,
-    "date": "2026-12-28T14:30:00.000Z",
-    "reason": "Der Kurs fällt, weil die Verbraucherzentrale eine Abmahnung wegen Muse erlässt.",
+    "name": "Netflix",
+    "change": -2.4303401422728577,
+    "date": "2026-12-29T14:30:00.000Z",
+    "reason": "Fehlende TV‑Hits und bevorstehende Preiserhöhungen belasten die Netflix‑Aktie negativ.",
     "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVJCem1GTFdPVF9Eb0pHcDQyX1lTVUhYS0d3T2hCUTFZTEpfZEdwWlhqVnFXcVYwYnB5VGpaT0REOV9nWWJ2bWVnS2s2THJZbGt3TzVRNHpCUVBKcS03Unp4dkRBM2FJV2NCeVBsQ0ZTRURuVnJKU29yOXJydUM4bHA1VnZ5bFkyNG85cnFMblFHRW52TDlaeVV4NGRCLThxa3hlREFydFlwNHJwRHJhajlqR0FjdG1QTWxvbFRmRUw?oc=5",
-    "source": "AD HOC NEWS"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2Q1R1o3U1A1YkFzUnJ5TTNfTjlHaS1fSDAtN0I3OFdBd0VUclhKMGtjTkZ5Q3NJUFVHY2o4R0pfZ2F5T1lpRnhRaVVfVE1iZElZcVJFNC0xQUk1MVlzRUd0emFHQjYwRjZEcWlvc0lWeTNLcFNvNXd3X0dwYUJ1UXVsbndyQlVadHFJbmNuLTVyOF9MMVJpWnFYaGY5NFp6WENGUzQyUkNpY1FmXzU3dw?oc=5",
+    "source": "TIKR.com"
+   },
+   {
+    "name": "ASML",
+    "change": -1.913541472137803,
+    "date": "2026-12-29T14:30:00.000Z",
+    "reason": "",
+    "headline": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950? - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnpKMzRlZ1dvWHBDTld1V1dSZkJ6alByMExWeXptcU1NMi1mLXRSRE5CUll2ZkZvLTZQY3d6S25mNDY5MEhJc09qOVBmRkkyNUMzbXNQSnlXeWFZMEFnZ3lLZG1Vb3FJbHZNYlM0MWg4MUlCNk01NGhCZzM1NV9GQjV5MUFPVHdmSmZRbEtWdXA4Zjg1U1cyYk5zR05vbGdsVUJB?oc=5",
+    "source": "TIKR.com"
+   },
+   {
+    "name": "Alibaba",
+    "change": -1.8976721000673047,
+    "date": "2026-12-29T14:30:00.000Z",
+    "reason": "",
+    "headline": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180? - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmlUNjBZV3hGTG55bkd1YlRFU2JWS25CUjdPSkpkdGVBWUFKNjY5VWxzMTVNSzZwZVoyd2ZoR2l2Y0JsY2xOWUQyVGctZW0zcWxlaE1PNlJGQ0M0UVBjUGpmaDdVOU9sd3ZhSjdkMV85NzNtUUVqWV95bDd6M205cTNleDBYajRhZVhDdzE2T2stSlpnSGNLTU5VRXkycnZKVU50eVhJeXdNdw?oc=5",
+    "source": "TIKR.com"
+   },
+   {
+    "name": "Intel",
+    "change": -1.6084850253219818,
+    "date": "2026-12-29T14:30:00.000Z",
+    "reason": "",
+    "headline": "Warning for Intel Holders: 2027 Estimates Are “Probably Too High,” per Dan Niles - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa18wV1JFd0Q2RDQyOGNjWTBQdG5vMXVuUGZrT2UyU0VCWHVNbW9FU0k4bHRiVGJ2N3daZnlnRkJDZmtGc2VxRm1ISGtKODVyazVmOEQ3R3ZZV3hyanNlUWdjVDN0NzNXcnVpS3VzVm5BX0JodThBSG84TS1QS2NRMm5yX1BCcGxOR2c5dFZCeTd2bUttUTBaRldIMENkTXEtTGJhNjY5bGc?oc=5",
+    "source": "TIKR.com"
    }
   ]
  }
