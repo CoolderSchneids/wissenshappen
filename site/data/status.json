@@ -35,7 +35,13 @@
  "cardsAdded": 40,
  "markets": {
   "daxListe": "Wikipedia",
-  "geladen": "144 von 144"
+  "geladen": "144 von 144",
+  "macro": {
+   "mro": 22,
+   "dfr": 22,
+   "euro": 84,
+   "de": 84
+  }
  },
  "macro": {
   "mro": 22,
@@ -46,5 +52,6 @@
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7528
- }
+ },
+ "marketsTime": "2026-12-29T04:25:09.135Z"
 }
