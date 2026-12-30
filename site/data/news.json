@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:44:01.120Z",
+ "updated": "2026-12-30T11:57:16.689Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Weidel und Höcke nähern sich an",
-     "text": "Alice Weidel, einst Gegnerin von Björn Höcke, sucht nun demonstrativ seine Nähe, wodurch aus früheren Rivalen Verbündete wurden.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
+     "title": "Brandanschlag im Auftrag Russlands?",
+     "text": "Die Bundesanwaltschaft ermittelt wegen Terrorverdachts in Baden-Württemberg; zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro geplant haben, mutmaßlich im Auftrag russischer Kreise.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "AfD‑Minderheitsregierung gefährdet CDU",
+     "text": "Die AfD‑Regierung in Sachsen‑Anhalt birgt ein hohes Risiko für die Merz‑CDU, da Entwicklungen im Landtag Wahlkämpfe, Koalitionen und die Parteispitze erschüttern könnten.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-dilemma-ausbilck-2027-100.html",
      "source": "tagesschau"
     },
     {
      "title": "SPD will geheime Kanzlerwahl abschaffen",
-     "text": "Die SPD bereitet einen Antrag vor, um die bisherige geheime Abstimmung im Bundestag zur Wahl des Kanzlers zu ändern.",
+     "text": "Die SPD bereitet einen Antrag vor, die bisher geheime Abstimmung des Bundestags zur Kanzlerwahl zu ändern, nachdem die Wahl von Friedrich Merz im Vorjahr für Überraschungen sorgte.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Schutz von Frauen: Rekordzahlen und Reformen",
-     "text": "Gewalt gegen Frauen steigt weiter, Beratungsstellen kämpfen um ausreichende Unterstützung, doch es gibt auch Anzeichen von Hoffnung.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Spanischer König beauftragt Feijóo mit Regierungsbildung",
-     "text": "König Felipe VI. hat den konservativen Politiker Feijóo beauftragt, eine Regierung zu bilden, wobei unklar bleibt, welche Rolle die Partei Vox spielt.",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-regierungsbildung-fejioo-100.html",
+     "title": "S‑400 aus der Türkei entfernt",
+     "text": "Das russische Abwehrsystem S‑400 wurde aus der Türkei abgezogen, wodurch ein langjähriger Streitpunkt in den Beziehungen zwischen der Türkei und den USA beendet wurde.",
+     "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Russischer Marschflugkörper in Finnland",
-     "text": "Ein russischer Marschflugkörper drang in den finnischen Luftraum ein; Präsident Putin äußerte Bedauern über das Ereignis.",
-     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
+     "title": "Russland greift Kiew vor Feuerpause an",
+     "text": "Russland hat laut ukrainischen Angaben in der Nacht erneut Luftangriffe auf Kiew durchgeführt, kurz bevor eine zweitägige Feuerpause zum Jahreswechsel beginnen sollte.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,14 +49,14 @@
    "title": "USA",
    "items": [
     {
-     "title": "USA kritisiert UN-Sicherheitsrat wegen Kuba-Angriff",
-     "text": "Die USA verteidigen ihren Angriff auf Kuba im UN-Sicherheitsrat, während China und Russland scharfe Kritik an der US-Darstellung üben.",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+     "title": "US‑Militärschlag in Kuba und Machtwechsel",
+     "text": "Nach einem US‑Militärschlag in Kuba wird über einen möglichen Machtwechsel diskutiert, wobei Außenminister Rubio betont, dass die USA keine Vorherrschaft anstreben.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
      "source": "tagesschau"
     },
     {
-     "title": "Zweifel an Bedrohung der USA durch Kuba",
-     "text": "Experten und Demokraten sehen keine unmittelbare Gefahr von Kuba, obwohl die Trump‑Regierung den Angriff damit rechtfertigt.",
+     "title": "Zweifel an kubanischer Bedrohung für die USA",
+     "text": "Experten und Demokraten bezweifeln die von der Trump‑Regierung angeführte unmittelbare Bedrohung der USA durch Kuba, obwohl die Regierung den Angriff damit rechtfertigt.",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
      "source": "tagesschau"
     }
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Gefangenenaustausch zwischen Ukraine und Russland",
-     "text": "Russland und die Ukraine planen, nach einem bisherigen Austausch von je 1.000 Gefangenen, weitere 1.400 Soldaten bis Neujahr zurückzuholen, vermittelt von den USA.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
+     "title": "Macht im Libanon – Extremisten oder Staat?",
+     "text": "Im Libanon steht die Regierung unter internationalem Druck, die Hisbollah zu entwaffnen, während Anhänger der Miliz protestieren und das Gewaltmonopol im Land umstritten bleibt.",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtfrage-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Slowakischer Regierungschef Fico trifft Putin",
-     "text": "Der slowakische Regierungschef Fico traf erneut Präsident Putin, um engere Beziehungen zur EU zu fördern und kritisierte die Sanktionen.",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
+     "title": "Gefangenenaustausch zwischen Ukraine und Russland",
+     "text": "Russland und die Ukraine haben im Dezember bereits je 1.000 Kriegsgefangene freigelassen und planen, bis Neujahr weitere 1.400 Soldaten pro Seite auszutauschen, vermittelt von den USA.",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "Trumps Ziel beim Angriff auf Kuba",
-     "text": "Der US‑Militärschlag auf Kuba markiert eine neue Phase im Konflikt, wobei Trumps strategische Ziele und Verhandlungsperspektiven analysiert werden.",
-     "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Ukrainische Bergleute nach Angriff eingeschlossen",
+     "text": "Kurz vor der geplanten Waffenruhe zum Jahreswechsel hat Russland eine massive Angriffswelle auf die Ukraine gestartet, wodurch in vielen Regionen Strom, Wasser und Wärme ausfielen und Bergleute eingeschlossen wurden.",
+     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "US‑Angriffe auf Kuba verschärfen Wirtschaftskrise",
-     "text": "Die US‑Luftangriffe treffen Kuba mitten in der schwersten Wirtschaftskrise seit Jahrzehnten, die durch Blockade und eigene Wirtschaftspolitik verschärft wird.",
-     "url": "https://www.dw.com/de/us-angriffe-auf-kuba-eine-wirtschaft-am-abgrund/a-80312419?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Acht Tote nach Hauszusammenbruch in Leverkusen",
+     "text": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen wurden alle acht Vermissten aus den Trümmern geborgen; die Behörden ermitteln gegen einen 56‑jährigen Hausbewohner.",
+     "url": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
+     "title": "DAX 2026: Gewinner und Verlierer",
+     "text": "Das Börsenjahr 2026 war turbulent, der DAX legte insgesamt zu, jedoch variierten die Ergebnisse der einzelnen Unternehmen stark.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "DAX im Endspurt",
+     "text": "Trotz pessimistischer Prognosen konnte der Deutsche Aktienindex zu Jahresbeginn leicht zulegen.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Steuererhöhungen erwartet",
+     "text": "Der Wirtschaftsweiser Truger sieht aufgrund von Milliardenlücken im Haushalt 2027 kaum eine Möglichkeit, Steuererhöhungen zu vermeiden.",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+     "source": "tagesschau"
+    },
+    {
      "title": "Altersarmut trotz Arbeit",
-     "text": "Mehr als 773.000 Senioren in Deutschland sind auf Sozialhilfe angewiesen, ein Höchststand der Altersarmut. Der Artikel diskutiert Fehlentwicklungen im Rentensystem.",
+     "text": "Mehr als 773 000 Senioren in Deutschland sind auf Sozialhilfe angewiesen, ein Höchststand, der auf Fehlentwicklungen im Rentensystem hinweist.",
      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Insolvenzverfahren Galeria",
-     "text": "Das Insolvenzverfahren der Warenhauskette Galeria beginnt am 1. Januar, wobei erste Übernahmeangebote von Investoren geprüft werden. Die Entscheidung über die Zukunft der Standorte soll im Januar fallen.",
+     "title": "Insolvenz Galeria",
+     "text": "Das Insolvenzverfahren der Warenhauskette Galeria beginnt am 1. Januar, wobei erste Übernahmeangebote von Investoren geprüft werden.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "KI‑Boom und Europas Rückstand",
-     "text": "US‑Konzerne wie Apple, Alphabet und Microsoft dominieren die Börsen, während europäische Unternehmen an Wert verlieren. Auch Deutschland fällt im internationalen Vergleich zurück.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Staatliche Förderung des Aktiensparens ab 2027",
-     "text": "Ab Januar 2027 fördert der Staat Wertpapiersparpläne als neue Säule der Altersvorsorge und soll die Riester‑Rente ersetzen. Der Beitrag erklärt, für wen das Angebot interessant ist.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Nvidia‑Skandal in Singapur",
-     "text": "Singapur erhebt als erstes Land Anklage gegen den Cloud‑Anbieter Megaspeed wegen mutmaßlichen Schmuggels von Nvidia‑Chips nach China. Der Vorwurf betrifft den illegalen Export moderner Halbleiter.",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Balkonkraftwerke legal in USA",
-     "text": "Ab dem Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal, doch unterschiedliche Vorschriften erschweren die Umsetzung.",
-     "url": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Taumelnder Stern: Schwarzes Loch entdeckt",
+     "text": "Gaia-Daten zeigen einen taumelnden weißen Zwerg, dessen unsichtbarer Begleiter vermutlich ein schwarzes Loch 400 Lichtjahre entfernt ist.",
+     "url": "https://www.golem.de/news/taumelnder-stern-erdnaechstes-schwarzes-loch-wohl-400-lichtjahre-entfernt-2612-216835.html",
+     "source": "Golem"
+    },
+    {
+     "title": "Kira-Projekt im ÖPNV",
+     "text": "Das Level‑4‑Projekt Kira in Hessen erhöht das Sicherheitsgefühl der Fahrgäste, doch sie verlangen weiterhin menschliche Leitstellen im Ernstfall.",
+     "url": "https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Spritpreisdeckel ab 6. Januar",
-     "text": "Ab dem 6. Januar gelten erstmals Höchstpreise für Benzin und Diesel, während das Bundeskartellamt bereits steigende Preise zum Jahreswechsel erwartet.",
-     "url": "https://www.heise.de/news/Neue-Markttransparenzstelle-fuer-Spritpreise-11573149.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Huawei vs. Nvidia",
+     "text": "Huawei setzt verstärkt auf eigene Ascend‑Chips, um die Dominanz von Nvidia zu challengen, sieht jedoch langfristig Produktionsprobleme.",
+     "url": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Kampagne gegen EU Kids Act",
-     "text": "Der CCC und weitere Bürgerrechtler starten die Kampagne „Digital Curfew“, um vor Altersprüfungen und Zensur im Netz durch den EU Kids Act zu warnen.",
-     "url": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "source": "heise"
-    },
-    {
-     "title": "Claude‑Update nach Spyware‑Vorwürfen",
-     "text": "Anthropic hat nach Entdeckung einer mutmaßlichen Überwachungsfunktion im Claude‑Desktop‑Code den Fehler eingeräumt und die Funktion per Update entfernt.",
-     "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "ISS‑Reparatur erfolgreich",
+     "text": "Astronauten reparierten kurz vor Weihnachten einen ausgefallenen Kühlkreislauf der ISS, indem sie die Station mehrfach verließen.",
+     "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     }
    ]
@@ -169,21 +169,21 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "UNICEF: Kinder durch Krieg, Konflikt und Klima bedroht",
-     "text": "UNICEF warnt, dass Krieg, Konflikte und Klimawandel das Leben von über 200 Millionen Kindern und Jugendlichen weltweit gefährden.",
-     "url": "https://www.tagesschau.de/video/video-1708334.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Urtümliche Galaxie und Sternentstehung",
-     "text": "Eine metallarme Galaxie könnte Aufschluss über die Anfänge der Sternentstehung im jungen Universum geben.",
-     "url": "https://www.spektrum.de/news/eine-urtuemliche-galaxie-mit-sternentstehung/2359347",
+     "title": "Klimajahr 2026 im Rückblick",
+     "text": "2026 war von Temperaturrekorden, großflächigen Waldbränden und einem starken El Niño geprägt, was die zukünftigen Klimarisiken verdeutlicht.",
+     "url": "https://www.spektrum.de/podcast/mission-energiewende-ein-rueckblick-aufs-klimajahr-2026/2360612",
      "source": "Spektrum"
     },
     {
-     "title": "Wissenschaftliche Highlights 2026",
-     "text": "2026 standen Astronauten wieder um den Mond, KI löste mathematische Probleme und bedeutende Fortschritte im Kampf gegen Krebs wurden erzielt.",
-     "url": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html",
+     "title": "NABU‑Negativpreis für Energiepolitik",
+     "text": "Der NABU verlieh den Negativpreis an die Wirtschaftsministerin für das rückschrittliche Engagement der Bundesregierung im Umweltschutz.",
+     "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "UNICEF‑Warnung: Kinder in Gefahr",
+     "text": "UNICEF warnt, dass Kriege, Konflikte und Klimawandel das Leben von über 200 Millionen Kindern und Jugendlichen weltweit bedrohen.",
+     "url": "https://www.tagesschau.de/video/video-1708334.html",
      "source": "tagesschau"
     }
    ]
@@ -193,13 +193,13 @@
   "indices": [
    {
     "name": "DAX",
-    "change": 0.14765135851579902,
-    "date": "2026-12-29T08:00:00.000Z"
+    "change": 0.3039570816817383,
+    "date": "2026-12-30T08:00:00.000Z"
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 0.09919095605752659,
-    "date": "2026-12-29T08:00:00.000Z"
+    "change": 0.2413924927167299,
+    "date": "2026-12-30T08:00:00.000Z"
    },
    {
     "name": "S&P 500",
@@ -208,87 +208,87 @@
    },
    {
     "name": "Nasdaq",
-    "change": -0.6149659169185306,
+    "change": -0.6149737011986955,
     "date": "2026-12-29T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": -0.11431813545124125,
-    "date": "2026-12-28T01:30:00.000Z"
+    "change": 0.5913442481665365,
+    "date": "2026-12-30T01:30:00.000Z"
    }
   ],
   "movers": [
    {
-    "name": "Siemens Energy",
-    "change": 1.8432461755307772,
-    "date": "2026-12-29T08:00:00.000Z",
+    "name": "Volkswagen",
+    "change": 1.0635209029834503,
+    "date": "2026-12-30T08:00:00.000Z",
     "reason": "",
-    "headline": "Siemens Energy Aktie News: Siemens Energy am Dienstagmittag mit Aufschlag - Finanzen.net",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdEFYb0RmRXBJM08xSUNTaGR3NzU4UzJ1VUhyLTZoY3hXd2NvaEtjTmtNZ3p1Qy1ZdkFXUDhtRFFQTUc3dlBsMnBaTUJOZHl2WlJqdXJoamVVN1dxRUhfWWwxT0VqUW9UaEpESEVEMGtGQVNsZGlUaU9Ja3NDZjdHWjlwNTRNUEVPeHdMS0Y5VHJvTlhKSnVXa3BOOA?oc=5",
+    "headline": "Volkswagen (VW) vz Aktie News: Volkswagen (VW) vz am Mittag im Plus - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUVwLS1HbS1zWDJkTTFkbTlXcGVJQlV0WUhpOHg5TzluU05qOUc2bHRRNWxxbWNfSDF1WjNPeHJLRmdrNERvRE82VG5yZkcybmhyXzdveURrYm1SOXVlaWF3WFJCeHlrVEI2bi1GVDRsNW5MX2tWV0s0TE1yZDE0aldGcjg2d3RXQ1NiOEs3cjlMSGs4Y3hURmdB?oc=5",
     "source": "Finanzen.net"
    },
    {
-    "name": "Volkswagen",
-    "change": 1.3399331777971035,
-    "date": "2026-12-29T08:00:00.000Z",
-    "reason": "Die Ankündigung des Elektro‑Kleinwagens ID. Up für 2027 wirkt sich positiv auf die Volkswagen‑Aktie aus.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjVPQ3R5UGV4S0pHYmJ0OEs2WXVJbnBicGlEcjY5ckdfbkZlaUg5TjhhbDB1YUJUY2Y3T0RBbUU3X3RNVnlBZGt0TWlhVTBpMnlhdDNicWhqWEpUVHQwU1JXenk2RmRsbXRfNHNKc2MwQTl5X3ZUbmdjWGQ0RUlMTVhrSDh6XzFNWUVGWVkzcDZiVnBHM0JyY3lxcmFQdjFnb0V0dHlxU1dQU2dBaU5HNFVoM3QxNUFIMVpMWlR2aw?oc=5",
-    "source": "AD HOC NEWS"
-   },
-   {
-    "name": "Rheinmetall",
-    "change": 1.32847979690347,
-    "date": "2026-12-29T08:00:00.000Z",
+    "name": "SAP",
+    "change": 1.0561157835248913,
+    "date": "2026-12-30T08:00:00.000Z",
     "reason": "",
-    "headline": "Kuba-Krise und „Shield of the Americas“: Trump trifft Verbündete nach Mitternacht – Was Rüstungsaktien jetzt zeigen - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUVxZ0hRTklxbUdWVTRCMVNNbDhzT1JyNmM1emVZQ1Z2aXpoeUFkWEVxc1ZvRlc3dnV5MGJ1MnNPbVVGMEpHZ1pYMEZKQkhWRDFjWVlocnlseVZwc1E0NEVwZHdVNlRfc2VGbDZQbFRLRkJUUnlLcHlwLUhMMFJGM2cwa1lrSzZaN1lCMTVjNjVYZnZjTVp3dmJMYUhobWtscTNoN2NSWnU1WGxIWklz?oc=5",
+    "headline": "SAP Aktie: 5 Fragen, die das KGV von 23 aufwirft - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWNIajljM3VSQXVmUlNERDdfOGxrUnRMREF3ZlZQM01ScmpVQTNCNDF6YmRycVktd1VqQnNEaUtVb21EcHNYb1lrUTZxLTJQZ0JockJTbC1BQ0N1eXlMbnN0eDFwNjJLXzJJUGR0N1B5alpWTktiTWZoaGw2a2hlNA?oc=5",
     "source": "AktienCheck.de"
    },
    {
-    "name": "BMW",
-    "change": 1.1947072891081767,
-    "date": "2026-12-29T08:00:00.000Z",
+    "name": "Adidas",
+    "change": 0.8224222684814375,
+    "date": "2026-12-30T08:00:00.000Z",
     "reason": "",
-    "headline": "BMW, VW und Mercedes-Benz: \"Die Party ist endgültig vorbei\" - Der Aktionär",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDFSSUpDb2U2YWlseXhyTmdLT014U181WHp3dnZ0cFdsYWpiWHNTM3NVbkp0Q081SUFhdUE2cUZqazZ2ZUR6ZUVOWlk4WFBvREpaN2ZuMHpHS2ljZXo4S25CVy1fLTlnWEZXSE5tUjdBSXAwbGNCT05rSTI5MV9ZWjlGdVdKbWluTEV4NDI5WVVFOUx6Yml2QjgwRXk4SkNIeTYyV3EyWDAxT01yZVFCczl1WQ?oc=5",
-    "source": "Der Aktionär"
+    "headline": "Adidas-Aktie: Mit leichtem Plus - WELT",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQl96d2J4a044YUNCQ0NaamJTYk1CcS1IZ2ZMVnlsbkF1NlRkUnJDWjZqZC1pVUZIeVVGTkkyblNWZURWQTF3dVpkRi1fR2lrSXMxQkJwR013a3NIdUR5U1RNZ3VJRWRqYTlyc2E0SHlDSHh3M2RmbHhERkYyT1Y2SGV2VlZyb1ktZFhCOXRLUE9nbXpZRFdsLWdNLXprWUllZVEtYWRB?oc=5",
+    "source": "WELT"
+   },
+   {
+    "name": "Bayer",
+    "change": 0.7222782655595505,
+    "date": "2026-12-30T08:00:00.000Z",
+    "reason": "",
+    "headline": "Bayer Aktie News: Bayer verteuert sich am Mittwochmittag - finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQngxbzdaR20xdXJVVkwxTXktcV84Q0VPN20wWFdrNkZweS1sQklhUnk4VTM3blFxM29MYVBnWGVHRmRBNExVQlUwaVh3WUU1VENrdkVYX2ROYllvc1hyLTNDbVRXRXZDZUd5bUJOaEl2a0lNd1JDZ2JzYkRYRDR4dThvZmRzdG03ME5VaXRyeW5OVlk?oc=5",
+    "source": "finanzen.ch"
    },
    {
     "name": "Netflix",
     "change": -2.4303401422728577,
     "date": "2026-12-29T14:30:00.000Z",
-    "reason": "Fehlende TV‑Hits und bevorstehende Preiserhöhungen belasten die Netflix‑Aktie negativ.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2Q1R1o3U1A1YkFzUnJ5TTNfTjlHaS1fSDAtN0I3OFdBd0VUclhKMGtjTkZ5Q3NJUFVHY2o4R0pfZ2F5T1lpRnhRaVVfVE1iZElZcVJFNC0xQUk1MVlzRUd0emFHQjYwRjZEcWlvc0lWeTNLcFNvNXd3X0dwYUJ1UXVsbndyQlVadHFJbmNuLTVyOF9MMVJpWnFYaGY5NFp6WENGUzQyUkNpY1FmXzU3dw?oc=5",
-    "source": "TIKR.com"
+    "reason": "",
+    "headline": "Netflix Aktie: Vor Jahresende rund 33% im Minus - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAybGNBX2QwbXhrUDVFLUtLOXFwZFREREgtZmFqSUFXTlROSGZQdFFhSjVsSG5vWE9zU29JZmp1VjZkQ2k0Smcyc3VqTXBOS3UySHAtcjdVRWdWRnZ5d28tUGRUYWNtNWVERGxDMVNqZw?oc=5",
+    "source": "AktienCheck.de"
    },
    {
     "name": "ASML",
     "change": -1.913541472137803,
     "date": "2026-12-29T14:30:00.000Z",
     "reason": "",
-    "headline": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950? - TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONnpKMzRlZ1dvWHBDTld1V1dSZkJ6alByMExWeXptcU1NMi1mLXRSRE5CUll2ZkZvLTZQY3d6S25mNDY5MEhJc09qOVBmRkkyNUMzbXNQSnlXeWFZMEFnZ3lLZG1Vb3FJbHZNYlM0MWg4MUlCNk01NGhCZzM1NV9GQjV5MUFPVHdmSmZRbEtWdXA4Zjg1U1cyYk5zR05vbGdsVUJB?oc=5",
-    "source": "TIKR.com"
+    "headline": "SK-Hynix-Aktie steigt nach ASML-Auftrag über 6,94 Mrd. $ für DUV-Anlagen - Invezz",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkhfN3JPWmFEVnZ6YnZ5VmU1Qm55RUlqcnFMRHZQbk8talAxZ2l3UmpBZy1hTW5uQk1Vd05wQUZ5eFp6YlNiMnRUVlkyWDB5LXRrdVZJTUVHWXFRVHJGX29OS205YUs1bE5QSGpYdUhOXzFzVXRPYTIxeENCQW5rYlhINjRaVTJldUFLTXZlUS1HVlVSYXU2WjE4aEpYTmJpLW9BTm91MEJQVG5OZURydjh6WTY?oc=5",
+    "source": "Invezz"
    },
    {
     "name": "Alibaba",
     "change": -1.8976721000673047,
     "date": "2026-12-29T14:30:00.000Z",
     "reason": "",
-    "headline": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180? - TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmlUNjBZV3hGTG55bkd1YlRFU2JWS25CUjdPSkpkdGVBWUFKNjY5VWxzMTVNSzZwZVoyd2ZoR2l2Y0JsY2xOWUQyVGctZW0zcWxlaE1PNlJGQ0M0UVBjUGpmaDdVOU9sd3ZhSjdkMV85NzNtUUVqWV95bDd6M205cTNleDBYajRhZVhDdzE2T2stSlpnSGNLTU5VRXkycnZKVU50eVhJeXdNdw?oc=5",
-    "source": "TIKR.com"
+    "headline": "Alibaba Group-Aktionäre aufgepasst: Das hat sich zuletzt getan - wallstreetONLINE",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMTZmM0x4Y3RjZHhQYVFKNlUtaGdySzZEVHRDdEpaUmY0UG9LOVBwcXRmUjV0STFrSk5nSWg3cGRscER4UXBsSWhGaV9UZFlNclBoM1ZRUExLY3JXM3RndEs3bUFYa1IxTDE4dUNwWjg4ZHJiLUZYWnFCZDVUeXFKb3R4a3NpYjR0ajBzT2c2bDFVbnNVS3U5bXB4MTktaC1pcy1YaXRB?oc=5",
+    "source": "wallstreetONLINE"
    },
    {
     "name": "Intel",
     "change": -1.6084850253219818,
     "date": "2026-12-29T14:30:00.000Z",
-    "reason": "",
-    "headline": "Warning for Intel Holders: 2027 Estimates Are “Probably Too High,” per Dan Niles - TIKR.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa18wV1JFd0Q2RDQyOGNjWTBQdG5vMXVuUGZrT2UyU0VCWHVNbW9FU0k4bHRiVGJ2N3daZnlnRkJDZmtGc2VxRm1ISGtKODVyazVmOEQ3R3ZZV3hyanNlUWdjVDN0NzNXcnVpS3VzVm5BX0JodThBSG84TS1QS2NRMm5yX1BCcGxOR2c5dFZCeTd2bUttUTBaRldIMENkTXEtTGJhNjY5bGc?oc=5",
-    "source": "TIKR.com"
+    "reason": "Software‑Probleme belasten Intel",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWRucmFZM2Z6aExwNm5UaEt1dENPQ0NUaUlzbVpoWjBKa25BZHBDSmczVHpEZVdQRU1sb3dNZ1lfSHdtSFZlMEoyeURwRDdlMDBhMzFEaWM0TlN3ZE1hRC0tdGFOcnFFb1ZNek1vZUhMcjRzS1dEWnZ3M2NKM2pJTEl6NHVlaVZyY2lyYl9TM2lfblNGZzlad18tZTBpOHFGLTM1Q2sxcFktTWxsdUVR?oc=5",
+    "source": "AktienCheck.de"
    }
   ]
  }

@@ -11098,5 +11098,340 @@
    "MVV"
   ],
   "why": "ÜSTRA ist das Verkehrsunternehmen, das den Betrieb übernimmt."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/H._H._Asquith",
+  "title": "Lange Amtszeit",
+  "text": "Asquith war von 1908 bis 1916 Premierminister – länger als jeder andere Liberaler im 20. Jahrhundert."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/H._H._Asquith",
+  "q": "Asquith führte das Vereinigte Königreich während des Ersten Weltkriegs bis 1918.",
+  "c": false,
+  "why": "Er trat 1916 zurück, bevor der Krieg 1918 endete."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Paviane",
+  "title": "Namensursprung",
+  "text": "Der deutsche Name \"Pavian\" stammt aus dem 15. Jahrhundert und leitet sich vom altfranzösischen Wort für \"Lippe\" ab."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Paviane",
+  "q": "Alle Paviane gehören zu einer einzigen Art.",
+  "c": false,
+  "why": "Wissenschaftler teilen sie je nach Quelle in bis zu sechs Arten ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Der_K%C3%B6nig_der_L%C3%B6wen_(1994)",
+  "title": "Rekordverdächtig",
+  "text": "Der 1994er \"König der Löwen\" ist der erfolgreichste klassische Zeichentrickfilm aller Zeiten."
+ },
+ {
+  "t": "tf",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Der_K%C3%B6nig_der_L%C3%B6wen_(1994)",
+  "q": "Der Film gewann den Oscar für den besten Film.",
+  "c": false,
+  "why": "Er erhielt keinen Oscar für den besten Film, nur für Musik und Song."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Ivorische_Rugby-Union-Nationalmannschaft",
+  "title": "Spitzname",
+  "text": "Die ivorische Rugby-Mannschaft heißt \"Les Éléphants\", nach dem Nationaltier des Landes."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Ivorische_Rugby-Union-Nationalmannschaft",
+  "q": "Die ivorische Rugby-Nationalmannschaft spielt in der obersten Weltklasse.",
+  "c": false,
+  "why": "Sie ist im dritten Tier (third tier) des World Rugby eingestuft."
+ },
+ {
+  "t": "fact",
+  "cat": "Weinbau",
+  "url": "https://de.wikipedia.org/wiki/Weinbau_in_Kanada",
+  "title": "Produktionsmenge",
+  "text": "Kanada produziert jährlich rund 990.000 Hektoliter Wein auf etwa 9.580 Hektar."
+ },
+ {
+  "t": "tf",
+  "cat": "Weinbau",
+  "url": "https://de.wikipedia.org/wiki/Weinbau_in_Kanada",
+  "q": "Wein wird in allen zehn kanadischen Provinzen angebaut.",
+  "c": false,
+  "why": "Der Anbau konzentriert sich auf vier Hauptprovinzen, nur vereinzelt in zwei weiteren."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Das_Kloster_der_Minne",
+  "title": "Ursprung der Minnerede",
+  "text": "Das Gedicht entstand vermutlich zwischen 1330 und 1350 in Süddeutschland, obwohl der Verfasser unbekannt bleibt."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Das_Kloster_der_Minne",
+  "q": "Das Kloster der Minne enthält exakt 1890 Reimpaarverse.",
+  "c": false,
+  "why": "Die Verszahl variiert je nach Überlieferung, maximal bis zu 1890."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Gmunden",
+  "title": "Kleinste Straßenbahn der Welt",
+  "text": "Mit 2,315 km Länge gilt die Gmundner Straßenbahn seit 1975 als kleinste der Welt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Gmunden",
+  "q": "Wie hoch ist die maximale Steigung der Gmundner Straßenbahn?",
+  "a": [
+   "10 %",
+   "5 %",
+   "15 %",
+   "20 %"
+  ],
+  "why": "Die Bahn erreicht bis zu zehn Prozent Steigung und ist damit eine der steilsten Adhäsionsbahnen."
+ },
+ {
+  "t": "fact",
+  "cat": "Spiele",
+  "url": "https://de.wikipedia.org/wiki/Grand_Theft_Auto",
+  "title": "Ursprung des Namens",
+  "text": "Der Titel \"Grand Theft Auto\" leitet sich vom US‑Straftatbestand des schweren Kraftfahrzeugdiebstahls ab."
+ },
+ {
+  "t": "tf",
+  "cat": "Spiele",
+  "url": "https://de.wikipedia.org/wiki/Grand_Theft_Auto",
+  "q": "Der erste GTA‑Titel erschien 1995.",
+  "c": false,
+  "why": "Der erste Teil wurde 1997 veröffentlicht."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Bunth%C3%B6rnchen",
+  "title": "Erste wissenschaftliche Beschreibung",
+  "text": "Das Bunthörnchen wurde 1839 von William Ogilby als eine der ersten Säugetierarten Mittelamerikas beschrieben."
+ },
+ {
+  "t": "quiz",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Bunth%C3%B6rnchen",
+  "q": "Aus welcher Sammlung stammt das Bunthörnchen?",
+  "a": [
+   "Captain Edward Belchers Sammlung",
+   "Charles Darwin",
+   "Alexander von Humboldt",
+   "Gregor Mendel"
+  ],
+  "why": "Die Exemplare kamen aus einer Sammlung von Captain Edward Belcher, der die Pazifikküste bereiste."
+ },
+ {
+  "t": "fact",
+  "cat": "Kirchengeschichte",
+  "url": "https://de.wikipedia.org/wiki/Nikolaikirche_(Heilbronn)",
+  "title": "Vielseitige Nutzung",
+  "text": "Die Nikolaikirche diente früher als Zeughaus, Lazarett, Waffenarsenal und Turnhalle, bevor sie 1851 wieder zur Kirche wurde."
+ },
+ {
+  "t": "tf",
+  "cat": "Kirchengeschichte",
+  "url": "https://de.wikipedia.org/wiki/Nikolaikirche_(Heilbronn)",
+  "q": "Die Nikolaikirche brannte 1944 vollständig aus und wurde nie wieder aufgebaut.",
+  "c": false,
+  "why": "Nach dem Brand 1944 wurde die Kirche nach dem Krieg wiederhergestellt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Heinrich_II._(HRR)",
+  "title": "Heinrich II. – Mehrere Kronen",
+  "text": "Heinrich II. war gleichzeitig König von Ostfranken, König von Italien und römisch-deutscher Kaiser."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Heinrich_II._(HRR)",
+  "q": "Heinrich II. regierte Bayern von 995 bis 1004 und von 1009 bis 1017.",
+  "c": true,
+  "why": "Er war Herzog von Bayern in genau diesen Zeiträumen."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Gary_Gilmore%E2%80%99s_Eyes",
+  "title": "Punk‑Hit mit schockierendem Titel",
+  "text": "Der Song „Gary Gilmore’s Eyes“ erreichte 1977 Platz 18 der britischen Charts."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Gary_Gilmore%E2%80%99s_Eyes",
+  "q": "Wer schrieb Text und Musik zu „Gary Gilmore’s Eyes“?",
+  "a": [
+   "T. V. Smith",
+   "Larry Wallis",
+   "John Lydon",
+   "Joe Strummer"
+  ],
+  "why": "T. V. Smith, Frontmann der Adverts, war für beides verantwortlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Die_53_Stationen_des_T%C5%8Dkaid%C5%8D_(Hoeid%C5%8D-Ausgabe)",
+  "title": "Hiroshiges Wegbilder",
+  "text": "Utagawa Hiroshige schuf in den 1830er Jahren die berühmte Serie von 53 Farbholzschnitten zum Tōkaidō."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Die_53_Stationen_des_T%C5%8Dkaid%C5%8D_(Hoeid%C5%8D-Ausgabe)",
+  "q": "Die Serie wurde vom Verleger Takenouchi Magohachi veröffentlicht.",
+  "c": true,
+  "why": "Sein Firmenname Hoeidō steht im Titel der Drucke."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/ICE_1",
+  "title": "Erster ICE‑Zug",
+  "text": "Seit 1991 fahren die ICE 1 mit bis zu 280 km/h im regulären Personenverkehr."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/ICE_1",
+  "q": "Wie viele Triebköpfe hat ein ICE 1 normalerweise?",
+  "a": [
+   "zwei",
+   "vier",
+   "ein",
+   "drei"
+  ],
+  "why": "Ein ICE 1 besteht aus zwei Triebköpfen und einem Mittelwagen."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Apatheia",
+  "title": "Apatheia – ruhiger Geist",
+  "text": "Apatheia bezeichnete in der Antike einen stabil gleichmütigen, friedlichen Gemütszustand."
+ },
+ {
+  "t": "tf",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Apatheia",
+  "q": "Apatheia wurde durch ständiges Üben von Leidenschaftslosigkeit erreicht.",
+  "c": true,
+  "why": "Philosophen empfahlen das Einüben, um seelische Erschütterungen zu verhindern."
+ },
+ {
+  "t": "fact",
+  "cat": "Flughäfen",
+  "url": "https://de.wikipedia.org/wiki/Flughafen_Bremen",
+  "title": "Platz 16 in Deutschland",
+  "text": "2025 rangierte der Flughafen Bremen bundesweit nur noch auf Platz 16 nach Passagierzahlen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Flughafen_Bremen",
+  "q": "In welchem Stadtteil liegt der Flughafen Bremen?",
+  "a": [
+   "Neustadt",
+   "Altstadt",
+   "Mitte",
+   "Westend"
+  ],
+  "why": "Der Flughafen befindet sich in der Bremer Neustadt an der Flughafenallee."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Portland_(Maine)",
+  "title": "Längstes Netz in Maine",
+  "text": "Mit 164 km war die Straßenbahn Portland in den 1910ern das zweitlängste Netz im Bundesstaat Maine."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fenbahn_Portland_(Maine)",
+  "q": "Die Straßenbahn Portland fuhr bis 1945.",
+  "c": false,
+  "why": "Der Betrieb endete bereits 1941."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Carey_Price",
+  "title": "700 NHL-Spiele",
+  "text": "Carey Price spielte über 700 NHL-Spiele für die Montreal Canadiens."
+ },
+ {
+  "t": "quiz",
+  "cat": "Eishockey",
+  "url": "https://de.wikipedia.org/wiki/Carey_Price",
+  "q": "Für welches Team unterschrieb Price 2025?",
+  "a": [
+   "San Jose Sharks",
+   "Montreal Canadiens",
+   "Toronto Maple Leafs",
+   "Vancouver Canucks"
+  ],
+  "why": "Seit September 2025 steht er bei den San Jose Sharks unter Vertrag."
+ },
+ {
+  "t": "fact",
+  "cat": "Weinbau",
+  "url": "https://de.wikipedia.org/wiki/L%C3%B6%C3%9Fnitz_(Gro%C3%9Flage)",
+  "title": "Weinwanderweg",
+  "text": "Die Großlage Lößnitz ist von rund 50 km Weinwanderwegen durchzogen."
+ },
+ {
+  "t": "tf",
+  "cat": "Lage",
+  "url": "https://de.wikipedia.org/wiki/L%C3%B6%C3%9Fnitz_(Gro%C3%9Flage)",
+  "q": "Lößnitz liegt südlich von Dresden.",
+  "c": false,
+  "why": "Sie liegt im Bereich Meißen, nicht bei Dresden."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Schwangerschaftsabbruch",
+  "title": "Unterschied Abort",
+  "text": "Der medizinische Begriff Abort umfasst sowohl Schwangerschaftsabbruch als auch Fehlgeburt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Recht",
+  "url": "https://de.wikipedia.org/wiki/Schwangerschaftsabbruch",
+  "q": "Fällt ein Kaiserschnitt unter den Begriff Schwangerschaftsabbruch?",
+  "a": [
+   "Nein",
+   "Ja",
+   "Manchmal",
+   "Nur bei Risiko"
+  ],
+  "why": "Ein Kaiserschnitt ist weder ein Abort noch ein Schwangerschaftsabbruch."
  }
 ]
