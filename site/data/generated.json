@@ -11433,5 +11433,345 @@
    "Nur bei Risiko"
   ],
   "why": "Ein Kaiserschnitt ist weder ein Abort noch ein Schwangerschaftsabbruch."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Dionysios_I._von_Syrakus",
+  "title": "Dionysios I. – vom Redner zum Tyrannen",
+  "text": "Dionysios I. nutzte seine Rednerkunst, um sich über die Volksversammlung Sondervollmachten zu verschaffen und wurde so zum mächtigsten Tyrannen der Antike."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Dionysios_I._von_Syrakus",
+  "q": "Wie gelang Dionysios I. die Macht?",
+  "a": [
+   "Durch einen Staatsstreich nach Sondervollmachten",
+   "Durch Erbfolge",
+   "Durch Wahl zum König",
+   "Durch einen Putsch der Armee"
+  ],
+  "why": "Er nutzte Sondervollmachten, diskreditierte Gegner und setzte dann einen Staatsstreich um."
+ },
+ {
+  "t": "fact",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/G%C3%BCnther_Fleischel",
+  "title": "Fleischels Wendepunkt",
+  "text": "Günther Fleischel verließ 1937 das NSKK, nachdem er entdeckte, dass sein Vater jüdischer Herkunft war."
+ },
+ {
+  "t": "tf",
+  "cat": "Biografie",
+  "url": "https://de.wikipedia.org/wiki/G%C3%BCnther_Fleischel",
+  "q": "Günther Fleischel blieb bis zum Kriegende Mitglied der SA.",
+  "c": false,
+  "why": "Er trat 1937 aus der SA und dem NSKK aus, weil sein Vater Jude war."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Schachweltmeisterschaft_1986",
+  "title": "Schachweltmeister 1986 – zwei Städte",
+  "text": "Die 1986‑Schachweltmeisterschaft wurde gleichzeitig in London und Leningrad ausgetragen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Schachweltmeisterschaft_1986",
+  "q": "Wie viele Partien wurden 1986 zwischen Kasparow und Karpow gespielt?",
+  "a": [
+   "Zwölf pro Ort",
+   "Zwölf insgesamt",
+   "Zwanzig",
+   "Vierzehn"
+  ],
+  "why": "In jeder Stadt wurden zwölf Partien ausgetragen, also insgesamt 24 Partien."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Wuchang-Aufstand",
+  "title": "Wuchang‑Aufstand – Beginn einer Republik",
+  "text": "Der Aufstand vom 10. Oktober 1911 löste das Ende des chinesischen Kaiserreichs und die Gründung der Republik China aus."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Wuchang-Aufstand",
+  "q": "Der Wuchang‑Aufstand war der letzte Aufstand vor der Xinhai‑Revolution.",
+  "c": true,
+  "why": "Er markierte den Start der Xinhai‑Revolution, die das Kaiserreich beendete."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/J%C3%BCdische_Gemeinde_Wetzlar",
+  "title": "Wetzlar – eine alte jüdische Gemeinde",
+  "text": "Die jüdische Gemeinde Wetzlar gilt seit 1960 als eine der ältesten im Südwesten Deutschlands."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/J%C3%BCdische_Gemeinde_Wetzlar",
+  "q": "Seit wann bildete die Gemeinde Wetzlar die Synagogengemeinde für den Landkreis?",
+  "a": [
+   "Seit 1853",
+   "Seit 1900",
+   "Seit 1800",
+   "Seit 1950"
+  ],
+  "why": "Im August 1853 wurde die Gemeinde zur Synagogengemeinde des Landkreises erklärt."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Rugby-Union-Nationalmannschaft_der_Vereinigten_Staaten",
+  "title": "Eagles im Rugby",
+  "text": "Die US‑Rugby‑Mannschaft heißt \"the Eagles\" nach dem Weißkopfseeadler, dem Nationalvogel der USA."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Rugby-Union-Nationalmannschaft_der_Vereinigten_Staaten",
+  "q": "Die USA gehören zur ersten Klasse im Welt‑Rugby‑Ranking.",
+  "c": false,
+  "why": "Sie sind im second tier, also der zweiten Stärkeklasse."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Tunesiens",
+  "title": "Menschliche Spuren in Tunesien",
+  "text": "In Tunesien wurden Artefakte von bis zu 1,8 Millionen Jahren gefunden – fast so alt wie die ältesten in Algerien."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Tunesiens",
+  "q": "Um 6000 v.Chr. wurden in Tunesien erstmals Jagd‑ und Sammelgesellschaften etabliert.",
+  "c": false,
+  "why": "Erst dann ersetzten Hirten‑ und Agrargesellschaften die Jäger‑ und Sammler."
+ },
+ {
+  "t": "fact",
+  "cat": "Wirtschaft",
+  "url": "https://de.wikipedia.org/wiki/Gottlieb_Duttweiler",
+  "title": "Migros‑Gründer",
+  "text": "Gottlieb Duttweiler gründete Migros, das später Marktführer im Schweizer Detailhandel wurde."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Gottlieb_Duttweiler",
+  "q": "Duttweiler war Gründer einer linken Partei.",
+  "c": false,
+  "why": "Er gründete den zentristischen Landesring der Unabhängigen (LdU)."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Nationalpark_Schleswig-Holsteinisches_Wattenmeer",
+  "title": "Entstehung des Wattenmeer‑Nationalparks",
+  "text": "Der Nationalpark Schleswig‑Holsteinisches Wattenmeer wurde 1985 eröffnet und 1999 stark erweitert."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Nationalpark_Schleswig-Holsteinisches_Wattenmeer",
+  "q": "Der Nationalpark umfasst das gesamte Wattenmeer an der Nordsee.",
+  "c": false,
+  "why": "Nur ein Teil des deutschen Wattenmeers ist geschützt; andere Abschnitte sind nicht Teil des Parks."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/James_Ensor",
+  "title": "Maler der Masken",
+  "text": "James Ensor erhielt den Beinamen „Maler der Masken“ wegen seiner häufigen Darstellung von Masken und Skeletten."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunststil",
+  "url": "https://de.wikipedia.org/wiki/James_Ensor",
+  "q": "Ensors Werk wird ausschließlich dem Impressionismus zugeordnet.",
+  "c": false,
+  "why": "Sein Stil umfasst Symbolismus, Vorläufer des Expressionismus und Surrealismus."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rethen_(Vordorf)",
+  "title": "Grenzort im Mittelalter",
+  "text": "Rethen lag im Mittelalter zwischen den Bistümern Hildesheim und Halberstadt und war ein wichtiger Grenzort."
+ },
+ {
+  "t": "tf",
+  "cat": "Demografie",
+  "url": "https://de.wikipedia.org/wiki/Rethen_(Vordorf)",
+  "q": "Rethen hat heute etwa 1200 Einwohner.",
+  "c": true,
+  "why": "Die aktuelle Einwohnerzahl von Rethen beträgt rund 1200."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/West_Indies_Cricket_Team",
+  "title": "Mehrere Länder in einem Team",
+  "text": "Das West Indies Cricket Team vereint Spieler aus über einem Dutzend eigenständiger Staaten und Territorien."
+ },
+ {
+  "t": "quiz",
+  "cat": "Nationalhymne",
+  "url": "https://de.wikipedia.org/wiki/West_Indies_Cricket_Team",
+  "q": "Welche besondere Symbolik hat das West Indies Cricket Team?",
+  "a": [
+   "eigene Flagge und Hymne",
+   "nur eigene Flagge",
+   "nur eigene Hymne",
+   "keine besonderen Symbole"
+  ],
+  "why": "Das Team besitzt sowohl eine eigene Flagge als auch eine eigene Hymne."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Erdfunkstelle_Fuchsstadt",
+  "title": "Satelliten-Bodenstation",
+  "text": "Die Erdfunkstelle Fuchsstadt war bis in die 1990er ein zentraler Knotenpunkt für globale Satellitenkommunikation."
+ },
+ {
+  "t": "tf",
+  "cat": "Infrastruktur",
+  "url": "https://de.wikipedia.org/wiki/Erdfunkstelle_Fuchsstadt",
+  "q": "Heute wird der Großteil des internationalen Nachrichtenaustauschs über Glasfaserkabel abgewickelt.",
+  "c": true,
+  "why": "Glasfaserkabel haben die frühere Bedeutung von Satellitenstationen stark reduziert."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Portugiesische_Rugby-Union-Nationalmannschaft",
+  "title": "Wolf als Spitzname",
+  "text": "Die portugiesische Rugby-Nationalmannschaft heißt \"Os Lobos\", benannt nach dem Iberischen Wolf."
+ },
+ {
+  "t": "quiz",
+  "cat": "Rangliste",
+  "url": "https://de.wikipedia.org/wiki/Portugiesische_Rugby-Union-Nationalmannschaft",
+  "q": "In welche Klasse wird Portugal von World Rugby eingestuft?",
+  "a": [
+   "second tier",
+   "first tier",
+   "third tier",
+   "no tier"
+  ],
+  "why": "World Rugby stuft Portugal in die zweite Stärkeklasse (second tier) ein."
+ },
+ {
+  "t": "fact",
+  "cat": "Elektrotechnik",
+  "url": "https://de.wikipedia.org/wiki/Transformator",
+  "title": "Spannungsumwandlung durch Windungen",
+  "text": "Ein Transformator kann mit einem 20:1‑Windungsverhältnis 240 V auf 12 V reduzieren."
+ },
+ {
+  "t": "tf",
+  "cat": "Funktionsprinzip",
+  "url": "https://de.wikipedia.org/wiki/Transformator",
+  "q": "Ein Transformator kann nur die Spannung erhöhen, nicht verringern.",
+  "c": false,
+  "why": "Durch unterschiedliche Windungszahlen kann ein Transformator sowohl erhöhen als auch verringern."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/El_Hierro",
+  "title": "Kleinste Insel mit eigenem Verwaltungssystem",
+  "text": "El Hierro ist mit nur 3,59 % der Gesamtfläche der Kanaren die kleinste Insel, die trotzdem eine eigene Verwaltung hat."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/El_Hierro",
+  "q": "Wie weit ist El Hierro vom spanischen Festland entfernt?",
+  "a": [
+   "ca. 1.460 km",
+   "ca. 500 km",
+   "ca. 2.500 km",
+   "ca. 3.000 km"
+  ],
+  "why": "El Hierro liegt etwa 1.458 km von Cádiz entfernt."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Magic_Johnson",
+  "title": "Der große Passgeber",
+  "text": "Trotz seiner Größe von 2,06 m spielte Magic Johnson hauptsächlich als Point Guard, weil seine Passfähigkeiten außergewöhnlich waren."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Magic_Johnson",
+  "q": "Magic Johnson war vor allem für seine Rebound-Fähigkeiten berühmt.",
+  "c": false,
+  "why": "Er war vor allem für seine außergewöhnlichen Passfähigkeiten bekannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesellschaft",
+  "url": "https://de.wikipedia.org/wiki/Freimaurerei",
+  "title": "Vielzahl an Logen‑Graden",
+  "text": "Freimaurer können je nach Lehrsystem zwischen drei und 33 unterschiedliche Grade durchlaufen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Gesellschaft",
+  "url": "https://de.wikipedia.org/wiki/Freimaurerei",
+  "q": "Wie oft treffen sich Freimaurer in der Regel zu geselligen Zwecken?",
+  "a": [
+   "einmal wöchentlich",
+   "einmal täglich",
+   "einmal monatlich",
+   "einmal jährlich"
+  ],
+  "why": "Die wöchentliche Versammlung dient dem geselligen und ethischen Austausch."
+ },
+ {
+  "t": "fact",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Freie_Universit%C3%A4t_Berlin",
+  "title": "Junge Universität mit großer Größe",
+  "text": "Die 1948 gegründete Freie Universität Berlin zählt zu den 20 größten deutschen Hochschulen nach Studierendenzahl."
+ },
+ {
+  "t": "tf",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Freie_Universit%C3%A4t_Berlin",
+  "q": "Der Hauptcampus der Freien Universität Berlin liegt im Stadtteil Charlottenburg.",
+  "c": false,
+  "why": "Der zentrale Campus befindet sich in Berlin‑Dahlem, Bezirk Steglitz‑Zehldorf."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Toplitzsee",
+  "title": "Meromikter See mit Salzschicht",
+  "text": "Im Toplitzsee gibt es ab etwa 20 m Tiefe keinen Sauerstoff mehr und der Salzgehalt steigt deutlich an."
+ },
+ {
+  "t": "quiz",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Toplitzsee",
+  "q": "Was wurde im Toplitzsee nach dem Zweiten Weltkrieg tatsächlich gefunden?",
+  "a": [
+   "Falschgeld und Kriegsrelikte",
+   "Goldschätze",
+   "Kunstwerke",
+   "Nichts"
+  ],
+  "why": "Nur Kisten mit Falschgeld und Kriegsrelikten wurden entdeckt, kein Gold."
  }
 ]
