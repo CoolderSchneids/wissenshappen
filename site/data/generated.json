@@ -11773,5 +11773,355 @@
    "Nichts"
   ],
   "why": "Nur Kisten mit Falschgeld und Kriegsrelikten wurden entdeckt, kein Gold."
+ },
+ {
+  "t": "fact",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Mumps",
+  "title": "Lebenslange Immunität nach Mumps",
+  "text": "Nach einer Mumpsinfektion bleibt das Immunsystem ein Leben lang geschützt – ein natürlicher Impfmechanismus."
+ },
+ {
+  "t": "tf",
+  "cat": "Gesundheit",
+  "url": "https://de.wikipedia.org/wiki/Mumps",
+  "q": "Mumps kann bei Jungen zu Unfruchtbarkeit führen.",
+  "c": true,
+  "why": "Eine Entzündung der Hoden (Orchitis) kann die Fruchtbarkeit beeinträchtigen."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Royle-Pfeifhase",
+  "title": "Hochgebirgsbewohner",
+  "text": "Der Royle-Pfeifhase lebt ausschließlich im Himalaya, von Pakistan bis nach China."
+ },
+ {
+  "t": "tf",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Royle-Pfeifhase",
+  "q": "Der Royle-Pfeifhase ist ein Nagetier.",
+  "c": false,
+  "why": "Er gehört zur Ordnung der Lagomorpha, nicht zu den Nagetieren."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Minden",
+  "title": "Minden an der Weser",
+  "text": "Minden liegt direkt an der Weser und ist das historische Zentrum des Mindener Landes."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Minden",
+  "q": "Minden ist die größte Stadt in Nordrhein-Westfalen.",
+  "c": false,
+  "why": "Mit rund 84 000 Einwohnern ist sie nicht die größte Stadt des Bundeslandes."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Baden_AG",
+  "title": "Baden nahe Zürich",
+  "text": "Die Schweizer Stadt Baden liegt nur 21 km nordwestlich von Zürich."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Baden_AG",
+  "q": "Baden liegt im Kanton Zürich.",
+  "c": false,
+  "why": "Baden gehört zum Kanton Aargau, nicht zum Kanton Zürich."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Altstadtmarktbrunnen",
+  "title": "Branchenhistorischer Brunnen",
+  "text": "Der Altstadtmarktbrunnen in Braunschweig steht seit 1408 und ist eines der wenigen internationalen Monumente der Stadt."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Altstadtmarktbrunnen",
+  "q": "Der Altstadtmarktbrunnen wird auch Marienbrunnen genannt.",
+  "c": true,
+  "why": "In jüngerer Zeit wird er gelegentlich als Marienbrunnen bezeichnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Dautphetal",
+  "title": "Namensgeber Fluss",
+  "text": "Der Fluss Dautphe, der durch das Gemeindegebiet fließt, gab Dautphetal seinen Namen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verwaltung",
+  "url": "https://de.wikipedia.org/wiki/Dautphetal",
+  "q": "Wie entstand Dautphetal?",
+  "a": [
+   "Durch die Hessische Gebietsreform in den 1970er‑Jahren",
+   "Durch einen Mittelalter‑Markt",
+   "Durch einen Naturpark‑Plan",
+   "Durch einen Grenzstreit"
+  ],
+  "why": "Die Gemeinde wurde 1970er‑Jahre im Zuge der Hessischen Gebietsreform zu einer Großgemeinde zusammengefasst."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Westliche_Honigbiene",
+  "title": "Weltweite Verbreitung",
+  "text": "Die Westliche Honigbiene wurde von Europäern während der Kolonialisierung auf andere Kontinente gebracht."
+ },
+ {
+  "t": "quiz",
+  "cat": "Entwicklung",
+  "url": "https://de.wikipedia.org/wiki/Westliche_Honigbiene",
+  "q": "Welcher Schädling ist besonders wichtig für die Westliche Honigbiene?",
+  "a": [
+   "Varroamilbe",
+   "Milbenbär",
+   "Ameisenplage",
+   "Wespenstich"
+  ],
+  "why": "Die Varroamilbe gilt als der bedeutendste Bienenschädling weltweit."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Hamm_(Westfalen)_Hauptbahnhof",
+  "title": "Imposantes Empfangsgebäude",
+  "text": "Das Empfangsgebäude des Hamm Hauptbahnhofs gilt als markantes Stadt­symbol."
+ },
+ {
+  "t": "quiz",
+  "cat": "Bahnverkehr",
+  "url": "https://de.wikipedia.org/wiki/Hamm_(Westfalen)_Hauptbahnhof",
+  "q": "Für welches Gebiet ist der Bahnhof Hamm besonders wichtig?",
+  "a": [
+   "Östliches Ruhrgebiet",
+   "Südliches Rheinland",
+   "Nördliches Harzgebiet",
+   "Westliches Alpenvorland"
+  ],
+  "why": "Der Bahnhof dient als Knotenpunkt für das östliche Ruhrgebiet."
+ },
+ {
+  "t": "fact",
+  "cat": "Paläontologie",
+  "url": "https://de.wikipedia.org/wiki/Confuciusornis",
+  "title": "Erhaltener Federabdruck",
+  "text": "Confuciusornis ist wegen zahlreicher vollständiger Skelette und gut erhaltenen Federabdrücken berühmt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geologie",
+  "url": "https://de.wikipedia.org/wiki/Confuciusornis",
+  "q": "In welcher geologischen Epoche lebte Confuciusornis?",
+  "a": [
+   "Untere Kreidezeit",
+   "Oberes Jura",
+   "Späte Trias",
+   "Mittelpaläogen"
+  ],
+  "why": "Die Fossilien stammen aus Sedimenten der unteren Kreidezeit."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Orangerieschloss_(Potsdam)",
+  "title": "Renaissance‑Stil",
+  "text": "Das Orangerieschloss wurde nach Entwürfen im Stil der italienischen Renaissance gebaut."
+ },
+ {
+  "t": "quiz",
+  "cat": "UNESCO",
+  "url": "https://de.wikipedia.org/wiki/Orangerieschloss_(Potsdam)",
+  "q": "Seit wann steht das Orangerieschloss unter UNESCO‑Schutz?",
+  "a": [
+   "Seit 1990",
+   "Seit 1975",
+   "Seit 2005",
+   "Seit 2015"
+  ],
+  "why": "Die Stiftung Preußische Schlösser und Gärten verwaltet das Schloss seit 1990 als Weltkulturerbe."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Johannes_Haller",
+  "title": "Professor an drei Universitäten",
+  "text": "Johannes Haller lehrte im frühen 20. Jahrhundert an den Universitäten Marburg, Gießen und Tübingen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Johannes_Haller",
+  "q": "Haller war Spezialist für das späte Mittelalter.",
+  "c": true,
+  "why": "Er forschte vor allem das Spätmittelalter."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Giovanni_Bottesini",
+  "title": "Dirigierte Aida in Kairo",
+  "text": "Giovanni Bottesini leitete die Uraufführung von Verdis Oper Aida am 24. Dezember 1871 in Kairo."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Giovanni_Bottesini",
+  "q": "Bottesini gilt als bedeutendster Violoncellist seiner Zeit.",
+  "c": false,
+  "why": "Er war der führende Kontrabass-Virtuose."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Krankenpflege_im_Nationalsozialismus",
+  "title": "Pflege im NS‑Staat",
+  "text": "Im Nationalsozialismus stellten Pflegekräfte das Wohl des Volkes über das des Einzelnen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Krankenpflege_im_Nationalsozialismus",
+  "q": "Pflegefachkräfte halfen bei systematischen Krankenmorden.",
+  "c": true,
+  "why": "Sie waren aktiv an den Verbrechen beteiligt."
+ },
+ {
+  "t": "fact",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Junkers_Ju_52%2F3m",
+  "title": "Dreimotorige Ju 52/3m",
+  "text": "Die bekannte Ju 52 entstand 1932 als dreimotorige Version der einmotorigen Ju 52/1m."
+ },
+ {
+  "t": "tf",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Junkers_Ju_52%2F3m",
+  "q": "Die Ju 52 wurde ausschließlich als Passagierflugzeug gebaut.",
+  "c": false,
+  "why": "Sie diente auch als Transport‑ und Militärflugzeug."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Dachsteingebirge",
+  "title": "Höchster Berg der Nördlichen Kalkalpen",
+  "text": "Der Hohe Dachstein ist mit 2996 m der höchste Gipfel der Nördlichen Kalkalpen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Dachsteingebirge",
+  "q": "Die Hirlatzhöhle ist die längste Höhle Österreichs.",
+  "c": false,
+  "why": "Sie ist die drittlängste, nicht die längste."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rubikon-Rede",
+  "title": "Rubikon‑Rede",
+  "text": "Bothas 1985‑Rede in Durban war die erste öffentliche Ankündigung, dass Südafrika die Apartheid nicht sofort abschaffen würde."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rubikon-Rede",
+  "q": "Welcher südafrikanische Präsident hielt 1985 die Rubikon‑Rede?",
+  "a": [
+   "Pieter Willem Botha",
+   "Nelson Mandela",
+   "F. W. de Klerk",
+   "Thabo Mbeki"
+  ],
+  "why": "Botha hielt die Rede am 15. August 1985 im Rathaus von Durban."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Babelsberg",
+  "title": "Schloss Babelsberg",
+  "text": "Babelsberg war der einzige deutsche Sommersitz, der nach dem Vorbild von Windsor Castle im Tudor‑Stil gebaut wurde."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Babelsberg",
+  "q": "Welcher Monarch besuchte 1858 das Schloss Babelsberg?",
+  "a": [
+   "Königin Victoria",
+   "König Ludwig II",
+   "Kaiser Franz Joseph",
+   "König Wilhelm I"
+  ],
+  "why": "Die britische Königin Victoria besuchte das Schloss im Jahr 1858."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Werkzeugmaschine",
+  "title": "Werkzeugmaschinen",
+  "text": "Moderne CNC‑Werkzeugmaschinen können gleichzeitig mehrere Werkzeuge steuern und so ein Bauteil in einem Durchlauf fertigstellen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Werkzeugmaschine",
+  "q": "Welche Maschine ist KEIN typisches Beispiel für eine Werkzeugmaschine?",
+  "a": [
+   "Kaffeemaschine",
+   "Drehmaschine",
+   "Fräsmaschine",
+   "Erodiermaschine"
+  ],
+  "why": "Eine Kaffeemaschine bearbeitet keine Werkstücke, sie ist keine Werkzeugmaschine."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Dachauer_Dora-Prozess",
+  "title": "Dachauer Dora‑Prozess",
+  "text": "Der Prozess 1947 war der letzte große US‑Kriegsverbrecherprozess, der sich ausschließlich mit dem Konzentrationslager Mittelbau‑Dora befasste."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Dachauer_Dora-Prozess",
+  "q": "Wie viele Angeklagte wurden im Dachauer Dora‑Prozess verurteilt?",
+  "a": [
+   "15",
+   "4",
+   "19",
+   "0"
+  ],
+  "why": "Von den 19 Angeklagten wurden 15 schuldig gesprochen, vier freigesprochen."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Semmeringbahn",
+  "title": "Semmeringbahn",
+  "text": "Die Semmeringbahn war 1854 die erste normalspurige Gebirgsbahn Europas und gilt als technisches Meisterwerk der Eisenbahngeschichte."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Semmeringbahn",
+  "q": "Welches Jahr wurde die Semmeringbahn zum UNESCO‑Weltkulturerbe erklärt?",
+  "a": [
+   "1998",
+   "1854",
+   "1901",
+   "2005"
+  ],
+  "why": "Die Strecke wurde 1998 in die UNESCO‑Liste aufgenommen."
  }
 ]
