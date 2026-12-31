@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:25:56.982Z",
+ "updated": "2026-12-31T17:28:17.747Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "Regierung will riskantes Trinkverhalten senken",
-     "text": "Ein Drittel der Erwachsenen in Deutschland trinkt gesundheitsschädlich viel Alkohol. Das Gesundheitsministerium plant Maßnahmen zur Reduktion des riskanten Trinkens.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Neujahrsansprache von Kanzler Merz",
-     "text": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zuversicht, Zusammenhalt und Entschlossenheit bei Sozialreformen und Wirtschaftspolitik auf.",
+     "title": "Neujahrsansprache von Merz",
+     "text": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zuversicht und Zusammenhalt auf und betont, dass Spaltung das Land nicht prägen dürfe. Er kündigt Entschlossenheit bei Sozialreformen und Wirtschaftspolitik an.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Agrarpolitik 2027 – offene Punkte",
-     "text": "Bundesagrarminister Rainer nennt ungelöste Probleme und nicht erfüllte Koalitionsversprechen, die die Agrarpolitik im kommenden Jahr beschäftigen werden.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/agrarpolitik-herausforderungen-2027-100.html",
+     "title": "Kampf gegen riskantes Trinken",
+     "text": "Das Gesundheitsministerium will das riskante Trinkverhalten von einem Drittel der Erwachsenen reduzieren, um gesundheitliche Folgen zu verringern.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "OVG-Urteil zu Grenzkontrollen Luxemburg",
+     "text": "Das Oberverwaltungsgericht entschied, dass die Kontrollen an der Grenze zu Luxemburg im Jahr 2025 rechtmäßig waren, entgegen einer früheren Instanzentscheidung.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
      "source": "tagesschau"
     }
    ]
@@ -32,14 +32,14 @@
    "items": [
     {
      "title": "Größter Gefangenenaustausch im Ukraine‑Krieg",
-     "text": "Mehr als 3.400 ukrainische und russische Soldaten wurden im bislang größten Austausch freigelassen, parallel zu einer neuen Waffenruhe.",
+     "text": "Mehr als 3.400 ukrainische und russische Soldaten wurden im bislang größten Austausch freigelassen, parallel trat eine neue Waffenruhe in Kraft.",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
      "source": "tagesschau"
     },
     {
-     "title": "EU‑Erweiterung 2027 im Fokus",
-     "text": "Die EU diskutiert die Beitrittsfähigkeit von Montenegro, Albanien und Serbien und prüft gleichzeitig ihre eigene Aufnahmebereitschaft.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
+     "title": "Boykott des Wiener Neujahrskonzerts",
+     "text": "Ein ukrainischer Sender boykottiert die Übertragung des Wiener Neujahrskonzerts, weil ein russischer Dirigent das Orchester leitet; mehrere baltische Länder schließen sich an.",
+     "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "Sturzfluten und Sturmböen in Kalifornien",
-     "text": "Ein Wintersturm bringt starken Regen, Schnee und Stromausfälle nach Kalifornien; einige Viertel wurden evakuiert und die Neujahrsparade verschoben.",
-     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
+     "title": "CIA‑Bericht widerspricht Trumps Begründung für Kuba‑Angriff",
+     "text": "Ein CIA‑Bericht zeigt, dass es keine unmittelbare Gefahr durch kubanische Drohnen gab, was Trumps Begründung für den Angriff auf Kuba widerlegt.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Kubas mögliche Verhandlungsstrategie nach US‑Angriff",
-     "text": "Nach dem US‑Angriff auf Kuba könnte Havanna wirtschaftliche Reformen als Verhandlungsmasse nutzen, während die Wirtschaftslage weiter verschlechtert.",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+     "title": "Sturzfluten und Sturmböen in Kalifornien",
+     "text": "Ein Wintersturm bringt heftigen Regen und Schneefall nach Kalifornien, führt zu Stromausfällen, Evakuierungen und verschiebt die Neujahrsparade in Pasadena.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html",
      "source": "tagesschau"
     }
    ]
@@ -67,14 +67,14 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "USA verbieten Import chinesischer Autos",
-     "text": "Präsident Trump setzt das Importverbot für chinesische Fahrzeuge in Kraft; China wirft den USA Protektionismus vor.",
+     "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
+     "text": "US‑Präsident Trump unterzeichnet das Importverbot für chinesische Automobile, worauf China scharf protestiert und den USA Protektionismus vorwirft.",
      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Lawinenunglück in Kaschmir mit vielen Toten",
-     "text": "Mindestens 65 Menschen starben nach einem Lawinenabgang im Gurez‑Tal des indisch kontrollierten Kaschmirs.",
+     "title": "Lawinenunglück in Kaschmir",
+     "text": "Eine Lawine im Gurez‑Tal im indisch kontrollierten Teil Kaschmirs hat ein Dorf verschüttet; Behörden gehen von mindestens 65 Toten aus.",
      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
      "source": "tagesschau"
     }
@@ -85,14 +85,14 @@
    "title": "Welt",
    "items": [
     {
-     "title": "China protestiert gegen US‑Auto‑Importverbot",
-     "text": "Peking erklärt das US‑Verbot für chinesische Autos für eine überzogene Ausweitung des Sicherheitsbegriffs und lehnt es entschieden ab.",
-     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Kuba nach US‑Angriff zwischen Angst und Ungewissheit",
+     "text": "Nach dem US‑Luftangriff auf Havanna hat die kubanische Hauptstadt weitgehend Normalität wiedererlangt, doch die Anspannung bleibt bestehen.",
+     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Zweitägige Waffenruhe in der Ukraine",
-     "text": "Eine zweitägige Feuerpause zwischen Ukraine und Russland ist in Kraft, während Bundeskanzler Merz Zuversicht und Geduld bei den Deutschen fordert.",
+     "title": "Zweitägige Waffenruhe in der Ukraine in Kraft",
+     "text": "Eine zweitägige Waffenruhe zwischen der Ukraine und Russland ist in Kraft, wird bislang eingehalten, und internationale Beobachter betonen deren Bedeutung.",
      "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
@@ -103,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Ende des Tankrabatts",
-     "text": "Der Wegfall des Tankrabatts führt zu langen Schlangen an Tankstellen, da viele Autofahrer vor steigenden Preisen noch volltanken wollen.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
+     "title": "Chinesische Konkurrenz belastet deutsche Autobauer",
+     "text": "Deutsche Autobauer kämpfen mit hohen Kosten, sinkenden Umsätzen und verlieren Marktanteile an chinesische Hersteller, was bis 2030 zu weiterem Stellenabbau führen könnte.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Börsenjahr 2026",
-     "text": "2026 war an den Börsen von starken Schwankungen geprägt, wobei Ölpreise und Entwicklungen im KI‑Sektor die Richtung bestimmten.",
+     "title": "Börsenjahr 2026: Öl und KI im Fokus",
+     "text": "Das Jahr 2026 war an den Börsen von schwankenden Ölpreisen, geopolitischen Schocks und einer wechselhaften Stimmung in der KI-Branche geprägt.",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Snap‑Vergleich im Jugendschutzstreit",
-     "text": "Snap will bis zu 500 Millionen Dollar zahlen, um US‑Klagen wegen angeblicher Suchtgefahr für junge Nutzer beizulegen und neue Nutzungsregeln einzuführen.",
+     "title": "Snap zahlt im Jugendschutzstreit in den USA",
+     "text": "Snap will bis zu 0,5 Milliarden Dollar zahlen, um Klagen wegen angeblicher Suchtgefahr für junge Nutzer beizulegen und neue Nutzungsregeln einzuführen.",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "DAX beendet Jahr im Plus",
-     "text": "Der DAX schloss das Börsenjahr mit einem deutlichen Kursanstieg ab, wobei Experten für 2027 moderate weitere Gewinne erwarten.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+     "title": "Gucci-Chefs kritisieren reiche Kundschaft",
+     "text": "Ein geleaktes Video zeigt Gucci-Führungskräfte, die ihre wohlhabenden Kunden abfällig als „verrückte Leute“ bezeichnen, was an der Börse für Aufsehen sorgt.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Inflationsprognose 2027",
-     "text": "Für 2027 wird in Europa ein neuer Inflationsschub erwartet, wobei in Deutschland zunächst steigende Preise als sicher gelten.",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+     "title": "DAX beendet Börsenjahr mit Plus",
+     "text": "Der DAX schloss das Börsenjahr 2026 mit einem deutlichen Kursanstieg ab, wobei Experten für 2027 moderate weitere Gewinne erwarten.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,28 +139,28 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "Nordkorea erbeutet Kryptowerte im Milliarden‑Umfang",
-     "text": "Der südkoreanische Geheimdienst schätzt, dass Nordkorea im Jahr 2026 Kryptobeute im Wert von rund 6,95 Milliarden US‑Dollar erlangt hat.",
-     "url": "https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
-     "source": "Golem"
-    },
-    {
-     "title": "SpaceX demonstriert vollständige Wiederverwendung mit Starship",
-     "text": "SpaceX will mit einem einzigen Flug zeigen, dass das Starship vollständig wiederverwendbar ist, und hält dabei Details zu Problemen und Geschäftsmodellen zurück.",
-     "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Webseite der französischen Nationalversammlung gehackt",
+     "text": "Die Webseite der französischen Nationalversammlung wurde angegriffen und dabei Daten, möglicherweise personenbezogene, erbeutet.",
+     "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "SpaceX‑Chatbot Grok unerlaubt mit Claude trainiert",
-     "text": "Nach einer Beschwerde wurde der Zugang zu Grok gesperrt, weil SpaceX den Chatbot offenbar ohne Erlaubnis mit Modellen von Anthropic trainiert hatte.",
-     "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Cyberangriff auf Gematik",
+     "text": "Bei einem Angriff auf die Gematik wurden Kontaktdaten entwendet, die Telematikinfrastruktur blieb jedoch unberührt.",
+     "url": "https://www.golem.de/news/gesundheitswesen-gematik-wurde-gehackt-entwarnung-fuer-patienten-2612-216859.html",
+     "source": "Golem"
+    },
+    {
+     "title": "FISA-Urteil zu US-Überwachung",
+     "text": "Die US-Regierung veröffentlichte ein umstrittenes FISA‑Section‑702‑Urteil, das von Datenschützern als Vertuschungsversuch kritisiert wird.",
+     "url": "https://www.heise.de/news/Geheimes-FISA-Urteil-FBI-umging-erneut-Datenschutzregeln-bei-der-Ueberwachung-11573683.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
      "source": "heise"
     },
     {
-     "title": "Bahn‑Chefin will Durchsage‑Chaos mit KI reduzieren",
-     "text": "Evelyn Palla plant, Künstliche Intelligenz einzusetzen, um die Vielzahl an Durchsagen bei Gleiswechseln und Störungen für Bahnreisende zu verringern.",
-     "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
-     "source": "Golem"
+     "title": "NIST verkürzt Fristen für Kryptografie",
+     "text": "Das NIST hat die Abschaffung von P‑256 und Ed25519 auf Ende 2027 vorgezogen und priorisiert damit die Migration zu neueren Algorithmen.",
+     "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     }
    ]
   },
@@ -169,22 +169,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Supernova‑Überrest im IC 443 verbunden mit Schnellläuferstern",
-     "text": "Erstmals wurde ein Schnellläuferstern eindeutig mit einem Supernova‑Überrest im Nebel IC 443 in Verbindung gebracht.",
+     "title": "Supernova‑Überrest im Quellennebel",
+     "text": "Zum zweiten Mal wurde ein Schnellläuferstern mit einem Supernova‑Überrest in Verbindung gebracht, was Aufschluss über den ursprünglichen Explosionsort gibt.",
      "url": "https://www.spektrum.de/news/supernova-ueberrest-was-ist-los-im-quallennebel/2337418",
      "source": "Spektrum"
     },
     {
-     "title": "Astrobiologie: Voraussetzungen für Leben auf dem Mars",
-     "text": "Forscher nennen mehrere Charakteristika, die Mikroben ermöglichen könnten, in der harschen Umgebung des Mars zu überleben.",
-     "url": "https://www.spektrum.de/podcast/geschichten-aus-der-geschichte-die-katastrophe-am-tay/2360732",
+     "title": "Mögliche Lebensbedingungen für Mikroben auf dem Mars",
+     "text": "Forscher haben charakteristische Bedingungen identifiziert, die Mikroben das Überleben auf dem Mars ermöglichen könnten.",
+     "url": "https://www.spektrum.de/news/astrobiologie-was-braucht-ein-organismus-um-am-mars-zu-ueberleben/2360752",
      "source": "Spektrum"
     },
     {
-     "title": "UNICEF warnt: Krieg, Konflikte und Klimawandel gefährden Kinder",
-     "text": "Laut UNICEF sind weltweit über 200 Millionen Kinder und Jugendliche durch Krieg, Konflikte und Klimawandel in Lebensgefahr.",
-     "url": "https://www.spektrum.de/podcast/wtf-talk-jahresrueckblick-2026/2360730",
-     "source": "Spektrum"
+     "title": "UNICEF warnt vor Risiken für Kinder",
+     "text": "Kriege, Konflikte und der Klimawandel gefährden laut UNICEF das Leben von über 200 Millionen Kindern und Jugendlichen weltweit.",
+     "url": "https://www.tagesschau.de/video/video-1708334.html",
+     "source": "tagesschau"
     }
    ]
   }
@@ -198,23 +198,23 @@
    },
    {
     "name": "Euro Stoxx 50",
-    "change": 0,
-    "date": "2026-12-31T12:16:00.000Z"
+    "change": -0.16652246943136273,
+    "date": "2026-12-31T17:00:00.000Z"
    },
    {
     "name": "S&P 500",
-    "change": -0.8380442253347886,
-    "date": "2026-12-30T14:30:00.000Z"
+    "change": -1.3046536984302581,
+    "date": "2026-12-31T14:30:00.000Z"
    },
    {
     "name": "Nasdaq",
-    "change": -0.8281481877165153,
-    "date": "2026-12-30T14:30:00.000Z"
+    "change": -1.525928495360962,
+    "date": "2026-12-31T14:30:00.000Z"
    },
    {
     "name": "Shanghai",
-    "change": 0.7646730728131379,
-    "date": "2026-12-31T01:30:00.000Z"
+    "change": 0.5913579542993652,
+    "date": "2026-12-30T01:30:00.000Z"
    }
   ],
   "movers": [
@@ -222,73 +222,73 @@
     "name": "SAP",
     "change": 1.2114290192207333,
     "date": "2026-12-30T08:00:00.000Z",
-    "reason": "",
+    "reason": "Cloud-Umsatz steigt um 26 %",
     "headline": "",
-    "url": null,
-    "source": null
-   },
-   {
-    "name": "Tesla",
-    "change": 0.8588430133297686,
-    "date": "2026-12-30T14:30:00.000Z",
-    "reason": "adidas Aktie steigt gegen die Wette der Hedgefonds",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm9nSFNBSVZDNnc1MFVCRG55cUM3VjVUR3FqZWZuQlhYdndWeEJHcU9jeE5GSi1oM3V2RWJBZlBKVi1TSjlqc0dDemxqYW1sdTczajZYLUk3NmZuaHdjTFlvaXNrcGZReXdzeE5Cd3dEa3lTQTd4LXd4SXJQTHNLa29TemJiSld5b18zNENtRzFBdFlWN2JSQnV6LXNUX3ViTkE?oc=5",
-    "source": "Goldesel.de"
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2hURlE3S3FnUVRVWTNsVHVCdERyX2JoR0RsUGVQUjUtc1gxd0ZoN0NFSndyc1VQMWYtZk9NSjl1Y3ZoeXdZclNQejVvMHpPcGZwcUZUaFdaWFNNT1R4aGx0aFpLbXFtRjJHT21lWmxKRmhGODctclFGbVVVb3JrcEgtVU85TjJhVFNZ?oc=5",
+    "source": "AktienCheck.de"
    },
    {
     "name": "Adidas",
     "change": 0.8224222684814375,
     "date": "2026-12-30T08:00:00.000Z",
     "reason": "",
-    "headline": "DAX 40-Titel adidas-Aktie: So viel Gewinn hätte ein Investment in adidas von vor 10 Jahren eingebracht - Finanzen.net",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSG5rM2c0bTVMNnBzTE5ZTmZaTy1EalN5enFwVnN4anhSaFFlME43OGhvLU9FalJCTHRJTFBSdHo5N2RWd2lFNlZzVXFBbXh0Y3VtOTNCNWdONkVJM2FILThyZDFRbGdhSjZJTlVlaUxRU1lsQjA4MVRCSlhnRXh6Z294aExIWG9mdnQyMkFtQVM5WUswVXhXclFScEdfelBMa3dueWFmeHR0YWVvSGxkSU83UzdhSVRiS2M5MXR3SDlvem91WGd4NVNUVmMxcWhLZ2hTOThIdHpUUEQzSkhORkZfR2x2R0lV?oc=5",
-    "source": "Finanzen.net"
+    "headline": "adidas-Aktie: Was Analysten von adidas erwarten - finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdy0yOFpVcktvbFhsRTFURnNMRGdIenU2c2VOeGRBeXZFNXhNZUpBUEg1Z1VsdGEzQ3EyTU5DS3lFdHVJQ01wVFhHYlNZLTYwUzBzUm16NEYxS0FZZ2QtOTBta2RaRFpPdkh5VnlqcXAzZmI3NHdocWVGdDNHdjhFR0hQWWFtamt5SGZtTWg2VWFSSmdFRDdWTTBzZ3hJWFd4Nmc?oc=5",
+    "source": "finanzen.ch"
    },
    {
     "name": "Siemens",
     "change": 0.7938031375601673,
     "date": "2026-12-30T08:00:00.000Z",
+    "reason": "Erhalt von Auftrag für drei Batteriespeicher",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlhYUkZTNGxHTmZUWjJ5eFNmMXcwTVpRUFBEanZ6eGVONTBCejBGX3pDOWo1c1pfRGhqanM0b0lDcDhfRGxXY3VoSjVSc24zdjhBNDZFc210RU1OQUc5dnRtZXhTdXlZTjFrUHVKY0xzLXhGNk1JMF9GRGxhdGdkRE55bVlnd3FPSFJOZFNUQ1hlUE5CUkxzcXR0Si1SU0c1VjJYR1hDTmpVUkpyUWJGM2lBNVZFT0t3X2ZsYy1GcmZUVEpNdHc?oc=5",
+    "source": "AD HOC NEWS"
+   },
+   {
+    "name": "Deutsche Bank",
+    "change": 0.6603315290779843,
+    "date": "2026-12-30T08:00:00.000Z",
     "reason": "",
-    "headline": "Schwacher Wochentag in Europa: STOXX 50 am Donnerstagmittag in Rot - Finanzen.net",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTGN3czIybm1mc1dPR2phX2QxXzFaTWtrY2I5SF9ZaGRqd182dHFTVjFjRXNtSUFIWUtGbHVuRjJkQUVfMmxidzBkMlA0M0VJQ3YyWmpOSUJrU3dKVTJDd2RXN284SlVCNVUzR3QyZEZJN3FFcXhKMmlSbEJRSFgyaHFZY3lUMEt1dzRxT3ZhYjBjcXBEODFrcGpWbkN2d0JvdFpkQ0Q1V0R0TnpVdGJSU3BUUmJWaFU?oc=5",
+    "headline": "Dezember 2026: So schätzen Experten die Deutsche Bank-Aktie ein - Finanzen.net",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekc2VHgybDNaYnhqREFYSkpzZ0F0eGU4enJJcF9UZXBfdlBPbnJyTkRvaU5hY0puME1kbGlzcDB5SXhCdHpqU255ckYzTW44YWZDWmlwRGJPNnF0eVktMmhUYjFaX3VxRTRZZ29RRkRvNE9ydDFuNG1hQnM3TmVpT2cxTmJNZ0ZRa1lVajA1Q2tjSWxiczNOMTFCdU5pZDFyLTRXNTJLandKQXN0WW94cXRKMkw?oc=5",
     "source": "Finanzen.net"
    },
    {
-    "name": "Nvidia",
-    "change": -2.455215492413676,
-    "date": "2026-12-30T14:30:00.000Z",
+    "name": "AMD",
+    "change": -2.38545473031182,
+    "date": "2026-12-31T14:30:00.000Z",
     "reason": "",
-    "headline": "",
-    "url": null,
-    "source": null
-   },
-   {
-    "name": "Meta",
-    "change": -2.337724141924258,
-    "date": "2026-12-30T14:30:00.000Z",
-    "reason": "",
-    "headline": "Meta Platforms (A) im Fokus: Was Anleger jetzt nicht verpassen sollten - wallstreetONLINE",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWU2QVJ2ZXVpYTNMTjU4TDI1Y3FBN0hIbktDOEZLaFZ2UUp2RUV3eHZSNGlHaDBQbjhhZndwN1VaSTcyWmZ1ZzU4Ry1ycG9CdmphX00xbzBuVE1UQVI0SWNfWHNwTGo5ZWtJS0xxckR2WWVCUFFUT2h5LWwzVXNnaU81YlFsVGhHWWptb2pxMjhiSnBkd0tEZ1dqTDVMTDJTMTlkaTN3?oc=5",
-    "source": "wallstreetONLINE"
+    "headline": "AMD-Aktie: SemiAnalysis erwartet starke Venice-Nachfrage - AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZDhJRXFJM1JSTXRXM191NVJmN0FaVXpkbEZoWGlFRzJYUldVMWF0RnZrd01mV0R3eXFCVHozLTJRb21NdGFmZE9kd3VzYTJ3UXhmNXJTTUVpTFlDajBCY1JfVkdLMW1vZkdpQmczYUxuMlJhUjcyM3Y5RTJvZ09GeE8zdkxURnZRejFmdkFaWE84bkQ2Vjh6RkcwTjI1LXlfXzJSM1U3MEpZd01RdWNxY2JxYXZLYVlzeHc?oc=5",
+    "source": "AD HOC NEWS"
    },
    {
     "name": "Intel",
-    "change": -1.617391835088311,
-    "date": "2026-12-30T14:30:00.000Z",
-    "reason": "Alphabet Aktie: Rechenzentren verschlingen Googles Geldüberschuss",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PRmJOWFBSWnh4eUE2VzRwMVg5WTZwa19XWjFtc210bDhKLVJ2Wm1VWk1OZUwxdThQTlJuTjFTZlZrRmFUU01WU1BYa2JOZFFpSDN4b1VlY2VzTmlMR1lEaEtHUVo1Y2c?oc=5",
-    "source": "BörsenNEWS.de"
+    "change": -2.0682308206771305,
+    "date": "2026-12-31T14:30:00.000Z",
+    "reason": "",
+    "headline": "Intel-Aktie: Kauf von Rosaic Labs wird erwogen - AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHBNMF9heE9QckNpZEFKT0JBRkFfU2pzZXpYRmZXLURZTXNIZHNGdkRZN252Q2c4ZGY3YVdlZTRZMWdiaFZTUFQ4OVJudFAyWVFJOHlHYVE4bmZySXdBRGRGMU94dU1jMGtWM0dYMmFqd0wxQV9JUnUwZlNPTE1heW5aQ0owQVVYblVRLXRoMkR6VzV1VWpyVWxxVGV3NVVMVTJmSTlqdkxmbGpH?oc=5",
+    "source": "AD HOC NEWS"
    },
    {
-    "name": "Alphabet (Google)",
-    "change": -1.2257048326465347,
-    "date": "2026-12-30T14:30:00.000Z",
+    "name": "Broadcom",
+    "change": -1.7399492141117134,
+    "date": "2026-12-31T14:30:00.000Z",
     "reason": "",
-    "headline": "Alphabet Aktie: Rechenzentren verschlingen Googles Geldüberschuss - Börse Express",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjJRU1hXQjVnNFRKWTJIdzBwVUtJbjN1Rkw3WFphYUxVOExRbmVZOUUzWmlLVVdhWjd1c2RKUk9vanJoLWNtOGJPQWk0YUZOcVh4dUJsSldSVG4tQ19pQ1RvUFM4V2JUYWV0RlJtTFVfbUxnQVlzVnZTR0xvZWhQMUJheTk4bDI1UzRuTHJmeWdKTGp3bURlZzlmdndnVFZhQ1RUT1YxYmQwd1U5MjdkSW4zcWd0LU9X?oc=5",
-    "source": "Börse Express"
+    "headline": "Broadcom Aktie News: Broadcom am Nachmittag mit negativen Vorzeichen - finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVzB3OGxqdHZWQzlSRmZXMGhZSldleldVS1RrYlc2VmlqRFQ3SDY5Z0JPYngwcHY1TVFWVEE4UDlxYlRvV3NyUWlNMG54MFZsRllGbmFmNTdqYTBpeERFV1BIcWZjaG5EeDZlVkQwNFY2YXlscTNsbnJ3cmsyMHhSV0pBckIyUU00TExwd19QSmtsdnloUFFaXzhB?oc=5",
+    "source": "finanzen.ch"
+   },
+   {
+    "name": "Microsoft",
+    "change": -1.7147409135807257,
+    "date": "2026-12-31T14:30:00.000Z",
+    "reason": "Verlustjahr trotz hohem Auftragsbestand",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlFfOEdaaVFEbjg2ZWF5cW81ZU54WjV5eHNaWHNvZGZjcng1OTNMMnhwMEQwRV9tQ09BaUpGcHM3Mjk4cDJiNFFtV2RzTWlUUmR6d0xaOVlHYV9nUktNNWVjWENMRV9reWkzZG1Tb085WmZaS1RRTk5zbDFESzNxbTVvN1dVVEQ3Z2J5VzQyc1JqYm84aWU2eW1NbXA4VXg4LXl6ZVVPWnhYM3VwVDZN?oc=5",
+    "source": "AktienCheck.de"
    }
   ]
  }

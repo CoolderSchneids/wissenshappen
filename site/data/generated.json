@@ -12123,5 +12123,90 @@
    "2005"
   ],
   "why": "Die Strecke wurde 1998 in die UNESCO‑Liste aufgenommen."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_der_deutschen_Sozialdemokratie",
+  "title": "Erste überregionale Arbeiterorganisation",
+  "text": "1848 entstand die Allgemeine Deutsche Arbeiterverbrüderung, die erste überregionale Vereinigung der deutschen Arbeiterbewegung."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_der_deutschen_Sozialdemokratie",
+  "q": "Die deutschen Sozialdemokraten gründeten ihre erste Partei bereits im 18. Jahrhundert.",
+  "c": false,
+  "why": "Erst im 19. Jahrhundert entstanden die ersten sozialdemokratischen Organisationen."
+ },
+ {
+  "t": "fact",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Musterhaus_Am_Horn",
+  "title": "Einziges Bauhaus‑Zeugnis in Weimar",
+  "text": "Das Musterhaus Am Horn ist das einzige fertiggestellte Bauhaus‑Gebäude in Weimar."
+ },
+ {
+  "t": "quiz",
+  "cat": "Architektur",
+  "url": "https://de.wikipedia.org/wiki/Musterhaus_Am_Horn",
+  "q": "Welcher Architekt entwarf das Musterhaus Am Horn?",
+  "a": [
+   "Georg Muche",
+   "Walter Gropius",
+   "Ludwig Mies van der Rohe",
+   "Paul Klee"
+  ],
+  "why": "Georg Muche war für das Entwurfskonzept des Hauses verantwortlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/U._V._Swaminatha_Iyer",
+  "title": "Wiederentdeckung der Sangam‑Texte",
+  "text": "Swaminatha Iyer veröffentlichte ab 1887 zahlreiche alttamilische Sangam‑Manuskripte, die zuvor kaum zugänglich waren."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/U._V._Swaminatha_Iyer",
+  "q": "Swaminatha Iyer war hauptsächlich ein Bildhauer.",
+  "c": false,
+  "why": "Er war ein Philologe, der Texte editierte, nicht ein Bildhauer."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Bahnhof_Berlin-Gesundbrunnen",
+  "title": "Vierter verkehrsreichster Berliner Bahnhof",
+  "text": "Berlin‑Gesundbrunnen zählt zu den vier meistgenutzten Bahnhöfen der deutschen Hauptstadt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Bahnhof_Berlin-Gesundbrunnen",
+  "q": "Wie viele Reisende nutzen den Bahnhof Berlin‑Gesundbrunnen täglich ungefähr?",
+  "a": [
+   "203.000",
+   "50.000",
+   "1 Million",
+   "10.000"
+  ],
+  "why": "Rund 203 000 Personen passieren den Bahnhof pro Tag."
+ },
+ {
+  "t": "fact",
+  "cat": "Audio",
+  "url": "https://de.wikipedia.org/wiki/Binaurale_Tonaufnahme",
+  "title": "Kopfhörer‑Erlebnis",
+  "text": "Binaurale Aufnahmen erzeugen dank spezieller Mikrofone eine realistische Richtungswahrnehmung, die nur mit Kopfhörern funktioniert."
+ },
+ {
+  "t": "tf",
+  "cat": "Audio",
+  "url": "https://de.wikipedia.org/wiki/Binaurale_Tonaufnahme",
+  "q": "Binaurale Aufnahmen können ohne Kopfhörer genauso präzise gehört werden wie mit ihnen.",
+  "c": false,
+  "why": "Die räumliche Wirkung entsteht nur beim Hören über Kopfhörer."
  }
 ]
