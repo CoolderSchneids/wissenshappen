@@ -12208,5 +12208,335 @@
   "q": "Binaurale Aufnahmen können ohne Kopfhörer genauso präzise gehört werden wie mit ihnen.",
   "c": false,
   "why": "Die räumliche Wirkung entsteht nur beim Hören über Kopfhörer."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Orientierungslauf",
+  "title": "Selbstbestimmte Route",
+  "text": "Im Orientierungslauf wählt jeder Läufer selbst die optimale Route zwischen den Kontrollpunkten."
+ },
+ {
+  "t": "tf",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Orientierungslauf",
+  "q": "Orientierungslauf entstand im 19. Jahrhundert in Skandinavien.",
+  "c": false,
+  "why": "Er entwickelte sich zu Beginn des 20. Jahrhunderts."
+ },
+ {
+  "t": "fact",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/Cumberland_Valley_Railroad_Bridge",
+  "title": "Stahlbeton-Umwandlung",
+  "text": "1914 wurde die alte Fachwerkbrücke schrittweise in eine Stahlbeton-Bogenbrücke umgebaut, während der Betrieb weiterlief."
+ },
+ {
+  "t": "quiz",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/Cumberland_Valley_Railroad_Bridge",
+  "q": "Welches Material ersetzte 1916 die Fachwerkbrücke?",
+  "a": [
+   "Stahlbeton",
+   "Holz",
+   "Beton",
+   "Glas"
+  ],
+  "why": "Die neue Bogenbrücke bestand aus Stahlbeton."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Meerschweinchen",
+  "title": "Größenspanne der Familie",
+  "text": "Die Familie der Meerschweinchen reicht von 22 cm und 200 g bis zu 1,30 m und über 65 kg bei den Capybaras."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Meerschweinchen",
+  "q": "Alle Meerschweinchenarten wiegen weniger als ein Kilogramm.",
+  "c": false,
+  "why": "Capybaras, zur Familie gehörend, wiegen über 65 kg."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Terbium",
+  "title": "Seltenes Erdmetall",
+  "text": "Terbium gehört zu den Lanthanoiden, einer Gruppe seltener Erden, und ist ein silberglänzendes Schwermetall."
+ },
+ {
+  "t": "quiz",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Terbium",
+  "q": "Welches Symbol steht für Terbium?",
+  "a": [
+   "Tb",
+   "Te",
+   "Tm",
+   "Ta"
+  ],
+  "why": "Das Elementsymbol von Terbium ist Tb."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Nippenburg",
+  "title": "Älteste Burg der Region",
+  "text": "Die Nippenburg, erstmals 1160 erwähnt, gilt als älteste Burg im Raum Stuttgart."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Nippenburg",
+  "q": "Die Nippenburg wurde im 17. Jahrhundert zu einer Steinbruchanlage umgebaut.",
+  "c": true,
+  "why": "Nach ihrer Aufgabe diente die Anlage als Steinbruch und verfiel."
+ },
+ {
+  "t": "fact",
+  "cat": "Küche",
+  "url": "https://de.wikipedia.org/wiki/Gy%C5%ABt%C5%8D",
+  "title": "Gyūtō‑Besonderheit",
+  "text": "Das Gyūtō hat eine beidseitig geschliffene, besonders lange Klinge, die fast flach ist – anders als das typische deutsche Kochmesser."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Gy%C5%ABt%C5%8D",
+  "q": "Das Gyūtō entstand im 19. Jahrhundert während der Meiji‑Ära.",
+  "c": true,
+  "why": "In der Meiji‑Zeit passten japanische Schmiede europäische Messerformen an und entwickelten das Gyūtō."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/S%C3%BCdkoreanische_Rugby-Union-Nationalmannschaft",
+  "title": "Mugunghwas‑Name",
+  "text": "Der Spitzname der südkoreanischen Rugby‑Mannschaft, „Mugunghwas“, stammt von der Nationalblume des Landes."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/S%C3%BCdkoreanische_Rugby-Union-Nationalmannschaft",
+  "q": "Wie wird die südkoreanische Rugby‑Union‑Nationalmannschaft von World Rugby bezeichnet?",
+  "a": [
+   "Korea",
+   "Japan",
+   "China",
+   "Thailand"
+  ],
+  "why": "World Rugby führt das Team unter dem Namen „Korea“."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Helsingborg",
+  "title": "Helsingborgs Hafen",
+  "text": "Helsingborg besitzt den zweitgrößten Hafen Schwedens, obwohl die Stadt erst die achtgrößte ist."
+ },
+ {
+  "t": "tf",
+  "cat": "Demografie",
+  "url": "https://de.wikipedia.org/wiki/Helsingborg",
+  "q": "Helsingborg hat über 100 000 Einwohner.",
+  "c": true,
+  "why": "Die Stadt zählt etwa 104 250 Einwohner."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rio_de_Janeiro",
+  "title": "Namensirrtum",
+  "text": "Rio de Janeiro erhielt seinen Namen, weil ein Seefahrer die Bucht für einen Fluss hielt, den er am 1. Januar sah."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Rio_de_Janeiro",
+  "q": "An welcher Bucht liegt Rio de Janeiro?",
+  "a": [
+   "Guanabara‑Bucht",
+   "Bucht von Rio",
+   "São‑Paulo‑Bucht",
+   "Bahia‑Bucht"
+  ],
+  "why": "Die Stadt liegt an der Guanabara‑Bucht."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/Waldviertler_Schmalspurbahnen",
+  "title": "Spurweite",
+  "text": "Die Waldviertler Schmalspurbahnen fahren auf einer ungewöhnlichen Spurweite von 760 mm."
+ },
+ {
+  "t": "tf",
+  "cat": "Tourismus",
+  "url": "https://de.wikipedia.org/wiki/Waldviertler_Schmalspurbahnen",
+  "q": "Alle Strecken der Waldviertler Schmalspurbahnen werden ausschließlich für den Personenverkehr genutzt.",
+  "c": false,
+  "why": "Sie werden ausschließlich touristisch betrieben, nicht für regulären Personenverkehr."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Jurafrage",
+  "title": "Entstehung des Kantons Jura",
+  "text": "Der Kantons Jura entstand 1979, weil die französisch‑sprachige, katholische Bevölkerung sich vom mehrheitlich deutsch‑protestantischen Kanton Bern abspalten wollte."
+ },
+ {
+  "t": "tf",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Jurafrage",
+  "q": "Die Jurafrage betrifft nur die Angliederung des Laufentals an Basel‑Landschaft.",
+  "c": false,
+  "why": "Der Laufental wird zwar mitgezählt, aber die Ursachen dort waren anders gelagert."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Wasserrad",
+  "title": "Ursprung des Wasserrads",
+  "text": "Das erste dokumentierte Wasserrad stammt aus dem 3. Jahrhundert v. Chr. im antiken Griechenland."
+ },
+ {
+  "t": "tf",
+  "cat": "Energie",
+  "url": "https://de.wikipedia.org/wiki/Wasserrad",
+  "q": "Wasserräder wandeln ausschließlich kinetische Energie um.",
+  "c": false,
+  "why": "Sie nutzen sowohl potentielle als auch kinetische Energie des Wassers."
+ },
+ {
+  "t": "fact",
+  "cat": "Stadtgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Rostocks",
+  "title": "Rostocks erster Name",
+  "text": "Rostock wurde erstmals 1165 als \"Rozstoc\" erwähnt, ein slawischer Handelsplatz an der Ostsee."
+ },
+ {
+  "t": "tf",
+  "cat": "Bildung",
+  "url": "https://de.wikipedia.org/wiki/Geschichte_Rostocks",
+  "q": "Die Universität Rostock wurde 1419 gegründet.",
+  "c": true,
+  "why": "Sie ist eine der ältesten Universitäten Nordeuropas, gegründet im Jahr 1419."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Golfplatz",
+  "title": "Design von Golfplätzen",
+  "text": "Ein Golfplatz wird meist von einem spezialisierten Golfarchitekten geplant, der Landschaft und Spielstrategien kombiniert."
+ },
+ {
+  "t": "tf",
+  "cat": "Ausrüstung",
+  "url": "https://de.wikipedia.org/wiki/Golfplatz",
+  "q": "Alle Golfplätze haben exakt 18 Löcher.",
+  "c": false,
+  "why": "Einige Plätze haben 9 oder andere Anzahlen, 18 ist jedoch die gängigste."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Tierpark_Sababurg",
+  "title": "Größe des Sababurg‑Wildparks",
+  "text": "Mit rund 130 ha Fläche gehört der Tierpark Sababurg zu den größten und ältesten Wildparks Europas."
+ },
+ {
+  "t": "tf",
+  "cat": "Tierhaltung",
+  "url": "https://de.wikipedia.org/wiki/Tierpark_Sababurg",
+  "q": "Der Sababurg‑Park beherbergt ausschließlich exotische Tiere.",
+  "c": false,
+  "why": "Er konzentriert sich auf bedrohte heimische Arten und artgerechte Freigehege."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rote_Kapelle",
+  "title": "Vielseitiges Netzwerk",
+  "text": "Die ‚Rote Kapelle‘ war kein einheitlicher kommunistischer Verband, sondern ein loses Netz von etwa 400 Einzelpersonen aus verschiedenen Regionen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Rote_Kapelle",
+  "q": "Der Name ‚Rote Kapelle‘ wurde von der Gestapo erfunden.",
+  "c": true,
+  "why": "Die Gestapo prägte den Begriff, um die Widerstandsgruppen zu diskreditieren."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Judenz%C3%A4hlung",
+  "title": "Juden im Ersten Weltkrieg",
+  "text": "1916 wurde die Judenzählung durchgeführt, um den Anteil jüdischer Soldaten im deutschen Heer zu erfassen."
+ },
+ {
+  "t": "tf",
+  "cat": "Militärgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Judenz%C3%A4hlung",
+  "q": "Die Judenzählung diente ausschließlich der Propaganda gegen Juden.",
+  "c": false,
+  "why": "Sie sollte statistisch den Anteil jüdischer Wehrpflichtiger ermitteln, nicht nur Propagandazwecke."
+ },
+ {
+  "t": "fact",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Hans_Tilkowski",
+  "title": "Erfolgreicher Torwart",
+  "text": "Hans Tilkowski gewann 1965 den DFB-Pokal und 1966 den Europapokal der Pokalsieger mit Borussia Dortmund."
+ },
+ {
+  "t": "quiz",
+  "cat": "Sport",
+  "url": "https://de.wikipedia.org/wiki/Hans_Tilkowski",
+  "q": "Für welchen Verein spielte Tilkowski 81 Bundesliga‑Spiele?",
+  "a": [
+   "Borussia Dortmund",
+   "Westfalia Herne",
+   "FC Bayern München",
+   "Hamburger SV"
+  ],
+  "why": "Tilkowski war von 1963 bis 1967 Torwart bei Borussia Dortmund."
+ },
+ {
+  "t": "fact",
+  "cat": "Unterhaltung",
+  "url": "https://de.wikipedia.org/wiki/Futurama",
+  "title": "Zukunfts‑Comedy",
+  "text": "Futurama spielt zu Beginn des 31. Jahrhunderts und folgt den Abenteuern des Lieferunternehmens Planet Express."
+ },
+ {
+  "t": "quiz",
+  "cat": "Unterhaltung",
+  "url": "https://de.wikipedia.org/wiki/Futurama",
+  "q": "In welcher Stadt hat Planet Express seinen Sitz?",
+  "a": [
+   "Neu‑New‑York",
+   "Los‑Angeles",
+   "Paris",
+   "Tokyo"
+  ],
+  "why": "Die Serie spielt in Neu‑New‑York, einer futuristischen Version der heutigen Stadt."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/St%C3%A4ngellose_Schl%C3%BCsselblume",
+  "title": "Namensvielfalt",
+  "text": "Die stängellose Schlüsselblume ist auch als Schaftlose Primel oder Erd‑Primel bekannt."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/St%C3%A4ngellose_Schl%C3%BCsselblume",
+  "q": "Stängellose Schlüsselblumen kommen nur in freier Wildbahn vor.",
+  "c": false,
+  "why": "Sie werden meist als Garten‑Primeln gepflanzt oder verwildern aus Gärten."
  }
 ]
