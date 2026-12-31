@@ -34,11 +34,12 @@ export async function buildMacro(old, status) {
   const start = `${new Date().getFullYear() - 7}-01`;
   const got = {};
   for (const [name, key] of Object.entries(SERIES)) {
-    try { got[name] = monthly(await load(key, name === 'mro' || name === 'dfr' ? `${start}-01` : start)); st[name] = got[name].size; }
+    try { const pts = await load(key, name === 'mro' || name === 'dfr' ? `${start}-01` : start); got[name] = monthly(pts); st[name] = `${got[name].size} bis ${pts.at(-1)?.[0]} = ${pts.at(-1)?.[1]}`; }
     catch (e) { st[name] = String(e.message ?? e).slice(0, 80); }
   }
   if (!got.euro?.size || !got.mro?.size) return old ?? null;
-  const months = [...got.euro.keys()].sort();
+  const all = new Set(); for (const m of Object.values(got)) for (const k of m.keys()) all.add(k);
+  const months = [...all].sort();
   // Leitzins gilt, bis er geändert wird: fehlende Monate mit dem letzten Wert füllen
   const fill = map => { let last = null; const first = [...map.keys()].sort()[0]; return months.map(mo => { if (map.has(mo)) last = map.get(mo); return mo < first ? null : last; }); };
   return {
