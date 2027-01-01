@@ -12538,5 +12538,80 @@
   "q": "Stängellose Schlüsselblumen kommen nur in freier Wildbahn vor.",
   "c": false,
   "why": "Sie werden meist als Garten‑Primeln gepflanzt oder verwildern aus Gärten."
+ },
+ {
+  "t": "fact",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/Albulabahn",
+  "title": "Albulabahn‑Brückenrekord",
+  "text": "Die Albulabahn besitzt 144 Brücken, von denen jede mindestens zwei Meter Spannweite hat – ein Weltrekord für Schmalspurbahnen."
+ },
+ {
+  "t": "tf",
+  "cat": "Eisenbahn",
+  "url": "https://de.wikipedia.org/wiki/Albulabahn",
+  "q": "Die Albulabahn verbindet Thusis mit St. Moritz.",
+  "c": true,
+  "why": "Sie verläuft über 61,67 km zwischen These und dem Engadin‑Kurort."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Vercors",
+  "title": "Größtes Naturschutzgebiet Frankreichs",
+  "text": "Im Vercors liegt mit 170 km² das größte Naturschutzgebiet des Landes."
+ },
+ {
+  "t": "tf",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Vercors",
+  "q": "Der Vercors ist ein flaches Tal im Westen der Alpen.",
+  "c": false,
+  "why": "Er ist ein steil aufragender Gebirgsstock, kein flaches Tal."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Riesenhai",
+  "title": "Wassermenge des Riesenhais",
+  "text": "Ein Riesenhai kann in einer Stunde bis zu 1800 Tonnen Wasser filtern, um Plankton zu fressen."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Riesenhai",
+  "q": "Der Riesenhai saugt Wasser wie ein Walhai ein.",
+  "c": false,
+  "why": "Er schwimmt mit offenem Maul und lässt das Wasser durch die Kiemen strömen."
+ },
+ {
+  "t": "fact",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Lilium_nanum",
+  "title": "Entdeckung von Lilium nanum",
+  "text": "Lilium nanum wurde 1845 auf einer Reise des preußischen Prinzen Waldemar entdeckt."
+ },
+ {
+  "t": "tf",
+  "cat": "Botanik",
+  "url": "https://de.wikipedia.org/wiki/Lilium_nanum",
+  "q": "Lilium nanum ist eine der größten Lilienarten.",
+  "c": false,
+  "why": "Es ist eine der kleinsten Arten der Gattung Lilium."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Voivod",
+  "title": "Cyberpunk‑Themen bei Voivod",
+  "text": "Voivod nutzt häufig Themen wie Nanotechnologie und virtuelle Realität, weshalb sie dem Cyberpunk zugeordnet werden."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Voivod",
+  "q": "Voivod ist eine französische Jazzband.",
+  "c": false,
+  "why": "Voivod ist eine kanadische Metal‑Band."
  }
 ]
