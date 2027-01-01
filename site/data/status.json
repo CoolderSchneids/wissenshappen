@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01T12:54:18.904Z",
+ "time": "2027-01-01T22:47:16.784Z",
  "key": true,
  "groq": "ok",
  "model": "openai/gpt-oss-120b",
@@ -8,20 +8,20 @@
   "https://www.tagesschau.de/ausland/europa/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/amerika/index~rss2.xml": 21,
   "https://www.tagesschau.de/ausland/asien/index~rss2.xml": 21,
-  "https://rss.dw.com/xml/rss-de-all": 81,
-  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 28,
+  "https://rss.dw.com/xml/rss-de-all": 79,
+  "https://www.tagesschau.de/wirtschaft/index~rss2.xml": 29,
   "https://rss.dw.com/xml/rss-de-eco": 10,
   "https://www.heise.de/rss/heise-atom.xml": 150,
   "https://rss.golem.de/rss.php?feed=ATOM1.0": 40,
   "https://www.tagesschau.de/wissen/index~rss2.xml": 49,
   "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406": 20,
-  "https://news.google.com/rss/search?q=%22SAP%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 35,
-  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 17,
-  "https://news.google.com/rss/search?q=%22Siemens%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 31,
-  "https://news.google.com/rss/search?q=%22Alibaba%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21,
-  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 25,
-  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 49,
-  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 42,
+  "https://news.google.com/rss/search?q=%22SAP%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 40,
+  "https://news.google.com/rss/search?q=%22Adidas%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 21,
+  "https://news.google.com/rss/search?q=%22Siemens%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 32,
+  "https://news.google.com/rss/search?q=%22Alibaba%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 18,
+  "https://news.google.com/rss/search?q=%22Intel%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 23,
+  "https://news.google.com/rss/search?q=%22Broadcom%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 46,
+  "https://news.google.com/rss/search?q=%22AMD%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 41,
   "https://news.google.com/rss/search?q=%22Nvidia%22%20Aktie%20when%3A3d&hl=de&gl=DE&ceid=DE:de": 100
  },
  "stocks": {
@@ -34,15 +34,7 @@
  "cardsAdded": 40,
  "markets": {
   "daxListe": "Wikipedia",
-  "geladen": "144 von 144",
-  "macro": {
-   "mro": "21 bis 2026-12-23 = 2.9",
-   "dfr": "21 bis 2026-12-23 = 2.75",
-   "euro": "72 bis 2025-12 = 1.9",
-   "de": "72 bis 2025-12 = 2",
-   "es_euro": "EA: 72 bis 2025-12 = 2",
-   "es_de": "DE: 72 bis 2025-12 = 2"
-  }
+  "geladen": "144 von 144"
  },
  "macro": {
   "mro": "21 bis 2026-12-23 = 2.9",
@@ -55,6 +47,5 @@
  "pool": {
   "themen": 111,
   "ausgezeichnet": 7528
- },
- "marketsTime": "2027-01-01T16:55:12.851Z"
+ }
 }

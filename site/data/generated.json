@@ -12953,5 +12953,350 @@
    "Krieg"
   ],
   "why": "Das Lied ist ein Protest gegen die Apartheid."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Chemehuevi",
+  "title": "Ursprung des Namens",
+  "text": "Die Chemehuevi nennen sich selbst Nüwüwü, was ihre eigene Sprache widerspiegelt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Chemehuevi",
+  "q": "Welcher Fluss beeinflusste die Kultur der Chemehuevi nach ihrer Migration?",
+  "a": [
+   "Colorado River",
+   "Mississippi River",
+   "Amazonas",
+   "Nile"
+  ],
+  "why": "Durch die Wanderung zum Colorado River übernahmen sie dortige Bräuche."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Kettenviper",
+  "title": "Tödlichste Schlange Südostasiens",
+  "text": "Die Kettenviper verursacht jährlich etwa 900 Todesfälle – mehr als jede andere Schlange in der Region."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Kettenviper",
+  "q": "Die Östliche Kettenviper ist noch immer eine Unterart der Kettenviper.",
+  "c": false,
+  "why": "Sie gilt seit kurzem als eigenständige Art."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/TK-Elevator-Testturm",
+  "title": "Höchste Besucherplattform Deutschlands",
+  "text": "Der Testturm in Rottweil besitzt mit 232 m die höchste öffentlich zugängliche Plattform des Landes."
+ },
+ {
+  "t": "quiz",
+  "cat": "Ingenieurwesen",
+  "url": "https://de.wikipedia.org/wiki/TK-Elevator-Testturm",
+  "q": "Wie lang ist die Gesamtlänge des Schaftes inklusive Tiefgeschosse?",
+  "a": [
+   "275,5 Meter",
+   "150 Meter",
+   "200 Meter",
+   "300 Meter"
+  ],
+  "why": "Der Schaft misst inklusive Tiefgeschosse 275,5 Meter."
+ },
+ {
+  "t": "fact",
+  "cat": "Orte",
+  "url": "https://de.wikipedia.org/wiki/Bad_Gottleuba-Berggie%C3%9Fh%C3%BCbel",
+  "title": "Kurort-Status",
+  "text": "Sowohl Bad Gottleuba (Moorheilbad) als auch Berggießhübel (Kneippkurort) sind staatlich anerkannte Kurorte."
+ },
+ {
+  "t": "tf",
+  "cat": "Verwaltung",
+  "url": "https://de.wikipedia.org/wiki/Bad_Gottleuba-Berggie%C3%9Fh%C3%BCbel",
+  "q": "Die Stadt entstand 1999 durch Zusammenschluss von vier Gemeinden.",
+  "c": true,
+  "why": "Bad Gottleuba, Berggießhübel, Langenhennersdorf und Bahratal fusionierten 1999."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Postleitzahl_(Deutschland)",
+  "title": "Erste Postleitzahlen",
+  "text": "Deutsche Postleitzahlen wurden 1941 erstmals als zweistellige Gebietskennziffern eingeführt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Postwesen",
+  "url": "https://de.wikipedia.org/wiki/Postleitzahl_(Deutschland)",
+  "q": "In welchem Jahr wurde das fünfstellige Postleitzahlensystem für das wiedervereinigte Deutschland eingeführt?",
+  "a": [
+   "1993",
+   "1962",
+   "1989",
+   "2000"
+  ],
+  "why": "1993 wurde das einheitliche fünfstellige System eingeführt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Charakene",
+  "title": "Handelsdrehscheibe am Persischen Golf",
+  "text": "Charax Spasinu war ein wichtiger Knotenpunkt zwischen Indien und dem Zweistromland, obwohl das Reich klein war."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Charakene",
+  "q": "Die Charakene existierte bis ins 3. Jahrhundert n. Chr.",
+  "c": true,
+  "why": "Sie fiel um 224 n. Chr. an die Sassaniden."
+ },
+ {
+  "t": "fact",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Kleiner_Schwertwal",
+  "title": "Schwarzer Schwertwal – kleiner Orca",
+  "text": "Der Kleine Schwertwal ist komplett schwarz und erreicht nur etwa sechs Meter, halb so groß wie ein Orca."
+ },
+ {
+  "t": "tf",
+  "cat": "Tierwelt",
+  "url": "https://de.wikipedia.org/wiki/Kleiner_Schwertwal",
+  "q": "Kleine Schwertwale leben ausschließlich an Küsten.",
+  "c": false,
+  "why": "Sie halten sich meist abseits der Küste, oft in offenen Ozeanen."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Mikl%C3%B3s_R%C3%B3zsa",
+  "title": "Oscar‑prämiierter Filmkomponist",
+  "text": "Miklós Rózsa gewann mehrere Oscars, obwohl er vor allem für klassische Konzertmusik bekannt war."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Mikl%C3%B3s_R%C3%B3zsa",
+  "q": "Rózsa komponierte ausschließlich für Filme.",
+  "c": false,
+  "why": "Er schrieb auch Orchester‑ und Kammermusik für den Konzertsaal."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kloster_Lehnin",
+  "title": "Kloster Lehnin – Zisterzienserabtei",
+  "text": "Das 1180 gegründete Kloster Lehnin wurde 1542 säkularisiert, blieb aber ein bedeutendes Bauwerk."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Kloster_Lehnin",
+  "q": "Seit 1911 beherbergt das Kloster das Luise‑Henrietten‑Stift.",
+  "c": true,
+  "why": "Das Stift wurde dort nach der Säkularisation eingerichtet."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/7._Sinfonie_(Bruckner)",
+  "title": "Bruckners Durchbruch mit der 7. Sinfonie",
+  "text": "Die 7. Sinfonie brachte Bruckner internationalen Ruhm und ist heute seine meistgespielte Sinfonie."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/7._Sinfonie_(Bruckner)",
+  "q": "Bruckners 7. Sinfonie wurde 1885 fertiggestellt.",
+  "c": false,
+  "why": "Sie entstand zwischen 1881 und 1883."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schwabenkrieg",
+  "title": "Kurzer Krieg, langer Nachhall",
+  "text": "Der Schwabenkrieg dauerte nur neun Monate, doch er zeigte, dass militärischer Sieg nicht immer zu Landgewinnen führt."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Schwabenkrieg",
+  "q": "Die Eidgenossen eroberten im Schwabenkrieg neues Territorium.",
+  "c": false,
+  "why": "Trotz Sieg blieb das Gebiet unverändert."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Felix_Draeseke",
+  "title": "Komponist mit Lehrstuhl",
+  "text": "Felix Draeseke war nicht nur Komponist, sondern auch angesehener Musikpädagoge und Schriftsteller seiner Zeit."
+ },
+ {
+  "t": "tf",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Felix_Draeseke",
+  "q": "Draeseke war ein Vertreter der Neudeutschen Schule.",
+  "c": true,
+  "why": "Er entwickelte seinen Stil aus dieser Schule heraus."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Erster_Sikh-Krieg",
+  "title": "Kurzer Konflikt im Punjab",
+  "text": "Der Erste Sikh‑Krieg dauerte exakt zwei Monate und endete mit einer Niederlage des Sikh‑Reichs."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Erster_Sikh-Krieg",
+  "q": "Wie lange dauerte der Erste Sikh‑Krieg?",
+  "a": [
+   "2 Monate",
+   "6 Monate",
+   "1 Jahr",
+   "3 Jahre"
+  ],
+  "why": "Der Krieg verlief vom 13. Dezember 1845 bis 13. Februar 1846."
+ },
+ {
+  "t": "fact",
+  "cat": "Naturwissenschaften",
+  "url": "https://de.wikipedia.org/wiki/The_Zoology_of_the_Voyage_of_H.M.S._Beagle",
+  "title": "Darwins Teamarbeit",
+  "text": "Das Werk \"The Zoology of the Voyage of H.M.S. Beagle\" wurde von Charles Darwin beaufsichtigt, aber von vielen Spezialisten geschrieben."
+ },
+ {
+  "t": "tf",
+  "cat": "Naturwissenschaften",
+  "url": "https://de.wikipedia.org/wiki/The_Zoology_of_the_Voyage_of_H.M.S._Beagle",
+  "q": "Das Buch enthält nur Darwins eigene Texte.",
+  "c": false,
+  "why": "Es fasst Beiträge verschiedener Zoologen zusammen."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/0816",
+  "title": "Hip‑Hop trifft Volksmusik",
+  "text": "Bliggs Album 0816 kombiniert Hip‑Hop‑Beats mit traditionellen Schweizer Volksinstrumenten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/0816",
+  "q": "Welches Schweizer Element findet man auf Bliggs Album 0816?",
+  "a": [
+   "Volksmusik",
+   "Jazz",
+   "Reggae",
+   "Klassik"
+  ],
+  "why": "Das Album mischt Hip‑Hop mit Schweizer Volksmusik."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Oktoberfest",
+  "title": "Ursprung des Namens",
+  "text": "Das Oktoberfest heißt im Münchner Dialekt \"d’Wiesn\", weil es auf der Theresienwiese stattfindet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Oktoberfest",
+  "q": "In welchem Jahr begann das Oktoberfest?",
+  "a": [
+   "1810",
+   "1900",
+   "1850",
+   "1789"
+  ],
+  "why": "Das erste Fest wurde 1810 zur Hochzeit von Kronprinz Ludwig und Therese von Sachsen-Hildburghausen veranstaltet."
+ },
+ {
+  "t": "fact",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Jena",
+  "title": "Lage an der Saale",
+  "text": "Jena liegt an der Saale zwischen markanten Muschelkalkhängen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Statistik",
+  "url": "https://de.wikipedia.org/wiki/Jena",
+  "q": "Wie viele Einwohner hat Jena etwa?",
+  "a": [
+   "109 000",
+   "50 000",
+   "200 000",
+   "300 000"
+  ],
+  "why": "Mit rund 109 000 Einwohnern ist Jena nach Erfurt die zweitgrößte Stadt Thüringens."
+ },
+ {
+  "t": "fact",
+  "cat": "Comic",
+  "url": "https://de.wikipedia.org/wiki/Dagobert_Duck",
+  "title": "Erfindungsjahr",
+  "text": "Dagobert Duck wurde 1947 von Carl Barks erschaffen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Figur",
+  "url": "https://de.wikipedia.org/wiki/Dagobert_Duck",
+  "q": "Welcher Zeichner entwickelte Dagoberts zwölfteilige Biografie 1991‑1994?",
+  "a": [
+   "Don Rosa",
+   "Carl Barks",
+   "Walt Disney",
+   "John Guth"
+  ],
+  "why": "Don Rosa schrieb die Biografie \"Onkel Dagobert – Sein Leben, seine Milliarden\"."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Isar",
+  "title": "Länge der Isar",
+  "text": "Die Isar fließt etwa 292 km von Tirol bis zur Donau."
+ },
+ {
+  "t": "tf",
+  "cat": "Schifffahrt",
+  "url": "https://de.wikipedia.org/wiki/Isar",
+  "q": "Die Isar ist für große Wasserfahrzeuge schiffbar.",
+  "c": false,
+  "why": "Aufgrund ihrer Größe ist die Isar nur für kleine Boote und nicht für größere Schiffe befahrbar."
+ },
+ {
+  "t": "fact",
+  "cat": "Person",
+  "url": "https://de.wikipedia.org/wiki/Jane_Addams",
+  "title": "Hull House Gründerin",
+  "text": "Jane Addams gründete 1889 das soziale Zentrum Hull House in Chicago."
+ },
+ {
+  "t": "quiz",
+  "cat": "Auszeichnung",
+  "url": "https://de.wikipedia.org/wiki/Jane_Addams",
+  "q": "Welchen Preis erhielt Jane Addams 1931?",
+  "a": [
+   "Friedensnobelpreis",
+   "Literaturpreis",
+   "Oscar",
+   "Pulitzer"
+  ],
+  "why": "Sie erhielt den Friedensnobelpreis gemeinsam mit Nicholas Murray Butler."
  }
 ]

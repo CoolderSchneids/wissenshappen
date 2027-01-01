@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:54:18.904Z",
+ "updated": "2027-01-01T22:47:16.784Z",
  "ai": true,
  "sections": [
   {
@@ -7,21 +7,21 @@
    "title": "Deutschland",
    "items": [
     {
-     "title": "AfD lernt vom Osten",
-     "text": "Die AfD analysiert ihren Erfolg im Osten, um Strategien für die anstehenden West-Wahlen zu entwickeln.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+     "title": "Sturmtief erreicht Süddeutschland",
+     "text": "Ein schwerer Sturm traf Frankreich und zog weiter nach Süddeutschland, wo er Stromausfälle und den Betriebseinsturz von Seilbahnen in den Alpen verursachte.",
+     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Neujahrsansprache Merz",
-     "text": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zuversicht, Zusammenhalt und entschlossenen Reformen in Sozial- und Wirtschaftspolitik auf.",
+     "title": "CSU will E‑Auto‑Förderung nationalisieren",
+     "text": "Die CSU plant, staatliche Förderungen für Elektroautos ausschließlich an in der EU produzierte Fahrzeuge zu koppeln, um heimische Hersteller zu stärken.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Neujahrsansprache von Kanzler Merz",
+     "text": "Kanzler Merz ruft in seiner Neujahrsansprache zu Zuversicht, Zusammenhalt und entschlossenen Reformen in Sozial‑ und Wirtschaftspolitik auf.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Kampf gegen riskantes Trinken",
-     "text": "Das Gesundheitsministerium plant Maßnahmen, um das riskante Trinkverhalten eines Drittels der Erwachsenen zu reduzieren.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
      "source": "tagesschau"
     }
    ]
@@ -31,15 +31,15 @@
    "title": "Europa",
    "items": [
     {
-     "title": "Waffenruhe bricht in Kiew",
-     "text": "Trotz einer Neujahrs-Waffenruhe wurden neue russische Angriffe verzeichnet, bei denen sechs Zivilisten getötet wurden.",
-     "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
+     "title": "Waffenruhe in der Ukraine bricht",
+     "text": "Trotz einer vereinbarten Waffenruhe über Neujahr meldete Kiew sechs zivile Todesopfer bei neuen russischen Angriffen.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Katastrophe Crans-Montana",
-     "text": "Am Jahrestag der Silvesterkatastrophe in Crans-Montana gedenken Angehörige und Überlebende der 41 Toten und 115 Verletzten.",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+     "title": "EU verbietet russisches Flüssiggas",
+     "text": "Zum Jahreswechsel trat ein EU‑Verbot für Importe von russischem Flüssiggas in Kraft, um die Energieabhängigkeit zu reduzieren.",
+     "url": "https://www.tagesschau.de/ausland/europa/fluessiggas-eu-russland-100.html",
      "source": "tagesschau"
     }
    ]
@@ -49,15 +49,15 @@
    "title": "USA",
    "items": [
     {
-     "title": "CIA-Bericht zu Kuba-Angriff",
-     "text": "Ein CIA-Bericht widerlegt Trumps Begründung für den US-Angriff auf Kuba, da keine unmittelbare Gefahr durch kubanische Drohnen bestand.",
-     "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
+     "title": "US‑Gericht stoppt Todesstrafen‑Umwandlung in Kalifornien",
+     "text": "Das Oberste Gericht blockierte den Plan von Gouverneur Newsom, Todesurteile in Kalifornien in lebenslange Haftstrafen umzuwandeln.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kalifornien-todesstrafe-umwandlung-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Silvester in New York",
-     "text": "Der traditionelle Ball Drop am Times Square markierte das neue Jahr, wobei Besucher auf lange Wartezeiten und praktische Vorbereitungen hingewiesen wurden.",
-     "url": "https://www.tagesschau.de/ausland/amerika/neujahr-ball-drop-new-york-100.html",
+     "title": "CIA‑Bericht widerlegt Trumps Kuba‑Begründung",
+     "text": "Ein CIA‑Bericht zeigte, dass es keine unmittelbare Gefahr durch kubanische Drohnen gab, was Trumps Begründung für einen Angriff auf Kuba entkräftet.",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
      "source": "tagesschau"
     }
    ]
@@ -67,15 +67,15 @@
    "title": "China, Asien & Nahost",
    "items": [
     {
-     "title": "Tote im Gazastreifen",
-     "text": "Bei israelischen Angriffen im Gazastreifen starben nach palästinensischen Angaben mindestens 14 Menschen.",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "title": "Mindestens 15 Tote im Gazastreifen",
+     "text": "Bei einem israelischen Luftangriff im Gazastreifen wurden nach Angaben palästinensischer Stellen mindestens 15 Menschen getötet.",
+     "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Lawinenopfer in Kaschmir",
-     "text": "Eine Lawine im Gurez-Tal im indisch kontrollierten Kaschmir forderte vermutlich mindestens 65 Todesopfer.",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
+     "title": "Mindestens 65 Tote nach Lawinenunglück in Kaschmir",
+     "text": "Eine Lawine im Gurez‑Tal im indisch kontrollierten Kaschmir verschüttete ein Dorf und forderte nach Schätzungen mindestens 65 Todesopfer.",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
      "source": "tagesschau"
     }
    ]
@@ -85,15 +85,15 @@
    "title": "Welt",
    "items": [
     {
-     "title": "EU-Importverbot für russisches LNG",
-     "text": "Seit dem Jahreswechsel gilt ein Verbot für die Einfuhr von Flüssigerdgas aus Russland in die Europäische Union.",
-     "url": "https://www.dw.com/de/griechenland-social-media-verbot-für-kinder-startet/a-80330519?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "Afrika 2027: Wichtige Entscheidungen",
+     "text": "Wahlen in Nigeria, Kenia und Südsudan sowie mehrere Gipfeltreffen und ein historischer Afrika‑Cup prägen das Jahr 2027 auf dem Kontinent.",
+     "url": "https://www.dw.com/de/afrika-2027-ein-kontinent-stellt-die-weichen/a-80260237?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     },
     {
-     "title": "Griechenland verbietet Social Media für Kinder",
-     "text": "In Griechenland müssen Plattformen das Alter ihrer Nutzer prüfen, bei Verstößen drohen hohe Strafen.",
-     "url": "https://www.dw.com/de/litauens-eu-ratsvorsitz-europa-vor-schwierigen-aufgaben/a-80329876?maca=de-rss-de-all-1119-xml-mrss",
+     "title": "EU‑Importverbot für russisches Flüssigerdgas",
+     "text": "Seit dem Jahreswechsel dürfen keine LNG‑Importe aus Russland mehr in die Europäische Union gelangen, ein Schritt im Kontext des Ukraine‑Kriegs.",
+     "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-xml-mrss",
      "source": "DW"
     }
    ]
@@ -103,33 +103,33 @@
    "title": "Wirtschaft",
    "items": [
     {
-     "title": "Tankrabatt ausläuft, Spritpreise steigen",
-     "text": "Mit Jahreswechsel endet der Tankrabatt, wodurch die Preise für Benzin und Diesel an den Tankstellen sofort steigen.",
+     "title": "Mindestlohn auf 14,60 Euro erhöht",
+     "text": "Seit Mitternacht gilt in Deutschland ein neuer Mindestlohn von 14,60 Euro pro Stunde, was insbesondere im Einzelhandel kritisiert wird.",
+     "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Tankrabatt ausgelaufen – Spritpreise steigen",
+     "text": "Mit dem Jahreswechsel endete der Tankrabatt, wodurch die Preise für Benzin und Diesel an den Tankstellen sofort anstiegen.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+     "source": "tagesschau"
+    },
+    {
+     "title": "Börsenausblick 2027 mit Risiken",
+     "text": "Für das Jahr 2027 werden politische Entscheidungen in Frankreich, dem Iran und im KI‑Bereich die Wirtschaft und Finanzmärkte stark beeinflussen, wobei Turbulenzen nicht ausgeschlossen sind.",
      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "Börsenausblick 2027 – Chancen und Risiken",
-     "text": "Für das Jahr 2027 werden wichtige Entscheidungen in Frankreich, dem Iran-Konflikt und der KI‑Finanzierung die Märkte stark beeinflussen, wobei Turbulenzen nicht ausgeschlossen sind.",
+     "title": "USA erhöhen Zölle auf kanadische Autos",
+     "text": "Im Handelsstreit mit Kanada plant die US‑Regierung, die Einfuhrzölle für Autos und Autoteile von 25 % auf 35 % zu erhöhen, was von Kanadas Premier Carney als Verstoß gegen Abkommen bezeichnet wird.",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
      "source": "tagesschau"
     },
     {
-     "title": "USA erhöhen Zölle auf kanadische Autos",
-     "text": "Im Handelsstreit mit Kanada plant die US‑Regierung, die Einfuhrzölle für Autos und Autoteile von 25 % auf 35 % zu erhöhen, was von Kanadas Premier Carney als Vertragsverstoß kritisiert wird.",
+     "title": "Chinesischer Druck auf deutsche Autobauer",
+     "text": "Deutsche Automobilhersteller stehen wegen hoher Kosten, sinkender Umsätze und wachsender Marktanteile chinesischer Anbieter vor einer Krise, die bis 2030 weitere Stellenabbrüche drohen lässt.",
      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Chinesische Konkurrenz belastet deutsche Autobauer",
-     "text": "Deutsche Automobilhersteller sehen sich wegen hoher Kosten, sinkender Umsätze und wachsender Marktanteile chinesischer Anbieter mit einer Krise konfrontiert, die bis 2030 weitere Stellenabbau drohen lässt.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-     "source": "tagesschau"
-    },
-    {
-     "title": "Euro wird zur Erfolgsgeschichte",
-     "text": "Seit der Einführung des Euro‑Bargelds im Januar 2002 ist die gemeinsame Währung in Europa unverzichtbar geworden und gilt als wirtschaftlicher Erfolg.",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
      "source": "tagesschau"
     }
    ]
@@ -139,27 +139,27 @@
    "title": "Informatik & Technik",
    "items": [
     {
-     "title": "KI beendet Durchsagechaos bei der Bahn",
-     "text": "Die Deutsche Bahn plant, mit KI individuelle Durchsagen zu erzeugen, um das aktuelle Chaos bei Störungen zu reduzieren.",
-     "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
-     "source": "Golem"
+     "title": "Stromerzeugung 2026 in Deutschland",
+     "text": "Photovoltaikanlagen erzeugten 2026 mehr Strom als Braun- und Steinkohlekraftwerke zusammen, während teures Gas die Strompreise ansteigen ließ.",
+     "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "USA beschleunigen Umstieg auf quantensichere Verschlüsselung",
-     "text": "US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen, um die Sicherheit gegenüber zukünftigen Quantenangriffen zu erhöhen.",
-     "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
-     "source": "Golem"
+     "title": "Cyberangriff auf französische Ausweisbehörde",
+     "text": "Die französische Behörde für Ausweise und Führerscheine schaltete ihre Onlinedienste ab, nachdem ein Angreifer 45 GB erbeuteter Daten zum Verkauf anbot.",
+     "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "OpenAI liefert Hinweise auf unendlich viele Zukünfte",
-     "text": "Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse, die Einsteins Relativitätstheorie und weitere große wissenschaftliche Rätsel betreffen.",
-     "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html",
-     "source": "Golem"
+     "title": "Tesla präsentiert Optimus 3",
+     "text": "Tesla veröffentlichte Videos, in denen der humanoide Roboter Optimus Gen 3 Fußball spielt; die Bewegungen wirken dabei recht geschmeidig, bleiben aber noch weit vom Niveau der Bundesliga entfernt.",
+     "url": "https://www.heise.de/news/Tesla-zeigt-Optimus-3-Bis-Fussballbundesliga-Niveau-ist-s-noch-ein-Stueck-11574159.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "source": "heise"
     },
     {
-     "title": "Neu in .NET 11.0",
-     "text": "Die neue .NET‑Version 11.0 bringt eine asynchrone Runtime, CoreCLR für Android, iOS und Mac Catalyst sowie eine Projektvorlage für MCP‑Server.",
-     "url": "https://www.golem.de/news/docker-compose-maker-mit-wenigen-klicks-zum-eigenen-docker-stack-2701-216850.html",
+     "title": "KI‑gestützte Durchsagen bei der Bahn",
+     "text": "Die Deutsche Bahn plant, das Durchsagechaos an Bahnhöfen mit KI zu reduzieren, indem Reisende bei Störungen individuelle Informationen erhalten.",
+     "url": "https://www.golem.de/news/mobilitaet-bahn-will-mit-ki-das-durchsagechaos-an-bahnhoefen-beenden-2701-216862.html",
      "source": "Golem"
     }
    ]
@@ -169,22 +169,22 @@
    "title": "Wissenschaft",
    "items": [
     {
-     "title": "Astronomische Winterfreuden im Januar 2027",
-     "text": "Im Januar 2027 bieten helle Planeten, Deep‑Sky‑Objekte und einer der schönsten Meteorströme attraktive Beobachtungsziele.",
+     "title": "Erde erreicht Perihel im Januar 2027",
+     "text": "Am 3. Januar 2027 erreicht die Erde ihr sonnennächstes Perihel, doch trotz der Nähe bleibt es auf der Nordhalbkugel winterlich, weil die Jahreszeiten von der Achsenneigung bestimmt werden.",
      "url": "https://www.spektrum.de/news/erde-in-sonnennaehe-warum-die-supersonne-keinen-sommer-bringt/2303257",
      "source": "Spektrum"
     },
     {
-     "title": "Erde erreicht Perihel – keine Sommerwärme",
-     "text": "Am 3. Januar 2027 erreicht die Erde ihr sonnennächstes Perihel, bleibt jedoch auf der Nordhalbkugel winterlich, weil die Jahreszeiten von der Achsenneigung abhängen.",
-     "url": "https://www.spektrum.de/video/14-monate-antarktis-was-die-sauberste-luft-verraet-helene-hoffmann/2360793",
+     "title": "„Spinal‑Tap“-Mythos geprüft",
+     "text": "Eine neue Studie untersuchte, ob Schlagzeuger früher sterben als andere Bandmitglieder und widerlegte damit den populären Mythos aus der Mockumentary „This is Spinal Tap“.",
+     "url": "https://www.spektrum.de/podcast/spinal-tap-phaenomen-im-check-sterben-schlagzeuger-frueher/2360783",
      "source": "Spektrum"
     },
     {
-     "title": "UNICEF warnt: Kinderleben durch Krieg, Konflikt und Klimawandel bedroht",
-     "text": "UNICEF berichtet, dass weltweit über 200 Millionen Kinder und Jugendliche durch Kriege, Konflikte und den Klimawandel gefährdet sind.",
-     "url": "https://www.spektrum.de/video/jahresrueckblick-2026-projekte-einnahmen-ausgaben-wie-gehts-wei/2360787",
-     "source": "Spektrum"
+     "title": "NABU verleiht Negativpreis für Energiepolitik",
+     "text": "Der NABU vergab den Negativpreis für rückschrittliches Umweltengagement an die Wirtschaftsministerin, um die Energiepolitik der Bundesregierung zu kritisieren.",
+     "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+     "source": "tagesschau"
     }
    ]
   }
@@ -222,37 +222,37 @@
     "name": "SAP",
     "change": 1.2114290192207333,
     "date": "2026-12-30T08:00:00.000Z",
-    "reason": "",
-    "headline": "Neues von SAP: Das sollten Aktionäre wissen - wallstreetONLINE",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTVJd25FN2xRRWlsSnpMbkNtRjZkd24tUWRiRm5QVkRHY1RkbUMwX3hVa0lKU0hHMjFBTG10SDBVVXZNU0tOQ1d3UmY1ZXd2NzZzZi1IMHdGaFBaaks0dmdrZnF3Z1B6RXlMcVBDNjVMNC1jNWFnbTRuazlsNUdLQklEUExPelJ3aXdWSDhhVzFMWHc?oc=5",
-    "source": "wallstreetONLINE"
+    "reason": "KI‑Lösungen für Kunden",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVpxekxPajdEbGJmZlFuUVVtYVFNU2ZPdXNRWWdRSVdGOTl5ZmZrbHN6X3B2dEJISjNIR3p1MlpPZ2VrVGp0NDRYSEJCM3Y1SDY4Z0RQS1NidTBGRF9XXy1aYW40SEpqQWM2bmpUSlJHNXI5TEFvNkh4dU1PT091d3RXTTJZM0Jxa2RfTkk4MlhFSWs?oc=5",
+    "source": "Börse Express"
    },
    {
     "name": "Adidas",
     "change": 0.8224222684814375,
     "date": "2026-12-30T08:00:00.000Z",
     "reason": "",
-    "headline": "Die Adidas-Aktie (XTRA:ADS) scheint angesichts der aktuellen Gewinne über ihrem fairen Wert zu liegen - Simply Wall St",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGlxdlNlWUFYNUQzMzUxOHNjMDU3YVZ5V1VKRl82MHdob1cweUZoSjJ3T25ZV0lKcGg2am1XYVU2UFlXQWlSOWIwVUpwbXV5dlpma29ZZ1AtTkYxdU1lbnMxc05DWmF4VjRmT1B1c2UyY1ZtaV9IU0VvbVJQbG9FeHRmZ1F1YlUyRGZudklRSzRyX0tLYTNkVGRNUF9NTmc1U0R0S2dzOTMyd0d6R3pwRHdpc1JOZVpUTWJDOTNMcXFhMHhUalFIYVBXMDN5YlVsY3RLdWNYMNIB3AFBVV95cUxPRlNDSldYY1IxR2diRG05dllyUGIyV2dFUUNGSkFFRzRyU1Blc0lBb3NPYllVUF9sb1NvUTJtb2xSNGZSQXBRbFpQR1BPNE5iZWg5SlpHeldveVRPMHAzTmd1OTNBdDBTOGZlQXc1RVBRMklFZTUwVzVGMExfTG5vU1I4WVBLbFc0S19RNnFUUTlVeUl3bjFUckZWekxzZVpuN3RrdW14bGplb0VDcUhzSFZ3bmN6TEhmWG1ULWNpZDBYdENXSTdXN2Uweld4dFByQ0JzSE9UNm1sWVFp?oc=5",
-    "source": "Simply Wall St"
+    "headline": "adidas-Aktionäre aufgepasst: Das hat sich zuletzt getan - wallstreetONLINE",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmRNeFlWV3ZCQTJaMWdLcXBNRWdUVnpYcVczNkhtYzJaR19meFR5VUtWdy0zUWh0VTBNejJGYmFGbGhCcWNUaXlQZzhxcmpFTkZjNUtfVi1EUl96SWlmMkU0X203TkNNRE9sdlBiYXZhd2djTkR6TnZLV2ZoOVozWExOQWx4SXlpdExMSFFRZXIzTlIxMjFVVEtYSng?oc=5",
+    "source": "wallstreetONLINE"
    },
    {
     "name": "Siemens",
     "change": 0.7938031375601673,
     "date": "2026-12-30T08:00:00.000Z",
-    "reason": "Siemens erhielt Auftrag für drei Batteriespeicher.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWlhYUkZTNGxHTmZUWjJ5eFNmMXcwTVpRUFBEanZ6eGVONTBCejBGX3pDOWo1c1pfRGhqanM0b0lDcDhfRGxXY3VoSjVSc24zdjhBNDZFc210RU1OQUc5dnRtZXhTdXlZTjFrUHVKY0xzLXhGNk1JMF9GRGxhdGdkRE55bVlnd3FPSFJOZFNUQ1hlUE5CUkxzcXR0Si1SU0c1VjJYR1hDTmpVUkpyUWJGM2lBNVZFT0t3X2ZsYy1GcmZUVEpNdHc?oc=5",
-    "source": "AD HOC NEWS"
+    "reason": "",
+    "headline": "Siemens: Das Wichtigste für Anleger in Kürze - wallstreetONLINE",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazE2QkRRMGxydGdrSEdfMkQ1cFlDZzdRamVRNThHVXhNNno2ZXpqZXBHMF9ETXl1ZGt4TW9DMTlLLUMyaU5sMFl0cGtvZzlpQk9iSE9KQkZpUGM2Y0M1X3I3RzBlMnZrejZ2RkV5WlMxWS14Uk9sMm5UaGM2cEk5dkFSaEVocjVieF9TTEdYVnJ0M2tGZWZ6THFrTERtNUh5SWNR?oc=5",
+    "source": "wallstreetONLINE"
    },
    {
     "name": "Alibaba",
     "change": 0.7477330187057651,
     "date": "2026-12-31T14:30:00.000Z",
-    "reason": "Taobao Instant Commerce erhielt eine Strafe von 2 Millionen Yuan.",
-    "headline": "",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0hsNkw3RFlSa1dpWDZCTTFyVFVLcmRJbWhDb1B6dVhodUgxZzBzUGdlcG1ZYXN6MFZ4RUNzV0Exb2ZXRmxKZjJSNl9nOEJLYkNISFl3VmxfeTdndVhsbDZ5WHVTNVBteTJtakhWSERkNThqTlQtRE5tR1dBcjVkV1hQVWtqaGNERjd3ck9mZmV1U2hDMF9aZXRQN0NnUVZyekl3cFFsck14VDdkOXVMZjN2ajVjNFZRekl3SmJKVWJXWjdD?oc=5",
-    "source": "AD HOC NEWS"
+    "reason": "",
+    "headline": "Alibaba Aktie: Megaspeed-Risiken landen vor Gericht! - Börse Express",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFJnWTExRW5kQl9oSFFWb09YdkszeWtpdlY2VnZ2T0ZVaG11VzdBaHNTLUxxWkV6TnJnZ1RQam9QYjkzMFRFb0U1cmo0Sk55amx0NHBUV3pRcnRJa0hJWUdhclExOVcyUXdYYWpqQnJkdlctYTZDRjMxdVAyN0xDU083TExDaFhvdVJmUkY3VUNnUU55bXB4QktKeW5KN0M1ejBuTQ?oc=5",
+    "source": "Börse Express"
    },
    {
     "name": "Intel",
@@ -268,27 +268,27 @@
     "change": -1.7374066639928576,
     "date": "2026-12-31T14:30:00.000Z",
     "reason": "",
-    "headline": "Die 12 besten Aktien für 2027: Kursziele, KGV und Risiko - AktienCheck.de",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpMTZ4dXE0bnZUYU9FRUxGTG1qbk1LVkp6MmV6dUQ1aG0xQjhQZndBOFB0Sjk0bF96VGRCRG1wbU1Ua0JVbTAzVXp3NFVYR3ZMVG9FTllPejV5dFpmM1c3R3loYURDSDV1dnZoN3FJYzRlX0ViNndOUw?oc=5",
-    "source": "AktienCheck.de"
+    "headline": "Broadcom Aktie: Oracle erhält bis zu 15,7 Milliarden Dollar für KI-Chips - Goldesel.de",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd191UTdLRnZGaVhuQ3lCRzN5UFBxbHkya0lhem8xTUl2TEN4SkwzaUVoQUl3a25Bd0o5Qk1KY0FJMkRZSWdESm5rWWlLWjhLS3l6UTZxLVFLTlJ6TVRDanJpSUUxZFBMTlprRTNVOXgtWUJyTDkzRVE0VkJjZFFfcVVSd3hpNl9zT09rSzJ3a2ItQURyZDZtVHM1c24yWEZudTdnWQ?oc=5",
+    "source": "Goldesel.de"
    },
    {
     "name": "AMD",
     "change": -1.4121113726156098,
     "date": "2026-12-31T14:30:00.000Z",
-    "reason": "",
-    "headline": "AMD Aktie: Supercomputer Lux ist am Netz - Börse Global",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN0tFWjUzbWdKcEU0amlKb0ZGWEt2V3dGMDI0dHJrbElYdVV4cVotVWVPTm9KNnZubGlKTFVTMUlfZ29VbWFZaDJqQVdVeXJTUzBiek9YdjdiT0RPR1dsdV9kTmZhNHh2WGxBS2cxZFZmOE5zcHJMSnFwZE1sQlZETg?oc=5",
-    "source": "Börse Global"
+    "reason": "Verschärfte US‑Exportkontrollen für Chips",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQjk1SXZ4TWx2MEFaM0Q2Z2lkRHZRbEo5QUJabkN2UTZpczdtUUp5dXppQktaYzhmX1Q4RUc1SnpTbWxfMW0zY09IV29YMDk5ejhveFZ3MmNyeDhNRlBGWTlYVWxsR0VrMGhHeUxfWGZCNXVzcEkwRi04UGhtRGVJMHN4clg2cXZtbHBLOTJ6Q1VTT1VTSTVMQk9EWQ?oc=5",
+    "source": "Goldesel.de"
    },
    {
     "name": "Nvidia",
     "change": -1.3316690493987537,
     "date": "2026-12-31T14:30:00.000Z",
-    "reason": "",
-    "headline": "Nvidia Aktie: 75 % mehr Umsatz sind das Ziel! - Finanztrends",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45dmJfMTNrcHNVZkFEUjNtdHZKa19GOHR1Qy01VFFpa1VZQVFQTlJveUpVVnQwN1F1NEpENkZXdnp0ZlR2SFp5ZVI3aTkyYUJTU2Z3X2pCVDVjTkFwSzRvQy1xTUNaNXE5aDNXMzNtaEkzd1JG?oc=5",
-    "source": "Finanztrends"
+    "reason": "Weniger Unterstützung für Neoclouds",
+    "headline": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNME93WnBkNC1RNG5VTUtZaWtyYnFERXhSMzBiZ2w1NzJPaWtReU1FLURtVzNMZjBULW1FSW5QaU1RVURpNEtnUmJsbzlmcFhPUlB0LXI3ZjFrTmJJTUJQTDFrNXQ5TnUtOWxIS1BwYzhrdjBfbXFNMmJTUlN0ZU1sMGxjbGZvTUpJcWtRam14dWhUdDlLbjVIVjZ3?oc=5",
+    "source": "Börse Express"
    }
   ]
  }
