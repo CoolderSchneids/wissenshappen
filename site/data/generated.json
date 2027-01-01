@@ -12613,5 +12613,345 @@
   "q": "Voivod ist eine französische Jazzband.",
   "c": false,
   "why": "Voivod ist eine kanadische Metal‑Band."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Marcus_Tullius_Cicero",
+  "title": "Ciceros letzter Triumph",
+  "text": "Cicero stoppte 63 v.Chr. die Catilina-Verschwörung und erhielt vom Senat den Ehrentitel \"pater patriae\"."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Marcus_Tullius_Cicero",
+  "q": "Welches Amt bekleidete Cicero im Jahr 63 v.Chr.?",
+  "a": [
+   "Konsul",
+   "Präsident",
+   "Generalsekretär",
+   "Bischof"
+  ],
+  "why": "Er war Konsul, der höchste Magistrat der Römischen Republik."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Kohlenstoffmonoxid",
+  "title": "Ein geruchloser Killer",
+  "text": "Kohlenstoffmonoxid ist farb‑, geruch‑ und geschmacklos, aber extrem giftig und entsteht bei unvollständiger Verbrennung."
+ },
+ {
+  "t": "tf",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Kohlenstoffmonoxid",
+  "q": "Kohlenstoffmonoxid löst sich gut in Wasser.",
+  "c": false,
+  "why": "Obwohl es das Anhydrid der Ameisensäure ist, ist CO kaum wasserlöslich."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Le_petit_Lange",
+  "title": "Manets frühes Porträt",
+  "text": "\"Le petit Lange\" (1861) zeigt ein fünfjähriges Kind und weist bereits impressionistische Vorboten auf."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Le_petit_Lange",
+  "q": "In welcher deutschen Stadt befindet sich das Gemälde?",
+  "a": [
+   "Karlsruhe",
+   "Berlin",
+   "München",
+   "Hamburg"
+  ],
+  "why": "Es hängt in der Staatlichen Kunsthalle Karlsruhe."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Karl_Bodmer",
+  "title": "Namensvielfalt Bodmer",
+  "text": "Karl Bodmer signierte nach 1843 mit \"K Bodmer\", während sein Sohn \"Ch. Bodmer\" nutzte."
+ },
+ {
+  "t": "tf",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Karl_Bodmer",
+  "q": "Karl Bodmer war ursprünglich Schweizer.",
+  "c": true,
+  "why": "Er wurde 1818 in der Schweiz geboren und nahm 1843 die französische Staatsbürgerschaft an."
+ },
+ {
+  "t": "fact",
+  "cat": "Orte",
+  "url": "https://de.wikipedia.org/wiki/Nordfriedhof_(D%C3%BCsseldorf)",
+  "title": "Größter Friedhof Düsseldorfs",
+  "text": "Der Nordfriedhof erstreckt sich über fast 70 Hektar und ist der größte Friedhof der Stadt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Orte",
+  "url": "https://de.wikipedia.org/wiki/Nordfriedhof_(D%C3%BCsseldorf)",
+  "q": "In welchem Stadtteil liegt der Nordfriedhof?",
+  "a": [
+   "Derendorf",
+   "Altstadt",
+   "Oberkassel",
+   "Pempelfort"
+  ],
+  "why": "Er befindet sich im Nordwesten von Derendorf, nahe Golzheim und Unterrath."
+ },
+ {
+  "t": "fact",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Zitzengallenfliege",
+  "title": "Gallenbildung",
+  "text": "Die Zitzengallenfliege erzeugt auffällige zitzenförmige Gallen an einem Pilz, dem Flachen Lackporling."
+ },
+ {
+  "t": "tf",
+  "cat": "Biologie",
+  "url": "https://de.wikipedia.org/wiki/Zitzengallenfliege",
+  "q": "Zitzengallenfliegen gehören zur Familie der Schmetterlinge.",
+  "c": false,
+  "why": "Sie gehören zur Familie der Tummelfliegen (Platypezidae)."
+ },
+ {
+  "t": "fact",
+  "cat": "Sozialversicherung",
+  "url": "https://de.wikipedia.org/wiki/Pflegeversicherung_(Deutschland)",
+  "title": "Erste Pflegeversicherung",
+  "text": "Deutschland führte 1995 als erstes Land eine gesetzliche Pflegeversicherung ein."
+ },
+ {
+  "t": "tf",
+  "cat": "Sozialversicherung",
+  "url": "https://de.wikipedia.org/wiki/Pflegeversicherung_(Deutschland)",
+  "q": "Pflegezusatzversicherungen ersetzen die gesetzliche Pflegeversicherung.",
+  "c": false,
+  "why": "Sie ergänzen, nicht ersetzen, die gesetzliche Pflichtversicherung."
+ },
+ {
+  "t": "fact",
+  "cat": "Sozialarbeit",
+  "url": "https://de.wikipedia.org/wiki/Stiftung_Scheuern",
+  "title": "Vielfältige Angebote",
+  "text": "Die Stiftung Scheuern bietet neben Wohnformen auch Arbeitsplätze in Werkstätten und Unternehmen an."
+ },
+ {
+  "t": "tf",
+  "cat": "Sozialarbeit",
+  "url": "https://de.wikipedia.org/wiki/Stiftung_Scheuern",
+  "q": "Die Stiftung Scheuern betreut ausschließlich Kinder mit Behinderung.",
+  "c": false,
+  "why": "Sie unterstützt Menschen jeden Alters mit geistiger Behinderung, Hirnschädigung und psychischen Erkrankungen."
+ },
+ {
+  "t": "fact",
+  "cat": "Ornithologie",
+  "url": "https://de.wikipedia.org/wiki/Bluth%C3%A4nfling",
+  "title": "Rote Ampfermagnet",
+  "text": "Bluthänflinge fliegen gezielt zu roten Ampferpflanzen, wenn Wiesen blühen."
+ },
+ {
+  "t": "tf",
+  "cat": "Ornithologie",
+  "url": "https://de.wikipedia.org/wiki/Bluth%C3%A4nfling",
+  "q": "Der Bluthänfling ist in Deutschland nicht gefährdet.",
+  "c": false,
+  "why": "In Deutschland gilt er als gefährdet, in Bayern sogar stark gefährdet."
+ },
+ {
+  "t": "fact",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Maligne_Hyperthermie",
+  "title": "Genetische Ursache",
+  "text": "Maligne Hyperthermie entsteht durch einen erblichen Defekt der Calciumregulation in Muskelzellen."
+ },
+ {
+  "t": "tf",
+  "cat": "Medizin",
+  "url": "https://de.wikipedia.org/wiki/Maligne_Hyperthermie",
+  "q": "Maligne Hyperthermie tritt häufig nach jeder Operation auf.",
+  "c": false,
+  "why": "Sie ist ein seltener Notfall, meist nach bestimmten Narkosemitteln."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Noviomagus_Regnorum",
+  "title": "Römische Hauptstadt",
+  "text": "Noviomagus Regnorum war einst Hauptort der römischen Provinz Britannia mit Forum, Amphitheater und Thermen."
+ },
+ {
+  "t": "tf",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Noviomagus_Regnorum",
+  "q": "Noviomagus Regnorum wurde im 5. Jahrhundert verlassen.",
+  "c": true,
+  "why": "Die Stadt wurde im fünften Jahrhundert aufgegeben, bevor Angelsachsen kamen."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Vectrex",
+  "title": "Einzigartiger Bildschirm",
+  "text": "Der Vectrex nutzte einen eingebauten Vektorbildschirm, was ihn von anderen Konsolen der frühen 80er Jahre abhob."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Vectrex",
+  "q": "Der Vectrex wurde zuerst in Deutschland verkauft.",
+  "c": false,
+  "why": "Er kam zuerst 1982 in ausgewählten US-Städten, erst 1983 nach Deutschland."
+ },
+ {
+  "t": "fact",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Auhof_(Linz)",
+  "title": "Alte Brauerei",
+  "text": "Schloss Auhof diente früher nicht nur als Adelssitz, sondern beherbergte auch eine Brauerei."
+ },
+ {
+  "t": "tf",
+  "cat": "Kultur",
+  "url": "https://de.wikipedia.org/wiki/Schloss_Auhof_(Linz)",
+  "q": "Das Schloss Auhof wurde im 14. Jahrhundert erstmals erwähnt.",
+  "c": true,
+  "why": "Die erste Erwähnung stammt aus dem Jahr 1350."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Eryxias",
+  "title": "Falscher Platon-Dialog",
+  "text": "Der Eryxias wird Platon zugeschrieben, ist aber eindeutig nicht von ihm und wurde erst im späten 4./frühen 3. Jh. v.Chr. verfasst."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Eryxias",
+  "q": "Der Eryxias ist ein echter Dialog von Platon.",
+  "c": false,
+  "why": "Schon in der Antike wurde die Unechtheit erkannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Typografie",
+  "url": "https://de.wikipedia.org/wiki/Francesco_Torniello",
+  "title": "Mathematische Schriftart",
+  "text": "Francesco Torniello erstellte die erste schriftliche geometrische Spezifikation für lateinische Versalien."
+ },
+ {
+  "t": "tf",
+  "cat": "Typografie",
+  "url": "https://de.wikipedia.org/wiki/Francesco_Torniello",
+  "q": "Torniello war ein Pionier der mathematischen Typografie.",
+  "c": true,
+  "why": "Er gilt als erster, der Schriftarten geometrisch definierte."
+ },
+ {
+  "t": "fact",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Manche_m%C3%B6gen%E2%80%99s_hei%C3%9F",
+  "title": "Regie von Billy Wilder",
+  "text": "Billy Wilder führte nicht nur Regie, sondern produzierte die 1959er Komödie \"Manche mögen’s heiß\" selbst."
+ },
+ {
+  "t": "quiz",
+  "cat": "Film",
+  "url": "https://de.wikipedia.org/wiki/Manche_m%C3%B6gen%E2%80%99s_hei%C3%9F",
+  "q": "Wer spielte die Hauptrolle in \"Manche mögen’s heiß\"?",
+  "a": [
+   "Marilyn Monroe",
+   "Tony Curtis",
+   "Jack Lemmon",
+   "James Dean"
+  ],
+  "why": "Monroe war die weibliche Hauptdarstellerin."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Giovanni_Segantini",
+  "title": "Eigene Pointillismus-Variante",
+  "text": "Segantini erfand eine eigene pointillistische Technik, um das Licht der Hochgebirge besonders einzufangen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunst",
+  "url": "https://de.wikipedia.org/wiki/Giovanni_Segantini",
+  "q": "Welches Thema dominierte Segantinis Gemälde?",
+  "a": [
+   "Hochgebirgslandschaften",
+   "Stadtansichten",
+   "Meeresküsten",
+   "Porträts"
+  ],
+  "why": "Seine Werke zeigen meist alpine Landschaften."
+ },
+ {
+  "t": "fact",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Diallyldisulfid",
+  "title": "Geruch von DADS",
+  "text": "Diallyldisulfid ist eine stark riechende, gelbliche Flüssigkeit, die in Wasser nicht löslich ist."
+ },
+ {
+  "t": "quiz",
+  "cat": "Chemie",
+  "url": "https://de.wikipedia.org/wiki/Diallyldisulfid",
+  "q": "Welches Lebensmittel setzt Diallyldisulfid frei, wenn es geschnitten wird?",
+  "a": [
+   "Knoblauch",
+   "Zwiebel",
+   "Karotte",
+   "Tomate"
+  ],
+  "why": "Beim Schneiden von Knoblauch entsteht DADS."
+ },
+ {
+  "t": "fact",
+  "cat": "Tier",
+  "url": "https://de.wikipedia.org/wiki/Schabrackenschakal",
+  "title": "Namensgebendes Merkmal",
+  "text": "Der Schabrackenschakal trägt ein dunkles Sattelfleck über dem Rücken – das gibt ihm seinen Namen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Tier",
+  "url": "https://de.wikipedia.org/wiki/Schabrackenschakal",
+  "q": "Wie lang ist der Schabrackenschakal durchschnittlich?",
+  "a": [
+   "75 cm",
+   "120 cm",
+   "30 cm",
+   "200 cm"
+  ],
+  "why": "Seine Körperlänge liegt bei etwa 75 cm."
+ },
+ {
+  "t": "fact",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Biko_(Lied)",
+  "title": "Reaktion auf Steve Biko",
+  "text": "Peter Gabriel schrieb 1980 das Lied \"Biko\" als Reaktion auf den Tod des südafrikanischen Aktivisten Steve Biko."
+ },
+ {
+  "t": "quiz",
+  "cat": "Musik",
+  "url": "https://de.wikipedia.org/wiki/Biko_(Lied)",
+  "q": "Welches Thema behandelt das Lied \"Biko\"?",
+  "a": [
+   "Anti-Apartheid",
+   "Umweltschutz",
+   "Liebe",
+   "Krieg"
+  ],
+  "why": "Das Lied ist ein Protest gegen die Apartheid."
  }
 ]
