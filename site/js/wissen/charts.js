@@ -61,7 +61,8 @@ export function openBauzins() {
 
 /* ---------- EZB-Leitzins und Inflation ---------- */
 const LINES = [
-  { key: 'mro', label: 'EZB-Leitzins', color: '#fbbf24', step: true },
+  { key: 'dfr', label: 'EZB-Zins (Einlagesatz)', color: '#fbbf24', step: true },
+  { key: 'mro', label: 'Hauptrefinanzierungssatz', color: '#34d399', step: true, off: true },
   { key: 'euro', label: 'Inflation Euroraum', color: '#fb7185' },
   { key: 'de', label: 'Inflation Deutschland', color: '#7c8cff', dash: '5 4' }
 ];
@@ -75,8 +76,9 @@ export function openZinsInflation() {
       const legend = el('div', { class: 'legend' });
       const stats = el('div', { class: 'msum' });
       const chips = el('div', { class: 'cchips' });
-      const hidden = new Set();
+      const hidden = new Set(LINES.filter(l => l.off).map(l => l.key));
       const W = 360, H = 270, L = 34, R = 10, T = 12, B = 26;
+      const lastVal = a => [...a].reverse().find(v => v != null) ?? null;
 
       function draw() {
         const n = Math.min(years[span], d.months.length), from = d.months.length - n;
@@ -125,15 +127,15 @@ export function openZinsInflation() {
         legend.replaceChildren(...series.map(l => el('button', { class: 'lg' + (hidden.has(l.key) ? ' off' : ''), onclick: () => { hidden.has(l.key) ? hidden.delete(l.key) : hidden.add(l.key); draw(); } }, el('span', { class: 'dot', style: `background:${l.color}` }), l.label)));
         const last = i => d[i]?.[d[i].length - 1];
         const lastIdx = d.months.length - 1;
-        stats.replaceChildren(el('span', {}, 'Leitzins ', el('b', { text: pct(d.mro[lastIdx]) })), el('span', {}, 'Inflation Euroraum ', el('b', { text: pct(d.euro[lastIdx]) })), d.de ? el('span', {}, 'Deutschland ', el('b', { text: pct(d.de[lastIdx]) })) : null);
+        stats.replaceChildren(el('span', {}, 'EZB-Zins ', el('b', { text: pct(d.dfr[lastIdx]) })), el('span', {}, 'Inflation Euroraum ', el('b', { text: pct(lastVal(d.euro)) })), d.de ? el('span', {}, 'Deutschland ', el('b', { text: pct(lastVal(d.de)) })) : null);
         chips.replaceChildren(...Object.keys(years).map(k => el('button', { class: 'chip' + (k === span ? ' on' : ''), text: k, onclick: () => { span = k; draw(); } })));
       }
       draw();
-      const lastMonth = new Date(d.months.at(-1) + '-01').toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
+      const lastMonth = new Date(d.months[d.euro.findLastIndex(v => v != null)] + '-01').toLocaleDateString('de-DE', { month: 'long', year: 'numeric' });
       body.append(page(
-        el('p', { class: 'intro', text: 'Der Leitzins der EZB (Hauptrefinanzierungssatz) im Vergleich zur Inflationsrate, also der Preisänderung gegenüber dem Vorjahresmonat. Tippe oder fahre über das Diagramm, um einzelne Monate abzulesen. Die Legende blendet Linien ein und aus.' }),
+        el('p', { class: 'intro', text: 'Der EZB-Zins (Einlagesatz, der Zins, der heute meist als EZB-Zins genannt wird) im Vergleich zur Inflationsrate, also der Preisänderung gegenüber dem Vorjahresmonat. Tippe oder fahre über das Diagramm, um einzelne Monate abzulesen. Die Legende blendet Linien ein und aus, dort lässt sich auch der Hauptrefinanzierungssatz zuschalten.' }),
         stats, chips, wrap, legend,
-        note(`Quelle: Datenportal der Europäischen Zentralbank (Leitzins; Verbraucherpreisindex HVPI für Euroraum und Deutschland). Letzter Inflationswert: ${lastMonth}. Der Leitzins gilt ab dem Tag seiner Änderung, im Diagramm pro Monat dargestellt. Abgerufen: ${day(d.updated)}.`)
+        note(`Quellen: Datenportal der Europäischen Zentralbank (Zinsen) und Eurostat/EZB (Verbraucherpreisindex HVPI für Euroraum und Deutschland). Letzter veröffentlichter Inflationswert: ${lastMonth}; der neueste Monat erscheint erst, wenn Eurostat ihn veröffentlicht hat. Der Zins gilt ab dem Tag seiner Änderung, im Diagramm pro Monat dargestellt. Abgerufen: ${day(d.updated)}.`)
       ));
     }).catch(() => fail(body));
   });

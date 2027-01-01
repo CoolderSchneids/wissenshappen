@@ -7,7 +7,7 @@ const lazy = (path, fn, ...args) => async () => { const m = await import(path); 
 const SECTIONS = [
   { title: 'Wirtschaft', items: [
     { icon: '🏠', name: 'Bauzinsen', desc: 'Zins nach 5, 10, 15, 20 Jahren Bindung', kw: 'bauzinsen baufinanzierung hypothek kredit immobilie zinsbindung zins diagramm graph', open: lazy('./charts.js', 'openBauzins') },
-    { icon: '📉', name: 'EZB-Zins und Inflation', desc: 'Leitzins gegen Teuerung, seit 2019', kw: 'ezb leitzins zins inflation teuerung preise euro diagramm graph', open: lazy('./charts.js', 'openZinsInflation') },
+    { icon: '📉', name: 'EZB-Zins und Inflation', desc: 'EZB-Zins gegen Teuerung, seit 2019', kw: 'ezb leitzins zins inflation teuerung preise euro diagramm graph', open: lazy('./charts.js', 'openZinsInflation') },
     { icon: '📊', name: 'DAX heute', desc: 'Alle 40 Unternehmen nach Börsenwert', kw: 'dax aktien börse kurse unternehmen deutschland börsenwert marktkapitalisierung', open: lazy('./markets.js', 'openMarkets', 'dax') },
     { icon: '🌍', name: 'Top 20 Welt', desc: 'Wertvollste Unternehmen der Welt', kw: 'welt weltweit aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia aramco tsmc', open: lazy('./markets.js', 'openMarkets', 'welt') },
     { icon: '🇺🇸', name: 'Top 50 USA', desc: 'Größte US-Unternehmen mit Live-Kursen', kw: 'usa amerika aktien börse unternehmen börsenwert marktkapitalisierung apple nvidia microsoft', open: lazy('./markets.js', 'openMarkets', 'usa') },
