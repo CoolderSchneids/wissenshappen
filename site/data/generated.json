@@ -13298,5 +13298,370 @@
    "Pulitzer"
   ],
   "why": "Sie erhielt den Friedensnobelpreis gemeinsam mit Nicholas Murray Butler."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Glienicker_Weg",
+  "title": "Nur das Mittelstück bleibt",
+  "text": "Der heutige Glienicker Weg ist nur noch das Mittelstück des ursprünglichen Pfades, der einst Coepenick und Glienicke verband."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geografie",
+  "url": "https://de.wikipedia.org/wiki/Glienicker_Weg",
+  "q": "Welcher Teil des ursprünglichen Glienicker Weges trägt heute noch den Namen?",
+  "a": [
+   "Mittelstück",
+   "Ende",
+   "Anfang",
+   "Umgebung"
+  ],
+  "why": "Nur das Mittelstück blieb erhalten, die übrigen Abschnitte erhielten neue Namen."
+ },
+ {
+  "t": "fact",
+  "cat": "Luftfahrt",
+  "url": "https://de.wikipedia.org/wiki/Lockheed_A-12",
+  "title": "Geheimprojekt der CIA",
+  "text": "Die Lockheed A‑12 Oxcart wurde von der CIA in den späten 1950er‑Jahren als streng geheimes Aufklärungsflugzeug entwickelt."
+ },
+ {
+  "t": "tf",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Lockheed_A-12",
+  "q": "Die A‑12 war ein ziviles Passagierflugzeug.",
+  "c": false,
+  "why": "Sie war ein militärisches Aufklärungsflugzeug, kein Passagierflugzeug."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Trag%C3%B6die_von_Nasino",
+  "title": "Verheerende Todeszahlen",
+  "text": "Auf der sibirischen Insel Nasino starben 1933 innerhalb von 13 Wochen etwa 3900 Menschen durch Hunger und Krankheiten."
+ },
+ {
+  "t": "quiz",
+  "cat": "Humanität",
+  "url": "https://de.wikipedia.org/wiki/Trag%C3%B6die_von_Nasino",
+  "q": "Wie viele Menschen überlebten die Tragöde von Nasino?",
+  "a": [
+   "2200",
+   "6100",
+   "1300",
+   "5000"
+  ],
+  "why": "Nur rund 2200 der ursprünglich 6100 Ausgesetzten überlebten."
+ },
+ {
+  "t": "fact",
+  "cat": "Natur",
+  "url": "https://de.wikipedia.org/wiki/Ru%C3%9Fsegler",
+  "title": "Wasserfall‑Einflug",
+  "text": "Rußsegler dringen fliegend durch herabstürzende Wasserfälle, um ihre Bruthöhlen hinter den Vorhängen zu erreichen."
+ },
+ {
+  "t": "tf",
+  "cat": "Verhalten",
+  "url": "https://de.wikipedia.org/wiki/Ru%C3%9Fsegler",
+  "q": "Rußsegler brüten ausschließlich in Bäumen.",
+  "c": false,
+  "why": "Sie nisten in Höhlen hinter Wasserfällen, nicht in Bäumen."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Gl%C3%BChlampe",
+  "title": "Erste Allgebrauchslampe",
+  "text": "Die heute verbreitete Schraub‑Glühlampe wird fachlich als Allgebrauchslampe bezeichnet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Alltagswissen",
+  "url": "https://de.wikipedia.org/wiki/Gl%C3%BChlampe",
+  "q": "Wie heißt die gängige Bauform der Glühlampe mit Schraubsockel?",
+  "a": [
+   "Allgebrauchslampe",
+   "Halogenlampe",
+   "LED‑Lampe",
+   "Neonlampe"
+  ],
+  "why": "Der Fachbegriff für die Schraub‑Glühlampe ist Allgebrauchslampe."
+ },
+ {
+  "t": "fact",
+  "cat": "Kunstgeschichte",
+  "url": "https://de.wikipedia.org/wiki/Wilhelm_Werner_(Kunstsammler)",
+  "title": "Mutiger Schutz",
+  "text": "Wilhelm Werner rettete Anita Rées Gemälde vor den Nazis, indem er sie heimlich aus der Hamburger Kunsthalle verbarg."
+ },
+ {
+  "t": "quiz",
+  "cat": "Kunstsammler",
+  "url": "https://de.wikipedia.org/wiki/Wilhelm_Werner_(Kunstsammler)",
+  "q": "Welche Tätigkeit hatte Wilhelm Werner ursprünglich?",
+  "a": [
+   "Tischler",
+   "Maler",
+   "Musiker",
+   "Architekt"
+  ],
+  "why": "Er war gelernter Tischler und Werkmeister, bevor er Kunst sammelte."
+ },
+ {
+  "t": "fact",
+  "cat": "Politik",
+  "url": "https://de.wikipedia.org/wiki/Senat_Momper",
+  "title": "Erster rot‑grüner Senat",
+  "text": "Der Senat Momper war nach dem Wahlsieg 1989 die zweite rot‑grüne Landesregierung in Deutschland."
+ },
+ {
+  "t": "tf",
+  "cat": "Berliner Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Senat_Momper",
+  "q": "Walter Momper war vor 1989 Regierender Bürgermeister von West‑Berlin.",
+  "c": false,
+  "why": "Er wurde erst 1989 Regierender Bürgermeister nach dem Wahlsieg."
+ },
+ {
+  "t": "fact",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Perrudja",
+  "title": "Einzigartiger Ausdruck",
+  "text": "Perrudja besticht durch bildgewaltige Sprache und ungewöhnlich disparate Handlungsformen, die im Expressionismus selten sind."
+ },
+ {
+  "t": "quiz",
+  "cat": "Roman",
+  "url": "https://de.wikipedia.org/wiki/Perrudja",
+  "q": "Welcher Autor schrieb Perrudja?",
+  "a": [
+   "Hans Henny Jahnn",
+   "Thomas Mann",
+   "Franz Kafka",
+   "Günter Grass"
+  ],
+  "why": "Der Hamburger Schriftsteller Hans Henny Jahnn veröffentlichte den Roman 1929."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Martin_Heidegger",
+  "title": "Ontologische Wende",
+  "text": "Heidegger wollte die traditionelle Phänomenologie durch eine neue Ontologie ersetzen, die das Sein neu definiert."
+ },
+ {
+  "t": "tf",
+  "cat": "Denker",
+  "url": "https://de.wikipedia.org/wiki/Martin_Heidegger",
+  "q": "Heidegger war stark von Søren Kierkegaard beeinflusst.",
+  "c": true,
+  "why": "Kierkegaards Existenzdeutung prägte Heideggers Denken wesentlich."
+ },
+ {
+  "t": "fact",
+  "cat": "Militärtechnik",
+  "url": "https://de.wikipedia.org/wiki/Javelin_Medium_Antiarmor_Weapon_System",
+  "title": "Erste Fire‑and‑Forget‑Waffe",
+  "text": "Das Javelin ist die erste tragbare Panzerabwehrlenkwaffe, die nach dem Zielen selbstständig fliegt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Waffensystem",
+  "url": "https://de.wikipedia.org/wiki/Javelin_Medium_Antiarmor_Weapon_System",
+  "q": "Wie weit kann das Javelin maximal schießen?",
+  "a": [
+   "2000 Meter",
+   "500 Meter",
+   "3500 Meter",
+   "100 Meter"
+  ],
+  "why": "Die maximale Reichweite beträgt etwa 2000 Meter."
+ },
+ {
+  "t": "fact",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Minima_Moralia",
+  "title": "Überraschende Struktur",
+  "text": "Adornos *Minima Moralia* besteht aus 153 nummerierten Aphorismen, die bewusst keinen erkennbaren theoretischen Zusammenhang haben."
+ },
+ {
+  "t": "quiz",
+  "cat": "Philosophie",
+  "url": "https://de.wikipedia.org/wiki/Minima_Moralia",
+  "q": "Wie viele Aphorismen enthält *Minima Moralia*?",
+  "a": [
+   "153",
+   "100",
+   "200",
+   "250"
+  ],
+  "why": "Das Werk besteht aus genau 153 kurzen, nummerierten Texten."
+ },
+ {
+  "t": "fact",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Scalable_Vector_Graphics",
+  "title": "Frühes SVG‑Datum",
+  "text": "Die SVG‑Spezifikation wurde bereits im September 2001 vom W3C veröffentlicht."
+ },
+ {
+  "t": "quiz",
+  "cat": "Technik",
+  "url": "https://de.wikipedia.org/wiki/Scalable_Vector_Graphics",
+  "q": "In welchem Jahr erschien die erste SVG‑Spezifikation?",
+  "a": [
+   "2001",
+   "1999",
+   "2005",
+   "2010"
+  ],
+  "why": "SVG wurde im September 2001 als offener Standard vorgestellt."
+ },
+ {
+  "t": "fact",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Special_Air_Service",
+  "title": "Ursprung des SAS",
+  "text": "Der SAS wurde 1941 vom schottischen Offizier David Stirling während des Zweiten Weltkriegs gegründet."
+ },
+ {
+  "t": "quiz",
+  "cat": "Militär",
+  "url": "https://de.wikipedia.org/wiki/Special_Air_Service",
+  "q": "Wer gründete den Special Air Service?",
+  "a": [
+   "David Stirling",
+   "Winston Churchill",
+   "Bernard Montgomery",
+   "Georgy Zhukov"
+  ],
+  "why": "Der britische Lieutenant Colonel David Stirling initiierte die Einheit 1941."
+ },
+ {
+  "t": "fact",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Genevi%C3%A8ve_Thiroux_d%E2%80%99Arconville",
+  "title": "Verlorene Manuskripte gefunden",
+  "text": "Thiroux d’Arconvilles zwölf Bände Manuskripte, lange als verloren geglaubt, wurden erst 2007 wiederentdeckt."
+ },
+ {
+  "t": "quiz",
+  "cat": "Wissenschaft",
+  "url": "https://de.wikipedia.org/wiki/Genevi%C3%A8ve_Thiroux_d%E2%80%99Arconville",
+  "q": "In welchem Jahr wurden die Manuskripte von Geneviève Thiroux d’Arconville wiedergefunden?",
+  "a": [
+   "2007",
+   "1999",
+   "2015",
+   "2020"
+  ],
+  "why": "Erst 2007 wurden die verloren geglaubten Schriften wieder entdeckt."
+ },
+ {
+  "t": "fact",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/U-Bahn_N%C3%BCrnberg",
+  "title": "Erste fahrerlose Linie Deutschlands",
+  "text": "Seit 2008 betreibt Nürnberg die erste dauerhaft fahrerlose U‑Bahn‑Strecke in Deutschland."
+ },
+ {
+  "t": "quiz",
+  "cat": "Verkehr",
+  "url": "https://de.wikipedia.org/wiki/U-Bahn_N%C3%BCrnberg",
+  "q": "Welche Stadt führte 2008 die erste dauerhaft fahrerlose U‑Bahn‑Linie in Deutschland ein?",
+  "a": [
+   "Nürnberg",
+   "Berlin",
+   "Hamburg",
+   "München"
+  ],
+  "why": "Nürnberg war Vorreiter mit einer automatisierten Linie seit 2008."
+ },
+ {
+  "t": "fact",
+  "cat": "Verlag",
+  "url": "https://de.wikipedia.org/wiki/Hinstorff_Verlag",
+  "title": "Ursprung des Hinstorff Verlags",
+  "text": "Der Hinstorff Verlag wurde 1831 von Carl Hinstorff in Parchim gegründet und gehört seit 1992 zur Heise Gruppe."
+ },
+ {
+  "t": "tf",
+  "cat": "Literatur",
+  "url": "https://de.wikipedia.org/wiki/Hinstorff_Verlag",
+  "q": "Fritz Reuter war der einzige erfolgreiche Autor des 19. Jahrhunderts für den Hinstorff Verlag.",
+  "c": false,
+  "why": "Der Verlag wurde auch durch andere Autoren wie Ehm Welk und Ulrich Plenzdorf bekannt."
+ },
+ {
+  "t": "fact",
+  "cat": "Entomologie",
+  "url": "https://de.wikipedia.org/wiki/Neuwelt-Schraubenwurmfliege",
+  "title": "Primäre Schraubenwurmfliege",
+  "text": "Die Neuwelt‑Schraubenwurmfliege legt Eier bevorzugt an Wunden, deren Larven dann unter die Haut kriechen."
+ },
+ {
+  "t": "quiz",
+  "cat": "Parasitologie",
+  "url": "https://de.wikipedia.org/wiki/Neuwelt-Schraubenwurmfliege",
+  "q": "Welcher Wirt wird von der Neuwelt‑Schraubenwurmfliege ausschließlich befallen?",
+  "a": [
+   "Warmblüter",
+   "Kaltblüter",
+   "Pflanzen",
+   "Fische"
+  ],
+  "why": "Sie ist ein obligater Parasitus, der nur Warmblüter befällt."
+ },
+ {
+  "t": "fact",
+  "cat": "Veterinärmedizin",
+  "url": "https://de.wikipedia.org/wiki/Chronische_Nierenerkrankung_der_Katze",
+  "title": "Katzen‑Nierenerkrankung",
+  "text": "Chronische Nierenerkrankung ist bei älteren Hauskatzen eine der häufigsten Todesursachen."
+ },
+ {
+  "t": "tf",
+  "cat": "Krankheitsbegriff",
+  "url": "https://de.wikipedia.org/wiki/Chronische_Nierenerkrankung_der_Katze",
+  "q": "Der Begriff \"Niereninsuffizienz\" wird heute bevorzugt gegenüber \"Nierenerkrankung\".",
+  "c": false,
+  "why": "Moderne Literatur nutzt lieber \"Nierenerkrankung\", weil die Krankheit oft ohne messbare Funktionsminderung beginnt."
+ },
+ {
+  "t": "fact",
+  "cat": "Geschichte",
+  "url": "https://de.wikipedia.org/wiki/Sp%C3%A4tantike",
+  "title": "Spätantike Definition",
+  "text": "Spätantike bezeichnet den Übergang von Antike zu Frühmittelalter im Mittelmeerraum und Vorderen Orient."
+ },
+ {
+  "t": "quiz",
+  "cat": "Geschichtsperiode",
+  "url": "https://de.wikipedia.org/wiki/Sp%C3%A4tantike",
+  "q": "Welcher Reiches wird in der Spätantike besonders mit einbezogen?",
+  "a": [
+   "Sassanidischer Iran",
+   "Römisches Reich",
+   "Mongolisches Reich",
+   "Britisches Empire"
+  ],
+  "why": "Der sassanidische Iran wird wegen intensiver Kontakte zur spätantiken Welt gerechnet."
+ },
+ {
+  "t": "fact",
+  "cat": "Personengeschichte",
+  "url": "https://de.wikipedia.org/wiki/Joachim_(Ortenburg)",
+  "title": "Joachim von Ortenburg",
+  "text": "Reichsgraf Joachim führte 1563 den evangelischen Glauben in seiner Grafschaft ein und gilt als Reformator."
+ },
+ {
+  "t": "tf",
+  "cat": "Territorium",
+  "url": "https://de.wikipedia.org/wiki/Joachim_(Ortenburg)",
+  "q": "Joachims Grafschaft umfasste mehr als 20.000 Hektar Land.",
+  "c": false,
+  "why": "Seine Grafschaft erstreckte sich nur über etwa 8.000 Hektar."
  }
 ]
